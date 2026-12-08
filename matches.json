@@ -40,6 +40,13 @@
      ]
     },
     {
+     "name": "AR: BEIN SPORTS 4",
+     "server": "ARAB | BEIN VIP",
+     "stream_urls": [
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/844.ts"
+     ]
+    },
+    {
      "name": "AR: BEIN SPORTS 5",
      "server": "ARAB | BEIN VIP",
      "stream_urls": [
@@ -51,13 +58,6 @@
      "server": "ARAB | BEIN VIP",
      "stream_urls": [
       "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/847.ts"
-     ]
-    },
-    {
-     "name": "AR: BEIN SPORTS 9",
-     "server": "ARAB | BEIN VIP",
-     "stream_urls": [
-      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/132371.ts"
      ]
     }
    ]
@@ -101,6 +101,13 @@
      ]
     },
     {
+     "name": "AR: BEIN SPORTS 4",
+     "server": "ARAB | BEIN VIP",
+     "stream_urls": [
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/844.ts"
+     ]
+    },
+    {
      "name": "AR: BEIN SPORTS 5",
      "server": "ARAB | BEIN VIP",
      "stream_urls": [
@@ -112,13 +119,6 @@
      "server": "ARAB | BEIN VIP",
      "stream_urls": [
       "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/847.ts"
-     ]
-    },
-    {
-     "name": "AR: BEIN SPORTS 9",
-     "server": "ARAB | BEIN VIP",
-     "stream_urls": [
-      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/132371.ts"
      ]
     }
    ]
@@ -160,7 +160,7 @@
   {
    "title": "Tampines Rovers vs Công An Hồ Chí Minh City",
    "sport_name": "Soccer",
-   "status": "no_stream",
+   "status": "ready",
    "url": "https://www.thesportsdb.com/event/2491161",
    "eventInfo": {
     "event_logo": "https://r2.thesportsdb.com/images/media/team/badge/kfpndj1583167068.png",
@@ -172,7 +172,16 @@
    "team2": "Công An Hồ Chí Minh City",
    "league": "ASEAN Club Championship",
    "idEvent": "2491161",
-   "dateEvent": "2026-12-09"
+   "dateEvent": "2026-12-09",
+   "players": [
+    {
+     "name": "UK┃ UEFA EVENT | 31 - RAPID VIENNA VS SHAMROCK ROVERS 20.00",
+     "server": "UK┃ UEFA EVENTS",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830038.ts"
+     ]
+    }
+   ]
   },
   {
    "title": "Sutjeska vs Budućnost Podgorica",
@@ -213,6 +222,13 @@
      ]
     },
     {
+     "name": "AR: BEIN SPORTS 4",
+     "server": "ARAB | BEIN VIP",
+     "stream_urls": [
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/844.ts"
+     ]
+    },
+    {
      "name": "AR: BEIN SPORTS 5",
      "server": "ARAB | BEIN VIP",
      "stream_urls": [
@@ -224,13 +240,6 @@
      "server": "ARAB | BEIN VIP",
      "stream_urls": [
       "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/847.ts"
-     ]
-    },
-    {
-     "name": "AR: BEIN SPORTS 9",
-     "server": "ARAB | BEIN VIP",
-     "stream_urls": [
-      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/132371.ts"
      ]
     }
    ]
@@ -270,17 +279,17 @@
    "dateEvent": "2026-12-10",
    "players": [
     {
+     "name": "UEFA | 32 - Gent vs Red Star Belgrade 20:00pm",
+     "server": "UK┃ UEFA EVENTS",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830037.ts"
+     ]
+    },
+    {
      "name": "ARENA SPORT 1",
      "server": "CZ • SPORT",
      "stream_urls": [
       "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1105607&extension=ts"
-     ]
-    },
-    {
-     "name": "ARENA SPORT 1 PREMIUM",
-     "server": "VIP ✨ SPORTS EX-YU",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=809955&extension=ts"
      ]
     },
     {
@@ -301,14 +310,14 @@
      "name": "BH⚜️ ARENA SPORT 1",
      "server": "VIP ✨ SPORTS EX-YU",
      "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=809952&extension=ts"
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=809952&extension=ts"
      ]
     },
     {
-     "name": "BH⚜️ ARENA SPORT 1",
+     "name": "BH⚜️ ARENA SPORT 2",
      "server": "VIP ✨ SPORTS EX-YU",
      "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=809952&extension=ts"
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=809951&extension=ts"
      ]
     }
    ]

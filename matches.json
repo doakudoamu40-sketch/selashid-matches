@@ -47,17 +47,17 @@
      ]
     },
     {
+     "name": "AR: BEIN SPORTS 5",
+     "server": "ARAB | BEIN VIP",
+     "stream_urls": [
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/845.ts"
+     ]
+    },
+    {
      "name": "AR: BEIN SPORTS 7",
      "server": "ARAB | BEIN VIP",
      "stream_urls": [
       "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/847.ts"
-     ]
-    },
-    {
-     "name": "AR: BEIN SPORTS 8",
-     "server": "ARAB | BEIN VIP",
-     "stream_urls": [
-      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/132370.ts"
      ]
     }
    ]
@@ -108,17 +108,17 @@
      ]
     },
     {
+     "name": "AR: BEIN SPORTS 5",
+     "server": "ARAB | BEIN VIP",
+     "stream_urls": [
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/845.ts"
+     ]
+    },
+    {
      "name": "AR: BEIN SPORTS 7",
      "server": "ARAB | BEIN VIP",
      "stream_urls": [
       "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/847.ts"
-     ]
-    },
-    {
-     "name": "AR: BEIN SPORTS 8",
-     "server": "ARAB | BEIN VIP",
-     "stream_urls": [
-      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/132370.ts"
      ]
     }
    ]
@@ -175,7 +175,7 @@
   {
    "title": "Tampines Rovers vs Công An Hồ Chí Minh City",
    "sport_name": "Soccer",
-   "status": "ready",
+   "status": "no_stream",
    "url": "https://www.thesportsdb.com/event/2491161",
    "eventInfo": {
     "event_logo": "https://r2.thesportsdb.com/images/media/team/badge/kfpndj1583167068.png",
@@ -187,29 +187,7 @@
    "team2": "Công An Hồ Chí Minh City",
    "league": "ASEAN Club Championship",
    "idEvent": "2491161",
-   "dateEvent": "2026-12-09",
-   "players": [
-    {
-     "name": "02:00 - 09/12 - WIGAN ATHLETIC VS DONCASTER ROVERS - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel16.flv?wsSecret=fdb2335d60eb13b2c63151ced1f7778d&wsABSTime=1796797757"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel16.flv?wsSecret=fdb2335d60eb13b2c63151ced1f7778d&wsABSTime=1796797757": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel16/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    },
-    {
-     "name": "UK┃ UEFA EVENT | 31 - RAPID VIENNA VS SHAMROCK ROVERS 20.00",
-     "server": "UK┃ UEFA EVENTS",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830038.ts"
-     ]
-    }
-   ]
+   "dateEvent": "2026-12-09"
   },
   {
    "title": "Sutjeska vs Budućnost Podgorica",
@@ -257,17 +235,17 @@
      ]
     },
     {
+     "name": "AR: BEIN SPORTS 5",
+     "server": "ARAB | BEIN VIP",
+     "stream_urls": [
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/845.ts"
+     ]
+    },
+    {
      "name": "AR: BEIN SPORTS 7",
      "server": "ARAB | BEIN VIP",
      "stream_urls": [
       "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/847.ts"
-     ]
-    },
-    {
-     "name": "AR: BEIN SPORTS 8",
-     "server": "ARAB | BEIN VIP",
-     "stream_urls": [
-      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/132370.ts"
      ]
     }
    ]

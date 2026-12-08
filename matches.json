@@ -54,10 +54,10 @@
      ]
     },
     {
-     "name": "AR: BEIN SPORTS 7",
+     "name": "AR: BEIN SPORTS 6",
      "server": "ARAB | BEIN VIP",
      "stream_urls": [
-      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/847.ts"
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/846.ts"
      ]
     }
    ]
@@ -115,10 +115,10 @@
      ]
     },
     {
-     "name": "AR: BEIN SPORTS 7",
+     "name": "AR: BEIN SPORTS 6",
      "server": "ARAB | BEIN VIP",
      "stream_urls": [
-      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/847.ts"
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/846.ts"
      ]
     }
    ]
@@ -175,7 +175,7 @@
   {
    "title": "Tampines Rovers vs Công An Hồ Chí Minh City",
    "sport_name": "Soccer",
-   "status": "no_stream",
+   "status": "ready",
    "url": "https://www.thesportsdb.com/event/2491161",
    "eventInfo": {
     "event_logo": "https://r2.thesportsdb.com/images/media/team/badge/kfpndj1583167068.png",
@@ -187,7 +187,48 @@
    "team2": "Công An Hồ Chí Minh City",
    "league": "ASEAN Club Championship",
    "idEvent": "2491161",
-   "dateEvent": "2026-12-09"
+   "dateEvent": "2026-12-09",
+   "players": [
+    {
+     "name": "18:30 - 09/12 - TAMPINES ROVERS VS HỒ CHÍ MINH - FILIP",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796754530-0-0-98e312d37a46f21d18d6b65ae0e0437b"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796754530-0-0-98e312d37a46f21d18d6b65ae0e0437b": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    },
+    {
+     "name": "18:30 - 09/12 - TAMPINES ROVERS VS HỒ CHÍ MINH - FULL HD NICK",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-5.flv?auth_key=3000001796754531-0-0-f96f6c022b0e5fcc3b3b97c9fb219b48"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-5.flv?auth_key=3000001796754531-0-0-f96f6c022b0e5fcc3b3b97c9fb219b48": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    },
+    {
+     "name": "18:30 - 09/12 - TAMPINES ROVERS VS HỒ CHÍ MINH - NICK",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=6476ea672579353fcc7c1fdf31075ea5&wsABSTime=1796797724"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=6476ea672579353fcc7c1fdf31075ea5&wsABSTime=1796797724": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ]
   },
   {
    "title": "Sutjeska vs Budućnost Podgorica",
@@ -242,10 +283,10 @@
      ]
     },
     {
-     "name": "AR: BEIN SPORTS 7",
+     "name": "AR: BEIN SPORTS 6",
      "server": "ARAB | BEIN VIP",
      "stream_urls": [
-      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/847.ts"
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/846.ts"
      ]
     }
    ]

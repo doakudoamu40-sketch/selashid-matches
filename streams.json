@@ -3,12 +3,22 @@
   {
    "name": "BE┃ DAZN 1 FHD (FR)",
    "server": "BE┃ DAZN SPORT",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1241091.ts"
+  },
+  {
+   "name": "BE┃ DAZN 1 FHD (FR)",
+   "server": "BE┃ DAZN SPORT",
    "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1241091&extension=ts"
   },
   {
    "name": "BE┃ DAZN 1 FHD (FR)",
    "server": "BE┃ DAZN SPORT",
    "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1241091&extension=ts"
+  },
+  {
+   "name": "BE┃ DAZN 1 FHD (NL)",
+   "server": "BE┃ DAZN SPORT",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1241086.ts"
   },
   {
    "name": "BE┃ DAZN 1 FHD (NL)",
@@ -36,6 +46,11 @@
   {
    "name": "UEFA | 32 - Gent vs Red Star Belgrade 20:00pm",
    "server": "UK┃ UEFA EVENTS",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/830037.ts"
+  },
+  {
+   "name": "UEFA | 32 - Gent vs Red Star Belgrade 20:00pm",
+   "server": "UK┃ UEFA EVENTS",
    "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830037&extension=ts"
   },
   {
@@ -57,46 +72,14 @@
    "name": "ARENA SPORT 1 PREMIUM",
    "server": "VIP ✨ SPORTS EX-YU",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=809955&extension=ts"
-  },
-  {
-   "name": "ARENA SPORT 2",
-   "server": "CZ • SPORT",
-   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1105605&extension=ts"
   }
  ],
  "2488833": [
   {
    "name": "FR┃ DAZN LIGUE 2 - 1 HD",
    "server": "FR┃ DAZN LIGUE 2",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:AE:6D:05&stream=941506&extension=ts"
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/941506.ts"
   },
-  {
-   "name": "FR┃ DAZN LIGUE 2 - 2 HD",
-   "server": "FR┃ DAZN LIGUE 2",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:AE:6D:05&stream=941507&extension=ts"
-  },
-  {
-   "name": "FR┃ DAZN LIGUE 2 - 3 HD",
-   "server": "FR┃ DAZN LIGUE 2",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/941508.ts"
-  },
-  {
-   "name": "FR┃ DAZN LIGUE 2 - 3 HD",
-   "server": "FR┃ DAZN LIGUE 2",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:AE:6D:05&stream=941508&extension=ts"
-  },
-  {
-   "name": "FR┃ DAZN LIGUE 2 - 4 HD",
-   "server": "FR┃ DAZN LIGUE 2",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/941509.ts"
-  },
-  {
-   "name": "FR┃ DAZN LIGUE 2 - 4 HD",
-   "server": "FR┃ DAZN LIGUE 2",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:AE:6D:05&stream=941509&extension=ts"
-  }
- ],
- "2488832": [
   {
    "name": "FR┃ DAZN LIGUE 2 - 1 HD",
    "server": "FR┃ DAZN LIGUE 2",
@@ -105,6 +88,11 @@
   {
    "name": "FR┃ DAZN LIGUE 2 - 2 HD",
    "server": "FR┃ DAZN LIGUE 2",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/941507.ts"
+  },
+  {
+   "name": "FR┃ DAZN LIGUE 2 - 2 HD",
+   "server": "FR┃ DAZN LIGUE 2",
    "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:AE:6D:05&stream=941507&extension=ts"
   },
   {
@@ -116,16 +104,38 @@
    "name": "FR┃ DAZN LIGUE 2 - 3 HD",
    "server": "FR┃ DAZN LIGUE 2",
    "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:AE:6D:05&stream=941508&extension=ts"
+  }
+ ],
+ "2488832": [
+  {
+   "name": "FR┃ DAZN LIGUE 2 - 1 HD",
+   "server": "FR┃ DAZN LIGUE 2",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/941506.ts"
   },
   {
-   "name": "FR┃ DAZN LIGUE 2 - 4 HD",
+   "name": "FR┃ DAZN LIGUE 2 - 1 HD",
    "server": "FR┃ DAZN LIGUE 2",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/941509.ts"
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:AE:6D:05&stream=941506&extension=ts"
   },
   {
-   "name": "FR┃ DAZN LIGUE 2 - 4 HD",
+   "name": "FR┃ DAZN LIGUE 2 - 2 HD",
    "server": "FR┃ DAZN LIGUE 2",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:AE:6D:05&stream=941509&extension=ts"
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/941507.ts"
+  },
+  {
+   "name": "FR┃ DAZN LIGUE 2 - 2 HD",
+   "server": "FR┃ DAZN LIGUE 2",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:AE:6D:05&stream=941507&extension=ts"
+  },
+  {
+   "name": "FR┃ DAZN LIGUE 2 - 3 HD",
+   "server": "FR┃ DAZN LIGUE 2",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/941508.ts"
+  },
+  {
+   "name": "FR┃ DAZN LIGUE 2 - 3 HD",
+   "server": "FR┃ DAZN LIGUE 2",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:AE:6D:05&stream=941508&extension=ts"
   }
  ],
  "2482281": [
@@ -168,6 +178,24 @@
   }
  ],
  "espn-401880102": [
+  {
+   "name": "02:45 - 10/12 - PRESTON NORTH VS PORTSMOUTH - ALAN",
+   "server": "Football",
+   "url": "https://live3979.zundrixmediapipeline.com/live/channel25.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  },
+  {
+   "name": "02:45 - 10/12 - PRESTON NORTH VS PORTSMOUTH - HD ALAN",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-25.flv?auth_key=3000001796829889-0-0-c884fd6337ee3b39fc4ba52594b2ac49",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-25/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  },
   {
    "name": "UK┃ CHAMP | PRESTON NORTH END",
    "server": "UK┃ CHAMPIONSHIP",
@@ -377,11 +405,6 @@
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/267.ts"
   },
   {
-   "name": "ES: M+ LIGA DE CAMPEONES 10",
-   "server": "ES | UEFA Liga de Campeones",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/274.ts"
-  },
-  {
    "name": "ES: M+ LIGA DE CAMPEONES 11",
    "server": "ES | UEFA Liga de Campeones",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/275.ts"
@@ -508,15 +531,6 @@
   }
  ],
  "espn-401915365": [
-  {
-   "name": "03:00 - 10/12 - VFB STUTTGART VS LOSC LILLE - FULL HD KEN",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-18.flv?auth_key=3000001796829972-0-0-4a9b09758099c5a73efda77995c1afb1",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
   {
    "name": "ES: (FHD REPUESTO) M+ LIGA DE CAMPEONES",
    "server": "ES | UEFA Liga de Campeones",
@@ -764,26 +778,6 @@
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665069&extension=ts"
   }
  ],
- "xoilacz-ec6942773a07": [
-  {
-   "name": "20:45 - 09/12 - ARKADAG FK VS AL-JAZIRA(UAE) - HD KEN",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-18.flv?auth_key=3000001796829599-0-0-cc64cf459b831c9a3aefc58f59bb8a73",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
-   "name": "20:45 - 09/12 - ARKADAG FK VS AL-JAZIRA(UAE) - KEN",
-   "server": "Football",
-   "url": "https://live3979.zundrixmediapipeline.com/live/channel18.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
  "xoilacz-42f9fb77f818": [
   {
    "name": "20:45 - 09/12 - GOL GOHAR FC VS AL-MUHARRAQ - FELIX",
@@ -840,17 +834,6 @@
    "url": "https://live3979.zundrixmediapipeline.com/live/channel23.flv",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-9630c750f65c": [
-  {
-   "name": "03:00 - 10/12 - VFB STUTTGART VS LOSC LILLE - FULL HD KEN",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-18.flv?auth_key=3000001796829972-0-0-4a9b09758099c5a73efda77995c1afb1",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
   }
@@ -1176,6 +1159,24 @@
  ],
  "xoilacz-abaa9624049f": [
   {
+   "name": "02:45 - 10/12 - PRESTON NORTH VS PORTSMOUTH - ALAN",
+   "server": "Football",
+   "url": "https://live3979.zundrixmediapipeline.com/live/channel25.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  },
+  {
+   "name": "02:45 - 10/12 - PRESTON NORTH VS PORTSMOUTH - HD ALAN",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-25.flv?auth_key=3000001796829889-0-0-c884fd6337ee3b39fc4ba52594b2ac49",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-25/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  },
+  {
    "name": "UK┃ CHAMP | PRESTON NORTH END",
    "server": "UK┃ CHAMPIONSHIP",
    "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1837539&extension=ts"
@@ -1344,17 +1345,6 @@
    "url": "https://live1920.myloventransitcdn.com/livecdn/channel-23.flv?auth_key=3000001796829911-0-0-70343f4776e350420c7aa77b93353372",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-37dea530786b": [
-  {
-   "name": "03:00 - 10/12 - VFB STUTTGART VS LOSC LILLE - FULL HD KEN",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-18.flv?auth_key=3000001796829972-0-0-4a9b09758099c5a73efda77995c1afb1",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
   }
@@ -1850,6 +1840,35 @@
    "url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
+ "xoilacz-37dea530786b": [
+  {
+   "name": "03:00 - 10/12 - VFB STUTTGART VS LOSC LILLE - FULL HD KEN",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-18.flv?auth_key=3000001796829972-0-0-4a9b09758099c5a73efda77995c1afb1",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  },
+  {
+   "name": "03:00 - 10/12 - VFB STUTTGART VS LOSC LILLE - KEN",
+   "server": "Football",
+   "url": "https://live1.quickscoreboardz.com/live/channel18.flv?wsSecret=0d34fd253fe03e00cbbe7fd84481cd74&wsABSTime=1796873165",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel18/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  },
+  {
+   "name": "03:00 - 10/12 - VFB STUTTGART VS LOSC LILLE - TONI",
+   "server": "Football",
+   "url": "https://live3979.zundrixmediapipeline.com/live/channel9.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
   }

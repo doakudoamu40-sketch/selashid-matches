@@ -54,6 +54,13 @@
      "name": "UEFA | 32 - Gent vs Red Star Belgrade 20:00pm",
      "server": "UK┃ UEFA EVENTS",
      "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830037.ts"
+     ]
+    },
+    {
+     "name": "UEFA | 32 - Gent vs Red Star Belgrade 20:00pm",
+     "server": "UK┃ UEFA EVENTS",
+     "stream_urls": [
       "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830037&extension=ts"
      ]
     },
@@ -83,13 +90,6 @@
      "server": "VIP ✨ SPORTS EX-YU",
      "stream_urls": [
       "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=809955&extension=ts"
-     ]
-    },
-    {
-     "name": "ARENA SPORT 2",
-     "server": "CZ • SPORT",
-     "stream_urls": [
-      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1105605&extension=ts"
      ]
     }
    ]
@@ -214,6 +214,32 @@
    "status": "ready",
    "source": "espn",
    "players": [
+    {
+     "name": "02:45 - 10/12 - PRESTON NORTH VS PORTSMOUTH - ALAN",
+     "server": "Football",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel25.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel25.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    },
+    {
+     "name": "02:45 - 10/12 - PRESTON NORTH VS PORTSMOUTH - HD ALAN",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-25.flv?auth_key=3000001796829889-0-0-c884fd6337ee3b39fc4ba52594b2ac49"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-25.flv?auth_key=3000001796829889-0-0-c884fd6337ee3b39fc4ba52594b2ac49": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-25/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    },
     {
      "name": "UK┃ CHAMP | PRESTON NORTH END",
      "server": "UK┃ CHAMPIONSHIP",
@@ -874,13 +900,6 @@
      ]
     },
     {
-     "name": "ES: M+ LIGA DE CAMPEONES 10",
-     "server": "ES | UEFA Liga de Campeones",
-     "stream_urls": [
-      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/274.ts"
-     ]
-    },
-    {
      "name": "ES: M+ LIGA DE CAMPEONES 11",
      "server": "ES | UEFA Liga de Campeones",
      "stream_urls": [
@@ -1142,19 +1161,6 @@
    "status": "ready",
    "source": "espn",
    "players": [
-    {
-     "name": "03:00 - 10/12 - VFB STUTTGART VS LOSC LILLE - FULL HD KEN",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-18.flv?auth_key=3000001796829972-0-0-4a9b09758099c5a73efda77995c1afb1"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-18.flv?auth_key=3000001796829972-0-0-4a9b09758099c5a73efda77995c1afb1": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    },
     {
      "name": "ES: (FHD REPUESTO) M+ LIGA DE CAMPEONES",
      "server": "ES | UEFA Liga de Campeones",
@@ -1426,285 +1432,6 @@
      }
     }
    ]
-  },
-  {
-   "title": "AL KHALDIYA vs AL KUWAIT SC",
-   "team1": "AL KHALDIYA",
-   "team2": "AL KUWAIT SC",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-09",
-   "startTime": "2026-12-09T23:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-09T23:00:00"
-   },
-   "idEvent": "xoilacz-a5f0823a8c61",
-   "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "23:00 - 09/12 - AL KHALDIYA VS AL KUWAIT SC - HD RIO",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-16.flv?auth_key=3000001796829560-0-0-64e5fb0767b577c184a7d859c32d40c3"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-16.flv?auth_key=3000001796829560-0-0-64e5fb0767b577c184a7d859c32d40c3": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    },
-    {
-     "name": "23:00 - 09/12 - AL KHALDIYA VS AL KUWAIT SC - RIO",
-     "server": "Football",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel16.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel16.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel16/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "title": "AL NAHDA SC vs AL-FAISALY AMMAN",
-   "team1": "AL NAHDA SC",
-   "team2": "AL-FAISALY AMMAN",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-09",
-   "startTime": "2026-12-09T23:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-09T23:00:00"
-   },
-   "idEvent": "xoilacz-963ae33a1611",
-   "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "23:00 - 09/12 - AL NAHDA SC VS AL-FAISALY AMMAN - FABIO",
-     "server": "Football",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel2.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel2.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    },
-    {
-     "name": "23:00 - 09/12 - AL NAHDA SC VS AL-FAISALY AMMAN - HD FABIO",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796829568-0-0-37a07a319673c5cf46f0f0ac53a44d90"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796829568-0-0-37a07a319673c5cf46f0f0ac53a44d90": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "title": "AL-RAYYAN SPORTS CLUB vs AL TAAWOUN",
-   "team1": "AL-RAYYAN SPORTS CLUB",
-   "team2": "AL TAAWOUN",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-09",
-   "startTime": "2026-12-09T23:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-09T23:00:00"
-   },
-   "idEvent": "xoilacz-62e958792d8c",
-   "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "23:00 - 09/12 - AL-RAYYAN SPORTS CLUB VS AL TAAWOUN - HD MAX",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-6.flv?auth_key=3000001796829571-0-0-c5e6b7499a7b3b88f06a7fc6d7bae656"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-6.flv?auth_key=3000001796829571-0-0-c5e6b7499a7b3b88f06a7fc6d7bae656": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    },
-    {
-     "name": "23:00 - 09/12 - AL-RAYYAN SPORTS CLUB VS AL TAAWOUN - MAX",
-     "server": "Football",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel6.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel6.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "title": "AL WAHDA vs NASAF QARSHI",
-   "team1": "AL WAHDA",
-   "team2": "NASAF QARSHI",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-09",
-   "startTime": "2026-12-09T23:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-09T23:00:00"
-   },
-   "idEvent": "xoilacz-085f02f359db",
-   "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "23:00 - 09/12 - AL WAHDA VS NASAF QARSHI - ASTRA",
-     "server": "Football",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel11.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel11.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    },
-    {
-     "name": "23:00 - 09/12 - AL WAHDA VS NASAF QARSHI - HD ASTRA",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-11.flv?auth_key=3000001796829575-0-0-0afe116e71f8e77bbb07cd3c7c4f453f"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-11.flv?auth_key=3000001796829575-0-0-0afe116e71f8e77bbb07cd3c7c4f453f": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "title": "BENFICA U19 vs DINAMO ZAGREB U19",
-   "team1": "BENFICA U19",
-   "team2": "DINAMO ZAGREB U19",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-09",
-   "startTime": "2026-12-09T23:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-09T23:00:00"
-   },
-   "idEvent": "xoilacz-88d64a0b226a",
-   "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "23:00 - 09/12 - BENFICA U19 VS DINAMO ZAGREB U19 - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel65.flv?wsSecret=576e4e90e328c7f432ed3cca2d271662&wsABSTime=1796872821"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel65.flv?wsSecret=576e4e90e328c7f432ed3cca2d271662&wsABSTime=1796872821": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel65/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ],
-   "stream_pending": true
-  },
-  {
-   "title": "LESOTHO U17 vs ANGOLA U17",
-   "team1": "LESOTHO U17",
-   "team2": "ANGOLA U17",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-09",
-   "startTime": "2026-12-09T23:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-09T23:00:00"
-   },
-   "idEvent": "xoilacz-c05c0ac2cbb4",
-   "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "23:00 - 09/12 - LESOTHO U17 VS ANGOLA U17 - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel11.flv?wsSecret=d2875ba56a8e29145e7796c3cb9529ce&wsABSTime=1796872948"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel11.flv?wsSecret=d2875ba56a8e29145e7796c3cb9529ce&wsABSTime=1796872948": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ],
-   "stream_pending": true
-  },
-  {
-   "title": "MACCABI TEL AVIV SHACHAR U19 vs FC SHERIFF U19",
-   "team1": "MACCABI TEL AVIV SHACHAR U19",
-   "team2": "FC SHERIFF U19",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-09",
-   "startTime": "2026-12-09T23:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-09T23:00:00"
-   },
-   "idEvent": "xoilacz-7c670f6f8544",
-   "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "23:00 - 09/12 - MACCABI TEL AVIV SHACHAR U19 VS FC SHERIFF U19 - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel66.flv?wsSecret=abe4b0eda8852916a090f1b39f25f646&wsABSTime=1796872974"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel66.flv?wsSecret=abe4b0eda8852916a090f1b39f25f646&wsABSTime=1796872974": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel66/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ],
-   "stream_pending": true
   },
   {
    "title": "AEL LIMASSOL vs E.N PARALIMNIOU",
@@ -2585,6 +2312,32 @@
    "source": "xoilacz",
    "players": [
     {
+     "name": "02:45 - 10/12 - PRESTON NORTH VS PORTSMOUTH - ALAN",
+     "server": "Football",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel25.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel25.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    },
+    {
+     "name": "02:45 - 10/12 - PRESTON NORTH VS PORTSMOUTH - HD ALAN",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-25.flv?auth_key=3000001796829889-0-0-c884fd6337ee3b39fc4ba52594b2ac49"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-25.flv?auth_key=3000001796829889-0-0-c884fd6337ee3b39fc4ba52594b2ac49": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-25/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    },
+    {
      "name": "UK┃ CHAMP | PRESTON NORTH END",
      "server": "UK┃ CHAMPIONSHIP",
      "stream_urls": [
@@ -3104,8 +2857,35 @@
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      }
+    },
+    {
+     "name": "03:00 - 10/12 - VFB STUTTGART VS LOSC LILLE - KEN",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel18.flv?wsSecret=0d34fd253fe03e00cbbe7fd84481cd74&wsABSTime=1796873165"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel18.flv?wsSecret=0d34fd253fe03e00cbbe7fd84481cd74&wsABSTime=1796873165": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel18/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    },
+    {
+     "name": "03:00 - 10/12 - VFB STUTTGART VS LOSC LILLE - TONI",
+     "server": "Football",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel9.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel9.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "PERU vs PANAMA",
@@ -3884,5 +3664,5 @@
    ]
   }
  ],
- "generated_at": "2026-12-09T15:41:27Z"
+ "generated_at": "2026-12-09T15:58:39Z"
 }

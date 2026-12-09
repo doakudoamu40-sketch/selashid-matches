@@ -159,10 +159,10 @@
      ]
     },
     {
-     "name": "AR: BEIN SPORTS 7",
+     "name": "AR: BEIN SPORTS 6",
      "server": "ARAB | BEIN VIP",
      "stream_urls": [
-      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/847.ts"
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/846.ts"
      ]
     }
    ]
@@ -706,37 +706,8 @@
    },
    "idEvent": "xoilacz-76346314253c",
    "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "10:00 - 09/12 - NỮ INAC KOBE VS NỮ ALBIREX NIIGATA - HD POLO",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796783042-0-0-8edb26bfed8175c0c77bbd1b3754301e"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796783042-0-0-8edb26bfed8175c0c77bbd1b3754301e": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    },
-    {
-     "name": "10:00 - 09/12 - NỮ INAC KOBE VS NỮ ALBIREX NIIGATA - POLO",
-     "server": "Football",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel10.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel10.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ],
-   "stream_pending": true
+   "status": "no_stream",
+   "source": "xoilacz"
   },
   {
    "title": "RCF vs KALINA RANGERS",
@@ -2044,8 +2015,7 @@
       }
      }
     }
-   ],
-   "stream_pending": true
+   ]
   },
   {
    "title": "NONGBUA PITCHAYA vs UTHAI THANI",
@@ -3026,6 +2996,19 @@
    "status": "ready",
    "source": "xoilacz",
    "players": [
+    {
+     "name": "22:00 - 09/12 - LIVERPOOL U19 VS FC PORTO U19 - HD POLO",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796782960-0-0-58b9a0adf8e285afd144e517eb7a6143"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796782960-0-0-58b9a0adf8e285afd144e517eb7a6143": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    },
     {
      "name": "Live Football 12 : Brighton vs Liverpool 17:15 pm",
      "server": "UK┃ LIVE FOOTBALL",

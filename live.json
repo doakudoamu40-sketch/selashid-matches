@@ -2,23 +2,6 @@
  "title": "Pertandingan Live",
  "matches": [
   {
-   "title": "NỮ FERROVIARIA U20 vs NỮ FLAMENGO RJ U20",
-   "team1": "NỮ FERROVIARIA U20",
-   "team2": "NỮ FLAMENGO RJ U20",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-09",
-   "startTime": "2026-12-09T00:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-09T00:00:00"
-   },
-   "idEvent": "xoilacz-93200cf3db1c",
-   "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
-  },
-  {
    "title": "AMERICA DE CALI vs ATL. BUCARAMANGA",
    "team1": "AMERICA DE CALI",
    "team2": "ATL. BUCARAMANGA",
@@ -259,38 +242,9 @@
    },
    "idEvent": "xoilacz-76346314253c",
    "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "10:00 - 09/12 - NỮ INAC KOBE VS NỮ ALBIREX NIIGATA - HD POLO",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796783042-0-0-8edb26bfed8175c0c77bbd1b3754301e"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796783042-0-0-8edb26bfed8175c0c77bbd1b3754301e": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    },
-    {
-     "name": "10:00 - 09/12 - NỮ INAC KOBE VS NỮ ALBIREX NIIGATA - POLO",
-     "server": "Football",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel10.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel10.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ],
-   "stream_pending": true
+   "status": "no_stream",
+   "source": "xoilacz"
   }
  ],
- "generated_at": "2026-12-09T02:47:15Z"
+ "generated_at": "2026-12-09T03:00:37Z"
 }

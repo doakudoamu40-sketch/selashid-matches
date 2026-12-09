@@ -109,7 +109,7 @@
   {
    "title": "Sutjeska vs Budućnost Podgorica",
    "sport_name": "Soccer",
-   "status": "no_stream",
+   "status": "ready",
    "url": "https://www.thesportsdb.com/event/2496118",
    "eventInfo": {
     "event_logo": "https://r2.thesportsdb.com/images/media/team/badge/jgxq3z1565903948.png",
@@ -121,7 +121,23 @@
    "team2": "Budućnost Podgorica",
    "league": "Montenegrin First League",
    "idEvent": "2496118",
-   "dateEvent": "2026-12-09"
+   "dateEvent": "2026-12-09",
+   "players": [
+    {
+     "name": "AR: BEIN SPORTS 1",
+     "server": "ARAB | BEIN VIP",
+     "stream_urls": [
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/841.ts"
+     ]
+    },
+    {
+     "name": "AR: BEIN SPORTS 5",
+     "server": "ARAB | BEIN VIP",
+     "stream_urls": [
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/845.ts"
+     ]
+    }
+   ]
   },
   {
    "title": "Lion City Sailors vs Persib Bandung",
@@ -165,13 +181,6 @@
      ]
     },
     {
-     "name": "ARENA SPORT 1",
-     "server": "CZ • SPORT",
-     "stream_urls": [
-      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1105607&extension=ts"
-     ]
-    },
-    {
      "name": "ARENA SPORT 1 PREMIUM",
      "server": "VIP ✨ SPORTS EX-YU",
      "stream_urls": [
@@ -197,6 +206,13 @@
      "server": "VIP ✨ SPORTS EX-YU",
      "stream_urls": [
       "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=809952&extension=ts"
+     ]
+    },
+    {
+     "name": "BH⚜️ ARENA SPORT 1",
+     "server": "VIP ✨ SPORTS EX-YU",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=809952&extension=ts"
      ]
     }
    ]

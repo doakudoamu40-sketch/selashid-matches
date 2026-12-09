@@ -2,70 +2,207 @@
  "title": "Pertandingan Live",
  "matches": [
   {
-   "title": "AMERICA DE CALI vs ATL. BUCARAMANGA",
-   "team1": "AMERICA DE CALI",
-   "team2": "ATL. BUCARAMANGA",
+   "title": "Renofa Yamaguchi vs Roasso Kumamoto",
+   "sport_name": "Soccer",
+   "status": "ready",
+   "url": "https://www.thesportsdb.com/event/2492585",
+   "eventInfo": {
+    "event_logo": "https://r2.thesportsdb.com/images/media/team/badge/441dww1590070962.png",
+    "league": "Japanese J3 League",
+    "idEvent": "2492585",
+    "startTime": "2026-12-09T16:00:00"
+   },
+   "team1": "Renofa Yamaguchi",
+   "team2": "Roasso Kumamoto",
+   "league": "Japanese J3 League",
+   "idEvent": "2492585",
+   "dateEvent": "2026-12-09",
+   "players": [
+    {
+     "name": "BE┃ DAZN 1 FHD (FR)",
+     "server": "BE┃ DAZN SPORT",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1241091.ts"
+     ]
+    },
+    {
+     "name": "BE┃ DAZN 1 FHD (NL)",
+     "server": "BE┃ DAZN SPORT",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1241086.ts"
+     ]
+    },
+    {
+     "name": "BE┃ DAZN 2 FHD (FR)",
+     "server": "BE┃ DAZN SPORT",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1241093.ts"
+     ]
+    },
+    {
+     "name": "BE┃ DAZN 2 FHD (NL)",
+     "server": "BE┃ DAZN SPORT",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1241089.ts"
+     ]
+    },
+    {
+     "name": "BE┃ DAZN CHALLENGER PRO LEAGUE 1 |",
+     "server": "BE┃ DAZN CHALLENGER PRO LEAGUE",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1255095.ts"
+     ]
+    },
+    {
+     "name": "BE┃ DAZN CHALLENGER PRO LEAGUE 10 |",
+     "server": "BE┃ DAZN CHALLENGER PRO LEAGUE",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1255104.ts"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "GARHWAL DIAMOND vs HINDUSTAN FC",
+   "team1": "GARHWAL DIAMOND",
+   "team2": "HINDUSTAN FC",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-09",
-   "startTime": "2026-12-09T08:15:00",
+   "startTime": "2026-12-09T13:30:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-09T08:15:00"
+    "startTime": "2026-12-09T13:30:00"
    },
-   "idEvent": "xoilacz-3c41cca6ec08",
+   "idEvent": "xoilacz-710a6aac7712",
+   "url": "",
+   "status": "no_stream",
+   "source": "xoilacz"
+  },
+  {
+   "title": "UNION BANK OF INDIA vs IRON BORN FC",
+   "team1": "UNION BANK OF INDIA",
+   "team2": "IRON BORN FC",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-09",
+   "startTime": "2026-12-09T13:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-09T13:30:00"
+   },
+   "idEvent": "xoilacz-540d33243e4a",
+   "url": "",
+   "status": "no_stream",
+   "source": "xoilacz"
+  },
+  {
+   "title": "HANG YUAN FOOTBALL CLUB vs TAIWAN POWER",
+   "team1": "HANG YUAN FOOTBALL CLUB",
+   "team2": "TAIWAN POWER",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-09",
+   "startTime": "2026-12-09T14:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-09T14:00:00"
+   },
+   "idEvent": "xoilacz-8b8ec8ab8068",
+   "url": "",
+   "status": "no_stream",
+   "source": "xoilacz"
+  },
+  {
+   "title": "ZIMBABW U17 vs ESWATINI U17",
+   "team1": "ZIMBABW U17",
+   "team2": "ESWATINI U17",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-09",
+   "startTime": "2026-12-09T14:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-09T14:00:00"
+   },
+   "idEvent": "xoilacz-a1918d2a021e",
+   "url": "",
+   "status": "no_stream",
+   "source": "xoilacz"
+  },
+  {
+   "title": "SHANDONG TAISHAN HERITAGE ALL-STAR FC vs SICHUAN QUANXING JIA A ALL-STAR FC",
+   "team1": "SHANDONG TAISHAN HERITAGE ALL-STAR FC",
+   "team2": "SICHUAN QUANXING JIA A ALL-STAR FC",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-09",
+   "startTime": "2026-12-09T15:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-09T15:00:00"
+   },
+   "idEvent": "xoilacz-2690c3fe345a",
+   "url": "",
+   "status": "no_stream",
+   "source": "xoilacz"
+  },
+  {
+   "title": "SHANGHAI OLD BOYS vs SHENZHEN HERITAGE",
+   "team1": "SHANGHAI OLD BOYS",
+   "team2": "SHENZHEN HERITAGE",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-09",
+   "startTime": "2026-12-09T15:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-09T15:00:00"
+   },
+   "idEvent": "xoilacz-68c5a7514b43",
+   "url": "",
+   "status": "no_stream",
+   "source": "xoilacz"
+  },
+  {
+   "title": "AREMA FC vs JAVA UNITED F.C",
+   "team1": "AREMA FC",
+   "team2": "JAVA UNITED F.C",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-09",
+   "startTime": "2026-12-09T15:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-09T15:30:00"
+   },
+   "idEvent": "xoilacz-e4814faf22ea",
    "url": "",
    "status": "ready",
    "source": "xoilacz",
    "players": [
     {
-     "name": "08:15 - 09/12 - AMERICA DE CALI VS ATL. BUCARAMANGA - HD LOGAN",
+     "name": "15:30 - 09/12 - AREMA FC VS JAVA UNITED F.C - HD HIRO",
      "server": "Football",
      "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-23.flv?auth_key=3000001796782779-0-0-d9495ecfceb36f654c8cf398127c5756"
+      "https://live1920.myloventransitcdn.com/livecdn/channel-14.flv?auth_key=3000001796804401-0-0-8790f5ec52b9a213bed17b89f715438e"
      ],
      "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-23.flv?auth_key=3000001796782779-0-0-d9495ecfceb36f654c8cf398127c5756": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
+      "https://live1920.myloventransitcdn.com/livecdn/channel-14.flv?auth_key=3000001796804401-0-0-8790f5ec52b9a213bed17b89f715438e": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      }
     },
     {
-     "name": "08:15 - 09/12 - AMERICA DE CALI VS ATL. BUCARAMANGA - LOGAN",
+     "name": "15:30 - 09/12 - AREMA FC VS JAVA UNITED F.C - HIRO",
      "server": "Football",
      "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel23.flv"
+      "https://live3979.zundrixmediapipeline.com/live/channel14.flv"
      ],
      "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel23.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    },
-    {
-     "name": "08:15 - 09/12 - MILLONARIOS VS DEPORTIVO CALI - HD OLER",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796782993-0-0-74d35f27689e4467a0d60eb1d3c74237"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796782993-0-0-74d35f27689e4467a0d60eb1d3c74237": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    },
-    {
-     "name": "08:15 - 09/12 - MILLONARIOS VS DEPORTIVO CALI - OLER",
-     "server": "Football",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel28.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel28.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
+      "https://live3979.zundrixmediapipeline.com/live/channel14.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      }
@@ -73,70 +210,95 @@
    ]
   },
   {
-   "title": "MILLONARIOS vs DEPORTIVO CALI",
-   "team1": "MILLONARIOS",
-   "team2": "DEPORTIVO CALI",
+   "title": "ASEB SPORTS CLUB vs NORTHEAST UNITED YOUTH",
+   "team1": "ASEB SPORTS CLUB",
+   "team2": "NORTHEAST UNITED YOUTH",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-09",
-   "startTime": "2026-12-09T08:15:00",
+   "startTime": "2026-12-09T15:30:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-09T08:15:00"
+    "startTime": "2026-12-09T15:30:00"
    },
-   "idEvent": "xoilacz-e193c4f84feb",
+   "idEvent": "xoilacz-02046b96a270",
+   "url": "",
+   "status": "no_stream",
+   "source": "xoilacz"
+  },
+  {
+   "title": "PERSEKABPAS PASURUAN vs DONGGALA UNITED",
+   "team1": "PERSEKABPAS PASURUAN",
+   "team2": "DONGGALA UNITED",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-09",
+   "startTime": "2026-12-09T15:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-09T15:30:00"
+   },
+   "idEvent": "xoilacz-563c321ad61b",
+   "url": "",
+   "status": "no_stream",
+   "source": "xoilacz"
+  },
+  {
+   "title": "PHNOM PENH CITY FC vs PHNOM PENH CROWN",
+   "team1": "PHNOM PENH CITY FC",
+   "team2": "PHNOM PENH CROWN",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-09",
+   "startTime": "2026-12-09T15:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-09T15:30:00"
+   },
+   "idEvent": "xoilacz-5aeb89ec2eab",
+   "url": "",
+   "status": "no_stream",
+   "source": "xoilacz"
+  },
+  {
+   "title": "PSIM YOGYAKARTA vs PSS SLEMAN",
+   "team1": "PSIM YOGYAKARTA",
+   "team2": "PSS SLEMAN",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-09",
+   "startTime": "2026-12-09T15:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-09T15:30:00"
+   },
+   "idEvent": "xoilacz-603f49232430",
    "url": "",
    "status": "ready",
    "source": "xoilacz",
    "players": [
     {
-     "name": "08:15 - 09/12 - MILLONARIOS VS DEPORTIVO CALI - HD OLER",
+     "name": "15:30 - 09/12 - PSIM YOGYAKARTA VS PSS SLEMAN - HD ZANE",
      "server": "Football",
      "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796782993-0-0-74d35f27689e4467a0d60eb1d3c74237"
+      "https://live1920.myloventransitcdn.com/livecdn/channel-22.flv?auth_key=3000001796804760-0-0-2848493e57c66483051e8f47f63b3389"
      ],
      "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796782993-0-0-74d35f27689e4467a0d60eb1d3c74237": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
+      "https://live1920.myloventransitcdn.com/livecdn/channel-22.flv?auth_key=3000001796804760-0-0-2848493e57c66483051e8f47f63b3389": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      }
     },
     {
-     "name": "08:15 - 09/12 - MILLONARIOS VS DEPORTIVO CALI - OLER",
+     "name": "15:30 - 09/12 - PSIM YOGYAKARTA VS PSS SLEMAN - ZANE",
      "server": "Football",
      "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel28.flv"
+      "https://live3979.zundrixmediapipeline.com/live/channel22.flv"
      ],
      "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel28.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    },
-    {
-     "name": "08:15 - 09/12 - AMERICA DE CALI VS ATL. BUCARAMANGA - HD LOGAN",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-23.flv?auth_key=3000001796782779-0-0-d9495ecfceb36f654c8cf398127c5756"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-23.flv?auth_key=3000001796782779-0-0-d9495ecfceb36f654c8cf398127c5756": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    },
-    {
-     "name": "08:15 - 09/12 - AMERICA DE CALI VS ATL. BUCARAMANGA - LOGAN",
-     "server": "Football",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel23.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel23.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false",
+      "https://live3979.zundrixmediapipeline.com/live/channel22.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      }
@@ -144,129 +306,191 @@
    ]
   },
   {
-   "title": "CARLOS MANNUCCI vs UNION COMERCIO",
-   "team1": "CARLOS MANNUCCI",
-   "team2": "UNION COMERCIO",
+   "title": "SIEM REAP vs ANGKOR TIGER",
+   "team1": "SIEM REAP",
+   "team2": "ANGKOR TIGER",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-09",
-   "startTime": "2026-12-09T08:30:00",
+   "startTime": "2026-12-09T15:30:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-09T08:30:00"
+    "startTime": "2026-12-09T15:30:00"
    },
-   "idEvent": "xoilacz-bb3f84fa0b6b",
+   "idEvent": "xoilacz-577f1a497b21",
    "url": "",
    "status": "no_stream",
    "source": "xoilacz"
   },
   {
-   "title": "CHONGQING PANNIKESI vs FUJIAN NANQIANG",
-   "team1": "CHONGQING PANNIKESI",
-   "team2": "FUJIAN NANQIANG",
+   "title": "GAMBA OSAKA vs URAWA RED",
+   "team1": "GAMBA OSAKA",
+   "team2": "URAWA RED",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-09",
-   "startTime": "2026-12-09T09:00:00",
+   "startTime": "2026-12-09T16:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-09T09:00:00"
+    "startTime": "2026-12-09T16:00:00"
    },
-   "idEvent": "xoilacz-e1c26f7e6918",
-   "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
-  },
-  {
-   "title": "HUAIAN QINGNIAN vs SHANDONG TAIYAO",
-   "team1": "HUAIAN QINGNIAN",
-   "team2": "SHANDONG TAIYAO",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-09",
-   "startTime": "2026-12-09T09:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-09T09:00:00"
-   },
-   "idEvent": "xoilacz-65bc91ebe8cb",
-   "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
-  },
-  {
-   "title": "NỮ EI SALVADOR U16 vs NỮ HONDURAS U16",
-   "team1": "NỮ EI SALVADOR U16",
-   "team2": "NỮ HONDURAS U16",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-09",
-   "startTime": "2026-12-09T09:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-09T09:00:00"
-   },
-   "idEvent": "xoilacz-7831789c4146",
-   "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
-  },
-  {
-   "title": "SHAANXI JIAXIN WEIYE FOOTBALL FC vs GUANGXI HERITAGE FC",
-   "team1": "SHAANXI JIAXIN WEIYE FOOTBALL FC",
-   "team2": "GUANGXI HERITAGE FC",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-09",
-   "startTime": "2026-12-09T09:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-09T09:00:00"
-   },
-   "idEvent": "xoilacz-bbe2fff97cbc",
-   "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
-  },
-  {
-   "title": "NỮ INAC KOBE vs NỮ ALBIREX NIIGATA",
-   "team1": "NỮ INAC KOBE",
-   "team2": "NỮ ALBIREX NIIGATA",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-09",
-   "startTime": "2026-12-09T10:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-09T10:00:00"
-   },
-   "idEvent": "xoilacz-76346314253c",
+   "idEvent": "xoilacz-e91d5e8cf204",
    "url": "",
    "status": "ready",
    "source": "xoilacz",
    "players": [
     {
-     "name": "10:00 - 09/12 - NỮ INAC KOBE VS NỮ ALBIREX NIIGATA - HD POLO",
+     "name": "16:00 - 09/12 - GAMBA OSAKA VS URAWA RED - HD KEN",
      "server": "Football",
      "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796783042-0-0-8edb26bfed8175c0c77bbd1b3754301e"
+      "https://live1920.myloventransitcdn.com/livecdn/channel-18.flv?auth_key=3000001796804527-0-0-181273cb3039938b15bde7991f1516af"
      ],
      "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796783042-0-0-8edb26bfed8175c0c77bbd1b3754301e": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+      "https://live1920.myloventransitcdn.com/livecdn/channel-18.flv?auth_key=3000001796804527-0-0-181273cb3039938b15bde7991f1516af": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      }
     },
     {
-     "name": "10:00 - 09/12 - NỮ INAC KOBE VS NỮ ALBIREX NIIGATA - POLO",
+     "name": "16:00 - 09/12 - GAMBA OSAKA VS URAWA RED - KEN",
      "server": "Football",
      "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel10.flv"
+      "https://live3979.zundrixmediapipeline.com/live/channel18.flv"
      ],
      "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel10.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
+      "https://live3979.zundrixmediapipeline.com/live/channel18.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    },
+    {
+     "name": "17:00 - 09/12 - KASHIMA ANTLERS VS CEREZO OSAKA - HD MIKE",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-3.flv?auth_key=3000001796804577-0-0-0d6cf33204d5e9caf85b88f6912b7ada"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-3.flv?auth_key=3000001796804577-0-0-0d6cf33204d5e9caf85b88f6912b7ada": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-3/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    },
+    {
+     "name": "17:00 - 09/12 - KASHIMA ANTLERS VS CEREZO OSAKA - MIKE",
+     "server": "Football",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel3.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel3.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel3/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "KAIRAT ALMATY U19 vs HRADEC KRALOVE U19",
+   "team1": "KAIRAT ALMATY U19",
+   "team2": "HRADEC KRALOVE U19",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-09",
+   "startTime": "2026-12-09T16:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-09T16:00:00"
+   },
+   "idEvent": "xoilacz-556a1e762134",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "UEFA | 19 - Kairat vs Mjällby 15:30pm",
+     "server": "UK┃ UEFA EVENTS",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830050.ts"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "FRIENDS UNITED vs CISF",
+   "team1": "FRIENDS UNITED",
+   "team2": "CISF",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-09",
+   "startTime": "2026-12-09T16:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-09T16:30:00"
+   },
+   "idEvent": "xoilacz-98b08a85c697",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "16:30 - 09/12 - FRIENDS UNITED VS CISF - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel20.flv?wsSecret=9013908da53222958bb890bfebec5ff5&wsABSTime=1796847720"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel20.flv?wsSecret=9013908da53222958bb890bfebec5ff5&wsABSTime=1796847720": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel20/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ],
+   "stream_pending": true
+  },
+  {
+   "title": "MACHIDA ZELVIA vs TOKYO VERDY",
+   "team1": "MACHIDA ZELVIA",
+   "team2": "TOKYO VERDY",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-09",
+   "startTime": "2026-12-09T16:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-09T16:30:00"
+   },
+   "idEvent": "xoilacz-cc7f1d52a19f",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "17:00 - 09/12 - YOKOHAMA FC VS FC TOKYO - ASTRA",
+     "server": "Football",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    },
+    {
+     "name": "17:00 - 09/12 - YOKOHAMA FC VS FC TOKYO - HD ASTRA",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-11.flv?auth_key=3000001796804874-0-0-6b3512554426464024a7edaea6bf2963"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-11.flv?auth_key=3000001796804874-0-0-6b3512554426464024a7edaea6bf2963": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      }
@@ -274,5 +498,5 @@
    ]
   }
  ],
- "generated_at": "2026-12-09T03:13:41Z"
+ "generated_at": "2026-12-09T09:29:31Z"
 }

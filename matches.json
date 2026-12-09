@@ -706,8 +706,36 @@
    },
    "idEvent": "xoilacz-76346314253c",
    "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "10:00 - 09/12 - NỮ INAC KOBE VS NỮ ALBIREX NIIGATA - HD POLO",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796783042-0-0-8edb26bfed8175c0c77bbd1b3754301e"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796783042-0-0-8edb26bfed8175c0c77bbd1b3754301e": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    },
+    {
+     "name": "10:00 - 09/12 - NỮ INAC KOBE VS NỮ ALBIREX NIIGATA - POLO",
+     "server": "Football",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel10.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel10.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ]
   },
   {
    "title": "RCF vs KALINA RANGERS",
@@ -752,32 +780,6 @@
      "stream_headers": {
       "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=1a054373c488e48b272f54bfb990166b&wsABSTime=1796826080": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    },
-    {
-     "name": "15:00 - 09/12 - SHANDONG TAISHAN HERITAGE ALL-STAR FC VS SICHUAN QUANXING JIA A ALL-STAR FC - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=555846dfd0d49090e082ebf22a60bad7&wsABSTime=1796826334"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=555846dfd0d49090e082ebf22a60bad7&wsABSTime=1796826334": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    },
-    {
-     "name": "18:00 - 09/12 - BEIJING OLD BOYS FC VS GUANGZHOU HERITAGE ALL-STAR FC - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=c5b8f2773554e4a005823a865e166bea&wsABSTime=1796826007"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=c5b8f2773554e4a005823a865e166bea&wsABSTime=1796826007": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      }
@@ -1001,48 +1003,20 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "TRACE SPORTS STAR HD",
-     "server": "FR • SPORT",
+     "name": "15:00 - 09/12 - SHANDONG TAISHAN HERITAGE ALL-STAR FC VS SICHUAN QUANXING JIA A ALL-STAR FC - HD 1",
+     "server": "Football",
      "stream_urls": [
-      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1104530&extension=ts"
-     ]
-    },
-    {
-     "name": "TRACE SPORTS STAR HD",
-     "server": "FR ✨ SPORT",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=928427&extension=ts"
-     ]
-    },
-    {
-     "name": "TRACE SPORTS STAR HD",
-     "server": "FR ✨ SPORT",
-     "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=928427&extension=ts"
-     ]
-    },
-    {
-     "name": "UEFA | 32 - Gent vs Red Star Belgrade 20:00pm",
-     "server": "UK┃ UEFA EVENTS",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830037.ts"
-     ]
-    },
-    {
-     "name": "WC┃ STAR SPORTS 1 HD",
-     "server": "WORLD CRICKET",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/809383.ts"
-     ]
-    },
-    {
-     "name": "WC┃ STAR SPORTS 2 HD",
-     "server": "WORLD CRICKET",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/809384.ts"
-     ]
+      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=555846dfd0d49090e082ebf22a60bad7&wsABSTime=1796826334"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=555846dfd0d49090e082ebf22a60bad7&wsABSTime=1796826334": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "SHANGHAI OLD BOYS vs SHENZHEN HERITAGE",
@@ -1070,19 +1044,6 @@
      "stream_headers": {
       "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=84cb6ab569ee39221940d2c12b72d725&wsABSTime=1796826337": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    },
-    {
-     "name": "18:00 - 09/12 - BEIJING OLD BOYS FC VS GUANGZHOU HERITAGE ALL-STAR FC - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=c5b8f2773554e4a005823a865e166bea&wsABSTime=1796826007"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=c5b8f2773554e4a005823a865e166bea&wsABSTime=1796826007": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      }
@@ -1641,33 +1602,32 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "17:00 - 09/12 - VISSEL KOBE VS SHIMIZU S-PULSE - HD TOM",
+     "name": "10:00 - 09/12 - NỮ INAC KOBE VS NỮ ALBIREX NIIGATA - HD POLO",
      "server": "Football",
      "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796783184-0-0-d17bfb6862be8f521fbaff3b1720cc77"
+      "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796783042-0-0-8edb26bfed8175c0c77bbd1b3754301e"
      ],
      "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796783184-0-0-d17bfb6862be8f521fbaff3b1720cc77": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
+      "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796783042-0-0-8edb26bfed8175c0c77bbd1b3754301e": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      }
     },
     {
-     "name": "17:00 - 09/12 - VISSEL KOBE VS SHIMIZU S-PULSE - TOM",
+     "name": "10:00 - 09/12 - NỮ INAC KOBE VS NỮ ALBIREX NIIGATA - POLO",
      "server": "Football",
      "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel4.flv"
+      "https://live3979.zundrixmediapipeline.com/live/channel10.flv"
      ],
      "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel4.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false",
+      "https://live3979.zundrixmediapipeline.com/live/channel10.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      }
     }
-   ],
-   "stream_pending": true
+   ]
   },
   {
    "title": "YOKOHAMA FC vs FC TOKYO",
@@ -1778,19 +1738,6 @@
    "status": "ready",
    "source": "xoilacz",
    "players": [
-    {
-     "name": "15:00 - 09/12 - SHANGHAI OLD BOYS VS SHENZHEN HERITAGE - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=84cb6ab569ee39221940d2c12b72d725&wsABSTime=1796826337"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=84cb6ab569ee39221940d2c12b72d725&wsABSTime=1796826337": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    },
     {
      "name": "18:00 - 09/12 - BEIJING OLD BOYS FC VS GUANGZHOU HERITAGE ALL-STAR FC - HD 1",
      "server": "Football",

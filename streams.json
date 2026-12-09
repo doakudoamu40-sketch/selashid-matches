@@ -31,17 +31,6 @@
    "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1241086&extension=ts"
   }
  ],
- "2483944": [
-  {
-   "name": "18:30 - 10/12 - LION CITY VS PERSIB BANDUNG - HD FABIO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796829758-0-0-d10655d2b1f7e26249b9f9dea85f650f",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
  "2491318": [
   {
    "name": "UEFA | 32 - Gent vs Red Star Belgrade 20:00pm",
@@ -188,15 +177,6 @@
    }
   },
   {
-   "name": "02:45 - 10/12 - PRESTON NORTH VS PORTSMOUTH - HD ALAN",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-25.flv?auth_key=3000001796829889-0-0-c884fd6337ee3b39fc4ba52594b2ac49",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-25/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
    "name": "UK┃ CHAMP | PRESTON NORTH END",
    "server": "UK┃ CHAMPIONSHIP",
    "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1837539&extension=ts"
@@ -224,15 +204,6 @@
    "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1314036&extension=ts"
   },
   {
-   "name": "02:00 - 10/12 - RAYO VALLECANO VS ATHLETIC BILBAO - HD TOM",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796829909-0-0-ee94d7c7b7222dddb2181016786f187f",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
    "name": "DAZN LA LIGA 1",
    "server": "ᴅᴇ • DAZN FUSSBALL LIGA",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897890&extension=ts"
@@ -241,6 +212,11 @@
    "name": "DAZN LA LIGA 1",
    "server": "DE ✨ DAZN FUSSBALL LIGA",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts"
+  },
+  {
+   "name": "DAZN LA LIGA 1",
+   "server": "DE ✨ DAZN FUSSBALL LIGA",
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905924&extension=ts"
   }
  ],
  "espn-401883120": [
@@ -363,26 +339,6 @@
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/266.ts"
   }
  ],
- "espn-401915367": [
-  {
-   "name": "03:00 - 10/12 - ARSENAL VS REAL MADRID - HD FABIO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796829607-0-0-e5b21a684ab2e669d6c8e66e1befb0b9",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
-   "name": "03:00 - 10/12 - ARSENAL VS REAL MADRID - HD RIO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-16.flv?auth_key=3000001796829605-0-0-f4ee4c3a500ecfa6c2693002b32ec48d",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
  "espn-401915368": [
   {
    "name": "ES: (FHD REPUESTO) M+ LIGA DE CAMPEONES",
@@ -405,21 +361,17 @@
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/267.ts"
   },
   {
+   "name": "ES: M+ LIGA DE CAMPEONES 10",
+   "server": "ES | UEFA Liga de Campeones",
+   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/274.ts"
+  },
+  {
    "name": "ES: M+ LIGA DE CAMPEONES 11",
    "server": "ES | UEFA Liga de Campeones",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/275.ts"
   }
  ],
  "espn-401915281": [
-  {
-   "name": "03:00 - 10/12 - LASK LINZ VS FENERBAHCE - HD MIKE",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-3.flv?auth_key=3000001796829745-0-0-a8cd5f99c62d403cf99a815821594252",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-3/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
   {
    "name": "ES: (FHD REPUESTO) M+ LIGA DE CAMPEONES",
    "server": "ES | UEFA Liga de Campeones",
@@ -443,24 +395,6 @@
  ],
  "espn-401915370": [
   {
-   "name": "03:00 - 10/12 - RC LENS VS FK BODO GLIMT - FULL HD JOHAN",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-12.flv?auth_key=3000001796829912-0-0-9fce8189852ced1ac1b86a91f8d598f9",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
-   "name": "03:00 - 10/12 - RC LENS VS FK BODO GLIMT - LOGAN",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-23.flv?auth_key=3000001796829911-0-0-70343f4776e350420c7aa77b93353372",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
    "name": "ES: (FHD REPUESTO) M+ LIGA DE CAMPEONES",
    "server": "ES | UEFA Liga de Campeones",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/97196.ts"
@@ -473,24 +407,6 @@
  ],
  "espn-401915369": [
   {
-   "name": "03:00 - 10/12 - LIVERPOOL VS FC PORTO - HD FELIX",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796829765-0-0-bf917e264d7dd37447963b71760bfecf",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
-   "name": "22:00 - 09/12 - LIVERPOOL U19 VS FC PORTO U19 - HD POLO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796829760-0-0-c6f1593037e00a5167aab39c945e72cc",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
    "name": "22:00 - 09/12 - LIVERPOOL U19 VS FC PORTO U19 - POLO",
    "server": "Football",
    "url": "https://live3979.zundrixmediapipeline.com/live/channel10.flv",
@@ -501,15 +417,6 @@
   }
  ],
  "espn-401915366": [
-  {
-   "name": "22:00 - 09/12 - PSV EINDHOVEN U19 VS ATLETICO MADRID U19 - HD OLER",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796829891-0-0-ae88dfe605e99c54c5c95204b615c963",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
   {
    "name": "22:00 - 09/12 - PSV EINDHOVEN U19 VS ATLETICO MADRID U19 - OLER",
    "server": "Football",
@@ -615,15 +522,6 @@
  ],
  "espn-401925394": [
   {
-   "name": "21:00 - 09/12 - ATK MOHUN BAGAN VS BENGALURU FC - HD TOM",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796829604-0-0-40dd6a52aeb42118537f09afccc7b5bc",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
    "name": "21:00 - 09/12 - ATK MOHUN BAGAN VS BENGALURU FC - TOM",
    "server": "Football",
    "url": "https://live3979.zundrixmediapipeline.com/live/channel4.flv",
@@ -713,15 +611,6 @@
  ],
  "espn-401925393": [
   {
-   "name": "18:30 - 10/12 - KERALA BLASTERS FC VS SC DELHI - HD FELIX",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796829735-0-0-0e1789a86180864cacde4c7e6e07b572",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
    "name": "WC┃ STAR SPORTS 1 HD",
    "server": "WORLD CRICKET",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/809383.ts"
@@ -753,15 +642,6 @@
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
-  },
-  {
-   "name": "23:00 - 09/12 - AL NAHDA SC VS AL-FAISALY AMMAN - HD FABIO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796829568-0-0-37a07a319673c5cf46f0f0ac53a44d90",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
   }
  ],
  "espn-401892128": [
@@ -778,36 +658,7 @@
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665069&extension=ts"
   }
  ],
- "xoilacz-42f9fb77f818": [
-  {
-   "name": "20:45 - 09/12 - GOL GOHAR FC VS AL-MUHARRAQ - FELIX",
-   "server": "Football",
-   "url": "https://live3979.zundrixmediapipeline.com/live/channel24.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
-   "name": "20:45 - 09/12 - GOL GOHAR FC VS AL-MUHARRAQ - HD FELIX",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796829701-0-0-f00de861be67078b628b3ec3ef4936e1",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
  "xoilacz-fd567c640356": [
-  {
-   "name": "21:00 - 09/12 - ATK MOHUN BAGAN VS BENGALURU FC - HD TOM",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796829604-0-0-40dd6a52aeb42118537f09afccc7b5bc",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
   {
    "name": "21:00 - 09/12 - ATK MOHUN BAGAN VS BENGALURU FC - TOM",
    "server": "Football",
@@ -820,15 +671,6 @@
  ],
  "xoilacz-ac744fa8280e": [
   {
-   "name": "21:00 - 09/12 - AVIA SWIDNIK VS GORNIK ZABRZE - HD LOGAN",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-23.flv?auth_key=3000001796829611-0-0-13dfe0c40876ae19493608d206377eab",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
    "name": "21:00 - 09/12 - AVIA SWIDNIK VS GORNIK ZABRZE - LOGAN",
    "server": "Football",
    "url": "https://live3979.zundrixmediapipeline.com/live/channel23.flv",
@@ -840,15 +682,6 @@
  ],
  "xoilacz-de3573f7f9f8": [
   {
-   "name": "21:15 - 09/12 - AL-RIFFA VS AL-NASR DUBAI - HD MIKE",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-3.flv?auth_key=3000001796829568-0-0-ffc0963f15e5969f6c87676fc940c2a3",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-3/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
    "name": "21:15 - 09/12 - AL-RIFFA VS AL-NASR DUBAI - MIKE",
    "server": "Football",
    "url": "https://live3979.zundrixmediapipeline.com/live/channel3.flv",
@@ -859,24 +692,6 @@
   }
  ],
  "xoilacz-3e6dad5f0b33": [
-  {
-   "name": "03:00 - 10/12 - LIVERPOOL VS FC PORTO - HD FELIX",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796829765-0-0-bf917e264d7dd37447963b71760bfecf",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
-   "name": "22:00 - 09/12 - LIVERPOOL U19 VS FC PORTO U19 - HD POLO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796829760-0-0-c6f1593037e00a5167aab39c945e72cc",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
   {
    "name": "22:00 - 09/12 - LIVERPOOL U19 VS FC PORTO U19 - POLO",
    "server": "Football",
@@ -904,38 +719,11 @@
  ],
  "xoilacz-7c61a3111276": [
   {
-   "name": "22:00 - 09/12 - PSV EINDHOVEN U19 VS ATLETICO MADRID U19 - HD OLER",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796829891-0-0-ae88dfe605e99c54c5c95204b615c963",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
    "name": "22:00 - 09/12 - PSV EINDHOVEN U19 VS ATLETICO MADRID U19 - OLER",
    "server": "Football",
    "url": "https://live3979.zundrixmediapipeline.com/live/channel28.flv",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
-   "name": "03:00 - 10/12 - ARSENAL VS REAL MADRID - HD FABIO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796829607-0-0-e5b21a684ab2e669d6c8e66e1befb0b9",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
-   "name": "03:00 - 10/12 - ARSENAL VS REAL MADRID - HD RIO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-16.flv?auth_key=3000001796829605-0-0-f4ee4c3a500ecfa6c2693002b32ec48d",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
   }
@@ -959,15 +747,6 @@
  ],
  "xoilacz-929f39b67462": [
   {
-   "name": "22:30 - 09/12 - SHAB HADRAMAWT VS NEOM SC - HD JOHAN",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-12.flv?auth_key=3000001796829936-0-0-ec5b80195df395a39d0c8fd0947cd605",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
    "name": "22:30 - 09/12 - SHAB HADRAMAWT VS NEOM SC - JOHAN",
    "server": "Football",
    "url": "https://live3979.zundrixmediapipeline.com/live/channel12.flv",
@@ -978,15 +757,6 @@
   }
  ],
  "xoilacz-a5f0823a8c61": [
-  {
-   "name": "23:00 - 09/12 - AL KHALDIYA VS AL KUWAIT SC - HD RIO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-16.flv?auth_key=3000001796829560-0-0-64e5fb0767b577c184a7d859c32d40c3",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
   {
    "name": "23:00 - 09/12 - AL KHALDIYA VS AL KUWAIT SC - RIO",
    "server": "Football",
@@ -1006,27 +776,9 @@
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
-  },
-  {
-   "name": "23:00 - 09/12 - AL NAHDA SC VS AL-FAISALY AMMAN - HD FABIO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796829568-0-0-37a07a319673c5cf46f0f0ac53a44d90",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
   }
  ],
  "xoilacz-62e958792d8c": [
-  {
-   "name": "23:00 - 09/12 - AL-RAYYAN SPORTS CLUB VS AL TAAWOUN - HD MAX",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-6.flv?auth_key=3000001796829571-0-0-c5e6b7499a7b3b88f06a7fc6d7bae656",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
   {
    "name": "23:00 - 09/12 - AL-RAYYAN SPORTS CLUB VS AL TAAWOUN - MAX",
    "server": "Football",
@@ -1046,37 +798,6 @@
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
-  },
-  {
-   "name": "23:00 - 09/12 - AL WAHDA VS NASAF QARSHI - HD ASTRA",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-11.flv?auth_key=3000001796829575-0-0-0afe116e71f8e77bbb07cd3c7c4f453f",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-84ada1c9301f": [
-  {
-   "name": "09:00 - 10/12 - LD ALAJUELENSE VS DEPORTIVO SAPRISSA - HD POLO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796829747-0-0-e2b42e1e1ede31e74a16881e22a331e2",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-ef0696c9fd04": [
-  {
-   "name": "09:00 - 10/12 - LD ALAJUELENSE VS DEPORTIVO SAPRISSA - HD POLO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796829747-0-0-e2b42e1e1ede31e74a16881e22a331e2",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
   }
  ],
  "xoilacz-565bccfc50bd": [
@@ -1086,27 +807,7 @@
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1158703.ts"
   }
  ],
- "xoilacz-b955e8dcf03d": [
-  {
-   "name": "01:00 - 10/12 - ZAMALEK VS AL MASRY - HD OLER",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796829979-0-0-66915dcc2e2a1fc685052ecffa58be43",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
  "xoilacz-4e8e301580ff": [
-  {
-   "name": "02:00 - 10/12 - RAYO VALLECANO VS ATHLETIC BILBAO - HD TOM",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796829909-0-0-ee94d7c7b7222dddb2181016786f187f",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
   {
    "name": "UK┃ LA LIGA - RAYO VALLECANO FHD",
    "server": "UK┃ LA LIGA TEAMS",
@@ -1168,15 +869,6 @@
    }
   },
   {
-   "name": "02:45 - 10/12 - PRESTON NORTH VS PORTSMOUTH - HD ALAN",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-25.flv?auth_key=3000001796829889-0-0-c884fd6337ee3b39fc4ba52594b2ac49",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-25/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
    "name": "UK┃ CHAMP | PRESTON NORTH END",
    "server": "UK┃ CHAMPIONSHIP",
    "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1837539&extension=ts"
@@ -1189,33 +881,6 @@
  ],
  "xoilacz-0f4a68a9eee6": [
   {
-   "name": "03:00 - 10/12 - ARSENAL VS REAL MADRID - HD FABIO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796829607-0-0-e5b21a684ab2e669d6c8e66e1befb0b9",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
-   "name": "03:00 - 10/12 - ARSENAL VS REAL MADRID - HD RIO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-16.flv?auth_key=3000001796829605-0-0-f4ee4c3a500ecfa6c2693002b32ec48d",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
-   "name": "22:00 - 09/12 - PSV EINDHOVEN U19 VS ATLETICO MADRID U19 - HD OLER",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796829891-0-0-ae88dfe605e99c54c5c95204b615c963",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
    "name": "22:00 - 09/12 - PSV EINDHOVEN U19 VS ATLETICO MADRID U19 - OLER",
    "server": "Football",
    "url": "https://live3979.zundrixmediapipeline.com/live/channel28.flv",
@@ -1225,47 +890,7 @@
    }
   }
  ],
- "xoilacz-ad5e7ce473b3": [
-  {
-   "name": "03:00 - 10/12 - DORTMUND VS INTER MILAN - FULL HD MAX",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-6.flv?auth_key=3000001796829671-0-0-fcaeccf41b99676c4ef7dbb8b434ccd4",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-2cff3856c58e": [
-  {
-   "name": "03:00 - 10/12 - LASK LINZ VS FENERBAHCE - HD MIKE",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-3.flv?auth_key=3000001796829745-0-0-a8cd5f99c62d403cf99a815821594252",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-3/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
  "xoilacz-b7429f6eb421": [
-  {
-   "name": "03:00 - 10/12 - LIVERPOOL VS FC PORTO - HD FELIX",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796829765-0-0-bf917e264d7dd37447963b71760bfecf",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
-   "name": "22:00 - 09/12 - LIVERPOOL U19 VS FC PORTO U19 - HD POLO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796829760-0-0-c6f1593037e00a5167aab39c945e72cc",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
   {
    "name": "22:00 - 09/12 - LIVERPOOL U19 VS FC PORTO U19 - POLO",
    "server": "Football",
@@ -1293,15 +918,6 @@
  ],
  "xoilacz-0667cfc936dd": [
   {
-   "name": "22:00 - 09/12 - PSV EINDHOVEN U19 VS ATLETICO MADRID U19 - HD OLER",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796829891-0-0-ae88dfe605e99c54c5c95204b615c963",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
    "name": "22:00 - 09/12 - PSV EINDHOVEN U19 VS ATLETICO MADRID U19 - OLER",
    "server": "Football",
    "url": "https://live3979.zundrixmediapipeline.com/live/channel28.flv",
@@ -1309,108 +925,15 @@
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
-  },
-  {
-   "name": "03:00 - 10/12 - ARSENAL VS REAL MADRID - HD FABIO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796829607-0-0-e5b21a684ab2e669d6c8e66e1befb0b9",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
-   "name": "03:00 - 10/12 - ARSENAL VS REAL MADRID - HD RIO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-16.flv?auth_key=3000001796829605-0-0-f4ee4c3a500ecfa6c2693002b32ec48d",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
   }
  ],
- "xoilacz-d2635fb976fe": [
-  {
-   "name": "03:00 - 10/12 - RC LENS VS FK BODO GLIMT - FULL HD JOHAN",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-12.flv?auth_key=3000001796829912-0-0-9fce8189852ced1ac1b86a91f8d598f9",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  },
-  {
-   "name": "03:00 - 10/12 - RC LENS VS FK BODO GLIMT - LOGAN",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-23.flv?auth_key=3000001796829911-0-0-70343f4776e350420c7aa77b93353372",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-f74996018baf": [
-  {
-   "name": "09:00 - 10/12 - LD ALAJUELENSE VS DEPORTIVO SAPRISSA - HD POLO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796829747-0-0-e2b42e1e1ede31e74a16881e22a331e2",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-0eed6c360ef1": [
-  {
-   "name": "17:00 - 10/12 - AL SHIMALI VS FK MOIK BAKU - HD POLO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796829579-0-0-b6374450f93bbb59a1d36d695de0f3a7",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-07a7240ca2b6": [
-  {
-   "name": "18:30 - 10/12 - KERALA BLASTERS FC VS SC DELHI - HD FELIX",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796829735-0-0-0e1789a86180864cacde4c7e6e07b572",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-f1a7956c7002": [
+ "2483944": [
   {
    "name": "18:30 - 10/12 - LION CITY VS PERSIB BANDUNG - HD FABIO",
    "server": "Football",
    "url": "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796829758-0-0-d10655d2b1f7e26249b9f9dea85f650f",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-da63602719fc": [
-  {
-   "name": "19:00 - 10/12 - JOHOR DARUL TAKZIM VS SHAN UNITED - HD JOHAN",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-12.flv?auth_key=3000001796829732-0-0-98b9ee1ef8012f93c1dce5f5b63a0f79",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-8be4379cb2aa": [
-  {
-   "name": "19:00 - 10/12 - PERSIJAP JEPARA VS PERSITA - HD RIO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-16.flv?auth_key=3000001796829874-0-0-4d9a56ae2474055da2d17371763e193e",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
   }
@@ -1528,35 +1051,31 @@
    }
   }
  ],
- "xoilacz-88d64a0b226a": [
+ "espn-401915367": [
   {
-   "name": "23:00 - 09/12 - BENFICA U19 VS DINAMO ZAGREB U19 - HD 1",
+   "name": "03:00 - 10/12 - ARSENAL VS REAL MADRID - FABIO",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel65.flv?wsSecret=576e4e90e328c7f432ed3cca2d271662&wsABSTime=1796872821",
+   "url": "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=ad85d1564489894c92efe080e851cbfd&wsABSTime=1796872806",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel65/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
-  }
- ],
- "xoilacz-c05c0ac2cbb4": [
+  },
   {
-   "name": "23:00 - 09/12 - LESOTHO U17 VS ANGOLA U17 - HD 1",
+   "name": "03:00 - 10/12 - ARSENAL VS REAL MADRID - HD ASTRA",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel11.flv?wsSecret=d2875ba56a8e29145e7796c3cb9529ce&wsABSTime=1796872948",
+   "url": "https://live1.quickscoreboardz.com/live/channel11.flv?wsSecret=05d4cd19e4144e4470cd1ce2788cf3fd&wsABSTime=1796872808",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
-  }
- ],
- "xoilacz-7c670f6f8544": [
+  },
   {
-   "name": "23:00 - 09/12 - MACCABI TEL AVIV SHACHAR U19 VS FC SHERIFF U19 - HD 1",
+   "name": "03:00 - 10/12 - ARSENAL VS REAL MADRID - HD FABIO",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel66.flv?wsSecret=abe4b0eda8852916a090f1b39f25f646&wsABSTime=1796872974",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796829607-0-0-e5b21a684ab2e669d6c8e66e1befb0b9",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel66/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
   }
@@ -1572,6 +1091,17 @@
    }
   }
  ],
+ "xoilacz-84ada1c9301f": [
+  {
+   "name": "00:00 - 10/12 - DEPORTIVO MIXCO VS MUNICIPAL - HD 1",
+   "server": "Football",
+   "url": "https://live1.quickscoreboardz.com/live/channel68.flv?wsSecret=e6128df7894077d29301b08b99ca7a6f&wsABSTime=1796872860",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel68/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
  "xoilacz-9482ecf067dc": [
   {
    "name": "00:00 - 10/12 - FK SUTJESKA NIKSIC VS FK BUDUCNOST PODGORICA - HD 1",
@@ -1579,6 +1109,17 @@
    "url": "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=910c8c336bf9cd105e53d8b2d4281cbd&wsABSTime=1796872884",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
+ "xoilacz-ef0696c9fd04": [
+  {
+   "name": "00:00 - 10/12 - NỮ DEPORTIVO CORUNA VS NỮ REAL SOCIEDAD - HD 1",
+   "server": "Football",
+   "url": "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=d06205366b77efe0cf3ea9c57f70628a&wsABSTime=1796873029",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
   }
@@ -1705,6 +1246,17 @@
    }
   }
  ],
+ "xoilacz-b955e8dcf03d": [
+  {
+   "name": "01:00 - 10/12 - ZAMALEK VS AL MASRY - HD OLER",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796829979-0-0-66915dcc2e2a1fc685052ecffa58be43",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
  "xoilacz-4658d760760b": [
   {
    "name": "02:00 - 10/12 - AREZZO VS CESENA - HD 1",
@@ -1813,6 +1365,35 @@
    }
   }
  ],
+ "xoilacz-ad5e7ce473b3": [
+  {
+   "name": "03:00 - 10/12 - DORTMUND VS INTER MILAN - FULL HD MAX",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-6.flv?auth_key=3000001796829671-0-0-fcaeccf41b99676c4ef7dbb8b434ccd4",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  },
+  {
+   "name": "03:00 - 10/12 - DORTMUND VS INTER MILAN - RAVEN",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796829669-0-0-d9be97793091fbfa3e3fd7fe57a96a97",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  },
+  {
+   "name": "03:00 - 10/12 - DORTMUND VS INTER MILAN - RAVEN",
+   "server": "Football",
+   "url": "https://live1.quickscoreboardz.com/live/channel21.flv?wsSecret=460ccd9886e2e5a03ac9280cda0f298c&wsABSTime=1796872870",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel21/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
  "xoilacz-ee6458016f51": [
   {
    "name": "03:00 - 10/12 - GRANADA VS TENERIFE - HD 1",
@@ -1820,6 +1401,46 @@
    "url": "https://live1.quickscoreboardz.com/live/channel29.flv?wsSecret=67495bd6712333e9b088bbd4995d530e&wsABSTime=1796872900",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel29/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
+ "xoilacz-2cff3856c58e": [
+  {
+   "name": "03:00 - 10/12 - LASK LINZ VS FENERBAHCE - HD MIKE",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-3.flv?auth_key=3000001796829745-0-0-a8cd5f99c62d403cf99a815821594252",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-3/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
+ "xoilacz-d2635fb976fe": [
+  {
+   "name": "03:00 - 10/12 - RC LENS VS FK BODO GLIMT - FULL HD JOHAN",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-12.flv?auth_key=3000001796829912-0-0-9fce8189852ced1ac1b86a91f8d598f9",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  },
+  {
+   "name": "03:00 - 10/12 - RC LENS VS FK BODO GLIMT - JOHAN",
+   "server": "Football",
+   "url": "https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=9de1faceeeed823a079a388b24cb17e1&wsABSTime=1796873105",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  },
+  {
+   "name": "03:00 - 10/12 - RC LENS VS FK BODO GLIMT - LOGAN",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-23.flv?auth_key=3000001796829911-0-0-70343f4776e350420c7aa77b93353372",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
   }
@@ -1946,6 +1567,17 @@
    }
   }
  ],
+ "xoilacz-f74996018baf": [
+  {
+   "name": "09:00 - 10/12 - LD ALAJUELENSE VS DEPORTIVO SAPRISSA - HD POLO",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796829747-0-0-e2b42e1e1ede31e74a16881e22a331e2",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
  "xoilacz-fc2f84322797": [
   {
    "name": "09:00 - 10/12 - SHANGHAI OLD BOYS VS SHANDONG TAISHAN HERITAGE ALL-STAR FC - HD 1",
@@ -2032,6 +1664,17 @@
    }
   }
  ],
+ "xoilacz-0eed6c360ef1": [
+  {
+   "name": "17:00 - 10/12 - AL SHIMALI VS FK MOIK BAKU - HD POLO",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796829579-0-0-b6374450f93bbb59a1d36d695de0f3a7",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
  "xoilacz-53ba25f08005": [
   {
    "name": "18:00 - 10/12 - GUANGDONG JIAHAN VS SHAANXI JIAXIN WEIYE FOOTBALL FC - HD 1",
@@ -2054,6 +1697,28 @@
    }
   }
  ],
+ "xoilacz-07a7240ca2b6": [
+  {
+   "name": "18:30 - 10/12 - KERALA BLASTERS FC VS SC DELHI - HD FELIX",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796829735-0-0-0e1789a86180864cacde4c7e6e07b572",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
+ "xoilacz-f1a7956c7002": [
+  {
+   "name": "18:30 - 10/12 - LION CITY VS PERSIB BANDUNG - HD FABIO",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796829758-0-0-d10655d2b1f7e26249b9f9dea85f650f",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
  "xoilacz-bb52737a5584": [
   {
    "name": "19:00 - 10/12 - FK GRAFICAR BEOGRAD VS PROLETER 023 - HD 1",
@@ -2065,6 +1730,17 @@
    }
   }
  ],
+ "xoilacz-da63602719fc": [
+  {
+   "name": "19:00 - 10/12 - JOHOR DARUL TAKZIM VS SHAN UNITED - HD JOHAN",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-12.flv?auth_key=3000001796829732-0-0-98b9ee1ef8012f93c1dce5f5b63a0f79",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
  "xoilacz-0ea4ea96f09d": [
   {
    "name": "19:00 - 10/12 - METALAC GORNJI MILANOVAC VS VOZDOVAC BEOGRAD - HD 1",
@@ -2072,6 +1748,17 @@
    "url": "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=c7251f58f7ec8131bbf4ce8baaaaf932&wsABSTime=1796872983",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
+ "xoilacz-8be4379cb2aa": [
+  {
+   "name": "19:00 - 10/12 - PERSIJAP JEPARA VS PERSITA - HD RIO",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-16.flv?auth_key=3000001796829874-0-0-4d9a56ae2474055da2d17371763e193e",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
   }

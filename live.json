@@ -19,9 +19,9 @@
    "source": "xoilacz"
   },
   {
-   "title": "GUANGZHOU HERITAGE ALL-STAR FC vs HUBEI SIHAN HERITAGE ALL-STAR FC",
-   "team1": "GUANGZHOU HERITAGE ALL-STAR FC",
-   "team2": "HUBEI SIHAN HERITAGE ALL-STAR FC",
+   "title": "GUANGZHOU HERITAGE vs HUBEI SIHAN HERITAGE",
+   "team1": "GUANGZHOU HERITAGE",
+   "team2": "HUBEI SIHAN HERITAGE",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-10",
@@ -30,7 +30,7 @@
     "league": "",
     "startTime": "2026-12-10T15:00:00"
    },
-   "idEvent": "xoilacz-3060560e8e4c",
+   "idEvent": "xoilacz-39ea030ccde1",
    "url": "",
    "status": "no_stream",
    "source": "xoilacz"
@@ -136,153 +136,86 @@
    "source": "xoilacz"
   },
   {
-   "title": "Spurs vs Everton",
-   "team1": "Spurs",
-   "team2": "Everton",
+   "title": "AL SHIMALI vs FK MOIK BAKU",
+   "team1": "AL SHIMALI",
+   "team2": "FK MOIK BAKU",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T15:00:00",
+   "startTime": "2026-12-10T17:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-10T15:00:00"
+    "startTime": "2026-12-10T17:00:00"
    },
-   "idEvent": "playlist-652fd0ce1b85",
+   "idEvent": "xoilacz-0eed6c360ef1",
    "url": "",
    "status": "ready",
-   "source": "playlist",
+   "source": "xoilacz",
    "players": [
     {
-     "name": "Live Football 11 : Spurs vs Everton 15:00 pm",
-     "server": "UK┃ LIVE FOOTBALL",
+     "name": "Server 1 - 17:00 - 10/12 - AL SHIMALI VS FK MOIK BAKU - HD POLO",
+     "server": "Server 1",
      "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/1313097.ts"
-     ]
+      "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796894380-0-0-4a6d2a81db7dc8d50623b88e0b1cef13"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796894380-0-0-4a6d2a81db7dc8d50623b88e0b1cef13": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
     },
     {
-     "name": "Live Football 11 : Spurs vs Everton 15:00 pm",
-     "server": "UK┃ LIVE FOOTBALL",
+     "name": "Server 2 - 17:00 - 10/12 - AL SHIMALI VS FK MOIK BAKU - POLO",
+     "server": "Server 2",
      "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1313097&extension=ts"
-     ]
-    },
-    {
-     "name": "Live Football 11 : Spurs vs Everton 15:00 pm",
-     "server": "UK┃ LIVE FOOTBALL",
-     "stream_urls": [
-      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1313097&extension=ts"
-     ]
+      "https://live3979.zundrixmediapipeline.com/live/channel10.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel10.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
     }
    ]
   },
   {
-   "title": "Kairat vs Mjällby",
-   "team1": "Kairat",
-   "team2": "Mjällby",
+   "title": "SHASHEMENE KETEMA vs NIB FC",
+   "team1": "SHASHEMENE KETEMA",
+   "team2": "NIB FC",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T15:30:00",
+   "startTime": "2026-12-10T17:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-10T15:30:00"
+    "startTime": "2026-12-10T17:00:00"
    },
-   "idEvent": "playlist-5df723db1dbb",
-   "url": "",
-   "status": "ready",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "UEFA | 19 - Kairat vs Mjällby 15:30pm",
-     "server": "UK┃ UEFA EVENTS",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830050.ts"
-     ]
-    },
-    {
-     "name": "UEFA | 19 - Kairat vs Mjällby 15:30pm",
-     "server": "UK┃ UEFA EVENTS",
-     "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830050&extension=ts"
-     ]
-    },
-    {
-     "name": "UEFA | 19 - Kairat vs Mjällby 15:30pm",
-     "server": "UK┃ UEFA EVENTS",
-     "stream_urls": [
-      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830050&extension=ts"
-     ]
-    }
-   ]
-  },
-  {
-   "title": "GLENTORAN vs CARRICK",
-   "team1": "GLENTORAN",
-   "team2": "CARRICK",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T15:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-10T15:00:00"
-   },
-   "idEvent": "playlist-6412f95ab3f5",
+   "idEvent": "xoilacz-1d40dd04843c",
    "url": "",
    "status": "no_stream",
-   "source": "playlist"
+   "source": "xoilacz"
   },
   {
-   "title": "CLIFTONVILLE vs COLERAINE",
-   "team1": "CLIFTONVILLE",
-   "team2": "COLERAINE",
+   "title": "WOLOGISI FC vs LISCR FC",
+   "team1": "WOLOGISI FC",
+   "team2": "LISCR FC",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T15:00:00",
+   "startTime": "2026-12-10T17:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-10T15:00:00"
+    "startTime": "2026-12-10T17:00:00"
    },
-   "idEvent": "playlist-81e525226f19",
+   "idEvent": "xoilacz-168a49d7c6fb",
    "url": "",
    "status": "no_stream",
-   "source": "playlist"
-  },
-  {
-   "title": "DUNGANNON vs CRUSADERS",
-   "team1": "DUNGANNON",
-   "team2": "CRUSADERS",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T15:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-10T15:00:00"
-   },
-   "idEvent": "playlist-e30a70a72f20",
-   "url": "",
-   "status": "no_stream",
-   "source": "playlist"
-  },
-  {
-   "title": "GLENAVON vs LINFIELD",
-   "team1": "GLENAVON",
-   "team2": "LINFIELD",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T15:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-10T15:00:00"
-   },
-   "idEvent": "playlist-6915cc37ef78",
-   "url": "",
-   "status": "no_stream",
-   "source": "playlist"
+   "source": "xoilacz"
   }
  ],
- "generated_at": "2026-12-10T09:35:21Z"
+ "generated_at": "2026-12-10T10:08:53Z"
 }

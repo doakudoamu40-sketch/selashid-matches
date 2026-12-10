@@ -15,38 +15,8 @@
    },
    "idEvent": "xoilacz-0eed6c360ef1",
    "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "Server 1 - 18:00 - 10/12 - AL SHIMALI VS FK MOIK BAKU - HD POLO",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796905192-0-0-a99abad4b47ca2e14c94fcac613bbb5b"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001796905192-0-0-a99abad4b47ca2e14c94fcac613bbb5b": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 18:00 - 10/12 - AL SHIMALI VS FK MOIK BAKU - POLO",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel10.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel10.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    }
-   ]
+   "status": "no_stream",
+   "source": "xoilacz"
   },
   {
    "title": "GUANGDONG JIAHAN vs SHAANXI JIAXIN FC",
@@ -767,7 +737,73 @@
      "source_group": "Football"
     }
    ]
+  },
+  {
+   "title": "KICKSTART KARNATAKA vs NONGKSEH SCC",
+   "team1": "KICKSTART KARNATAKA",
+   "team2": "NONGKSEH SCC",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-10",
+   "startTime": "2026-12-10T20:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-10T20:30:00"
+   },
+   "idEvent": "xoilacz-12a2b542f264",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "20:30 - 10/12 - KICKSTART KARNATAKA VS NONGKSEH SCC - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel28.flv?wsSecret=720ed5a91fe5026bc6d4b53c2b177ec9&wsABSTime=1796948600"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel28.flv?wsSecret=720ed5a91fe5026bc6d4b53c2b177ec9&wsABSTime=1796948600": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel28/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ],
+   "stream_pending": true
+  },
+  {
+   "title": "NỮ EAST BENGAL vs NỮ HOPS FC",
+   "team1": "NỮ EAST BENGAL",
+   "team2": "NỮ HOPS FC",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-10",
+   "startTime": "2026-12-10T20:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-10T20:30:00"
+   },
+   "idEvent": "xoilacz-6dd51d648df3",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "20:30 - 10/12 - NỮ EAST BENGAL VS NỮ HOPS FC - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel27.flv?wsSecret=72e5d0b2c31e5f1b1db0378aef7d9ed3&wsABSTime=1796948703"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel27.flv?wsSecret=72e5d0b2c31e5f1b1db0378aef7d9ed3&wsABSTime=1796948703": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel27/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ],
+   "stream_pending": true
   }
  ],
- "generated_at": "2026-12-10T13:02:25Z"
+ "generated_at": "2026-12-10T13:15:04Z"
 }

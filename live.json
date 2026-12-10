@@ -71,23 +71,6 @@
    ]
   },
   {
-   "title": "Spain U17 vs Senegal U17",
-   "team1": "Spain U17",
-   "team2": "Senegal U17",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T21:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-10T21:00:00"
-   },
-   "idEvent": "playlist-74296d1f48b5",
-   "url": "",
-   "status": "no_stream",
-   "source": "playlist"
-  },
-  {
    "title": "AL-YARMOUK vs ITTIHAD AL-SHORTA",
    "team1": "AL-YARMOUK",
    "team2": "ITTIHAD AL-SHORTA",
@@ -652,7 +635,40 @@
    "url": "",
    "status": "no_stream",
    "source": "xoilacz"
+  },
+  {
+   "title": "NỮ NEOM SC vs NỮ AL NASSR",
+   "team1": "NỮ NEOM SC",
+   "team2": "NỮ AL NASSR",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-10",
+   "startTime": "2026-12-10T23:35:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-10T23:35:00"
+   },
+   "idEvent": "xoilacz-3666b3fd1fff",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "23:35 - 10/12 - NỮ NEOM SC VS NỮ AL NASSR - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel24.flv?wsSecret=8d871a552ab785c42cadfdf2b0acc51b&wsABSTime=1796959458"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel24.flv?wsSecret=8d871a552ab785c42cadfdf2b0acc51b&wsABSTime=1796959458": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel24/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ],
+   "stream_pending": true
   }
  ],
- "generated_at": "2026-12-10T16:08:20Z"
+ "generated_at": "2026-12-10T16:22:17Z"
 }

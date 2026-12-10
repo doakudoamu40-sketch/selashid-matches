@@ -138,14 +138,6 @@
       "http://line.hey-ott.net/live/17FYL8/HJCVES/809383.ts"
      ],
      "source_group": "WORLD CRICKET"
-    },
-    {
-     "name": "Server 4 - WC┃ STAR SPORTS 2 HD",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/809384.ts"
-     ],
-     "source_group": "WORLD CRICKET"
     }
    ]
   },
@@ -906,14 +898,6 @@
       "http://line.hey-ott.net/live/17FYL8/HJCVES/809383.ts"
      ],
      "source_group": "WORLD CRICKET"
-    },
-    {
-     "name": "Server 4 - WC┃ STAR SPORTS 2 HD",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/809384.ts"
-     ],
-     "source_group": "WORLD CRICKET"
     }
    ]
   },
@@ -1624,8 +1608,22 @@
      "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 4 - 00:45 - 11/12 - NK PUBLIKUM CELJE VS OLYMPIAKOS - HD JOHAN",
+     "name": "Server 4 - 00:45 - 11/12 - JAGIELLONIA VS CRYSTAL PALACE - HD ROY",
      "server": "Server 4",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796905380-0-0-c05d9a1f98185924dfe20e616bc0033e"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796905380-0-0-c05d9a1f98185924dfe20e616bc0033e": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 5 - 00:45 - 11/12 - NK PUBLIKUM CELJE VS OLYMPIAKOS - HD JOHAN",
+     "server": "Server 5",
      "stream_urls": [
       "https://live1920.myloventransitcdn.com/livecdn/channel-12.flv?auth_key=3000001796905496-0-0-27fe1aa3d9636dd380f1ffa4ea100ece"
      ],
@@ -1638,18 +1636,10 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 5 - UEFA | 17 - Sunderland vs Jagiellonia Białystok 20:00pm",
-     "server": "Server 5",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830052.ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
      "name": "Server 6 - UEFA | 17 - Sunderland vs Jagiellonia Białystok 20:00pm",
      "server": "Server 6",
      "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830052&extension=ts"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830052.ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
     }
@@ -2322,18 +2312,24 @@
    "source": "playlist",
    "players": [
     {
-     "name": "Server 1 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
+     "name": "Server 1 - 00:45 - 11/12 - JAGIELLONIA VS CRYSTAL PALACE - HD ROY",
      "server": "Server 1",
      "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/1313094.ts"
+      "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796905380-0-0-c05d9a1f98185924dfe20e616bc0033e"
      ],
-     "source_group": "UK┃ LIVE FOOTBALL"
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796905380-0-0-c05d9a1f98185924dfe20e616bc0033e": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
     },
     {
      "name": "Server 2 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
      "server": "Server 2",
      "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1313094&extension=ts"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1313094.ts"
      ],
      "source_group": "UK┃ LIVE FOOTBALL"
     },
@@ -2341,23 +2337,23 @@
      "name": "Server 3 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
      "server": "Server 3",
      "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1313094&extension=ts"
+     ],
+     "source_group": "UK┃ LIVE FOOTBALL"
+    },
+    {
+     "name": "Server 4 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
+     "server": "Server 4",
+     "stream_urls": [
       "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1313094&extension=ts"
      ],
      "source_group": "UK┃ LIVE FOOTBALL"
     },
     {
-     "name": "Server 4 - UEFA | 17 - Sunderland vs Jagiellonia Białystok 20:00pm",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830052.ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
      "name": "Server 5 - UEFA | 17 - Sunderland vs Jagiellonia Białystok 20:00pm",
      "server": "Server 5",
      "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830052&extension=ts"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830052.ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
     },
@@ -2365,7 +2361,7 @@
      "name": "Server 6 - UEFA | 17 - Sunderland vs Jagiellonia Białystok 20:00pm",
      "server": "Server 6",
      "stream_urls": [
-      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830052&extension=ts"
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830052&extension=ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
     }
@@ -2434,7 +2430,8 @@
       }
      }
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "HAPOEL BEER SHEVA vs JUVENTUS",
@@ -2583,18 +2580,24 @@
    "source": "espn",
    "players": [
     {
-     "name": "Server 1 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
+     "name": "Server 1 - 00:45 - 11/12 - JAGIELLONIA VS CRYSTAL PALACE - HD ROY",
      "server": "Server 1",
      "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/1313094.ts"
+      "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796905380-0-0-c05d9a1f98185924dfe20e616bc0033e"
      ],
-     "source_group": "UK┃ LIVE FOOTBALL"
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796905380-0-0-c05d9a1f98185924dfe20e616bc0033e": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
     },
     {
      "name": "Server 2 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
      "server": "Server 2",
      "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1313094&extension=ts"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1313094.ts"
      ],
      "source_group": "UK┃ LIVE FOOTBALL"
     },
@@ -2602,23 +2605,23 @@
      "name": "Server 3 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
      "server": "Server 3",
      "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1313094&extension=ts"
+     ],
+     "source_group": "UK┃ LIVE FOOTBALL"
+    },
+    {
+     "name": "Server 4 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
+     "server": "Server 4",
+     "stream_urls": [
       "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1313094&extension=ts"
      ],
      "source_group": "UK┃ LIVE FOOTBALL"
     },
     {
-     "name": "Server 4 - UEFA | 17 - Sunderland vs Jagiellonia Białystok 20:00pm",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830052.ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
      "name": "Server 5 - UEFA | 17 - Sunderland vs Jagiellonia Białystok 20:00pm",
      "server": "Server 5",
      "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830052&extension=ts"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830052.ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
     },
@@ -2626,7 +2629,7 @@
      "name": "Server 6 - UEFA | 17 - Sunderland vs Jagiellonia Białystok 20:00pm",
      "server": "Server 6",
      "stream_urls": [
-      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830052&extension=ts"
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830052&extension=ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
     }
@@ -2650,19 +2653,20 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "03:00 - 11/12 - LE VS KI SOFIA VS LILLESTROM - HD FELIX",
+     "name": "00:45 - 11/12 - KUPS VS CSKA SOFIA - HD ZANE",
      "server": "Football",
      "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796905423-0-0-16868484ec4ea8833617e04e5569541e"
+      "https://live1920.myloventransitcdn.com/livecdn/channel-22.flv?auth_key=3000001796905417-0-0-b5bbb3c505e83ceba9174ad6c1f58e20"
      ],
      "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796905423-0-0-16868484ec4ea8833617e04e5569541e": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
+      "https://live1920.myloventransitcdn.com/livecdn/channel-22.flv?auth_key=3000001796905417-0-0-b5bbb3c505e83ceba9174ad6c1f58e20": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      }
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "København vs Lugano",
@@ -4057,20 +4061,6 @@
       "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830054&extension=ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 4 - 03:00 - 11/12 - LE VS KI SOFIA VS LILLESTROM - HD FELIX",
-     "server": "Server 4",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796905423-0-0-16868484ec4ea8833617e04e5569541e"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796905423-0-0-16868484ec4ea8833617e04e5569541e": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
     }
    ]
   },
@@ -4269,8 +4259,22 @@
      "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 4 - 03:00 - 11/12 - AC MILAN VS SUNDERLAND - HD ROY",
+     "name": "Server 4 - 00:45 - 11/12 - JAGIELLONIA VS CRYSTAL PALACE - HD ROY",
      "server": "Server 4",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796905380-0-0-c05d9a1f98185924dfe20e616bc0033e"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796905380-0-0-c05d9a1f98185924dfe20e616bc0033e": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 5 - 03:00 - 11/12 - AC MILAN VS SUNDERLAND - HD ROY",
+     "server": "Server 5",
      "stream_urls": [
       "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796905169-0-0-c29e615f0b5903cd69c6123fe3a04339"
      ],
@@ -4283,18 +4287,10 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 5 - UK┃ UEFA EVENT | 21 - CELJE VS JAGIELLONIA 17:45",
-     "server": "Server 5",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830048.ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
      "name": "Server 6 - UK┃ UEFA EVENT | 21 - CELJE VS JAGIELLONIA 17:45",
      "server": "Server 6",
      "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830048&extension=ts"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830048.ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
     }
@@ -4955,23 +4951,8 @@
    },
    "idEvent": "xoilacz-b4791540fadf",
    "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "03:00 - 11/12 - LE VS KI SOFIA VS LILLESTROM - HD FELIX",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796905423-0-0-16868484ec4ea8833617e04e5569541e"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796905423-0-0-16868484ec4ea8833617e04e5569541e": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ]
+   "status": "no_stream",
+   "source": "xoilacz"
   },
   {
    "title": "LECH POZNAN vs FERENCVAROSI TC",
@@ -5116,7 +5097,8 @@
       }
      }
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "Lyon vs USG",
@@ -6797,42 +6779,42 @@
      "source_group": "CH • MYSPORT EVENT"
     },
     {
-     "name": "Server 2 - EXYU: SPORT TV 1",
+     "name": "Server 2 - PT: SPORT TV +",
      "server": "Server 2",
-     "stream_urls": [
-      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts"
-     ],
-     "source_group": "EXYU | SPORT VIP"
-    },
-    {
-     "name": "Server 3 - EXYU: SPORT TV 2",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144558.ts"
-     ],
-     "source_group": "EXYU | SPORT VIP"
-    },
-    {
-     "name": "Server 4 - EXYU: SPORT TV 3",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144559.ts"
-     ],
-     "source_group": "EXYU | SPORT VIP"
-    },
-    {
-     "name": "Server 5 - PT: SPORT TV +",
-     "server": "Server 5",
      "stream_urls": [
       "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/99483.ts"
      ],
      "source_group": "PT | ESPORTES VIP"
     },
     {
-     "name": "Server 6 - PT: SPORT TV 2",
-     "server": "Server 6",
+     "name": "Server 3 - PT: SPORT TV 1",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/99484.ts"
+     ],
+     "source_group": "PT | ESPORTES VIP"
+    },
+    {
+     "name": "Server 4 - PT: SPORT TV 2",
+     "server": "Server 4",
      "stream_urls": [
       "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/99485.ts"
+     ],
+     "source_group": "PT | ESPORTES VIP"
+    },
+    {
+     "name": "Server 5 - PT: SPORT TV 4",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/99487.ts"
+     ],
+     "source_group": "PT | ESPORTES VIP"
+    },
+    {
+     "name": "Server 6 - PT: SPORT TV 5",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/99488.ts"
      ],
      "source_group": "PT | ESPORTES VIP"
     }
@@ -7659,18 +7641,24 @@
      "source_group": "UK┃ LIVE FOOTBALL"
     },
     {
-     "name": "Server 4 - Live Football 10: Chelsea vs Manchester City 13:30 pm",
+     "name": "Server 4 - 00:45 - 11/12 - JAGIELLONIA VS CRYSTAL PALACE - HD ROY",
      "server": "Server 4",
      "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/1313096.ts"
+      "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796905380-0-0-c05d9a1f98185924dfe20e616bc0033e"
      ],
-     "source_group": "UK┃ LIVE FOOTBALL"
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796905380-0-0-c05d9a1f98185924dfe20e616bc0033e": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
     },
     {
      "name": "Server 5 - Live Football 10: Chelsea vs Manchester City 13:30 pm",
      "server": "Server 5",
      "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1313096&extension=ts"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1313096.ts"
      ],
      "source_group": "UK┃ LIVE FOOTBALL"
     },
@@ -7678,7 +7666,7 @@
      "name": "Server 6 - Live Football 10: Chelsea vs Manchester City 13:30 pm",
      "server": "Server 6",
      "stream_urls": [
-      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1313096&extension=ts"
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1313096&extension=ts"
      ],
      "source_group": "UK┃ LIVE FOOTBALL"
     }

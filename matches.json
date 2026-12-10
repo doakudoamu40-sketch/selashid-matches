@@ -185,23 +185,8 @@
    },
    "idEvent": "espn-401900862",
    "url": "",
-   "status": "ready",
-   "source": "espn",
-   "players": [
-    {
-     "name": "19:30 - 10/12 - ABHA VS AL RIYADH - HD RAVEN",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796912371-0-0-3646a5b991eb953bc704d91dfd417d91"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796912371-0-0-3646a5b991eb953bc704d91dfd417d91": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ]
+   "status": "no_stream",
+   "source": "espn"
   },
   {
    "title": "Công An Hà Nội vs Svay Rieng",
@@ -653,6 +638,34 @@
       "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830050&extension=ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 4 - 22:30 - 10/12 - FC KAIRAT VS UNIV. CRAIOVA - FILIP",
+     "server": "Server 4",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel19.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel19.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 5 - 22:30 - 10/12 - FC KAIRAT VS UNIV. CRAIOVA - HD FILIP",
+     "server": "Server 5",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796912494-0-0-e114089c2470f713adbd34b60e4722a7"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796912494-0-0-e114089c2470f713adbd34b60e4722a7": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
     }
    ]
   },
@@ -879,42 +892,54 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - UEFA | 19 - Kairat vs Mjällby 15:30pm",
+     "name": "Server 1 - 22:30 - 10/12 - FC KAIRAT VS UNIV. CRAIOVA - FILIP",
      "server": "Server 1",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel19.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel19.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 22:30 - 10/12 - FC KAIRAT VS UNIV. CRAIOVA - HD FILIP",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796912494-0-0-e114089c2470f713adbd34b60e4722a7"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796912494-0-0-e114089c2470f713adbd34b60e4722a7": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - UEFA | 19 - Kairat vs Mjällby 15:30pm",
+     "server": "Server 3",
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/830050.ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 2 - UEFA | 19 - Kairat vs Mjällby 15:30pm",
-     "server": "Server 2",
+     "name": "Server 4 - UEFA | 19 - Kairat vs Mjällby 15:30pm",
+     "server": "Server 4",
      "stream_urls": [
       "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830050&extension=ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 3 - UEFA | 19 - Kairat vs Mjällby 15:30pm",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830050&extension=ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 4 - UEFA | 22 - Brighton & Hove Albion vs Universitatea Craiova 17:45pm",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830047.ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 5 - UEFA | 22 - Brighton & Hove Albion vs Universitatea Craiova 17:45pm",
+     "name": "Server 5 - UEFA | 19 - Kairat vs Mjällby 15:30pm",
      "server": "Server 5",
      "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830047&extension=ts"
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830050&extension=ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
     },
@@ -922,7 +947,7 @@
      "name": "Server 6 - UEFA | 22 - Brighton & Hove Albion vs Universitatea Craiova 17:45pm",
      "server": "Server 6",
      "stream_urls": [
-      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830047&extension=ts"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830047.ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
     }
@@ -972,30 +997,8 @@
       }
      },
      "source_group": "Football"
-    },
-    {
-     "name": "Server 3 - Kairat vs CSU Craiova - Dec 10 (10:30 AM EST) EST",
-     "server": "Server 3",
-     "stream_urls": [
-      "https://tedesco.formaturamaxi.com.br/beinhk.m3u8"
-     ],
-     "stream_headers": {
-      "https://tedesco.formaturamaxi.com.br/beinhk.m3u8": {
-       "Referer": "https://roxiestreams.info/",
-       "origin": "https://roxiestreams.info",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-       "Sec-CH-UA": "\"Chromium\";v=\"143\", \"Not?A_Brand\";v=\"8\"",
-       "Sec-CH-UA-Mobile": "?0",
-       "Sec-CH-UA-Platform": "\"Android\"",
-       "Sec-Fetch-Dest": "empty",
-       "Sec-Fetch-Mode": "cors",
-       "Sec-Fetch-Site": "cross-site"
-      }
-     },
-     "source_group": "SOCCER RS"
     }
-   ],
-   "stream_pending": true
+   ]
   },
   {
    "title": "MEXICO U16 vs GUATEMALA U17",
@@ -1694,8 +1697,22 @@
    "source": "espn",
    "players": [
     {
-     "name": "00:45 - 11/12 - ANDERLECHT VS TSG HOFFENHEIM - HD ASTRA",
-     "server": "Football",
+     "name": "Server 1 - 00:45 - 11/12 - ANDERLECHT VS TSG HOFFENHEIM - ASTRA",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 00:45 - 11/12 - ANDERLECHT VS TSG HOFFENHEIM - HD ASTRA",
+     "server": "Server 2",
      "stream_urls": [
       "https://live1920.myloventransitcdn.com/livecdn/channel-11.flv?auth_key=3000001796912400-0-0-0a1700ecbb974b7ac605b5cb082266c7"
      ],
@@ -1704,7 +1721,8 @@
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
-     }
+     },
+     "source_group": "Football"
     }
    ]
   },
@@ -3201,8 +3219,22 @@
      "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 4 - 00:45 - 11/12 - ANDERLECHT VS TSG HOFFENHEIM - HD ASTRA",
+     "name": "Server 4 - 00:45 - 11/12 - ANDERLECHT VS TSG HOFFENHEIM - ASTRA",
      "server": "Server 4",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 5 - 00:45 - 11/12 - ANDERLECHT VS TSG HOFFENHEIM - HD ASTRA",
+     "server": "Server 5",
      "stream_urls": [
       "https://live1920.myloventransitcdn.com/livecdn/channel-11.flv?auth_key=3000001796912400-0-0-0a1700ecbb974b7ac605b5cb082266c7"
      ],
@@ -3454,8 +3486,22 @@
      "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 4 - 00:45 - 11/12 - ANDERLECHT VS TSG HOFFENHEIM - HD ASTRA",
+     "name": "Server 4 - 00:45 - 11/12 - ANDERLECHT VS TSG HOFFENHEIM - ASTRA",
      "server": "Server 4",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 5 - 00:45 - 11/12 - ANDERLECHT VS TSG HOFFENHEIM - HD ASTRA",
+     "server": "Server 5",
      "stream_urls": [
       "https://live1920.myloventransitcdn.com/livecdn/channel-11.flv?auth_key=3000001796912400-0-0-0a1700ecbb974b7ac605b5cb082266c7"
      ],
@@ -3468,8 +3514,8 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 5 - 03:00 - 11/12 - BENFICA VS OFI CRETE FC - HD ASTRA",
-     "server": "Server 5",
+     "name": "Server 6 - 03:00 - 11/12 - BENFICA VS OFI CRETE FC - HD ASTRA",
+     "server": "Server 6",
      "stream_urls": [
       "https://live1920.myloventransitcdn.com/livecdn/channel-11.flv?auth_key=3000001796912429-0-0-cda8ef20875471a0e183af0304d3caf6"
      ],
@@ -3792,6 +3838,20 @@
       "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830051&extension=ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 4 - 03:00 - 11/12 - REAL SOCIEDAD VS SCU TORREENSE - HD FILIP",
+     "server": "Server 4",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796912710-0-0-05c80bffd1462fbbdf001c268ed10148"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796912710-0-0-05c80bffd1462fbbdf001c268ed10148": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
     }
    ]
   },
@@ -4868,8 +4928,7 @@
       }
      }
     }
-   ],
-   "stream_pending": true
+   ]
   },
   {
    "title": "Red Bull Salzburg vs Sparta Prague",
@@ -6489,6 +6548,73 @@
    ]
   },
   {
+   "title": "Hamburger SV vs FC Schalke 04",
+   "team1": "Hamburger SV",
+   "team2": "FC Schalke 04",
+   "league": "Bundesliga",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-12",
+   "startTime": "2026-12-12T02:30:00",
+   "eventInfo": {
+    "league": "Bundesliga",
+    "startTime": "2026-12-12T02:30:00"
+   },
+   "idEvent": "goalzone-6d0c6cf81e97",
+   "url": "",
+   "status": "ready",
+   "source": "goalzone",
+   "players": [
+    {
+     "name": "Server 1 - DAZN BUNDESLIGA 1",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897895&extension=ts"
+     ],
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 2 - DAZN BUNDESLIGA 1",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905929&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 3 - DAZN BUNDESLIGA 1",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905929&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 4 - DAZN BUNDESLIGA 2",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897894&extension=ts"
+     ],
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 5 - DAZN BUNDESLIGA 2",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 6 - DAZN BUNDESLIGA 2",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905928&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    }
+   ]
+  },
+  {
    "title": "Legia Warsaw vs Pogoń Szczecin",
    "team1": "Legia Warsaw",
    "team2": "Pogoń Szczecin",
@@ -6792,34 +6918,34 @@
      "source_group": "EXYU | SPORT VIP"
     },
     {
-     "name": "Server 3 - EXYU: SPORT TV 3",
+     "name": "Server 3 - EXYU: SPORT TV 2",
      "server": "Server 3",
+     "stream_urls": [
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144558.ts"
+     ],
+     "source_group": "EXYU | SPORT VIP"
+    },
+    {
+     "name": "Server 4 - EXYU: SPORT TV 3",
+     "server": "Server 4",
      "stream_urls": [
       "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144559.ts"
      ],
      "source_group": "EXYU | SPORT VIP"
     },
     {
-     "name": "Server 4 - PT: SPORT TV 1",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/99484.ts"
-     ],
-     "source_group": "PT | ESPORTES VIP"
-    },
-    {
-     "name": "Server 5 - PT: SPORT TV 2",
+     "name": "Server 5 - PT: SPORT TV +",
      "server": "Server 5",
      "stream_urls": [
-      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/99485.ts"
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/99483.ts"
      ],
      "source_group": "PT | ESPORTES VIP"
     },
     {
-     "name": "Server 6 - PT: SPORT TV 3",
+     "name": "Server 6 - PT: SPORT TV 1",
      "server": "Server 6",
      "stream_urls": [
-      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/99486.ts"
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/99484.ts"
      ],
      "source_group": "PT | ESPORTES VIP"
     }

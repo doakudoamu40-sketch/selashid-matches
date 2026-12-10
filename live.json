@@ -116,23 +116,8 @@
    },
    "idEvent": "espn-401900862",
    "url": "",
-   "status": "ready",
-   "source": "espn",
-   "players": [
-    {
-     "name": "19:30 - 10/12 - ABHA VS AL RIYADH - HD RAVEN",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796912371-0-0-3646a5b991eb953bc704d91dfd417d91"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796912371-0-0-3646a5b991eb953bc704d91dfd417d91": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ]
+   "status": "no_stream",
+   "source": "espn"
   },
   {
    "title": "Công An Hà Nội vs Svay Rieng",
@@ -584,6 +569,34 @@
       "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830050&extension=ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 4 - 22:30 - 10/12 - FC KAIRAT VS UNIV. CRAIOVA - FILIP",
+     "server": "Server 4",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel19.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel19.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 5 - 22:30 - 10/12 - FC KAIRAT VS UNIV. CRAIOVA - HD FILIP",
+     "server": "Server 5",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796912494-0-0-e114089c2470f713adbd34b60e4722a7"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796912494-0-0-e114089c2470f713adbd34b60e4722a7": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
     }
    ]
   },
@@ -650,7 +663,148 @@
      "source_group": "Football"
     }
    ]
+  },
+  {
+   "title": "ASYUT PETROLEUM vs ZED FC",
+   "team1": "ASYUT PETROLEUM",
+   "team2": "ZED FC",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-10",
+   "startTime": "2026-12-10T22:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-10T22:00:00"
+   },
+   "idEvent": "xoilacz-a706c45fe45f",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 22:00 - 10/12 - ASYUT PETROLEUM VS ZED FC - BEE",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel8.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel8.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 22:00 - 10/12 - ASYUT PETROLEUM VS ZED FC - HD BEE",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-8.flv?auth_key=3000001796912408-0-0-65af2989654266128b88d96a349d6d2c"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-8.flv?auth_key=3000001796912408-0-0-65af2989654266128b88d96a349d6d2c": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    }
+   ]
+  },
+  {
+   "title": "PETROJET vs PYRAMIDS FC",
+   "team1": "PETROJET",
+   "team2": "PYRAMIDS FC",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-10",
+   "startTime": "2026-12-10T22:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-10T22:00:00"
+   },
+   "idEvent": "xoilacz-9a7e5cae08e6",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 22:00 - 10/12 - PETROJET VS PYRAMIDS FC - HD ZANE",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-22.flv?auth_key=3000001796912692-0-0-e58d580c5f2ee3aadcb5e1e0cfae5b9f"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-22.flv?auth_key=3000001796912692-0-0-e58d580c5f2ee3aadcb5e1e0cfae5b9f": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 22:00 - 10/12 - PETROJET VS PYRAMIDS FC - ZANE",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel22.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel22.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    }
+   ]
+  },
+  {
+   "title": "PHÁP U17 vs ITALY U17",
+   "team1": "PHÁP U17",
+   "team2": "ITALY U17",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-10",
+   "startTime": "2026-12-10T22:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-10T22:00:00"
+   },
+   "idEvent": "xoilacz-1febee27a4cf",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 22:00 - 10/12 - PHÁP U17 VS ITALY U17 - HD TOM",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796912695-0-0-01cea8633a49a555f63e7ed61cc47ce1"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796912695-0-0-01cea8633a49a555f63e7ed61cc47ce1": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 22:00 - 10/12 - PHÁP U17 VS ITALY U17 - TOM",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel4.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel4.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    }
+   ]
   }
  ],
- "generated_at": "2026-12-10T14:44:51Z"
+ "generated_at": "2026-12-10T14:58:01Z"
 }

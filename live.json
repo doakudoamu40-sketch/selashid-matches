@@ -2,79 +2,113 @@
  "title": "Pertandingan Live",
  "matches": [
   {
-   "title": "UNIVERSIDAD CATÓLICA vs IND. DEL VALLE",
-   "team1": "UNIVERSIDAD CATÓLICA",
-   "team2": "IND. DEL VALLE",
+   "title": "BANGLADESH POLICE vs BROTHERS UNION",
+   "team1": "BANGLADESH POLICE",
+   "team2": "BROTHERS UNION",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-11",
-   "startTime": "2026-12-11T07:00:00",
+   "startTime": "2026-12-11T15:30:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-11T07:00:00"
+    "startTime": "2026-12-11T15:30:00"
    },
-   "idEvent": "xoilacz-692e2201d645",
+   "idEvent": "xoilacz-bec27dcc667d",
    "url": "",
    "status": "no_stream",
    "source": "xoilacz"
   },
   {
-   "title": "VOORWAARTS T vs SV TRANSVAAL",
-   "team1": "VOORWAARTS T",
-   "team2": "SV TRANSVAAL",
+   "title": "DHAKA WANDERERS vs CHATTOGRAM CITY FC",
+   "team1": "DHAKA WANDERERS",
+   "team2": "CHATTOGRAM CITY FC",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-11",
-   "startTime": "2026-12-11T07:15:00",
+   "startTime": "2026-12-11T15:30:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-11T07:15:00"
+    "startTime": "2026-12-11T15:30:00"
    },
-   "idEvent": "xoilacz-72f52e00e821",
+   "idEvent": "xoilacz-6f39a04da2c7",
    "url": "",
    "status": "no_stream",
    "source": "xoilacz"
   },
   {
-   "title": "CD MOTAGUA vs MARATHON",
-   "team1": "CD MOTAGUA",
-   "team2": "MARATHON",
+   "title": "GREEN VALLEY FC vs JWLWI UNITED",
+   "team1": "GREEN VALLEY FC",
+   "team2": "JWLWI UNITED",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-11",
-   "startTime": "2026-12-11T08:30:00",
+   "startTime": "2026-12-11T15:30:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-11T08:30:00"
+    "startTime": "2026-12-11T15:30:00"
    },
-   "idEvent": "xoilacz-0bee143cb584",
+   "idEvent": "xoilacz-ed7b983fc106",
+   "url": "",
+   "status": "no_stream",
+   "source": "xoilacz"
+  },
+  {
+   "title": "MOHAMMEDAN DHAKA vs MSPCC CITY CLUB",
+   "team1": "MOHAMMEDAN DHAKA",
+   "team2": "MSPCC CITY CLUB",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T15:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-11T15:30:00"
+   },
+   "idEvent": "xoilacz-322b11acff76",
+   "url": "",
+   "status": "no_stream",
+   "source": "xoilacz"
+  },
+  {
+   "title": "PRESTON LIONS vs SOUTH MELBOURNE",
+   "team1": "PRESTON LIONS",
+   "team2": "SOUTH MELBOURNE",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T15:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-11T15:30:00"
+   },
+   "idEvent": "xoilacz-72e36afc4992",
    "url": "",
    "status": "ready",
    "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - 08:30 - 11/12 - CD MOTAGUA VS MARATHON - HD JEAN",
+     "name": "Server 1 - 15:30 - 11/12 - PRESTON LIONS VS SOUTH MELBOURNE - HIRO",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-7.flv?auth_key=3000001796952052-0-0-c201a4965e8f7214098354f043f7c66c"
+      "https://live3979.zundrixmediapipeline.com/live/channel14.flv"
      ],
      "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-7.flv?auth_key=3000001796952052-0-0-c201a4965e8f7214098354f043f7c66c": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false",
+      "https://live3979.zundrixmediapipeline.com/live/channel14.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - 08:30 - 11/12 - CD MOTAGUA VS MARATHON - JEAN",
+     "name": "Server 2 - 17:45 - 11/12 - PERTH GLORY VS MELBOURNE CITY - BRADY",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel7.flv"
+      "https://live3979.zundrixmediapipeline.com/live/channel15.flv"
      ],
      "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel7.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel7/off-tvc?is_off_add=false",
+      "https://live3979.zundrixmediapipeline.com/live/channel15.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
@@ -83,167 +117,531 @@
    ]
   },
   {
-   "title": "CRUZ AZUL vs CLUB GUADALAJARA",
-   "team1": "CRUZ AZUL",
-   "team2": "CLUB GUADALAJARA",
+   "title": "PSGC CIAMIS vs PERSIRAJA BANDA ACEH",
+   "team1": "PSGC CIAMIS",
+   "team2": "PERSIRAJA BANDA ACEH",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-11",
-   "startTime": "2026-12-11T09:00:00",
+   "startTime": "2026-12-11T15:30:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-11T09:00:00"
+    "startTime": "2026-12-11T15:30:00"
    },
-   "idEvent": "xoilacz-6f3db589c856",
+   "idEvent": "xoilacz-385530017aa7",
+   "url": "",
+   "status": "no_stream",
+   "source": "xoilacz"
+  },
+  {
+   "title": "Adelaide United FC vs Macarthur FC",
+   "team1": "Adelaide United FC",
+   "team2": "Macarthur FC",
+   "league": "Australian A-League Men",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T15:40:00",
+   "eventInfo": {
+    "league": "Australian A-League Men",
+    "startTime": "2026-12-11T15:40:00"
+   },
+   "idEvent": "espn-401892128",
+   "url": "",
+   "status": "ready",
+   "source": "espn",
+   "players": [
+    {
+     "name": "FOX SPORTS 1 (FS1)",
+     "server": "VIP • SPORT EU/MIX",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665069&extension=ts"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "BUNGA RAYA vs JOHOR DARUL TA\\'ZIM II",
+   "team1": "BUNGA RAYA",
+   "team2": "JOHOR DARUL TA\\'ZIM II",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T15:45:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-11T15:45:00"
+   },
+   "idEvent": "xoilacz-1f293491e7f1",
+   "url": "",
+   "status": "no_stream",
+   "source": "xoilacz"
+  },
+  {
+   "title": "SABAH vs KUALA LUMPUR FC",
+   "team1": "SABAH",
+   "team2": "KUALA LUMPUR FC",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T16:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-11T16:00:00"
+   },
+   "idEvent": "xoilacz-9f678d8a7501",
    "url": "",
    "status": "ready",
    "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - 09:00 - 11/12 - CRUZ AZUL VS CLUB GUADALAJARA - HD LOGAN",
+     "name": "Server 1 - 16:00 - 11/12 - SABAH VS KUALA LUMPUR FC - XMEN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-23.flv?auth_key=3000001796952071-0-0-ec5b672ce6f1197e785f3bdd98ee8115"
+      "https://live3979.zundrixmediapipeline.com/live/channel13.flv"
      ],
      "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-23.flv?auth_key=3000001796952071-0-0-ec5b672ce6f1197e785f3bdd98ee8115": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
+      "https://live3979.zundrixmediapipeline.com/live/channel13.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - 09:00 - 11/12 - CRUZ AZUL VS CLUB GUADALAJARA - LOGAN",
+     "name": "Server 2 - UEFA | 02 - Villareal vs Sabah 17:45pm",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel23.flv"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830067.ts"
      ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel23.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 3 - UEFA | 02 - Villareal vs Sabah 17:45pm",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830067&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 4 - UEFA | 02 - Villareal vs Sabah 17:45pm",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830067&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
     }
    ]
   },
   {
-   "title": "JIANGSU XUANYUAN vs HUAIAN QINGNIAN",
-   "team1": "JIANGSU XUANYUAN",
-   "team2": "HUAIAN QINGNIAN",
+   "title": "UP FIGHTING MAROONS vs GREEN ARCHERS UNITED",
+   "team1": "UP FIGHTING MAROONS",
+   "team2": "GREEN ARCHERS UNITED",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-11",
-   "startTime": "2026-12-11T09:00:00",
+   "startTime": "2026-12-11T16:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-11T09:00:00"
+    "startTime": "2026-12-11T16:00:00"
    },
-   "idEvent": "xoilacz-2e1447c54fd3",
+   "idEvent": "xoilacz-9667f85f14ac",
    "url": "",
    "status": "no_stream",
    "source": "xoilacz"
   },
   {
-   "title": "NANTONG LUOHUA vs CHONGQING PANNIKESI",
-   "team1": "NANTONG LUOHUA",
-   "team2": "CHONGQING PANNIKESI",
+   "title": "WS Wanderers W vs Newcastle W",
+   "team1": "WS Wanderers W",
+   "team2": "Newcastle W",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-11",
-   "startTime": "2026-12-11T09:00:00",
+   "startTime": "2026-12-11T16:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-11T09:00:00"
+    "startTime": "2026-12-11T16:00:00"
    },
-   "idEvent": "xoilacz-1a2d446f6bac",
+   "idEvent": "playlist-39ae49a713eb",
+   "url": "",
+   "status": "no_stream",
+   "source": "playlist"
+  },
+  {
+   "title": "YARMANYA UNITED FC vs RAKHINE UNITED",
+   "team1": "YARMANYA UNITED FC",
+   "team2": "RAKHINE UNITED",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T16:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-11T16:00:00"
+   },
+   "idEvent": "xoilacz-66141be30a90",
    "url": "",
    "status": "no_stream",
    "source": "xoilacz"
   },
   {
-   "title": "NỮ EI SALVADOR U16 vs NỮ PANAMA U16",
-   "team1": "NỮ EI SALVADOR U16",
-   "team2": "NỮ PANAMA U16",
+   "title": "SOUTH UNITED vs KODAGU FC",
+   "team1": "SOUTH UNITED",
+   "team2": "KODAGU FC",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-11",
-   "startTime": "2026-12-11T09:00:00",
+   "startTime": "2026-12-11T16:25:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-11T09:00:00"
+    "startTime": "2026-12-11T16:25:00"
    },
-   "idEvent": "xoilacz-79f9c386b20f",
-   "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
-  },
-  {
-   "title": "SPORTING FC vs CARTAGINES DEPORTIVA",
-   "team1": "SPORTING FC",
-   "team2": "CARTAGINES DEPORTIVA",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-11",
-   "startTime": "2026-12-11T09:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-11T09:00:00"
-   },
-   "idEvent": "xoilacz-eb3420c8fb67",
+   "idEvent": "xoilacz-cd6bc09519e4",
    "url": "",
    "status": "ready",
    "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - 09:00 - 11/12 - SPORTING FC VS CARTAGINES DEPORTIVA - HD OLER",
-     "server": "Server 1",
+     "name": "15:30 - 11/12 - PRESTON LIONS VS SOUTH MELBOURNE - HIRO",
+     "server": "Football",
      "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796952343-0-0-8bb18cd46150464a6a09c950bcc2abb2"
+      "https://live3979.zundrixmediapipeline.com/live/channel14.flv"
      ],
      "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796952343-0-0-8bb18cd46150464a6a09c950bcc2abb2": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
+      "https://live3979.zundrixmediapipeline.com/live/channel14.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "FC SELLIER & BELLOT VLAŠIM vs FK DUKLA PRAHA",
+   "team1": "FC SELLIER & BELLOT VLAŠIM",
+   "team2": "FK DUKLA PRAHA",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T17:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-11T17:00:00"
+   },
+   "idEvent": "xoilacz-e162104f65be",
+   "url": "",
+   "status": "no_stream",
+   "source": "xoilacz"
+  },
+  {
+   "title": "SHAMAKHI FK vs SUMGAYIT FK",
+   "team1": "SHAMAKHI FK",
+   "team2": "SUMGAYIT FK",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T17:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-11T17:00:00"
+   },
+   "idEvent": "xoilacz-9fea015bfce6",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "17:00 - 11/12 - SHAMAKHI FK VS SUMGAYIT FK - NEMO",
+     "server": "Football",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel17.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel17.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "SULULTA KETEMA vs BENCH MAJI BUNA FC",
+   "team1": "SULULTA KETEMA",
+   "team2": "BENCH MAJI BUNA FC",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T17:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-11T17:00:00"
+   },
+   "idEvent": "xoilacz-76c41a620a59",
+   "url": "",
+   "status": "no_stream",
+   "source": "xoilacz"
+  },
+  {
+   "title": "VĂN HIẾN vs THÉP CẦN THƠ",
+   "team1": "VĂN HIẾN",
+   "team2": "THÉP CẦN THƠ",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T17:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-11T17:00:00"
+   },
+   "idEvent": "xoilacz-d2f93b2fd8f1",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "17:00 - 11/12 - VĂN HIẾN VS THÉP CẦN THƠ - FILIP",
+     "server": "Football",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel19.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel19.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "Perth Glory FC vs Melbourne City FC",
+   "team1": "Perth Glory FC",
+   "team2": "Melbourne City FC",
+   "league": "Australian A-League Men",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T17:45:00",
+   "eventInfo": {
+    "league": "Australian A-League Men",
+    "startTime": "2026-12-11T17:45:00"
+   },
+   "idEvent": "espn-401892127",
+   "url": "",
+   "status": "ready",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 17:45 - 11/12 - PERTH GLORY VS MELBOURNE CITY - BRADY",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel15.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel15.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - 09:00 - 11/12 - SPORTING FC VS CARTAGINES DEPORTIVA - OLER",
+     "name": "Server 2 - 15:30 - 11/12 - PRESTON LIONS VS SOUTH MELBOURNE - HIRO",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel28.flv"
+      "https://live3979.zundrixmediapipeline.com/live/channel14.flv"
      ],
      "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel28.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
+      "https://live3979.zundrixmediapipeline.com/live/channel14.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
      "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - FOX SPORTS 1 (FS1)",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665069&extension=ts"
+     ],
+     "source_group": "VIP • SPORT EU/MIX"
     }
    ]
   },
   {
-   "title": "SUQIAN CHUWANG vs SHANDONG TAIYAO",
-   "team1": "SUQIAN CHUWANG",
-   "team2": "SHANDONG TAIYAO",
+   "title": "ASEB SPORTS CLUB vs GIRIJANANDA SPORTING CLUB",
+   "team1": "ASEB SPORTS CLUB",
+   "team2": "GIRIJANANDA SPORTING CLUB",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-11",
-   "startTime": "2026-12-11T09:00:00",
+   "startTime": "2026-12-11T18:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-11T09:00:00"
+    "startTime": "2026-12-11T18:00:00"
    },
-   "idEvent": "xoilacz-a7a70f2408ec",
+   "idEvent": "xoilacz-e9be3e1b3dc0",
    "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "18:00 - 11/12 - ASEB SPORTS CLUB VS GIRIJANANDA SPORTING CLUB - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel18.flv?wsSecret=8aa62c228bfc5123f3bf8cf82752a755&wsABSTime=1797027625"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel18.flv?wsSecret=8aa62c228bfc5123f3bf8cf82752a755&wsABSTime=1797027625": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel18/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ],
+   "stream_pending": true
+  },
+  {
+   "title": "CAGLIARI U20 vs ATALANTA U20",
+   "team1": "CAGLIARI U20",
+   "team2": "ATALANTA U20",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T18:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-11T18:00:00"
+   },
+   "idEvent": "xoilacz-aa862674c77f",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - UEFA | 29 - Borac Banja Luka vs Atalanta 20:00pm",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830040.ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 2 - UEFA | 29 - Borac Banja Luka vs Atalanta 20:00pm",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830040&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 3 - UEFA | 29 - Borac Banja Luka vs Atalanta 20:00pm",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830040&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    }
+   ]
+  },
+  {
+   "title": "EMPOLI YOUTH vs TORINO U20",
+   "team1": "EMPOLI YOUTH",
+   "team2": "TORINO U20",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T18:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-11T18:00:00"
+   },
+   "idEvent": "xoilacz-83fcf110ab4e",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "18:00 - 11/12 - EMPOLI YOUTH VS TORINO U20 - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=10d8a47f2a6226f4b9931b45db4f5e3f&wsABSTime=1797027715"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=10d8a47f2a6226f4b9931b45db4f5e3f&wsABSTime=1797027715": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ],
+   "stream_pending": true
+  },
+  {
+   "title": "NAM ĐỊNH vs SÔNG LAM NGHỆ AN",
+   "team1": "NAM ĐỊNH",
+   "team2": "SÔNG LAM NGHỆ AN",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T18:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-11T18:00:00"
+   },
+   "idEvent": "xoilacz-9fb957c77058",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "18:00 - 11/12 - NAM ĐỊNH VS SÔNG LAM NGHỆ AN - NICK",
+     "server": "Football",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel5.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel5.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel5/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "Shamakhi vs Sumqayit",
+   "team1": "Shamakhi",
+   "team2": "Sumqayit",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T18:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-11T18:00:00"
+   },
+   "idEvent": "playlist-808081d8bb01",
+   "url": "",
+   "status": "ready",
+   "source": "playlist",
+   "players": [
+    {
+     "name": "17:00 - 11/12 - SHAMAKHI FK VS SUMGAYIT FK - NEMO",
+     "server": "Football",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel17.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel17.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ]
   }
  ],
- "generated_at": "2026-12-11T02:40:26Z"
+ "generated_at": "2026-12-11T10:48:16Z"
 }

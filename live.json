@@ -2,49 +2,6 @@
  "title": "Pertandingan Live",
  "matches": [
   {
-   "title": "Sabah vs Kuala Lumpur City",
-   "team1": "Sabah",
-   "team2": "Kuala Lumpur City",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-11",
-   "startTime": "2026-12-11T17:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-11T17:00:00"
-   },
-   "idEvent": "playlist-9f678d8a7501",
-   "url": "",
-   "status": "ready",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Server 1 - UEFA | 02 - Villareal vs Sabah 17:45pm",
-     "server": "Server 1",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830067.ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 2 - UEFA | 02 - Villareal vs Sabah 17:45pm",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830067&extension=ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 3 - UEFA | 02 - Villareal vs Sabah 17:45pm",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830067&extension=ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    }
-   ]
-  },
-  {
    "title": "Perth Glory FC vs Melbourne City FC",
    "team1": "Perth Glory FC",
    "team2": "Melbourne City FC",
@@ -76,6 +33,26 @@
       "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665068&extension=ts"
      ],
      "source_group": "VIP • SPORT EU/MIX"
+    }
+   ],
+   "streams": [
+    {
+     "channel_name": "Server 3 - FOX SPORTS 1",
+     "name": "Server 3 - FOX SPORTS 1",
+     "server": "Server 3",
+     "url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/oboxe53wyo/out/v1/f7892a9d706d419a846d738fa22ea33e/cenc.mpd",
+     "kid": "2fbdaa3bea0d0323ae011b318d1db716",
+     "key": "8726ef7eaf5b9dce15fb6aa9f80bd53f",
+     "source_group": "Sports"
+    },
+    {
+     "channel_name": "Server 4 - FOX SPORTS 2",
+     "name": "Server 4 - FOX SPORTS 2",
+     "server": "Server 4",
+     "url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd",
+     "kid": "8836fb04d62dc64c9f8a39ef8640d5eb",
+     "key": "d4f05ce56c5231b7cdf53455bea58621",
+     "source_group": "Sports"
     }
    ]
   },
@@ -170,23 +147,8 @@
    },
    "idEvent": "xoilacz-9fb957c77058",
    "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "18:00 - 11/12 - NAM ĐỊNH VS SÔNG LAM NGHỆ AN - NICK",
-     "server": "Football",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel5.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel5.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel5/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ]
+   "status": "no_stream",
+   "source": "xoilacz"
   },
   {
    "title": "Shamakhi vs Sumqayit",
@@ -254,42 +216,48 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - AR - SHAHID 1 HD",
+     "name": "Server 2 - 18:40 - 11/12 - AL QADSIAH VS AL FATEH - HD FABIO",
      "server": "Server 2",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796991567-0-0-7145dc6601b14186d4be7570fc9ccbd4"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796991567-0-0-7145dc6601b14186d4be7570fc9ccbd4": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - AR - SHAHID 1 HD",
+     "server": "Server 3",
      "stream_urls": [
       "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334741.ts"
      ],
      "source_group": "SHAHID SPORTS LIVE"
     },
     {
-     "name": "Server 3 - AR - SHAHID 10 HD",
-     "server": "Server 3",
+     "name": "Server 4 - AR - SHAHID 10 HD",
+     "server": "Server 4",
      "stream_urls": [
       "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334732.ts"
      ],
      "source_group": "SHAHID SPORTS LIVE"
     },
     {
-     "name": "Server 4 - AR - SHAHID 11 HD",
-     "server": "Server 4",
+     "name": "Server 5 - AR - SHAHID 11 HD",
+     "server": "Server 5",
      "stream_urls": [
       "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334731.ts"
      ],
      "source_group": "SHAHID SPORTS LIVE"
     },
     {
-     "name": "Server 5 - AR - SHAHID 12 HD",
-     "server": "Server 5",
-     "stream_urls": [
-      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334730.ts"
-     ],
-     "source_group": "SHAHID SPORTS LIVE"
-    },
-    {
-     "name": "Server 6 - AR - SHAHID 2 HD",
+     "name": "Server 6 - AR - SHAHID 12 HD",
      "server": "Server 6",
      "stream_urls": [
-      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334740.ts"
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334730.ts"
      ],
      "source_group": "SHAHID SPORTS LIVE"
     }
@@ -313,8 +281,22 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "19:00 - 11/12 - AL KARKH VS AL-MINAA SC - OLER",
-     "server": "Football",
+     "name": "Server 1 - 19:00 - 11/12 - AL KARKH VS AL-MINAA SC - HD OLER",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796991559-0-0-aa88db3ba2a664a0d9140578516ceac6"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796991559-0-0-aa88db3ba2a664a0d9140578516ceac6": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 19:00 - 11/12 - AL KARKH VS AL-MINAA SC - OLER",
+     "server": "Server 2",
      "stream_urls": [
       "https://live3979.zundrixmediapipeline.com/live/channel28.flv"
      ],
@@ -323,7 +305,8 @@
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
-     }
+     },
+     "source_group": "Football"
     }
    ]
   },
@@ -447,8 +430,22 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "19:15 - 11/12 - THỂ CÔNG VIETTEL VS HÀ NỘI FC - ROY",
-     "server": "Football",
+     "name": "Server 1 - 19:15 - 11/12 - THỂ CÔNG VIETTEL VS HÀ NỘI FC - HD ROY",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796991942-0-0-ed90839e3f4f858bcb2f1a438ce0594a"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796991942-0-0-ed90839e3f4f858bcb2f1a438ce0594a": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 19:15 - 11/12 - THỂ CÔNG VIETTEL VS HÀ NỘI FC - ROY",
+     "server": "Server 2",
      "stream_urls": [
       "https://live3979.zundrixmediapipeline.com/live/channel1.flv"
      ],
@@ -457,7 +454,8 @@
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
-     }
+     },
+     "source_group": "Football"
     }
    ]
   },
@@ -513,8 +511,22 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "19:30 - 11/12 - FK GILAN GABALA VS FK KAPAZ GANCA - RAVEN",
-     "server": "Football",
+     "name": "Server 1 - 19:30 - 11/12 - FK GILAN GABALA VS FK KAPAZ GANCA - HD RAVEN",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796991707-0-0-86d9731fae77b1be4d392a0a4915e8f7"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796991707-0-0-86d9731fae77b1be4d392a0a4915e8f7": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 19:30 - 11/12 - FK GILAN GABALA VS FK KAPAZ GANCA - RAVEN",
+     "server": "Server 2",
      "stream_urls": [
       "https://live3979.zundrixmediapipeline.com/live/channel21.flv"
      ],
@@ -523,7 +535,8 @@
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
-     }
+     },
+     "source_group": "Football"
     }
    ]
   },
@@ -545,8 +558,22 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "19:35 - 11/12 - AL ULA FC VS AL JEEL - TONI",
-     "server": "Football",
+     "name": "Server 1 - 19:35 - 11/12 - AL ULA FC VS AL JEEL - HD TONI",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-9.flv?auth_key=3000001796991568-0-0-2c2e4f1ab1d752399ceb8efbb69b0bb8"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-9.flv?auth_key=3000001796991568-0-0-2c2e4f1ab1d752399ceb8efbb69b0bb8": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 19:35 - 11/12 - AL ULA FC VS AL JEEL - TONI",
+     "server": "Server 2",
      "stream_urls": [
       "https://live3979.zundrixmediapipeline.com/live/channel9.flv"
      ],
@@ -555,7 +582,8 @@
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
-     }
+     },
+     "source_group": "Football"
     }
    ]
   },
@@ -607,24 +635,8 @@
    },
    "idEvent": "xoilacz-d69ee0907da6",
    "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "20:00 - 11/12 - AL BIDDA SC VS AL WAAB SC - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=66a76f4a37eaf228c11c8bbdc9e4c980&wsABSTime=1797034747"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=66a76f4a37eaf228c11c8bbdc9e4c980&wsABSTime=1797034747": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ],
-   "stream_pending": true
+   "status": "no_stream",
+   "source": "xoilacz"
   },
   {
    "title": "AL-BAQS vs AL HUSSEIN SC",
@@ -644,8 +656,22 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "20:00 - 11/12 - AL-BAQS VS AL HUSSEIN SC - TOM",
-     "server": "Football",
+     "name": "Server 1 - 20:00 - 11/12 - AL-BAQS VS AL HUSSEIN SC - HD TOM",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796991552-0-0-ec91e4f470cda34f30f84f7ea49276aa"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796991552-0-0-ec91e4f470cda34f30f84f7ea49276aa": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 20:00 - 11/12 - AL-BAQS VS AL HUSSEIN SC - TOM",
+     "server": "Server 2",
      "stream_urls": [
       "https://live3979.zundrixmediapipeline.com/live/channel4.flv"
      ],
@@ -654,7 +680,8 @@
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
-     }
+     },
+     "source_group": "Football"
     }
    ]
   },
@@ -672,24 +699,8 @@
    },
    "idEvent": "xoilacz-bdc0de61180f",
    "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "20:00 - 11/12 - ALBINOLEFFE YOUTH VS MONZA U19 - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=ab375661c90de189f6c4cd6f906444d7&wsABSTime=1797034769"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=ab375661c90de189f6c4cd6f906444d7&wsABSTime=1797034769": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ],
-   "stream_pending": true
+   "status": "no_stream",
+   "source": "xoilacz"
   },
   {
    "title": "HAWASSA CITY vs ETHIO ELECTRIC FC",
@@ -705,24 +716,8 @@
    },
    "idEvent": "xoilacz-1f3a2189877d",
    "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "20:00 - 11/12 - HAWASSA CITY VS ETHIO ELECTRIC FC - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=039c47d35b7b4e5968fd53b34a6ff01f&wsABSTime=1797034937"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=039c47d35b7b4e5968fd53b34a6ff01f&wsABSTime=1797034937": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ],
-   "stream_pending": true
+   "status": "no_stream",
+   "source": "xoilacz"
   },
   {
    "title": "NAM PHI U17 vs ZAMBIA U17",
@@ -759,8 +754,22 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "20:00 - 11/12 - TERENGGANU FC VS KELANTAN RED WARRIOR - KEN",
-     "server": "Football",
+     "name": "Server 1 - 20:00 - 11/12 - TERENGGANU FC VS KELANTAN RED WARRIOR - HD KEN",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-18.flv?auth_key=3000001796991935-0-0-a2cae9019cfba36f6e72ddf2cb33f1ee"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-18.flv?auth_key=3000001796991935-0-0-a2cae9019cfba36f6e72ddf2cb33f1ee": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 20:00 - 11/12 - TERENGGANU FC VS KELANTAN RED WARRIOR - KEN",
+     "server": "Server 2",
      "stream_urls": [
       "https://live3979.zundrixmediapipeline.com/live/channel18.flv"
      ],
@@ -769,10 +778,58 @@
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
-     }
+     },
+     "source_group": "Football"
+    }
+   ]
+  },
+  {
+   "title": "Viettel vs Hanoi FC",
+   "team1": "Viettel",
+   "team2": "Hanoi FC",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T20:15:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-11T20:15:00"
+   },
+   "idEvent": "playlist-aa69e4eed066",
+   "url": "",
+   "status": "ready",
+   "source": "playlist",
+   "players": [
+    {
+     "name": "Server 1 - 19:15 - 11/12 - THỂ CÔNG VIETTEL VS HÀ NỘI FC - HD ROY",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796991942-0-0-ed90839e3f4f858bcb2f1a438ce0594a"
+     ],
+     "stream_headers": {
+      "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796991942-0-0-ed90839e3f4f858bcb2f1a438ce0594a": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 19:15 - 11/12 - THỂ CÔNG VIETTEL VS HÀ NỘI FC - ROY",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel1.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel1.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
     }
    ]
   }
  ],
- "generated_at": "2026-12-11T12:50:43Z"
+ "generated_at": "2026-12-11T13:16:34Z"
 }

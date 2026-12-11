@@ -2,349 +2,79 @@
  "title": "Pertandingan Live",
  "matches": [
   {
-   "title": "KICKSTART KARNATAKA vs NONGKSEH SCC",
-   "team1": "KICKSTART KARNATAKA",
-   "team2": "NONGKSEH SCC",
+   "title": "UNIVERSIDAD CATÓLICA vs IND. DEL VALLE",
+   "team1": "UNIVERSIDAD CATÓLICA",
+   "team2": "IND. DEL VALLE",
    "league": "",
    "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T20:30:00",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T07:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-10T20:30:00"
+    "startTime": "2026-12-11T07:00:00"
    },
-   "idEvent": "xoilacz-12a2b542f264",
+   "idEvent": "xoilacz-692e2201d645",
    "url": "",
    "status": "no_stream",
    "source": "xoilacz"
   },
   {
-   "title": "NỮ EAST BENGAL vs NỮ HOPS FC",
-   "team1": "NỮ EAST BENGAL",
-   "team2": "NỮ HOPS FC",
+   "title": "VOORWAARTS T vs SV TRANSVAAL",
+   "team1": "VOORWAARTS T",
+   "team2": "SV TRANSVAAL",
    "league": "",
    "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T20:30:00",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T07:15:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-10T20:30:00"
+    "startTime": "2026-12-11T07:15:00"
    },
-   "idEvent": "xoilacz-6dd51d648df3",
+   "idEvent": "xoilacz-72f52e00e821",
    "url": "",
    "status": "no_stream",
    "source": "xoilacz"
   },
   {
-   "title": "Chennaiyin FC vs Churchill Brothers",
-   "team1": "Chennaiyin FC",
-   "team2": "Churchill Brothers",
-   "league": "Indian Super League",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T21:00:00",
-   "eventInfo": {
-    "league": "Indian Super League",
-    "startTime": "2026-12-10T21:00:00"
-   },
-   "idEvent": "espn-401925392",
-   "url": "",
-   "status": "ready",
-   "source": "espn",
-   "players": [
-    {
-     "name": "Server 1 - WC┃ STAR SPORTS 1 HD",
-     "server": "Server 1",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/809383.ts"
-     ],
-     "source_group": "WORLD CRICKET"
-    },
-    {
-     "name": "Server 2 - WC┃ STAR SPORTS 2 HD",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/809384.ts"
-     ],
-     "source_group": "WORLD CRICKET"
-    }
-   ]
-  },
-  {
-   "title": "AL-YARMOUK vs ITTIHAD AL-SHORTA",
-   "team1": "AL-YARMOUK",
-   "team2": "ITTIHAD AL-SHORTA",
+   "title": "CD MOTAGUA vs MARATHON",
+   "team1": "CD MOTAGUA",
+   "team2": "MARATHON",
    "league": "",
    "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T21:20:00",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T08:30:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-10T21:20:00"
+    "startTime": "2026-12-11T08:30:00"
    },
-   "idEvent": "xoilacz-8ac8956ec0bd",
-   "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
-  },
-  {
-   "title": "KHAITAN vs BURGAN SC",
-   "team1": "KHAITAN",
-   "team2": "BURGAN SC",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T21:20:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-10T21:20:00"
-   },
-   "idEvent": "xoilacz-d1b195e21940",
-   "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
-  },
-  {
-   "title": "SPORTY vs AL SHAMIYA",
-   "team1": "SPORTY",
-   "team2": "AL SHAMIYA",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T21:20:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-10T21:20:00"
-   },
-   "idEvent": "xoilacz-8706123c4c53",
-   "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
-  },
-  {
-   "title": "AL JOLAN SC vs KARBALAA",
-   "team1": "AL JOLAN SC",
-   "team2": "KARBALAA",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T21:30:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-10T21:30:00"
-   },
-   "idEvent": "xoilacz-6055cd0f2040",
-   "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
-  },
-  {
-   "title": "Kairat vs Mjällby",
-   "team1": "Kairat",
-   "team2": "Mjällby",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T21:30:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-10T21:30:00"
-   },
-   "idEvent": "playlist-5df723db1dbb",
-   "url": "",
-   "status": "ready",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Server 1 - UEFA | 19 - Kairat vs Mjällby 15:30pm",
-     "server": "Server 1",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830050.ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 2 - UEFA | 19 - Kairat vs Mjällby 15:30pm",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830050&extension=ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 3 - UEFA | 19 - Kairat vs Mjällby 15:30pm",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830050&extension=ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 4 - 22:30 - 10/12 - FC KAIRAT VS UNIV. CRAIOVA - FILIP",
-     "server": "Server 4",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel19.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel19.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 5 - 22:30 - 10/12 - FC KAIRAT VS UNIV. CRAIOVA - HD FILIP",
-     "server": "Server 5",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796916089-0-0-4d3392f4c46a4b540ef80cf096b2b704"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796916089-0-0-4d3392f4c46a4b540ef80cf096b2b704": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    }
-   ]
-  },
-  {
-   "title": "QARABAG KHANKENDI vs CEBRAYIL",
-   "team1": "QARABAG KHANKENDI",
-   "team2": "CEBRAYIL",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T21:30:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-10T21:30:00"
-   },
-   "idEvent": "xoilacz-d53a086b7589",
-   "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
-  },
-  {
-   "title": "Al Faisaly vs Al Khaleej",
-   "team1": "Al Faisaly",
-   "team2": "Al Khaleej",
-   "league": "Saudi Pro League",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T21:45:00",
-   "eventInfo": {
-    "league": "Saudi Pro League",
-    "startTime": "2026-12-10T21:45:00"
-   },
-   "idEvent": "espn-401900439",
-   "url": "",
-   "status": "ready",
-   "source": "espn",
-   "players": [
-    {
-     "name": "Server 1 - 21:45 - 10/12 - AL FAISALY VS AL KHALEEJ - HD XMEN",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-13.flv?auth_key=3000001796915968-0-0-e7c7adda7223cf77ad89e8fd406ce1d5"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-13.flv?auth_key=3000001796915968-0-0-e7c7adda7223cf77ad89e8fd406ce1d5": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 21:45 - 10/12 - AL FAISALY VS AL KHALEEJ - XMEN",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel13.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel13.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 3 - AR - SHAHID 1 HD",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334741.ts"
-     ],
-     "source_group": "SHAHID SPORTS LIVE"
-    },
-    {
-     "name": "Server 4 - AR - SHAHID 10 HD",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334732.ts"
-     ],
-     "source_group": "SHAHID SPORTS LIVE"
-    },
-    {
-     "name": "Server 5 - AR - SHAHID 11 HD",
-     "server": "Server 5",
-     "stream_urls": [
-      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334731.ts"
-     ],
-     "source_group": "SHAHID SPORTS LIVE"
-    },
-    {
-     "name": "Server 6 - AR - SHAHID 12 HD",
-     "server": "Server 6",
-     "stream_urls": [
-      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334730.ts"
-     ],
-     "source_group": "SHAHID SPORTS LIVE"
-    }
-   ]
-  },
-  {
-   "title": "ASYUT PETROLEUM vs ZED FC",
-   "team1": "ASYUT PETROLEUM",
-   "team2": "ZED FC",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T22:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-10T22:00:00"
-   },
-   "idEvent": "xoilacz-a706c45fe45f",
+   "idEvent": "xoilacz-0bee143cb584",
    "url": "",
    "status": "ready",
    "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - 22:00 - 10/12 - ASYUT PETROLEUM VS ZED FC - BEE",
+     "name": "Server 1 - 08:30 - 11/12 - CD MOTAGUA VS MARATHON - HD JEAN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel8.flv"
+      "https://live1920.myloventransitcdn.com/livecdn/channel-7.flv?auth_key=3000001796952052-0-0-c201a4965e8f7214098354f043f7c66c"
      ],
      "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel8.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false",
+      "https://live1920.myloventransitcdn.com/livecdn/channel-7.flv?auth_key=3000001796952052-0-0-c201a4965e8f7214098354f043f7c66c": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - 22:00 - 10/12 - ASYUT PETROLEUM VS ZED FC - HD BEE",
+     "name": "Server 2 - 08:30 - 11/12 - CD MOTAGUA VS MARATHON - JEAN",
      "server": "Server 2",
      "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-8.flv?auth_key=3000001796915992-0-0-67195ccb9c571e625ad78d05b49bd6ae"
+      "https://live3979.zundrixmediapipeline.com/live/channel7.flv"
      ],
      "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-8.flv?auth_key=3000001796915992-0-0-67195ccb9c571e625ad78d05b49bd6ae": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
+      "https://live3979.zundrixmediapipeline.com/live/channel7.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel7/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
@@ -353,45 +83,45 @@
    ]
   },
   {
-   "title": "PETROJET vs PYRAMIDS FC",
-   "team1": "PETROJET",
-   "team2": "PYRAMIDS FC",
+   "title": "CRUZ AZUL vs CLUB GUADALAJARA",
+   "team1": "CRUZ AZUL",
+   "team2": "CLUB GUADALAJARA",
    "league": "",
    "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T22:00:00",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T09:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-10T22:00:00"
+    "startTime": "2026-12-11T09:00:00"
    },
-   "idEvent": "xoilacz-9a7e5cae08e6",
+   "idEvent": "xoilacz-6f3db589c856",
    "url": "",
    "status": "ready",
    "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - 22:00 - 10/12 - PETROJET VS PYRAMIDS FC - HD ZANE",
+     "name": "Server 1 - 09:00 - 11/12 - CRUZ AZUL VS CLUB GUADALAJARA - HD LOGAN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-22.flv?auth_key=3000001796916300-0-0-5bead03a25ea26a010f4631fb73b7bd7"
+      "https://live1920.myloventransitcdn.com/livecdn/channel-23.flv?auth_key=3000001796952071-0-0-ec5b672ce6f1197e785f3bdd98ee8115"
      ],
      "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-22.flv?auth_key=3000001796916300-0-0-5bead03a25ea26a010f4631fb73b7bd7": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
+      "https://live1920.myloventransitcdn.com/livecdn/channel-23.flv?auth_key=3000001796952071-0-0-ec5b672ce6f1197e785f3bdd98ee8115": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - 22:00 - 10/12 - PETROJET VS PYRAMIDS FC - ZANE",
+     "name": "Server 2 - 09:00 - 11/12 - CRUZ AZUL VS CLUB GUADALAJARA - LOGAN",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel22.flv"
+      "https://live3979.zundrixmediapipeline.com/live/channel23.flv"
      ],
      "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel22.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false",
+      "https://live3979.zundrixmediapipeline.com/live/channel23.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
@@ -400,275 +130,120 @@
    ]
   },
   {
-   "title": "PHÁP U17 vs ITALY U17",
-   "team1": "PHÁP U17",
-   "team2": "ITALY U17",
+   "title": "JIANGSU XUANYUAN vs HUAIAN QINGNIAN",
+   "team1": "JIANGSU XUANYUAN",
+   "team2": "HUAIAN QINGNIAN",
    "league": "",
    "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T22:00:00",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T09:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-10T22:00:00"
+    "startTime": "2026-12-11T09:00:00"
    },
-   "idEvent": "xoilacz-1febee27a4cf",
-   "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "Server 1 - 22:00 - 10/12 - PHÁP U17 VS ITALY U17 - HD TOM",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796916303-0-0-9399baa657b8d52a2b4a76bc6d13f0d9"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796916303-0-0-9399baa657b8d52a2b4a76bc6d13f0d9": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 22:00 - 10/12 - PHÁP U17 VS ITALY U17 - TOM",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel4.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel4.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    }
-   ]
-  },
-  {
-   "title": "FC KAIRAT vs UNIV. CRAIOVA",
-   "team1": "FC KAIRAT",
-   "team2": "UNIV. CRAIOVA",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T22:30:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-10T22:30:00"
-   },
-   "idEvent": "xoilacz-7e4508809d49",
-   "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "Server 1 - 22:30 - 10/12 - FC KAIRAT VS UNIV. CRAIOVA - FILIP",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel19.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel19.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 22:30 - 10/12 - FC KAIRAT VS UNIV. CRAIOVA - HD FILIP",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796916089-0-0-4d3392f4c46a4b540ef80cf096b2b704"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796916089-0-0-4d3392f4c46a4b540ef80cf096b2b704": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 3 - UEFA | 19 - Kairat vs Mjällby 15:30pm",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830050.ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 4 - UEFA | 19 - Kairat vs Mjällby 15:30pm",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830050&extension=ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 5 - UEFA | 19 - Kairat vs Mjällby 15:30pm",
-     "server": "Server 5",
-     "stream_urls": [
-      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830050&extension=ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 6 - UEFA | 22 - Brighton & Hove Albion vs Universitatea Craiova 17:45pm",
-     "server": "Server 6",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830047.ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    }
-   ]
-  },
-  {
-   "title": "Kairat vs CSU Craiova",
-   "team1": "Kairat",
-   "team2": "CSU Craiova",
-   "league": "UEFA Conference League",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T22:30:00",
-   "eventInfo": {
-    "league": "UEFA Conference League",
-    "startTime": "2026-12-10T22:30:00"
-   },
-   "idEvent": "anant-5a1e8a98fdc5",
-   "url": "",
-   "status": "ready",
-   "source": "anant",
-   "players": [
-    {
-     "name": "Server 1 - 22:30 - 10/12 - FC KAIRAT VS UNIV. CRAIOVA - FILIP",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel19.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel19.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 22:30 - 10/12 - FC KAIRAT VS UNIV. CRAIOVA - HD FILIP",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796916089-0-0-4d3392f4c46a4b540ef80cf096b2b704"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796916089-0-0-4d3392f4c46a4b540ef80cf096b2b704": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    }
-   ]
-  },
-  {
-   "title": "France U17 vs Italy U17",
-   "team1": "France U17",
-   "team2": "Italy U17",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T23:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-10T23:00:00"
-   },
-   "idEvent": "playlist-98498fb29b19",
-   "url": "",
-   "status": "ready",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Server 1 - 22:00 - 10/12 - PHÁP U17 VS ITALY U17 - HD TOM",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796916303-0-0-9399baa657b8d52a2b4a76bc6d13f0d9"
-     ],
-     "stream_headers": {
-      "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796916303-0-0-9399baa657b8d52a2b4a76bc6d13f0d9": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 22:00 - 10/12 - PHÁP U17 VS ITALY U17 - TOM",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel4.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel4.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    }
-   ]
-  },
-  {
-   "title": "MEXICO U16 vs GUATEMALA U17",
-   "team1": "MEXICO U16",
-   "team2": "GUATEMALA U17",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T23:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-10T23:00:00"
-   },
-   "idEvent": "xoilacz-263271ce6aa8",
+   "idEvent": "xoilacz-2e1447c54fd3",
    "url": "",
    "status": "no_stream",
    "source": "xoilacz"
   },
   {
-   "title": "NỮ NEOM SC vs NỮ AL NASSR",
-   "team1": "NỮ NEOM SC",
-   "team2": "NỮ AL NASSR",
+   "title": "NANTONG LUOHUA vs CHONGQING PANNIKESI",
+   "team1": "NANTONG LUOHUA",
+   "team2": "CHONGQING PANNIKESI",
    "league": "",
    "sport_name": "Soccer",
-   "dateEvent": "2026-12-10",
-   "startTime": "2026-12-10T23:35:00",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T09:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-10T23:35:00"
+    "startTime": "2026-12-11T09:00:00"
    },
-   "idEvent": "xoilacz-3666b3fd1fff",
+   "idEvent": "xoilacz-1a2d446f6bac",
+   "url": "",
+   "status": "no_stream",
+   "source": "xoilacz"
+  },
+  {
+   "title": "NỮ EI SALVADOR U16 vs NỮ PANAMA U16",
+   "team1": "NỮ EI SALVADOR U16",
+   "team2": "NỮ PANAMA U16",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T09:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-11T09:00:00"
+   },
+   "idEvent": "xoilacz-79f9c386b20f",
+   "url": "",
+   "status": "no_stream",
+   "source": "xoilacz"
+  },
+  {
+   "title": "SPORTING FC vs CARTAGINES DEPORTIVA",
+   "team1": "SPORTING FC",
+   "team2": "CARTAGINES DEPORTIVA",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T09:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-11T09:00:00"
+   },
+   "idEvent": "xoilacz-eb3420c8fb67",
    "url": "",
    "status": "ready",
    "source": "xoilacz",
    "players": [
     {
-     "name": "23:35 - 10/12 - NỮ NEOM SC VS NỮ AL NASSR - HD 1",
-     "server": "Football",
+     "name": "Server 1 - 09:00 - 11/12 - SPORTING FC VS CARTAGINES DEPORTIVA - HD OLER",
+     "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel24.flv?wsSecret=8d871a552ab785c42cadfdf2b0acc51b&wsABSTime=1796959458"
+      "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796952343-0-0-8bb18cd46150464a6a09c950bcc2abb2"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel24.flv?wsSecret=8d871a552ab785c42cadfdf2b0acc51b&wsABSTime=1796959458": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel24/off-tvc?is_off_add=false",
+      "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796952343-0-0-8bb18cd46150464a6a09c950bcc2abb2": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
-     }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 09:00 - 11/12 - SPORTING FC VS CARTAGINES DEPORTIVA - OLER",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel28.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel28.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
     }
-   ],
-   "stream_pending": true
+   ]
+  },
+  {
+   "title": "SUQIAN CHUWANG vs SHANDONG TAIYAO",
+   "team1": "SUQIAN CHUWANG",
+   "team2": "SHANDONG TAIYAO",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-11",
+   "startTime": "2026-12-11T09:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-11T09:00:00"
+   },
+   "idEvent": "xoilacz-a7a70f2408ec",
+   "url": "",
+   "status": "no_stream",
+   "source": "xoilacz"
   }
  ],
- "generated_at": "2026-12-10T16:22:17Z"
+ "generated_at": "2026-12-11T02:40:26Z"
 }

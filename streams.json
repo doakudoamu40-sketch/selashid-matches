@@ -1,94 +1,72 @@
 {
- "xoilacz-72e36afc4992": [
+ "ontv-28ae4be364de": [
   {
-   "name": "Server 1 - 15:30 - 11/12 - PRESTON LIONS VS SOUTH MELBOURNE - HIRO",
+   "name": "Server 1 - FOX SPORTS 1 (FS1)",
    "server": "Server 1",
-   "url": "https://live3979.zundrixmediapipeline.com/live/channel14.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football"
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665069&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
   },
   {
-   "name": "Server 2 - 17:45 - 11/12 - PERTH GLORY VS MELBOURNE CITY - BRADY",
+   "name": "Server 2 - FOX SPORTS 2 (FS2)",
    "server": "Server 2",
-   "url": "https://live3979.zundrixmediapipeline.com/live/channel15.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football"
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665068&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
   }
  ],
  "espn-401892128": [
   {
-   "name": "FOX SPORTS 1 (FS1)",
-   "server": "VIP • SPORT EU/MIX",
-   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665069&extension=ts"
+   "name": "Server 1 - FOX SPORTS 1 (FS1)",
+   "server": "Server 1",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665069&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
+  },
+  {
+   "name": "Server 2 - FOX SPORTS 2 (FS2)",
+   "server": "Server 2",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665068&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
   }
  ],
- "xoilacz-9f678d8a7501": [
+ "xoilacz-9fea015bfce6": [
   {
-   "name": "Server 1 - 16:00 - 11/12 - SABAH VS KUALA LUMPUR FC - XMEN",
+   "name": "Server 1 - 17:00 - 11/12 - SHAMAKHI FK VS SUMGAYIT FK - HD NEMO",
    "server": "Server 1",
-   "url": "https://live3979.zundrixmediapipeline.com/live/channel13.flv",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-17.flv?auth_key=3000001796988326-0-0-ea59e5101dace67b72420ef38754432e",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football"
   },
   {
+   "name": "Server 2 - 17:00 - 11/12 - SHAMAKHI FK VS SUMGAYIT FK - NEMO",
+   "server": "Server 2",
+   "url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  }
+ ],
+ "playlist-9f678d8a7501": [
+  {
+   "name": "Server 1 - UEFA | 02 - Villareal vs Sabah 17:45pm",
+   "server": "Server 1",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/830067.ts",
+   "source_group": "UK┃ UEFA EVENTS"
+  },
+  {
    "name": "Server 2 - UEFA | 02 - Villareal vs Sabah 17:45pm",
    "server": "Server 2",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/830067.ts",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830067&extension=ts",
    "source_group": "UK┃ UEFA EVENTS"
   },
   {
    "name": "Server 3 - UEFA | 02 - Villareal vs Sabah 17:45pm",
    "server": "Server 3",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830067&extension=ts",
-   "source_group": "UK┃ UEFA EVENTS"
-  },
-  {
-   "name": "Server 4 - UEFA | 02 - Villareal vs Sabah 17:45pm",
-   "server": "Server 4",
    "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830067&extension=ts",
    "source_group": "UK┃ UEFA EVENTS"
-  }
- ],
- "xoilacz-cd6bc09519e4": [
-  {
-   "name": "15:30 - 11/12 - PRESTON LIONS VS SOUTH MELBOURNE - HIRO",
-   "server": "Football",
-   "url": "https://live3979.zundrixmediapipeline.com/live/channel14.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-9fea015bfce6": [
-  {
-   "name": "17:00 - 11/12 - SHAMAKHI FK VS SUMGAYIT FK - NEMO",
-   "server": "Football",
-   "url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-d2f93b2fd8f1": [
-  {
-   "name": "17:00 - 11/12 - VĂN HIẾN VS THÉP CẦN THƠ - FILIP",
-   "server": "Football",
-   "url": "https://live3979.zundrixmediapipeline.com/live/channel19.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
   }
  ],
  "espn-401892127": [
@@ -103,11 +81,11 @@
    "source_group": "Football"
   },
   {
-   "name": "Server 2 - 15:30 - 11/12 - PRESTON LIONS VS SOUTH MELBOURNE - HIRO",
+   "name": "Server 2 - 17:45 - 11/12 - PERTH GLORY VS MELBOURNE CITY - HD BRADY",
    "server": "Server 2",
-   "url": "https://live3979.zundrixmediapipeline.com/live/channel14.flv",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-15.flv?auth_key=3000001796988285-0-0-32325ec3026f7408765bcbe612f39b2e",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football"
@@ -116,6 +94,12 @@
    "name": "Server 3 - FOX SPORTS 1 (FS1)",
    "server": "Server 3",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665069&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
+  },
+  {
+   "name": "Server 4 - FOX SPORTS 2 (FS2)",
+   "server": "Server 4",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665068&extension=ts",
    "source_group": "VIP • SPORT EU/MIX"
   }
  ],
@@ -141,102 +125,509 @@
  ],
  "xoilacz-9fb957c77058": [
   {
-   "name": "18:00 - 11/12 - NAM ĐỊNH VS SÔNG LAM NGHỆ AN - NICK",
-   "server": "Football",
+   "name": "Server 1 - 18:00 - 11/12 - NAM ĐỊNH VS SÔNG LAM NGHỆ AN - HD NICK",
+   "server": "Server 1",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-5.flv?auth_key=3000001796988226-0-0-56f1ca76528add018ce8ab0c06f3d4bc",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 2 - 18:00 - 11/12 - NAM ĐỊNH VS SÔNG LAM NGHỆ AN - NICK",
+   "server": "Server 2",
    "url": "https://live3979.zundrixmediapipeline.com/live/channel5.flv",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel5/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
+   },
+   "source_group": "Football"
   }
  ],
  "playlist-808081d8bb01": [
   {
-   "name": "17:00 - 11/12 - SHAMAKHI FK VS SUMGAYIT FK - NEMO",
-   "server": "Football",
+   "name": "Server 1 - 17:00 - 11/12 - SHAMAKHI FK VS SUMGAYIT FK - HD NEMO",
+   "server": "Server 1",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-17.flv?auth_key=3000001796988326-0-0-ea59e5101dace67b72420ef38754432e",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 2 - 17:00 - 11/12 - SHAMAKHI FK VS SUMGAYIT FK - NEMO",
+   "server": "Server 2",
    "url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
+   },
+   "source_group": "Football"
+  }
+ ],
+ "espn-401900857": [
+  {
+   "name": "Server 1 - 18:40 - 11/12 - AL QADSIAH VS AL FATEH - FABIO",
+   "server": "Server 1",
+   "url": "https://live3979.zundrixmediapipeline.com/live/channel2.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 2 - 18:40 - 11/12 - AL QADSIAH VS AL FATEH - HD FABIO",
+   "server": "Server 2",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796987990-0-0-4a7d53fa412db6e2e3891fcf411f6f11",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 3 - AR - SHAHID 1 HD",
+   "server": "Server 3",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334741.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 4 - AR - SHAHID 10 HD",
+   "server": "Server 4",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334732.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 5 - AR - SHAHID 11 HD",
+   "server": "Server 5",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334731.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 6 - AR - SHAHID 12 HD",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334730.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  }
+ ],
+ "xoilacz-9c4d215694b4": [
+  {
+   "name": "Server 1 - 19:00 - 11/12 - AL KARKH VS AL-MINAA SC - HD OLER",
+   "server": "Server 1",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796987983-0-0-65403eaeaf6aa6dd29a314a2e9f3fa8e",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 2 - 19:00 - 11/12 - AL KARKH VS AL-MINAA SC - OLER",
+   "server": "Server 2",
+   "url": "https://live3979.zundrixmediapipeline.com/live/channel28.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  }
+ ],
+ "xoilacz-03fbcb2f8c65": [
+  {
+   "name": "Server 1 - 19:15 - 11/12 - THỂ CÔNG VIETTEL VS HÀ NỘI FC - HD ROY",
+   "server": "Server 1",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796988361-0-0-4f28a7aa4df40cd1465bfaefa1e04ce4",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 2 - 19:15 - 11/12 - THỂ CÔNG VIETTEL VS HÀ NỘI FC - ROY",
+   "server": "Server 2",
+   "url": "https://live3979.zundrixmediapipeline.com/live/channel1.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  }
+ ],
+ "xoilacz-b78325c204c6": [
+  {
+   "name": "Server 1 - 19:30 - 11/12 - FK GILAN GABALA VS FK KAPAZ GANCA - HD RAVEN",
+   "server": "Server 1",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796988126-0-0-5a59f0402d44970c6a9321e71dd1f028",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 2 - 19:30 - 11/12 - FK GILAN GABALA VS FK KAPAZ GANCA - RAVEN",
+   "server": "Server 2",
+   "url": "https://live3979.zundrixmediapipeline.com/live/channel21.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
   }
  ],
  "xoilacz-bcfb1dc482db": [
   {
-   "name": "19:35 - 11/12 - AL ULA FC VS AL JEEL - TONI",
-   "server": "Football",
+   "name": "Server 1 - 19:35 - 11/12 - AL ULA FC VS AL JEEL - HD TONI",
+   "server": "Server 1",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-9.flv?auth_key=3000001796987991-0-0-c353964e7e2be3bc965fefbf7088d815",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 2 - 19:35 - 11/12 - AL ULA FC VS AL JEEL - TONI",
+   "server": "Server 2",
    "url": "https://live3979.zundrixmediapipeline.com/live/channel9.flv",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  }
+ ],
+ "xoilacz-8145d53bfe78": [
+  {
+   "name": "Server 1 - 20:00 - 11/12 - TERENGGANU FC VS KELANTAN RED WARRIOR - HD KEN",
+   "server": "Server 1",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-18.flv?auth_key=3000001796988355-0-0-8c26e745ce2b85b9de8ac5d9d19f4dd4",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 2 - 20:00 - 11/12 - TERENGGANU FC VS KELANTAN RED WARRIOR - KEN",
+   "server": "Server 2",
+   "url": "https://live3979.zundrixmediapipeline.com/live/channel18.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  }
+ ],
+ "playlist-aa69e4eed066": [
+  {
+   "name": "Server 1 - 19:15 - 11/12 - THỂ CÔNG VIETTEL VS HÀ NỘI FC - HD ROY",
+   "server": "Server 1",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796988361-0-0-4f28a7aa4df40cd1465bfaefa1e04ce4",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 2 - 19:15 - 11/12 - THỂ CÔNG VIETTEL VS HÀ NỘI FC - ROY",
+   "server": "Server 2",
+   "url": "https://live3979.zundrixmediapipeline.com/live/channel1.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  }
+ ],
+ "xoilacz-8ae8fa7903c2": [
+  {
+   "name": "Server 1 - 21:00 - 11/12 - ARDA VS HEBAR PAZARDZHIK - ASTRA",
+   "server": "Server 1",
+   "url": "https://live3979.zundrixmediapipeline.com/live/channel11.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 2 - 21:00 - 11/12 - ARDA VS HEBAR PAZARDZHIK - HD ASTRA",
+   "server": "Server 2",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-11.flv?auth_key=3000001796988019-0-0-5b253df73b87a44ef64e0b517329d6a7",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  }
+ ],
+ "espn-401900859": [
+  {
+   "name": "Server 1 - AR - SHAHID 1 HD",
+   "server": "Server 1",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334741.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 2 - AR - SHAHID 10 HD",
+   "server": "Server 2",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334732.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 3 - AR - SHAHID 11 HD",
+   "server": "Server 3",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334731.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 4 - AR - SHAHID 12 HD",
+   "server": "Server 4",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334730.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 5 - AR - SHAHID 2 HD",
+   "server": "Server 5",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334740.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 6 - AR - SHAHID 3 HD",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334739.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  }
+ ],
+ "xoilacz-e83c25bd9a5b": [
+  {
+   "name": "00:30 - 12/12 - AL ITTIHAD(KSA) VS AL AHLI SC - HD KEN",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-18.flv?auth_key=3000001796987981-0-0-b261afa3b7ac9f8236cb6b241a1bded3",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
+ "xoilacz-d0362463b435": [
+  {
+   "name": "00:00 - 12/12 - ANTALYASPOR VS MANISA FK - HD RAVEN",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796988011-0-0-86d61d5647c979c87f3ec2e1ed4417b3",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
   }
  ],
  "anant-c08eebe522c7": [
   {
-   "name": "Server 1 - CANAL+ SPORT",
+   "name": "Server 1 - 00:00 - 12/12 - WISLA PLOCK VS R. CZESTOCHOWA - HD NEMO",
    "server": "Server 1",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-17.flv?auth_key=3000001796988389-0-0-4e1ef77e50b62a64b0c1b8d160ecb698",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 2 - CANAL+ SPORT",
+   "server": "Server 2",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665102&extension=ts",
    "source_group": "VIP • SPORT EU/MIX"
   },
   {
-   "name": "Server 2 - CANAL+ SPORT 2",
-   "server": "Server 2",
+   "name": "Server 3 - CANAL+ SPORT 2",
+   "server": "Server 3",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665101&extension=ts",
    "source_group": "VIP • SPORT EU/MIX"
   },
   {
-   "name": "Server 3 - CANAL+ SPORT 3",
-   "server": "Server 3",
+   "name": "Server 4 - CANAL+ SPORT 3",
+   "server": "Server 4",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665100&extension=ts",
    "source_group": "VIP • SPORT EU/MIX"
   },
   {
-   "name": "Server 4 - CANAL+ SPORT 4",
-   "server": "Server 4",
+   "name": "Server 5 - CANAL+ SPORT 4",
+   "server": "Server 5",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665099&extension=ts",
    "source_group": "VIP • SPORT EU/MIX"
   }
  ],
+ "espn-401888364": [
+  {
+   "name": "Server 1 - 8K - BEIN SPORTS 1 ENGLISH SD",
+   "server": "Server 1",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178421.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 2 - 8K - BEIN SPORTS 1 ENGLISH ʰᵉᵛᶜ",
+   "server": "Server 2",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178391.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 3 - 8K - BEIN SPORTS 1 ENGLISH ᴴᴰ",
+   "server": "Server 3",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178441.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 4 - 8K - BEIN SPORTS 1 ENGLISH ᴿᴬᵂ",
+   "server": "Server 4",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178374.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 5 - 8K - BEIN SPORTS 1 LQ",
+   "server": "Server 5",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178416.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 6 - 8K - BEIN SPORTS 1 SD",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178433.ts",
+   "source_group": "BEIN SPORTS 8K"
+  }
+ ],
  "espn-401885024": [
   {
-   "name": "Server 1 - DAZN BUNDESLIGA 1",
+   "name": "Server 1 - 00:30 - 12/12 - FC MAGDEBURG VS NÜRNBERG - HD FABIO",
    "server": "Server 1",
-   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897895&extension=ts",
-   "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796988119-0-0-032ee00e2e6069abf694db7417ac1d86",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
   },
   {
    "name": "Server 2 - DAZN BUNDESLIGA 1",
    "server": "Server 2",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905929&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897895&extension=ts",
+   "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
   },
   {
    "name": "Server 3 - DAZN BUNDESLIGA 1",
    "server": "Server 3",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905929&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+  },
+  {
+   "name": "Server 4 - DAZN BUNDESLIGA 1",
+   "server": "Server 4",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905929&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA"
   },
   {
-   "name": "Server 4 - DAZN BUNDESLIGA 2",
-   "server": "Server 4",
+   "name": "Server 5 - DAZN BUNDESLIGA 2",
+   "server": "Server 5",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897894&extension=ts",
    "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
   },
   {
-   "name": "Server 5 - DAZN BUNDESLIGA 2",
-   "server": "Server 5",
+   "name": "Server 6 - DAZN BUNDESLIGA 2",
+   "server": "Server 6",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+  }
+ ],
+ "espn-401900860": [
+  {
+   "name": "Server 1 - 00:30 - 12/12 - AL ITTIHAD(KSA) VS AL AHLI SC - HD KEN",
+   "server": "Server 1",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-18.flv?auth_key=3000001796987981-0-0-b261afa3b7ac9f8236cb6b241a1bded3",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 2 - AR - SHAHID 1 HD",
+   "server": "Server 2",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334741.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 3 - AR - SHAHID 10 HD",
+   "server": "Server 3",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334732.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 4 - AR - SHAHID 11 HD",
+   "server": "Server 4",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334731.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 5 - AR - SHAHID 12 HD",
+   "server": "Server 5",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334730.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 6 - AR - SHAHID 2 HD",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334740.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  }
+ ],
+ "espn-401885025": [
+  {
+   "name": "Server 1 - 00:30 - 12/12 - ARMINIA BIELEFELD VS KAISERSLAUTERN - HD ROY",
+   "server": "Server 1",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796988024-0-0-0a1337c5a7748dad77836739af48134c",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 2 - DAZN BUNDESLIGA 1",
+   "server": "Server 2",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897895&extension=ts",
+   "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+  },
+  {
+   "name": "Server 3 - DAZN BUNDESLIGA 1",
+   "server": "Server 3",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905929&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+  },
+  {
+   "name": "Server 4 - DAZN BUNDESLIGA 1",
+   "server": "Server 4",
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905929&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+  },
+  {
+   "name": "Server 5 - DAZN BUNDESLIGA 2",
+   "server": "Server 5",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897894&extension=ts",
+   "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
   },
   {
    "name": "Server 6 - DAZN BUNDESLIGA 2",
    "server": "Server 6",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905928&extension=ts",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA"
   }
  ],
- "espn-401885025": [
+ "ontv-37168eb0be62": [
   {
    "name": "Server 1 - DAZN BUNDESLIGA 1",
    "server": "Server 1",
@@ -658,6 +1049,17 @@
    "source_group": "DE ✨ DAZN FUSSBALL LIGA"
   }
  ],
+ "xoilacz-197a1cd9021a": [
+  {
+   "name": "02:30 - 12/12 - HAMBURGER SV VS SCHALKE 04 - FULL HD BRADY",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-15.flv?auth_key=3000001796988155-0-0-a5be129afda5b498bcd6c4131dcf4fb3",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
  "espn-401884704": [
   {
    "name": "Server 1 - DAZN BUNDESLIGA 1",
@@ -696,28 +1098,49 @@
    "source_group": "DE ✨ DAZN FUSSBALL LIGA"
   }
  ],
+ "xoilacz-c9660a94a913": [
+  {
+   "name": "02:30 - 12/12 - LEGIA WARSZAWA VS POGON SZCZECIN - HD TONI",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-9.flv?auth_key=3000001796988190-0-0-dfbeade9d454449ef25d5858d08a76f9",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
  "anant-80f7b8d11088": [
   {
-   "name": "Server 1 - CANAL+ SPORT",
+   "name": "Server 1 - 02:30 - 12/12 - LEGIA WARSZAWA VS POGON SZCZECIN - HD TONI",
    "server": "Server 1",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-9.flv?auth_key=3000001796988190-0-0-dfbeade9d454449ef25d5858d08a76f9",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 2 - CANAL+ SPORT",
+   "server": "Server 2",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665102&extension=ts",
    "source_group": "VIP • SPORT EU/MIX"
   },
   {
-   "name": "Server 2 - CANAL+ SPORT 2",
-   "server": "Server 2",
+   "name": "Server 3 - CANAL+ SPORT 2",
+   "server": "Server 3",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665101&extension=ts",
    "source_group": "VIP • SPORT EU/MIX"
   },
   {
-   "name": "Server 3 - CANAL+ SPORT 3",
-   "server": "Server 3",
+   "name": "Server 4 - CANAL+ SPORT 3",
+   "server": "Server 4",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665100&extension=ts",
    "source_group": "VIP • SPORT EU/MIX"
   },
   {
-   "name": "Server 4 - CANAL+ SPORT 4",
-   "server": "Server 4",
+   "name": "Server 5 - CANAL+ SPORT 4",
+   "server": "Server 5",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665099&extension=ts",
    "source_group": "VIP • SPORT EU/MIX"
   }
@@ -760,113 +1183,173 @@
    "source_group": "FR┃ DAZN LIGUE 1"
   }
  ],
+ "xoilacz-9ae62424c360": [
+  {
+   "name": "02:45 - 12/12 - RACING GENK VS OUD-HEVERLEE - HD RAVEN",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796988300-0-0-7df0bd34df98e6485f82b4ef680834df",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
+ "espn-401878924": [
+  {
+   "name": "02:45 - 12/12 - RACING GENK VS OUD-HEVERLEE - HD RAVEN",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796988300-0-0-7df0bd34df98e6485f82b4ef680834df",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
  "2482281": [
   {
-   "name": "Server 1 - UK┃ SERIE A - UDINESE FHD",
+   "name": "Server 1 - 02:45 - 12/12 - UDINESE VS FROSINONE - FULL HD NICK",
    "server": "Server 1",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-5.flv?auth_key=3000001796988366-0-0-88bb9fab1c617cb04d9424b3232ef156",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 2 - 02:45 - 12/12 - UDINESE VS FROSINONE - TOM",
+   "server": "Server 2",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796988365-0-0-c7858af218fed7f822481037de49c257",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 3 - UK┃ SERIE A - UDINESE FHD",
+   "server": "Server 3",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314062.ts",
    "source_group": "UK┃ SERIE A TEAMS"
-  },
+  }
+ ],
+ "espn-401880099": [
   {
-   "name": "Server 2 - DAZN SERIE A 1",
-   "server": "Server 2",
-   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897885&extension=ts",
-   "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
-  },
-  {
-   "name": "Server 3 - DAZN SERIE A 1",
-   "server": "Server 3",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905919&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA"
-  },
-  {
-   "name": "Server 4 - DAZN SERIE A 1",
-   "server": "Server 4",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905919&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+   "name": "03:00 - 12/12 - BOLTON WANDERERS VS WREXHAM - HD ASTRA",
+   "server": "Football",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-11.flv?auth_key=3000001796988052-0-0-67671dc6dd2a017c818a87550f829e91",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
   }
  ],
  "espn-401882773": [
   {
-   "name": "Server 1 - UK┃ LA LIGA - ELCHE FHD",
+   "name": "Server 1 - 03:00 - 12/12 - ELCHE CF VS SEVILLA - FULL HD ROY",
    "server": "Server 1",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314032.ts",
-   "source_group": "UK┃ LA LIGA TEAMS"
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001796988106-0-0-5097cae625c532d4fd78f72d068dc604",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
   },
   {
    "name": "Server 2 - UK┃ LA LIGA - ELCHE FHD",
    "server": "Server 2",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1314032&extension=ts",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314032.ts",
    "source_group": "UK┃ LA LIGA TEAMS"
   },
   {
    "name": "Server 3 - UK┃ LA LIGA - ELCHE FHD",
    "server": "Server 3",
-   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1314032&extension=ts",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1314032&extension=ts",
    "source_group": "UK┃ LA LIGA TEAMS"
   },
   {
-   "name": "Server 4 - UK┃ LA LIGA - SEVILLA FHD",
+   "name": "Server 4 - UK┃ LA LIGA - ELCHE FHD",
    "server": "Server 4",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314041.ts",
+   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1314032&extension=ts",
    "source_group": "UK┃ LA LIGA TEAMS"
   },
   {
    "name": "Server 5 - UK┃ LA LIGA - SEVILLA FHD",
    "server": "Server 5",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1314041&extension=ts",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314041.ts",
    "source_group": "UK┃ LA LIGA TEAMS"
   },
   {
    "name": "Server 6 - UK┃ LA LIGA - SEVILLA FHD",
    "server": "Server 6",
-   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1314041&extension=ts",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1314041&extension=ts",
    "source_group": "UK┃ LA LIGA TEAMS"
   }
  ],
  "espn-401885375": [
   {
-   "name": "Server 1 - CH: SWISS SPORT TV",
+   "name": "Server 1 - AR - NEW LIBYA SPORT TV LQ",
    "server": "Server 1",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/924584.ts",
+   "source_group": "SPORT FULL SD"
+  },
+  {
+   "name": "Server 2 - AR - OMAN SPORT TV",
+   "server": "Server 2",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/584469.ts",
+   "source_group": "AR SPORT"
+  },
+  {
+   "name": "Server 3 - CH: SWISS SPORT TV",
+   "server": "Server 3",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=871529&extension=ts",
    "source_group": "CH • MYSPORT EVENT"
   },
   {
-   "name": "Server 2 - EXYU: SPORT TV 1",
-   "server": "Server 2",
+   "name": "Server 4 - EXYU: SPORT TV 1",
+   "server": "Server 4",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts",
    "source_group": "EXYU | SPORT VIP"
   },
   {
-   "name": "Server 3 - EXYU: SPORT TV 2",
-   "server": "Server 3",
+   "name": "Server 5 - EXYU: SPORT TV 2",
+   "server": "Server 5",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144558.ts",
    "source_group": "EXYU | SPORT VIP"
   },
   {
-   "name": "Server 4 - EXYU: SPORT TV 3",
-   "server": "Server 4",
+   "name": "Server 6 - EXYU: SPORT TV 3",
+   "server": "Server 6",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144559.ts",
    "source_group": "EXYU | SPORT VIP"
+  }
+ ],
+ "ontv-54b42d8992f2": [
+  {
+   "name": "Server 1 - FOX SPORTS 2 (FS2)",
+   "server": "Server 1",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665068&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
   },
   {
-   "name": "Server 5 - PT: SPORT TV +",
-   "server": "Server 5",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/99483.ts",
-   "source_group": "PT | ESPORTES VIP"
-  },
-  {
-   "name": "Server 6 - PT: SPORT TV 1",
-   "server": "Server 6",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/99484.ts",
-   "source_group": "PT | ESPORTES VIP"
+   "name": "Server 2 - TUDN 4K (R)",
+   "server": "Server 2",
+   "url": "http://go.iptvhn.net:25461/live/192/1922021/1980.ts",
+   "source_group": "DEPORTES HD"
   }
  ],
  "espn-401892126": [
   {
-   "name": "FOX SPORTS 1 (FS1)",
-   "server": "VIP • SPORT EU/MIX",
-   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665069&extension=ts"
+   "name": "Server 1 - FOX SPORTS 1 (FS1)",
+   "server": "Server 1",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665069&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
+  },
+  {
+   "name": "Server 2 - FOX SPORTS 2 (FS2)",
+   "server": "Server 2",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665068&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
   }
  ],
  "espn-401877495": [
@@ -945,11 +1428,38 @@
    "source_group": "BE┃ DAZN SPORT"
   }
  ],
+ "ontv-18426ea80298": [
+  {
+   "name": "Server 1 - WNBA 03: Postgame Press Conference: Las Vegas Aces vs. Phoenix Mercury (Game 4) @ Oct 10 10:00PM ET",
+   "server": "Server 1",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=861628&extension=ts",
+   "source_group": "USA┃ WNBA"
+  },
+  {
+   "name": "Server 2 - FOX SPORTS 1 (FS1)",
+   "server": "Server 2",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665069&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
+  },
+  {
+   "name": "Server 3 - FOX SPORTS 2 (FS2)",
+   "server": "Server 3",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665068&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
+  }
+ ],
  "espn-401892125": [
   {
-   "name": "FOX SPORTS 1 (FS1)",
-   "server": "VIP • SPORT EU/MIX",
-   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665069&extension=ts"
+   "name": "Server 1 - FOX SPORTS 1 (FS1)",
+   "server": "Server 1",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665069&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
+  },
+  {
+   "name": "Server 2 - FOX SPORTS 2 (FS2)",
+   "server": "Server 2",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665068&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
   }
  ],
  "espn-401877496": [
@@ -992,21 +1502,21 @@
  ],
  "espn-401892124": [
   {
-   "name": "Server 1 - 15:30 - 11/12 - PRESTON LIONS VS SOUTH MELBOURNE - HIRO",
+   "name": "Server 1 - 17:45 - 11/12 - PERTH GLORY VS MELBOURNE CITY - BRADY",
    "server": "Server 1",
-   "url": "https://live3979.zundrixmediapipeline.com/live/channel14.flv",
+   "url": "https://live3979.zundrixmediapipeline.com/live/channel15.flv",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football"
   },
   {
-   "name": "Server 2 - 17:45 - 11/12 - PERTH GLORY VS MELBOURNE CITY - BRADY",
+   "name": "Server 2 - 17:45 - 11/12 - PERTH GLORY VS MELBOURNE CITY - HD BRADY",
    "server": "Server 2",
-   "url": "https://live3979.zundrixmediapipeline.com/live/channel15.flv",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-15.flv?auth_key=3000001796988285-0-0-32325ec3026f7408765bcbe612f39b2e",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football"
@@ -1016,6 +1526,142 @@
    "server": "Server 3",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665069&extension=ts",
    "source_group": "VIP • SPORT EU/MIX"
+  },
+  {
+   "name": "Server 4 - FOX SPORTS 2 (FS2)",
+   "server": "Server 4",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665068&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
+  }
+ ],
+ "ontv-5e80d8dc39f5": [
+  {
+   "name": "Server 1 - 17:45 - 11/12 - PERTH GLORY VS MELBOURNE CITY - BRADY",
+   "server": "Server 1",
+   "url": "https://live3979.zundrixmediapipeline.com/live/channel15.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 2 - 17:45 - 11/12 - PERTH GLORY VS MELBOURNE CITY - HD BRADY",
+   "server": "Server 2",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-15.flv?auth_key=3000001796988285-0-0-32325ec3026f7408765bcbe612f39b2e",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 3 - FOX SPORTS 1 (FS1)",
+   "server": "Server 3",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665069&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
+  },
+  {
+   "name": "Server 4 - FOX SPORTS 2 (FS2)",
+   "server": "Server 4",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665068&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
+  }
+ ],
+ "espn-401888221": [
+  {
+   "name": "Server 1 - 8K - BEIN SPORTS 1 ENGLISH SD",
+   "server": "Server 1",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178421.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 2 - 8K - BEIN SPORTS 1 ENGLISH ʰᵉᵛᶜ",
+   "server": "Server 2",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178391.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 3 - 8K - BEIN SPORTS 1 ENGLISH ᴴᴰ",
+   "server": "Server 3",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178441.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 4 - 8K - BEIN SPORTS 1 ENGLISH ᴿᴬᵂ",
+   "server": "Server 4",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178374.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 5 - 8K - BEIN SPORTS 1 LQ",
+   "server": "Server 5",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178416.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 6 - 8K - BEIN SPORTS 1 SD",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178433.ts",
+   "source_group": "BEIN SPORTS 8K"
+  }
+ ],
+ "ontv-6d3ae0a093eb": [
+  {
+   "name": "Server 1 - DAZN BUNDESLIGA 1",
+   "server": "Server 1",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897895&extension=ts",
+   "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+  },
+  {
+   "name": "Server 2 - DAZN BUNDESLIGA 1",
+   "server": "Server 2",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905929&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+  },
+  {
+   "name": "Server 3 - DAZN BUNDESLIGA 1",
+   "server": "Server 3",
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905929&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+  },
+  {
+   "name": "Server 4 - DAZN BUNDESLIGA 2",
+   "server": "Server 4",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897894&extension=ts",
+   "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+  },
+  {
+   "name": "Server 5 - DAZN BUNDESLIGA 2",
+   "server": "Server 5",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+  },
+  {
+   "name": "Server 6 - DAZN BUNDESLIGA 2",
+   "server": "Server 6",
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905928&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+  }
+ ],
+ "ontv-f92aea45856d": [
+  {
+   "name": "Server 1 - UK┃ SERIE A - AC MILAN FHD",
+   "server": "Server 1",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314045.ts",
+   "source_group": "UK┃ SERIE A TEAMS"
+  },
+  {
+   "name": "Server 2 - UK┃ SERIE A - FIORENTINA FHD",
+   "server": "Server 2",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314051.ts",
+   "source_group": "UK┃ SERIE A TEAMS"
+  },
+  {
+   "name": "Server 3 - UK┃ SERIE A - INTER MILAN FHD",
+   "server": "Server 3",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314053.ts",
+   "source_group": "UK┃ SERIE A TEAMS"
   }
  ],
  "anant-641b3f00692e": [
@@ -1170,79 +1816,7 @@
    "source_group": "DE ✨ DAZN FUSSBALL LIGA"
   }
  ],
- "espn-401880094": [
-  {
-   "name": "Server 1 - 15:30 - 11/12 - PRESTON LIONS VS SOUTH MELBOURNE - HIRO",
-   "server": "Server 1",
-   "url": "https://live3979.zundrixmediapipeline.com/live/channel14.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football"
-  },
-  {
-   "name": "Server 2 - UK┃ CHAMP | PRESTON NORTH END",
-   "server": "Server 2",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1837539&extension=ts",
-   "source_group": "UK┃ CHAMPIONSHIP"
-  },
-  {
-   "name": "Server 3 - UK┃ CHAMP | PRESTON NORTH END",
-   "server": "Server 3",
-   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1837539&extension=ts",
-   "source_group": "UK┃ CHAMPIONSHIP"
-  }
- ],
- "espn-401880093": [
-  {
-   "name": "Server 1 - UK┃ CHAMP | QUEENS PARK RANGERS",
-   "server": "Server 1",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1837538&extension=ts",
-   "source_group": "UK┃ CHAMPIONSHIP"
-  },
-  {
-   "name": "Server 2 - UK┃ CHAMP | QUEENS PARK RANGERS",
-   "server": "Server 2",
-   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1837538&extension=ts",
-   "source_group": "UK┃ CHAMPIONSHIP"
-  }
- ],
- "espn-401880091": [
-  {
-   "name": "Server 1 - UK┃ CHAMP | WEST BROMWICH ALBION",
-   "server": "Server 1",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1837532&extension=ts",
-   "source_group": "UK┃ CHAMPIONSHIP"
-  },
-  {
-   "name": "Server 2 - UK┃ CHAMP | WEST BROMWICH ALBION",
-   "server": "Server 2",
-   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1837532&extension=ts",
-   "source_group": "UK┃ CHAMPIONSHIP"
-  }
- ],
- "espn-401902848": [
-  {
-   "name": "Server 1 - Live Football 10: Chelsea vs Manchester City 13:30 pm",
-   "server": "Server 1",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1313096.ts",
-   "source_group": "UK┃ LIVE FOOTBALL"
-  },
-  {
-   "name": "Server 2 - Live Football 10: Chelsea vs Manchester City 13:30 pm",
-   "server": "Server 2",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1313096&extension=ts",
-   "source_group": "UK┃ LIVE FOOTBALL"
-  },
-  {
-   "name": "Server 3 - Live Football 10: Chelsea vs Manchester City 13:30 pm",
-   "server": "Server 3",
-   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1313096&extension=ts",
-   "source_group": "UK┃ LIVE FOOTBALL"
-  }
- ],
- "playlist-97fe17f66374": [
+ "ontv-c230b21cdcfc": [
   {
    "name": "Server 1 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
    "server": "Server 1",
@@ -1278,6 +1852,144 @@
    "server": "Server 6",
    "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1313096&extension=ts",
    "source_group": "UK┃ LIVE FOOTBALL"
+  }
+ ],
+ "espn-401880094": [
+  {
+   "name": "Server 1 - UK┃ CHAMP | PRESTON NORTH END",
+   "server": "Server 1",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1837539&extension=ts",
+   "source_group": "UK┃ CHAMPIONSHIP"
+  },
+  {
+   "name": "Server 2 - UK┃ CHAMP | PRESTON NORTH END",
+   "server": "Server 2",
+   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1837539&extension=ts",
+   "source_group": "UK┃ CHAMPIONSHIP"
+  }
+ ],
+ "espn-401880093": [
+  {
+   "name": "Server 1 - UK┃ CHAMP | QUEENS PARK RANGERS",
+   "server": "Server 1",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1837538&extension=ts",
+   "source_group": "UK┃ CHAMPIONSHIP"
+  },
+  {
+   "name": "Server 2 - UK┃ CHAMP | QUEENS PARK RANGERS",
+   "server": "Server 2",
+   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1837538&extension=ts",
+   "source_group": "UK┃ CHAMPIONSHIP"
+  }
+ ],
+ "espn-401880091": [
+  {
+   "name": "Server 1 - UK┃ CHAMP | WEST BROMWICH ALBION",
+   "server": "Server 1",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1837532&extension=ts",
+   "source_group": "UK┃ CHAMPIONSHIP"
+  },
+  {
+   "name": "Server 2 - UK┃ CHAMP | WEST BROMWICH ALBION",
+   "server": "Server 2",
+   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1837532&extension=ts",
+   "source_group": "UK┃ CHAMPIONSHIP"
+  }
+ ],
+ "espn-401900855": [
+  {
+   "name": "Server 1 - AR - SHAHID 1 HD",
+   "server": "Server 1",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334741.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 2 - AR - SHAHID 10 HD",
+   "server": "Server 2",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334732.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 3 - AR - SHAHID 11 HD",
+   "server": "Server 3",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334731.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 4 - AR - SHAHID 12 HD",
+   "server": "Server 4",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334730.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 5 - AR - SHAHID 2 HD",
+   "server": "Server 5",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334740.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 6 - AR - SHAHID 3 HD",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334739.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  }
+ ],
+ "espn-401902848": [
+  {
+   "name": "Server 1 - Live Football 10: Chelsea vs Manchester City 13:30 pm",
+   "server": "Server 1",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1313096.ts",
+   "source_group": "UK┃ LIVE FOOTBALL"
+  },
+  {
+   "name": "Server 2 - Live Football 10: Chelsea vs Manchester City 13:30 pm",
+   "server": "Server 2",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1313096&extension=ts",
+   "source_group": "UK┃ LIVE FOOTBALL"
+  },
+  {
+   "name": "Server 3 - Live Football 10: Chelsea vs Manchester City 13:30 pm",
+   "server": "Server 3",
+   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1313096&extension=ts",
+   "source_group": "UK┃ LIVE FOOTBALL"
+  }
+ ],
+ "espn-401888226": [
+  {
+   "name": "Server 1 - 8K - BEIN SPORTS 1 ENGLISH SD",
+   "server": "Server 1",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178421.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 2 - 8K - BEIN SPORTS 1 ENGLISH ʰᵉᵛᶜ",
+   "server": "Server 2",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178391.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 3 - 8K - BEIN SPORTS 1 ENGLISH ᴴᴰ",
+   "server": "Server 3",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178441.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 4 - 8K - BEIN SPORTS 1 ENGLISH ᴿᴬᵂ",
+   "server": "Server 4",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178374.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 5 - 8K - BEIN SPORTS 1 LQ",
+   "server": "Server 5",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178416.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 6 - 8K - BEIN SPORTS 1 SD",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178433.ts",
+   "source_group": "BEIN SPORTS 8K"
   }
  ],
  "espn-401883089": [
@@ -1498,6 +2210,64 @@
    "source_group": "WORLD CRICKET"
   }
  ],
+ "ontv-068f37fc8c0b": [
+  {
+   "name": "Server 1 - UK┃ SERIE A - AC MILAN FHD",
+   "server": "Server 1",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314045.ts",
+   "source_group": "UK┃ SERIE A TEAMS"
+  },
+  {
+   "name": "Server 2 - UK┃ SERIE A - AS ROMA FHD",
+   "server": "Server 2",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314060.ts",
+   "source_group": "UK┃ SERIE A TEAMS"
+  },
+  {
+   "name": "Server 3 - UK┃ SERIE A - INTER MILAN FHD",
+   "server": "Server 3",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314053.ts",
+   "source_group": "UK┃ SERIE A TEAMS"
+  }
+ ],
+ "espn-401900861": [
+  {
+   "name": "Server 1 - AR - SHAHID 1 HD",
+   "server": "Server 1",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334741.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 2 - AR - SHAHID 10 HD",
+   "server": "Server 2",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334732.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 3 - AR - SHAHID 11 HD",
+   "server": "Server 3",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334731.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 4 - AR - SHAHID 12 HD",
+   "server": "Server 4",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334730.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 5 - AR - SHAHID 2 HD",
+   "server": "Server 5",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334740.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 6 - AR - SHAHID 3 HD",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334739.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  }
+ ],
  "espn-401884709": [
   {
    "name": "Server 1 - DAZN BUNDESLIGA 1",
@@ -1710,86 +2480,86 @@
  ],
  "espn-401878313": [
   {
-   "name": "Server 1 - SKY SPORTS FOOTBALL",
+   "name": "Server 1 - IT - SKY SPORT FOOTBALL HD",
    "server": "Server 1",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/601840.ts",
+   "source_group": "IT SPORT"
+  },
+  {
+   "name": "Server 2 - SKY SPORTS FOOTBALL",
+   "server": "Server 2",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665083&extension=ts",
    "source_group": "VIP • SPORT EU/MIX"
   },
   {
-   "name": "Server 2 - SKY SPORTS FOOTBALL FHD",
-   "server": "Server 2",
+   "name": "Server 3 - SKY SPORTS FOOTBALL FHD",
+   "server": "Server 3",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=928837&extension=ts",
    "source_group": "UK ✨ SKY SPORT"
   },
   {
-   "name": "Server 3 - SKY SPORTS FOOTBALL FHD",
-   "server": "Server 3",
+   "name": "Server 4 - SKY SPORTS FOOTBALL FHD",
+   "server": "Server 4",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=928837&extension=ts",
    "source_group": "UK ✨ SKY SPORT"
   },
   {
-   "name": "Server 4 - UK┃ SKY SPORTS FOOTBALL 50 FPS",
-   "server": "Server 4",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts",
-   "source_group": "UK┃ SKY SPORTS RAW DOLBY"
-  },
-  {
    "name": "Server 5 - UK┃ SKY SPORTS FOOTBALL 50 FPS",
    "server": "Server 5",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1311997&extension=ts",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts",
    "source_group": "UK┃ SKY SPORTS RAW DOLBY"
   },
   {
    "name": "Server 6 - UK┃ SKY SPORTS FOOTBALL 50 FPS",
    "server": "Server 6",
-   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1311997&extension=ts",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1311997&extension=ts",
    "source_group": "UK┃ SKY SPORTS RAW DOLBY"
   }
  ],
  "espn-401878312": [
   {
-   "name": "Server 1 - SKY SPORTS FOOTBALL",
+   "name": "Server 1 - IT - SKY SPORT FOOTBALL HD",
    "server": "Server 1",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/601840.ts",
+   "source_group": "IT SPORT"
+  },
+  {
+   "name": "Server 2 - SKY SPORTS FOOTBALL",
+   "server": "Server 2",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665083&extension=ts",
    "source_group": "VIP • SPORT EU/MIX"
   },
   {
-   "name": "Server 2 - SKY SPORTS FOOTBALL FHD",
-   "server": "Server 2",
+   "name": "Server 3 - SKY SPORTS FOOTBALL FHD",
+   "server": "Server 3",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=928837&extension=ts",
    "source_group": "UK ✨ SKY SPORT"
   },
   {
-   "name": "Server 3 - SKY SPORTS FOOTBALL FHD",
-   "server": "Server 3",
+   "name": "Server 4 - SKY SPORTS FOOTBALL FHD",
+   "server": "Server 4",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=928837&extension=ts",
    "source_group": "UK ✨ SKY SPORT"
   },
   {
-   "name": "Server 4 - UK┃ SKY SPORTS FOOTBALL 50 FPS",
-   "server": "Server 4",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts",
-   "source_group": "UK┃ SKY SPORTS RAW DOLBY"
-  },
-  {
    "name": "Server 5 - UK┃ SKY SPORTS FOOTBALL 50 FPS",
    "server": "Server 5",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1311997&extension=ts",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts",
    "source_group": "UK┃ SKY SPORTS RAW DOLBY"
   },
   {
    "name": "Server 6 - UK┃ SKY SPORTS FOOTBALL 50 FPS",
    "server": "Server 6",
-   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1311997&extension=ts",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1311997&extension=ts",
    "source_group": "UK┃ SKY SPORTS RAW DOLBY"
   }
  ],
  "espn-401879206": [
   {
-   "name": "Server 1 - DE: SKY SPORT PREMIER LEAGUE",
+   "name": "Server 1 - DE - SKY SPORT PREMIER LEAGUE FHD",
    "server": "Server 1",
-   "url": "http://neodneoxqha.top:8080/live/8071778519686/83d2cb6c8bd6/61438.ts",
-   "source_group": "DE | MIX SPORT"
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/750142.ts",
+   "source_group": "DE SPORT"
   },
   {
    "name": "Server 2 - DE: SKY SPORT PREMIER LEAGUE",
@@ -1814,14 +2584,20 @@
    "server": "Server 5",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144542.ts",
    "source_group": "EXYU | SPORT VIP"
+  },
+  {
+   "name": "Server 6 - FR┃ CANAL+ PREMIER LEAGUE",
+   "server": "Server 6",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/941416.ts",
+   "source_group": "FR┃ MY CANAL+ SPORT"
   }
  ],
  "espn-401878744": [
   {
-   "name": "Server 1 - DE: SKY SPORT PREMIER LEAGUE",
+   "name": "Server 1 - DE - SKY SPORT PREMIER LEAGUE FHD",
    "server": "Server 1",
-   "url": "http://neodneoxqha.top:8080/live/8071778519686/83d2cb6c8bd6/61438.ts",
-   "source_group": "DE | MIX SPORT"
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/750142.ts",
+   "source_group": "DE SPORT"
   },
   {
    "name": "Server 2 - DE: SKY SPORT PREMIER LEAGUE",
@@ -1846,6 +2622,12 @@
    "server": "Server 5",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144542.ts",
    "source_group": "EXYU | SPORT VIP"
+  },
+  {
+   "name": "Server 6 - FR┃ CANAL+ PREMIER LEAGUE",
+   "server": "Server 6",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/941416.ts",
+   "source_group": "FR┃ MY CANAL+ SPORT"
   }
  ],
  "espn-401896804": [
@@ -1856,80 +2638,68 @@
    "source_group": "GR • Αθλητικά | SPORTS"
   },
   {
-   "name": "Server 2 - COSMOTE SPORT 1 FHD",
+   "name": "Server 2 - COSMOTE SPORT 2 FHD",
    "server": "Server 2",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927175&extension=ts",
-   "source_group": "GR ✨ Αθλητικά | SPORTS"
-  },
-  {
-   "name": "Server 3 - COSMOTE SPORT 1 FHD",
-   "server": "Server 3",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=927175&extension=ts",
-   "source_group": "GR ✨ Αθλητικά | SPORTS"
-  },
-  {
-   "name": "Server 4 - COSMOTE SPORT 2 FHD",
-   "server": "Server 4",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103324&extension=ts",
    "source_group": "GR • Αθλητικά | SPORTS"
   },
   {
-   "name": "Server 5 - COSMOTE SPORT 2 FHD",
-   "server": "Server 5",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927173&extension=ts",
-   "source_group": "GR ✨ Αθλητικά | SPORTS"
+   "name": "Server 3 - COSMOTE SPORT 3 FHD",
+   "server": "Server 3",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103322&extension=ts",
+   "source_group": "GR • Αθλητικά | SPORTS"
   },
   {
-   "name": "Server 6 - COSMOTE SPORT 2 FHD",
-   "server": "Server 6",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=927173&extension=ts",
-   "source_group": "GR ✨ Αθλητικά | SPORTS"
+   "name": "Server 4 - COSMOTE SPORT 4 FHD",
+   "server": "Server 4",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103320&extension=ts",
+   "source_group": "GR • Αθλητικά | SPORTS"
   }
  ],
  "espn-401878310": [
   {
-   "name": "Server 1 - SKY SPORTS FOOTBALL",
+   "name": "Server 1 - IT - SKY SPORT FOOTBALL HD",
    "server": "Server 1",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/601840.ts",
+   "source_group": "IT SPORT"
+  },
+  {
+   "name": "Server 2 - SKY SPORTS FOOTBALL",
+   "server": "Server 2",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665083&extension=ts",
    "source_group": "VIP • SPORT EU/MIX"
   },
   {
-   "name": "Server 2 - SKY SPORTS FOOTBALL FHD",
-   "server": "Server 2",
+   "name": "Server 3 - SKY SPORTS FOOTBALL FHD",
+   "server": "Server 3",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=928837&extension=ts",
    "source_group": "UK ✨ SKY SPORT"
   },
   {
-   "name": "Server 3 - SKY SPORTS FOOTBALL FHD",
-   "server": "Server 3",
+   "name": "Server 4 - SKY SPORTS FOOTBALL FHD",
+   "server": "Server 4",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=928837&extension=ts",
    "source_group": "UK ✨ SKY SPORT"
   },
   {
-   "name": "Server 4 - UK┃ SKY SPORTS FOOTBALL 50 FPS",
-   "server": "Server 4",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts",
-   "source_group": "UK┃ SKY SPORTS RAW DOLBY"
-  },
-  {
    "name": "Server 5 - UK┃ SKY SPORTS FOOTBALL 50 FPS",
    "server": "Server 5",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1311997&extension=ts",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts",
    "source_group": "UK┃ SKY SPORTS RAW DOLBY"
   },
   {
    "name": "Server 6 - UK┃ SKY SPORTS FOOTBALL 50 FPS",
    "server": "Server 6",
-   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1311997&extension=ts",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1311997&extension=ts",
    "source_group": "UK┃ SKY SPORTS RAW DOLBY"
   }
  ],
  "espn-401878743": [
   {
-   "name": "Server 1 - DE: SKY SPORT PREMIER LEAGUE",
+   "name": "Server 1 - DE - SKY SPORT PREMIER LEAGUE FHD",
    "server": "Server 1",
-   "url": "http://neodneoxqha.top:8080/live/8071778519686/83d2cb6c8bd6/61438.ts",
-   "source_group": "DE | MIX SPORT"
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/750142.ts",
+   "source_group": "DE SPORT"
   },
   {
    "name": "Server 2 - DE: SKY SPORT PREMIER LEAGUE",
@@ -1954,6 +2724,12 @@
    "server": "Server 5",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144542.ts",
    "source_group": "EXYU | SPORT VIP"
+  },
+  {
+   "name": "Server 6 - FR┃ CANAL+ PREMIER LEAGUE",
+   "server": "Server 6",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/941416.ts",
+   "source_group": "FR┃ MY CANAL+ SPORT"
   }
  ],
  "playlist-16cb5e5d3618": [
@@ -2054,86 +2830,116 @@
  ],
  "anant-d9394e971ad9": [
   {
-   "name": "Server 1 - AR┃ STARZPLAY AD SPORTS 1 4K",
+   "name": "Server 1 - Sharjah Sport HD",
    "server": "Server 1",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/712414.ts",
-   "source_group": "AR┃ STARZPLAY SPORT"
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=918562&extension=ts",
+   "source_group": "AR ✨ SPORTS"
   },
   {
-   "name": "Server 2 - AR┃ STARZPLAY AD SPORTS 1 4K",
+   "name": "Server 2 - Sharjah Sport HD",
    "server": "Server 2",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:AE:6D:05&stream=712414&extension=ts",
-   "source_group": "AR┃ STARZPLAY SPORT"
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=918562&extension=ts",
+   "source_group": "AR ✨ SPORTS"
   },
   {
-   "name": "Server 3 - AR┃ STARZPLAY AD SPORTS 2 4K",
+   "name": "Server 3 - AR - AD SPORTS 3 HEVC",
    "server": "Server 3",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/712416.ts",
-   "source_group": "AR┃ STARZPLAY SPORT"
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/584501.ts",
+   "source_group": "ABU DHABI SPORTS"
   },
   {
-   "name": "Server 4 - AR┃ STARZPLAY AD SPORTS 2 4K",
+   "name": "Server 4 - AR - STARZPLAY / AD SPORTS 1 UHD",
    "server": "Server 4",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:AE:6D:05&stream=712416&extension=ts",
-   "source_group": "AR┃ STARZPLAY SPORT"
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/765041.ts",
+   "source_group": "STARZPLAY / AD SPORTS"
+  },
+  {
+   "name": "Server 5 - AR - STARZPLAY / AD SPORTS 2 UHD",
+   "server": "Server 5",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/765042.ts",
+   "source_group": "STARZPLAY / AD SPORTS"
+  },
+  {
+   "name": "Server 6 - AR - STARZPLAY / AD SPORTS 3 UHD",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/765043.ts",
+   "source_group": "STARZPLAY / AD SPORTS"
   }
  ],
  "espn-401885373": [
   {
-   "name": "Server 1 - CH: SWISS SPORT TV",
+   "name": "Server 1 - AR - NEW LIBYA SPORT TV LQ",
    "server": "Server 1",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/924584.ts",
+   "source_group": "SPORT FULL SD"
+  },
+  {
+   "name": "Server 2 - AR - OMAN SPORT TV",
+   "server": "Server 2",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/584469.ts",
+   "source_group": "AR SPORT"
+  },
+  {
+   "name": "Server 3 - CH: SWISS SPORT TV",
+   "server": "Server 3",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=871529&extension=ts",
    "source_group": "CH • MYSPORT EVENT"
   },
   {
-   "name": "Server 2 - EXYU: SPORT TV 1",
-   "server": "Server 2",
+   "name": "Server 4 - EXYU: SPORT TV 1",
+   "server": "Server 4",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts",
    "source_group": "EXYU | SPORT VIP"
   },
   {
-   "name": "Server 3 - EXYU: SPORT TV 2",
-   "server": "Server 3",
+   "name": "Server 5 - EXYU: SPORT TV 2",
+   "server": "Server 5",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144558.ts",
    "source_group": "EXYU | SPORT VIP"
   },
   {
-   "name": "Server 4 - EXYU: SPORT TV 3",
-   "server": "Server 4",
+   "name": "Server 6 - EXYU: SPORT TV 3",
+   "server": "Server 6",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144559.ts",
    "source_group": "EXYU | SPORT VIP"
-  },
-  {
-   "name": "Server 5 - PT: SPORT TV +",
-   "server": "Server 5",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/99483.ts",
-   "source_group": "PT | ESPORTES VIP"
-  },
-  {
-   "name": "Server 6 - PT: SPORT TV 1",
-   "server": "Server 6",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/99484.ts",
-   "source_group": "PT | ESPORTES VIP"
   }
  ],
  "espn-401875516": [
   {
-   "name": "Server 1 - NL: ZIGGO SPORT",
+   "name": "Server 1 - NL - ZIGGO SPORT 2 HD",
    "server": "Server 1",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/128986.ts",
-   "source_group": "NL | SPORT VIP"
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891269.ts",
+   "source_group": "NL SPORT"
   },
   {
-   "name": "Server 2 - NL: ZIGGO SPORT 2",
+   "name": "Server 2 - NL - ZIGGO SPORT 3 HD",
    "server": "Server 2",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/128987.ts",
-   "source_group": "NL | SPORT VIP"
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891268.ts",
+   "source_group": "NL SPORT"
   },
   {
-   "name": "Server 3 - NL: ZIGGO SPORT 5",
+   "name": "Server 3 - NL - ZIGGO SPORT 4 HD",
    "server": "Server 3",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/128995.ts",
-   "source_group": "NL | SPORT VIP"
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891267.ts",
+   "source_group": "NL SPORT"
+  },
+  {
+   "name": "Server 4 - NL - ZIGGO SPORT 5 HD",
+   "server": "Server 4",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891266.ts",
+   "source_group": "NL SPORT"
+  },
+  {
+   "name": "Server 5 - NL - ZIGGO SPORT 6 HD",
+   "server": "Server 5",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891263.ts",
+   "source_group": "NL SPORT"
+  },
+  {
+   "name": "Server 6 - NL - ZIGGO SPORT HD ◉",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891271.ts",
+   "source_group": "NL SPORT"
   }
  ],
  "espn-401896803": [
@@ -2144,34 +2950,22 @@
    "source_group": "GR • Αθλητικά | SPORTS"
   },
   {
-   "name": "Server 2 - COSMOTE SPORT 1 FHD",
+   "name": "Server 2 - COSMOTE SPORT 2 FHD",
    "server": "Server 2",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927175&extension=ts",
-   "source_group": "GR ✨ Αθλητικά | SPORTS"
-  },
-  {
-   "name": "Server 3 - COSMOTE SPORT 1 FHD",
-   "server": "Server 3",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=927175&extension=ts",
-   "source_group": "GR ✨ Αθλητικά | SPORTS"
-  },
-  {
-   "name": "Server 4 - COSMOTE SPORT 2 FHD",
-   "server": "Server 4",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103324&extension=ts",
    "source_group": "GR • Αθλητικά | SPORTS"
   },
   {
-   "name": "Server 5 - COSMOTE SPORT 2 FHD",
-   "server": "Server 5",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927173&extension=ts",
-   "source_group": "GR ✨ Αθλητικά | SPORTS"
+   "name": "Server 3 - COSMOTE SPORT 3 FHD",
+   "server": "Server 3",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103322&extension=ts",
+   "source_group": "GR • Αθλητικά | SPORTS"
   },
   {
-   "name": "Server 6 - COSMOTE SPORT 2 FHD",
-   "server": "Server 6",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=927173&extension=ts",
-   "source_group": "GR ✨ Αθλητικά | SPORTS"
+   "name": "Server 4 - COSMOTE SPORT 4 FHD",
+   "server": "Server 4",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103320&extension=ts",
+   "source_group": "GR • Αθλητικά | SPORTS"
   }
  ],
  "espn-401888227": [
@@ -2192,6 +2986,24 @@
    "server": "Server 3",
    "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830065&extension=ts",
    "source_group": "UK┃ UEFA EVENTS"
+  },
+  {
+   "name": "Server 4 - 8K - BEIN SPORTS 1 ENGLISH SD",
+   "server": "Server 4",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178421.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 5 - 8K - BEIN SPORTS 1 ENGLISH ʰᵉᵛᶜ",
+   "server": "Server 5",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178391.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 6 - 8K - BEIN SPORTS 1 ENGLISH ᴴᴰ",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178441.ts",
+   "source_group": "BEIN SPORTS 8K"
   }
  ],
  "espn-401881727": [
@@ -2270,6 +3082,44 @@
    "source_group": "DE ✨ DAZN FUSSBALL LIGA"
   }
  ],
+ "ontv-8c042bf59df8": [
+  {
+   "name": "Server 1 - FR┃ DAZN LIGUE 1 - 1 FHD",
+   "server": "Server 1",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/941498.ts",
+   "source_group": "FR┃ DAZN LIGUE 1"
+  },
+  {
+   "name": "Server 2 - FR┃ DAZN LIGUE 1 - 1 FHD",
+   "server": "Server 2",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:AE:6D:05&stream=941498&extension=ts",
+   "source_group": "FR┃ DAZN LIGUE 1"
+  },
+  {
+   "name": "Server 3 - FR┃ DAZN LIGUE 1 - 2 FHD",
+   "server": "Server 3",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/941499.ts",
+   "source_group": "FR┃ DAZN LIGUE 1"
+  },
+  {
+   "name": "Server 4 - FR┃ DAZN LIGUE 1 - 2 FHD",
+   "server": "Server 4",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:AE:6D:05&stream=941499&extension=ts",
+   "source_group": "FR┃ DAZN LIGUE 1"
+  },
+  {
+   "name": "Server 5 - FR┃ DAZN LIGUE 1 - 3 FHD",
+   "server": "Server 5",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/941500.ts",
+   "source_group": "FR┃ DAZN LIGUE 1"
+  },
+  {
+   "name": "Server 6 - FR┃ DAZN LIGUE 1 - 3 FHD",
+   "server": "Server 6",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:AE:6D:05&stream=941500&extension=ts",
+   "source_group": "FR┃ DAZN LIGUE 1"
+  }
+ ],
  "espn-401876370": [
   {
    "name": "Server 1 - FR┃ DAZN LIGUE 1 - 1 FHD",
@@ -2316,34 +3166,22 @@
    "source_group": "GR • Αθλητικά | SPORTS"
   },
   {
-   "name": "Server 2 - COSMOTE SPORT 1 FHD",
+   "name": "Server 2 - COSMOTE SPORT 2 FHD",
    "server": "Server 2",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927175&extension=ts",
-   "source_group": "GR ✨ Αθλητικά | SPORTS"
-  },
-  {
-   "name": "Server 3 - COSMOTE SPORT 1 FHD",
-   "server": "Server 3",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=927175&extension=ts",
-   "source_group": "GR ✨ Αθλητικά | SPORTS"
-  },
-  {
-   "name": "Server 4 - COSMOTE SPORT 2 FHD",
-   "server": "Server 4",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103324&extension=ts",
    "source_group": "GR • Αθλητικά | SPORTS"
   },
   {
-   "name": "Server 5 - COSMOTE SPORT 2 FHD",
-   "server": "Server 5",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927173&extension=ts",
-   "source_group": "GR ✨ Αθλητικά | SPORTS"
+   "name": "Server 3 - COSMOTE SPORT 3 FHD",
+   "server": "Server 3",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103322&extension=ts",
+   "source_group": "GR • Αθλητικά | SPORTS"
   },
   {
-   "name": "Server 6 - COSMOTE SPORT 2 FHD",
-   "server": "Server 6",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=927173&extension=ts",
-   "source_group": "GR ✨ Αθλητικά | SPORTS"
+   "name": "Server 4 - COSMOTE SPORT 4 FHD",
+   "server": "Server 4",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103320&extension=ts",
+   "source_group": "GR • Αθλητικά | SPORTS"
   }
  ],
  "anant-9ceb9651d73a": [
@@ -2392,6 +3230,20 @@
    "source_group": "UK┃ LIVE FOOTBALL"
   }
  ],
+ "ontv-efcc5648da74": [
+  {
+   "name": "Server 1 - UK┃ SERIE A - COMO FHD",
+   "server": "Server 1",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314049.ts",
+   "source_group": "UK┃ SERIE A TEAMS"
+  },
+  {
+   "name": "Server 2 - UK┃ SERIE A - JUVENTUS FHD",
+   "server": "Server 2",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314054.ts",
+   "source_group": "UK┃ SERIE A TEAMS"
+  }
+ ],
  "2482286": [
   {
    "name": "Server 1 - UK┃ SERIE A - LECCE FHD",
@@ -2404,6 +3256,26 @@
    "server": "Server 2",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314063.ts",
    "source_group": "UK┃ SERIE A TEAMS"
+  }
+ ],
+ "ontv-c40d386e60c1": [
+  {
+   "name": "Server 1 - ES: ESPN DEPORTES",
+   "server": "Server 1",
+   "url": "http://neodneoxqha.top:8080/live/8071778519686/83d2cb6c8bd6/5605.ts",
+   "source_group": "ES | DEPORTES"
+  },
+  {
+   "name": "Server 2 - ES: ESPN DEPORTES",
+   "server": "Server 2",
+   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/280.ts",
+   "source_group": "ES | DEPORTES VIP"
+  },
+  {
+   "name": "Server 3 - ESPN",
+   "server": "Server 3",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665072&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
   }
  ],
  "playlist-6ea071c7d3a3": [
@@ -2442,6 +3314,44 @@
    "server": "Server 6",
    "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830047&extension=ts",
    "source_group": "UK┃ UEFA EVENTS"
+  }
+ ],
+ "espn-401900858": [
+  {
+   "name": "Server 1 - AR - SHAHID 1 HD",
+   "server": "Server 1",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334741.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 2 - AR - SHAHID 10 HD",
+   "server": "Server 2",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334732.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 3 - AR - SHAHID 11 HD",
+   "server": "Server 3",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334731.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 4 - AR - SHAHID 12 HD",
+   "server": "Server 4",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334730.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 5 - AR - SHAHID 2 HD",
+   "server": "Server 5",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334740.ts",
+   "source_group": "SHAHID SPORTS LIVE"
+  },
+  {
+   "name": "Server 6 - AR - SHAHID 3 HD",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334739.ts",
+   "source_group": "SHAHID SPORTS LIVE"
   }
  ],
  "espn-401884705": [
@@ -2502,10 +3412,10 @@
    "source_group": "UK┃ LIVE FOOTBALL"
   },
   {
-   "name": "Server 4 - DE: SKY SPORT PREMIER LEAGUE",
+   "name": "Server 4 - DE - SKY SPORT PREMIER LEAGUE FHD",
    "server": "Server 4",
-   "url": "http://neodneoxqha.top:8080/live/8071778519686/83d2cb6c8bd6/61438.ts",
-   "source_group": "DE | MIX SPORT"
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/750142.ts",
+   "source_group": "DE SPORT"
   },
   {
    "name": "Server 5 - DE: SKY SPORT PREMIER LEAGUE",
@@ -2598,60 +3508,78 @@
  ],
  "espn-401875513": [
   {
-   "name": "Server 1 - NL: ZIGGO SPORT",
+   "name": "Server 1 - NL - ZIGGO SPORT 2 HD",
    "server": "Server 1",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/128986.ts",
-   "source_group": "NL | SPORT VIP"
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891269.ts",
+   "source_group": "NL SPORT"
   },
   {
-   "name": "Server 2 - NL: ZIGGO SPORT 2",
+   "name": "Server 2 - NL - ZIGGO SPORT 3 HD",
    "server": "Server 2",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/128987.ts",
-   "source_group": "NL | SPORT VIP"
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891268.ts",
+   "source_group": "NL SPORT"
   },
   {
-   "name": "Server 3 - NL: ZIGGO SPORT 5",
+   "name": "Server 3 - NL - ZIGGO SPORT 4 HD",
    "server": "Server 3",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/128995.ts",
-   "source_group": "NL | SPORT VIP"
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891267.ts",
+   "source_group": "NL SPORT"
+  },
+  {
+   "name": "Server 4 - NL - ZIGGO SPORT 5 HD",
+   "server": "Server 4",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891266.ts",
+   "source_group": "NL SPORT"
+  },
+  {
+   "name": "Server 5 - NL - ZIGGO SPORT 6 HD",
+   "server": "Server 5",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891263.ts",
+   "source_group": "NL SPORT"
+  },
+  {
+   "name": "Server 6 - NL - ZIGGO SPORT HD ◉",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891271.ts",
+   "source_group": "NL SPORT"
   }
  ],
  "espn-401885371": [
   {
-   "name": "Server 1 - CH: SWISS SPORT TV",
+   "name": "Server 1 - AR - NEW LIBYA SPORT TV LQ",
    "server": "Server 1",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/924584.ts",
+   "source_group": "SPORT FULL SD"
+  },
+  {
+   "name": "Server 2 - AR - OMAN SPORT TV",
+   "server": "Server 2",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/584469.ts",
+   "source_group": "AR SPORT"
+  },
+  {
+   "name": "Server 3 - CH: SWISS SPORT TV",
+   "server": "Server 3",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=871529&extension=ts",
    "source_group": "CH • MYSPORT EVENT"
   },
   {
-   "name": "Server 2 - EXYU: SPORT TV 1",
-   "server": "Server 2",
+   "name": "Server 4 - EXYU: SPORT TV 1",
+   "server": "Server 4",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts",
    "source_group": "EXYU | SPORT VIP"
   },
   {
-   "name": "Server 3 - EXYU: SPORT TV 2",
-   "server": "Server 3",
+   "name": "Server 5 - EXYU: SPORT TV 2",
+   "server": "Server 5",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144558.ts",
    "source_group": "EXYU | SPORT VIP"
   },
   {
-   "name": "Server 4 - EXYU: SPORT TV 3",
-   "server": "Server 4",
+   "name": "Server 6 - EXYU: SPORT TV 3",
+   "server": "Server 6",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144559.ts",
    "source_group": "EXYU | SPORT VIP"
-  },
-  {
-   "name": "Server 5 - PT: SPORT TV +",
-   "server": "Server 5",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/99483.ts",
-   "source_group": "PT | ESPORTES VIP"
-  },
-  {
-   "name": "Server 6 - PT: SPORT TV 1",
-   "server": "Server 6",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/99484.ts",
-   "source_group": "PT | ESPORTES VIP"
   }
  ],
  "espn-401881729": [
@@ -2802,34 +3730,22 @@
    "source_group": "ᴅᴇ • CHAMPIONS LEAGUE"
   },
   {
-   "name": "Server 2 - BLUE SPORT 1",
+   "name": "Server 2 - BLUE SPORT 10",
    "server": "Server 2",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=860029&extension=ts",
-   "source_group": "DE ✨ CHAMPIONS LEAGUE"
-  },
-  {
-   "name": "Server 3 - BLUE SPORT 1",
-   "server": "Server 3",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=860029&extension=ts",
-   "source_group": "DE ✨ CHAMPIONS LEAGUE"
-  },
-  {
-   "name": "Server 4 - BLUE SPORT 10",
-   "server": "Server 4",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=706397&extension=ts",
    "source_group": "ᴅᴇ • CHAMPIONS LEAGUE"
   },
   {
-   "name": "Server 5 - BLUE SPORT 10",
-   "server": "Server 5",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=860020&extension=ts",
-   "source_group": "DE ✨ CHAMPIONS LEAGUE"
+   "name": "Server 3 - BLUE SPORT 2",
+   "server": "Server 3",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=706405&extension=ts",
+   "source_group": "ᴅᴇ • CHAMPIONS LEAGUE"
   },
   {
-   "name": "Server 6 - BLUE SPORT 10",
-   "server": "Server 6",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=860020&extension=ts",
-   "source_group": "DE ✨ CHAMPIONS LEAGUE"
+   "name": "Server 4 - BLUE SPORT 3",
+   "server": "Server 4",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=706404&extension=ts",
+   "source_group": "ᴅᴇ • CHAMPIONS LEAGUE"
   }
  ],
  "espn-401876376": [
@@ -3212,6 +4128,44 @@
    "source_group": "UK┃ LIVE FOOTBALL"
   }
  ],
+ "ontv-78a621059d13": [
+  {
+   "name": "Server 1 - UK┃ LA LIGA - CELTA VIGO FHD",
+   "server": "Server 1",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314028.ts",
+   "source_group": "UK┃ LA LIGA TEAMS"
+  },
+  {
+   "name": "Server 2 - UK┃ LA LIGA - CELTA VIGO FHD",
+   "server": "Server 2",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1314028&extension=ts",
+   "source_group": "UK┃ LA LIGA TEAMS"
+  },
+  {
+   "name": "Server 3 - UK┃ LA LIGA - CELTA VIGO FHD",
+   "server": "Server 3",
+   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1314028&extension=ts",
+   "source_group": "UK┃ LA LIGA TEAMS"
+  },
+  {
+   "name": "Server 4 - DAZN LA LIGA 1",
+   "server": "Server 4",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897890&extension=ts",
+   "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+  },
+  {
+   "name": "Server 5 - DAZN LA LIGA 1",
+   "server": "Server 5",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+  },
+  {
+   "name": "Server 6 - DAZN LA LIGA 1",
+   "server": "Server 6",
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905924&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+  }
+ ],
  "espn-401883301": [
   {
    "name": "Server 1 - UK┃ LA LIGA - CELTA VIGO FHD",
@@ -3252,22 +4206,40 @@
  ],
  "espn-401875515": [
   {
-   "name": "Server 1 - NL: ZIGGO SPORT",
+   "name": "Server 1 - NL - ZIGGO SPORT 2 HD",
    "server": "Server 1",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/128986.ts",
-   "source_group": "NL | SPORT VIP"
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891269.ts",
+   "source_group": "NL SPORT"
   },
   {
-   "name": "Server 2 - NL: ZIGGO SPORT 2",
+   "name": "Server 2 - NL - ZIGGO SPORT 3 HD",
    "server": "Server 2",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/128987.ts",
-   "source_group": "NL | SPORT VIP"
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891268.ts",
+   "source_group": "NL SPORT"
   },
   {
-   "name": "Server 3 - NL: ZIGGO SPORT 5",
+   "name": "Server 3 - NL - ZIGGO SPORT 4 HD",
    "server": "Server 3",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/128995.ts",
-   "source_group": "NL | SPORT VIP"
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891267.ts",
+   "source_group": "NL SPORT"
+  },
+  {
+   "name": "Server 4 - NL - ZIGGO SPORT 5 HD",
+   "server": "Server 4",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891266.ts",
+   "source_group": "NL SPORT"
+  },
+  {
+   "name": "Server 5 - NL - ZIGGO SPORT 6 HD",
+   "server": "Server 5",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891263.ts",
+   "source_group": "NL SPORT"
+  },
+  {
+   "name": "Server 6 - NL - ZIGGO SPORT HD ◉",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891271.ts",
+   "source_group": "NL SPORT"
   }
  ],
  "espn-401882775": [
@@ -3310,40 +4282,40 @@
  ],
  "espn-401885372": [
   {
-   "name": "Server 1 - CH: SWISS SPORT TV",
+   "name": "Server 1 - AR - NEW LIBYA SPORT TV LQ",
    "server": "Server 1",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/924584.ts",
+   "source_group": "SPORT FULL SD"
+  },
+  {
+   "name": "Server 2 - AR - OMAN SPORT TV",
+   "server": "Server 2",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/584469.ts",
+   "source_group": "AR SPORT"
+  },
+  {
+   "name": "Server 3 - CH: SWISS SPORT TV",
+   "server": "Server 3",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=871529&extension=ts",
    "source_group": "CH • MYSPORT EVENT"
   },
   {
-   "name": "Server 2 - EXYU: SPORT TV 1",
-   "server": "Server 2",
+   "name": "Server 4 - EXYU: SPORT TV 1",
+   "server": "Server 4",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts",
    "source_group": "EXYU | SPORT VIP"
   },
   {
-   "name": "Server 3 - EXYU: SPORT TV 2",
-   "server": "Server 3",
+   "name": "Server 5 - EXYU: SPORT TV 2",
+   "server": "Server 5",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144558.ts",
    "source_group": "EXYU | SPORT VIP"
   },
   {
-   "name": "Server 4 - EXYU: SPORT TV 3",
-   "server": "Server 4",
+   "name": "Server 6 - EXYU: SPORT TV 3",
+   "server": "Server 6",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144559.ts",
    "source_group": "EXYU | SPORT VIP"
-  },
-  {
-   "name": "Server 5 - PT: SPORT TV +",
-   "server": "Server 5",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/99483.ts",
-   "source_group": "PT | ESPORTES VIP"
-  },
-  {
-   "name": "Server 6 - PT: SPORT TV 1",
-   "server": "Server 6",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/99484.ts",
-   "source_group": "PT | ESPORTES VIP"
   }
  ],
  "espn-401938808": [
@@ -3384,6 +4356,20 @@
    "server": "Server 4",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/861601.ts",
    "source_group": "USA┃ MLS APPLE TV+"
+  }
+ ],
+ "ontv-1e2dec9033a6": [
+  {
+   "name": "Server 1 - FOX SPORTS 2 (FS2)",
+   "server": "Server 1",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665068&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
+  },
+  {
+   "name": "Server 2 - TUDN 4K (R)",
+   "server": "Server 2",
+   "url": "http://go.iptvhn.net:25461/live/192/1922021/1980.ts",
+   "source_group": "DEPORTES HD"
   }
  ],
  "espn-401938810": [
@@ -3608,6 +4594,20 @@
    "source_group": "BE┃ DAZN SPORT"
   }
  ],
+ "ontv-a5853c0ae669": [
+  {
+   "name": "Server 1 - FOX SPORTS 1 (FS1)",
+   "server": "Server 1",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665069&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
+  },
+  {
+   "name": "Server 2 - FOX SPORTS 2 (FS2)",
+   "server": "Server 2",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665068&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
+  }
+ ],
  "espn-401877518": [
   {
    "name": "Server 1 - BE┃ DAZN 1 FHD (FR)",
@@ -3696,6 +4696,230 @@
    "server": "Server 2",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665069&extension=ts",
    "source_group": "VIP • SPORT EU/MIX"
+  },
+  {
+   "name": "Server 3 - FOX SPORTS 2 (FS2)",
+   "server": "Server 3",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665068&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX"
+  }
+ ],
+ "espn-401888222": [
+  {
+   "name": "Server 1 - 8K - BEIN SPORTS 1 ENGLISH SD",
+   "server": "Server 1",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178421.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 2 - 8K - BEIN SPORTS 1 ENGLISH ʰᵉᵛᶜ",
+   "server": "Server 2",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178391.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 3 - 8K - BEIN SPORTS 1 ENGLISH ᴴᴰ",
+   "server": "Server 3",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178441.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 4 - 8K - BEIN SPORTS 1 ENGLISH ᴿᴬᵂ",
+   "server": "Server 4",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178374.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 5 - 8K - BEIN SPORTS 1 LQ",
+   "server": "Server 5",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178416.ts",
+   "source_group": "BEIN SPORTS 8K"
+  },
+  {
+   "name": "Server 6 - 8K - BEIN SPORTS 1 SD",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178433.ts",
+   "source_group": "BEIN SPORTS 8K"
+  }
+ ],
+ "anant-235a28052b98": [
+  {
+   "name": "Server 1 - UEFA | 17 - Sunderland vs Jagiellonia Białystok 20:00pm",
+   "server": "Server 1",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/830052.ts",
+   "source_group": "UK┃ UEFA EVENTS"
+  },
+  {
+   "name": "Server 2 - UEFA | 17 - Sunderland vs Jagiellonia Białystok 20:00pm",
+   "server": "Server 2",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830052&extension=ts",
+   "source_group": "UK┃ UEFA EVENTS"
+  },
+  {
+   "name": "Server 3 - UEFA | 17 - Sunderland vs Jagiellonia Białystok 20:00pm",
+   "server": "Server 3",
+   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830052&extension=ts",
+   "source_group": "UK┃ UEFA EVENTS"
+  },
+  {
+   "name": "Server 4 - UK┃ UEFA EVENT | 21 - CELJE VS JAGIELLONIA 17:45",
+   "server": "Server 4",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/830048.ts",
+   "source_group": "UK┃ UEFA EVENTS"
+  },
+  {
+   "name": "Server 5 - UK┃ UEFA EVENT | 21 - CELJE VS JAGIELLONIA 17:45",
+   "server": "Server 5",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830048&extension=ts",
+   "source_group": "UK┃ UEFA EVENTS"
+  },
+  {
+   "name": "Server 6 - UK┃ UEFA EVENT | 21 - CELJE VS JAGIELLONIA 17:45",
+   "server": "Server 6",
+   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830048&extension=ts",
+   "source_group": "UK┃ UEFA EVENTS"
+  }
+ ],
+ "espn-401875514": [
+  {
+   "name": "Server 1 - NL - ZIGGO SPORT 2 HD",
+   "server": "Server 1",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891269.ts",
+   "source_group": "NL SPORT"
+  },
+  {
+   "name": "Server 2 - NL - ZIGGO SPORT 3 HD",
+   "server": "Server 2",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891268.ts",
+   "source_group": "NL SPORT"
+  },
+  {
+   "name": "Server 3 - NL - ZIGGO SPORT 4 HD",
+   "server": "Server 3",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891267.ts",
+   "source_group": "NL SPORT"
+  },
+  {
+   "name": "Server 4 - NL - ZIGGO SPORT 5 HD",
+   "server": "Server 4",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891266.ts",
+   "source_group": "NL SPORT"
+  },
+  {
+   "name": "Server 5 - NL - ZIGGO SPORT 6 HD",
+   "server": "Server 5",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891263.ts",
+   "source_group": "NL SPORT"
+  },
+  {
+   "name": "Server 6 - NL - ZIGGO SPORT HD ◉",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891271.ts",
+   "source_group": "NL SPORT"
+  }
+ ],
+ "espn-401875007": [
+  {
+   "name": "Server 1 - UK┃ SERIE A - AS ROMA FHD",
+   "server": "Server 1",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314060.ts",
+   "source_group": "UK┃ SERIE A TEAMS"
+  },
+  {
+   "name": "Server 2 - UK┃ SERIE A - LAZIO FHD",
+   "server": "Server 2",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314055.ts",
+   "source_group": "UK┃ SERIE A TEAMS"
+  }
+ ],
+ "espn-401925390": [
+  {
+   "name": "Server 1 - WC┃ STAR SPORTS 1 HD",
+   "server": "Server 1",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/809383.ts",
+   "source_group": "WORLD CRICKET"
+  },
+  {
+   "name": "Server 2 - WC┃ STAR SPORTS 2 HD",
+   "server": "Server 2",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/809384.ts",
+   "source_group": "WORLD CRICKET"
+  }
+ ],
+ "espn-401902847": [
+  {
+   "name": "Server 1 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
+   "server": "Server 1",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1313094.ts",
+   "source_group": "UK┃ LIVE FOOTBALL"
+  },
+  {
+   "name": "Server 2 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
+   "server": "Server 2",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1313094&extension=ts",
+   "source_group": "UK┃ LIVE FOOTBALL"
+  },
+  {
+   "name": "Server 3 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
+   "server": "Server 3",
+   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1313094&extension=ts",
+   "source_group": "UK┃ LIVE FOOTBALL"
+  },
+  {
+   "name": "Server 4 - Live Football 10: Chelsea vs Manchester City 13:30 pm",
+   "server": "Server 4",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1313096.ts",
+   "source_group": "UK┃ LIVE FOOTBALL"
+  },
+  {
+   "name": "Server 5 - Live Football 10: Chelsea vs Manchester City 13:30 pm",
+   "server": "Server 5",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1313096&extension=ts",
+   "source_group": "UK┃ LIVE FOOTBALL"
+  },
+  {
+   "name": "Server 6 - Live Football 10: Chelsea vs Manchester City 13:30 pm",
+   "server": "Server 6",
+   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1313096&extension=ts",
+   "source_group": "UK┃ LIVE FOOTBALL"
+  }
+ ],
+ "espn-401902850": [
+  {
+   "name": "Server 1 - UEFA | 22 - Brighton & Hove Albion vs Universitatea Craiova 17:45pm",
+   "server": "Server 1",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/830047.ts",
+   "source_group": "UK┃ UEFA EVENTS"
+  },
+  {
+   "name": "Server 2 - UEFA | 22 - Brighton & Hove Albion vs Universitatea Craiova 17:45pm",
+   "server": "Server 2",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830047&extension=ts",
+   "source_group": "UK┃ UEFA EVENTS"
+  },
+  {
+   "name": "Server 3 - UEFA | 22 - Brighton & Hove Albion vs Universitatea Craiova 17:45pm",
+   "server": "Server 3",
+   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830047&extension=ts",
+   "source_group": "UK┃ UEFA EVENTS"
+  },
+  {
+   "name": "Server 4 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
+   "server": "Server 4",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1313094.ts",
+   "source_group": "UK┃ LIVE FOOTBALL"
+  },
+  {
+   "name": "Server 5 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
+   "server": "Server 5",
+   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1313094&extension=ts",
+   "source_group": "UK┃ LIVE FOOTBALL"
+  },
+  {
+   "name": "Server 6 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
+   "server": "Server 6",
+   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1313094&extension=ts",
+   "source_group": "UK┃ LIVE FOOTBALL"
   }
  ],
  "2399223": [
@@ -3728,6 +4952,12 @@
    "server": "Server 5",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/2453906.ts",
    "source_group": "DK┃ SPORT"
+  },
+  {
+   "name": "Server 6 - NL - VIAPLAY TV HD",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196202.ts",
+   "source_group": "NL VIAPLAY SPORT"
   }
  ],
  "2399224": [
@@ -3760,6 +4990,12 @@
    "server": "Server 5",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/2453906.ts",
    "source_group": "DK┃ SPORT"
+  },
+  {
+   "name": "Server 6 - NL - VIAPLAY TV HD",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196202.ts",
+   "source_group": "NL VIAPLAY SPORT"
   }
  ],
  "2399225": [
@@ -3792,206 +5028,19 @@
    "server": "Server 5",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/2453906.ts",
    "source_group": "DK┃ SPORT"
-  }
- ],
- "xoilacz-e9be3e1b3dc0": [
-  {
-   "name": "18:00 - 11/12 - ASEB SPORTS CLUB VS GIRIJANANDA SPORTING CLUB - HD 1",
-   "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel18.flv?wsSecret=8aa62c228bfc5123f3bf8cf82752a755&wsABSTime=1797027625",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel18/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-83fcf110ab4e": [
-  {
-   "name": "18:00 - 11/12 - EMPOLI YOUTH VS TORINO U20 - HD 1",
-   "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=10d8a47f2a6226f4b9931b45db4f5e3f&wsABSTime=1797027715",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-c9bed7a75c29": [
-  {
-   "name": "18:30 - 11/12 - YUZHONG VS ZHONGXIAN FENGYAN - HD 1",
-   "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=263c715e9bbd1006b8785dd5d0a58ce1&wsABSTime=1797028045",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "espn-401900857": [
-  {
-   "name": "Server 1 - 18:40 - 11/12 - AL QADSIAH VS AL FATEH - FABIO",
-   "server": "Server 1",
-   "url": "https://live3979.zundrixmediapipeline.com/live/channel2.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football"
   },
   {
-   "name": "Server 2 - 18:40 - 11/12 - AL QADSIAH VS AL FATEH - HD FABIO",
-   "server": "Server 2",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796984387-0-0-d92dac8f5f34eebfa8489d3b4b9c7fcc",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football"
-  },
-  {
-   "name": "Server 3 - Al Qadsiah vs Al Fateh [7:40 AM ET]",
-   "server": "Server 3",
-   "url": "http://193.47.62.59/hls/TTTTAAAAQ.m3u8",
-   "headers": {
-    "Referer": "http://www.fawanews.sc/",
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-   },
-   "source_group": "Saudi Premier League"
-  }
- ],
- "xoilacz-9c4d215694b4": [
-  {
-   "name": "Server 1 - 19:00 - 11/12 - AL KARKH VS AL-MINAA SC - HD OLER",
-   "server": "Server 1",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-28.flv?auth_key=3000001796984379-0-0-d2610498cd43c2a0cd89daf91e2d8783",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football"
-  },
-  {
-   "name": "Server 2 - 19:00 - 11/12 - AL KARKH VS AL-MINAA SC - OLER",
-   "server": "Server 2",
-   "url": "https://live3979.zundrixmediapipeline.com/live/channel28.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football"
-  }
- ],
- "xoilacz-5766c6777f9b": [
-  {
-   "name": "19:00 - 11/12 - FC FERONIKELI 74 VS KF DRENICA SKENDERAJ - HD 1",
-   "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel11.flv?wsSecret=742fe5945046a8bfd7dc71ac32d1f75e&wsABSTime=1797027721",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-ce1ef528bfaa": [
-  {
-   "name": "19:00 - 11/12 - HAPOEL PETAH TIKVA VS IRONI TIBERIAS - HD 1",
-   "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=e330029137ac05420688dfbc0cc41e39&wsABSTime=1797027766",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-d7d7e25c5ff7": [
-  {
-   "name": "19:00 - 11/12 - PERSIKAD DEPOK VS PSMS MEDAN - HD 1",
-   "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel13.flv?wsSecret=a533fa0407a74e2e7882f29e346f55c9&wsABSTime=1797027918",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-ec491b59bcff": [
-  {
-   "name": "19:00 - 11/12 - PSIS SEMARANG VS PERSIKU KUDUS - HD 1",
-   "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=8a4e6f25c084c7356425ddd03f3edfce&wsABSTime=1797027935",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "playlist-af39a6a0448f": [
-  {
-   "name": "Soccer | Peru vs Panama",
-   "server": "Soccer",
-   "url": "https://tedesco.formaturamaxi.com.br/peru.m3u8"
-  }
- ],
- "xoilacz-8f563bc18cfe": [
-  {
-   "name": "19:10 - 11/12 - AL-ANWAR CLUB VS AL OKHDOOD - HD 1",
-   "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel20.flv?wsSecret=7e6a5fdfa02877ecc60b2d1229174455&wsABSTime=1797027565",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel20/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-4a673bddb7e6": [
-  {
-   "name": "19:30 - 11/12 - BESA KAVAJE VS BESELIDHJA LEZHE - HD 1",
-   "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=399ce13677fd088689e45f2d17783f50&wsABSTime=1797027647",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-d9a7e70d0fde": [
-  {
-   "name": "19:30 - 11/12 - ETHIOPIA NIGD BANK VS HALABA CITY - HD 1",
-   "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=cd72ab35156dafe3f65607ab1d2cbeca&wsABSTime=1797027719",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
- "xoilacz-b78325c204c6": [
-  {
-   "name": "Server 1 - 19:30 - 11/12 - FK GILAN GABALA VS FK KAPAZ GANCA - HD RAVEN",
-   "server": "Server 1",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796984538-0-0-32b2a5d8615f799f5f4fa8ce3894ed9c",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football"
-  },
-  {
-   "name": "Server 2 - 19:30 - 11/12 - FK GILAN GABALA VS FK KAPAZ GANCA - RAVEN",
-   "server": "Server 2",
-   "url": "https://live3979.zundrixmediapipeline.com/live/channel21.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football"
+   "name": "Server 6 - NL - VIAPLAY TV HD",
+   "server": "Server 6",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196202.ts",
+   "source_group": "NL VIAPLAY SPORT"
   }
  ],
  "xoilacz-ec6392173d18": [
   {
    "name": "19:45 - 11/12 - KEDAH FA VS AAK-UNISEL - HD 1",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=816efaa8068ef5363ddfbb03dd6f6218&wsABSTime=1797027794",
+   "url": "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=3b10a5d102269aa955b349fa2d0599f1&wsABSTime=1797031374",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4002,7 +5051,7 @@
   {
    "name": "19:45 - 11/12 - SAHAM SC VS AL-NASR(OMA) - HD 1",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=81246091ea0e53e50823012724c42e94&wsABSTime=1797027945",
+   "url": "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=7536829438fe7d3e53b92331f3b0837c&wsABSTime=1797031499",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4013,7 +5062,7 @@
   {
    "name": "20:00 - 11/12 - AL BIDDA SC VS AL WAAB SC - HD 1",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=86c287eec1ea1d711ed93f10cbbe7884&wsABSTime=1797027566",
+   "url": "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=366a1725887400536139818af3202aa7&wsABSTime=1797031170",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4024,7 +5073,7 @@
   {
    "name": "Server 1 - 20:00 - 11/12 - AL-BAQS VS AL HUSSEIN SC - HD TOM",
    "server": "Server 1",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796984371-0-0-903d31cd29b665e2dcd6bfbd90390bb4",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796987976-0-0-3625afcf05b52b1171c408ac031d61c4",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4046,7 +5095,7 @@
   {
    "name": "20:00 - 11/12 - ALBINOLEFFE YOUTH VS MONZA U19 - HD 1",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=f45a84cb0db5dbc2cab6d8b2e31168ea&wsABSTime=1797027590",
+   "url": "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=48129affd87a074152c342152a9177c8&wsABSTime=1797031192",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4057,40 +5106,18 @@
   {
    "name": "20:00 - 11/12 - HAWASSA CITY VS ETHIO ELECTRIC FC - HD 1",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=43e28f0dd8dd62d1e17a43f4bbec3b5a&wsABSTime=1797027769",
+   "url": "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=bd76e303e4aa2101e383641c85f84a77&wsABSTime=1797031353",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
   }
  ],
- "xoilacz-8145d53bfe78": [
-  {
-   "name": "Server 1 - 20:00 - 11/12 - TERENGGANU FC VS KELANTAN RED WARRIOR - HD KEN",
-   "server": "Server 1",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-18.flv?auth_key=3000001796984806-0-0-8ea54b3d16234013cb40cb216b01afd9",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football"
-  },
-  {
-   "name": "Server 2 - 20:00 - 11/12 - TERENGGANU FC VS KELANTAN RED WARRIOR - KEN",
-   "server": "Server 2",
-   "url": "https://live3979.zundrixmediapipeline.com/live/channel18.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football"
-  }
- ],
  "xoilacz-5118ef064d64": [
   {
    "name": "Server 1 - 20:55 - 11/12 - OMAN CLUB VS SOHAR SC - HD LOGAN",
    "server": "Server 1",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-23.flv?auth_key=3000001796984715-0-0-bbfec4c554a1d43285e26792d58c0e49",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-23.flv?auth_key=3000001796988277-0-0-15abd5b1151788676934bcd74920b8c5",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4108,22 +5135,11 @@
    "source_group": "Football"
   }
  ],
- "xoilacz-8ae8fa7903c2": [
-  {
-   "name": "21:00 - 11/12 - ARDA VS HEBAR PAZARDZHIK - HD ASTRA",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-11.flv?auth_key=3000001796984422-0-0-372b2c686e8161d1f7623d6ed77de5a3",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
  "xoilacz-c717d3fc991c": [
   {
    "name": "21:15 - 11/12 - DUHOK VS NAFT MISSAN - HD 1",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel18.flv?wsSecret=7c841606f9adcc4fc985dc1cc60f3ea3&wsABSTime=1797027709",
+   "url": "https://live1.quickscoreboardz.com/live/channel18.flv?wsSecret=c3df98da4398480d2fb7763fd5eb6dbb&wsABSTime=1797031297",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel18/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4134,7 +5150,7 @@
   {
    "name": "Server 1 - 21:35 - 11/12 - HAJER VS AL-OROBAH FC - HD ZANE",
    "server": "Server 1",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-22.flv?auth_key=3000001796984567-0-0-6cb03d58afa588016f5af723476c0659",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-22.flv?auth_key=3000001796988152-0-0-d42a797fe4e848eab60de7ccee96f291",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4152,33 +5168,11 @@
    "source_group": "Football"
   }
  ],
- "espn-401900859": [
-  {
-   "name": "Server 1 - 21:50 - 11/12 - AL KHOLOOD VS AL HILAL - HD MAX",
-   "server": "Server 1",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-6.flv?auth_key=3000001796984384-0-0-2f47981d7d8f6bb44e59b0b777091721",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football"
-  },
-  {
-   "name": "Server 2 - 21:50 - 11/12 - AL KHOLOOD VS AL HILAL - MAX",
-   "server": "Server 2",
-   "url": "https://live3979.zundrixmediapipeline.com/live/channel6.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football"
-  }
- ],
  "xoilacz-8a4739a2aed3": [
   {
    "name": "22:00 - 11/12 - CS DINAMO BUCURESTI VS CETATE SUCEAVA - HD 1",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=2483574405a5a4b38c228ea962f5c192&wsABSTime=1797027692",
+   "url": "https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=4d89716306c29b97e7ebb1ea67e5e928&wsABSTime=1797031285",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4189,7 +5183,7 @@
   {
    "name": "22:00 - 11/12 - FLAMURTARI VS POGRADECI - HD 1",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=3be0ecb13be21749c9e6db78dd86a2b0&wsABSTime=1797027735",
+   "url": "https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=067c9e75240dad9ccdb84e9dc306fa81&wsABSTime=1797031322",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4200,7 +5194,7 @@
   {
    "name": "22:00 - 11/12 - MELKA NONO VS ARBAMINCH KETEMA - HD 1",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel13.flv?wsSecret=42fe17eb82665e4189f93852ebfc64be&wsABSTime=1797027822",
+   "url": "https://live1.quickscoreboardz.com/live/channel13.flv?wsSecret=a82b7459210f9bce4a9525fb599260f5&wsABSTime=1797031395",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4221,7 +5215,7 @@
   {
    "name": "Server 2 - 22:00 - 11/12 - NAJMA MANAMA VS AL-ITTIFAQ - HD FELIX",
    "server": "Server 2",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796984657-0-0-38f33bc7014c4393714f4af85b599e7a",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796988224-0-0-f36997c2db8b3202d46699af359df51b",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4231,20 +5225,31 @@
  ],
  "xoilacz-1ff0227c06f1": [
   {
-   "name": "22:10 - 11/12 - BAHLA SC VS FANJA SC - HD HIRO",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-14.flv?auth_key=3000001796984434-0-0-1d1ad903c37a316461570eacc3cde251",
+   "name": "Server 1 - 22:10 - 11/12 - BAHLA SC VS FANJA SC - HD HIRO",
+   "server": "Server 1",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-14.flv?auth_key=3000001796988032-0-0-27724b090adf690fab12281e6256bb08",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
+   },
+   "source_group": "Football"
+  },
+  {
+   "name": "Server 2 - 22:10 - 11/12 - BAHLA SC VS FANJA SC - HIRO",
+   "server": "Server 2",
+   "url": "https://live3979.zundrixmediapipeline.com/live/channel14.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football"
   }
  ],
  "xoilacz-2b8e5058034f": [
   {
    "name": "Server 1 - 23:00 - 11/12 - AL WEHDAT VS AL-SALT - HD RIO",
    "server": "Server 1",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-16.flv?auth_key=3000001796984392-0-0-37c9b61cee029cc00884076a306af1e2",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-16.flv?auth_key=3000001796987995-0-0-4b912a8eeaf0edf8033355c8ad34ce38",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4266,7 +5271,7 @@
   {
    "name": "23:00 - 11/12 - MOZAMBIQUE U17 VS ANGOLA U17 - HD 1",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=9ba07f774c7464ca22c5527d5d43214e&wsABSTime=1797027844",
+   "url": "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=f5d9facf8e91b64e7abcfd31db2d2a9c&wsABSTime=1797031412",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4277,7 +5282,7 @@
   {
    "name": "Server 1 - 23:30 - 11/12 - AL KARMA VS AL TALABA - HD SILVA",
    "server": "Server 1",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-20.flv?auth_key=3000001796984379-0-0-9ad1f2b057f997a6678b3bb68bb70e6e",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-20.flv?auth_key=3000001796987984-0-0-64208ea6bdd4d85f97ab97a31f25f244",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4295,22 +5300,11 @@
    "source_group": "Football"
   }
  ],
- "xoilacz-d0362463b435": [
-  {
-   "name": "00:00 - 12/12 - ANTALYASPOR VS MANISA FK - HD RAVEN",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796984411-0-0-38e4aff5fe4ca1659fc30447c6f344f4",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
  "xoilacz-cfffc04694ce": [
   {
    "name": "00:00 - 12/12 - BBTS PODBESKIDZIE VS MIEDZ LEGNICA - HD 1",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=72afc3271e5cc549cb3e15f656a1b680&wsABSTime=1797027636",
+   "url": "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=0bc658dfde6ab3330c1171876de18557&wsABSTime=1797031234",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4321,7 +5315,7 @@
   {
    "name": "Server 1 - 00:00 - 12/12 - CORUM FK VS AMEDSPOR - HD JOHAN",
    "server": "Server 1",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-12.flv?auth_key=3000001796984495-0-0-12fefb19a58f683710bc51896369a17c",
+   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-12.flv?auth_key=3000001796988088-0-0-c7803c4c0b7003aac40deed363aa5d99",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4339,22 +5333,11 @@
    "source_group": "Football"
   }
  ],
- "espn-401900860": [
-  {
-   "name": "00:30 - 12/12 - AL ITTIHAD(KSA) VS AL AHLI SC - HD KEN",
-   "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-18.flv?auth_key=3000001796984377-0-0-c3ba2be1a3d3a82f8790b27d540ae89c",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   }
-  }
- ],
  "xoilacz-54d7ac72a05a": [
   {
    "name": "00:30 - 12/12 - SKU ERTL GLAS AMSTETTEN VS KAPFENBERG SV 1919 - HD 1",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=5c9974d4e27d30ebadef35525e3ab6c5&wsABSTime=1797027978",
+   "url": "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=460b143111f2a7b26a47a9f0e6b4ba96&wsABSTime=1797031531",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4365,7 +5348,7 @@
   {
    "name": "00:30 - 12/12 - TRENKWALDER ADMIRA VS FAC WIEN - HD 1",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=51717866964a2174be865752feed443c&wsABSTime=1797028009",
+   "url": "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=3a2cad8cd08bb2d993b40d407aea8ea0&wsABSTime=1797031558",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4376,7 +5359,7 @@
   {
    "name": "01:00 - 12/12 - KACM MARRAKECH VS MOGHREB TETOUAN - HD 1",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel11.flv?wsSecret=3379ccba408d81343b0de38412dddd82&wsABSTime=1797027790",
+   "url": "https://live1.quickscoreboardz.com/live/channel11.flv?wsSecret=a66b5d3a5d85e0817abc44c84920c0a1&wsABSTime=1797031372",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4387,7 +5370,7 @@
   {
    "name": "02:00 - 12/12 - STADE LAVALLOIS VS USL DUNKERQUE - HD 1",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=63c04274e765c7091212c8d0c12e89ee&wsABSTime=1797027983",
+   "url": "https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=f270a3fbe1a6fb8acb099a524fa6aab4&wsABSTime=1797031535",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -4398,52 +5381,64 @@
   {
    "name": "02:30 - 12/12 - ARKA GDYNIA VS ODRA OPOLE - HD 1",
    "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=b71e4d7cd94c49dcdfa0f2fc69508d4c&wsABSTime=1797027618",
+   "url": "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=55d26a9a82061c284deeb510950dfdd9&wsABSTime=1797031216",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
   }
  ],
- "xoilacz-197a1cd9021a": [
+ "xoilacz-306f15a38923": [
   {
-   "name": "Server 1 - 02:30 - 12/12 - HAMBURGER SV VS SCHALKE 04 - BRADY",
-   "server": "Server 1",
-   "url": "https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=29eddb375eea8386f8172a66caba1133&wsABSTime=1797027764",
+   "name": "02:30 - 12/12 - ASK VOITSBERG VS BLAU WEISS LINZ - HD 1",
+   "server": "Football",
+   "url": "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=791aa436b53c2d6a9dafc9c8d1cd5bc4&wsABSTime=1797031223",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football"
-  },
-  {
-   "name": "Server 2 - 02:30 - 12/12 - HAMBURGER SV VS SCHALKE 04 - FILIP",
-   "server": "Server 2",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796984570-0-0-b348e22139f4cb6ccc84693c9755f4e1",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football"
-  },
-  {
-   "name": "Server 3 - 02:30 - 12/12 - HAMBURGER SV VS SCHALKE 04 - FULL HD BRADY",
-   "server": "Server 3",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-15.flv?auth_key=3000001796984571-0-0-2cf529f906120e7c823405f0c34c03ae",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football"
+   }
   }
  ],
- "xoilacz-c9660a94a913": [
+ "xoilacz-eb62486f0b16": [
   {
-   "name": "02:30 - 12/12 - LEGIA WARSZAWA VS POGON SZCZECIN - HD TONI",
+   "name": "02:45 - 12/12 - BANGOR FC VS LINFIELD FC - HD 1",
    "server": "Football",
-   "url": "https://live1920.myloventransitcdn.com/livecdn/channel-9.flv?auth_key=3000001796984613-0-0-c772e059002024826ef11afc31f07cca",
+   "url": "https://live1.quickscoreboardz.com/live/channel19.flv?wsSecret=51edaf6323cfcf1079cb5acc27ddbbfa&wsABSTime=1797031229",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel19/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
+ "xoilacz-9cd4129b008a": [
+  {
+   "name": "03:00 - 12/12 - NỮ PARIS FC VS NỮ MARSEILLE - HD 1",
+   "server": "Football",
+   "url": "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=4f0cebddbf0310c171718a22c549606d&wsABSTime=1797031456",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
+ "xoilacz-9e61e535cc73": [
+  {
+   "name": "03:00 - 12/12 - WYDAD TEMARA VS FUS RABAT - HD 1",
+   "server": "Football",
+   "url": "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=4e3c89d88c964eeaa45cbf6aeda25f4e&wsABSTime=1797031587",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   }
+  }
+ ],
+ "xoilacz-2f42d0cd8049": [
+  {
+   "name": "03:15 - 12/12 - SANT ANDREU VS AD ALCORCON - HD 1",
+   "server": "Football",
+   "url": "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=45678846c29fdecbfb895225c4aee4b9&wsABSTime=1797031506",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    }
   }

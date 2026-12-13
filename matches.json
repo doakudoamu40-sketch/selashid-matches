@@ -314,332 +314,21 @@
    ]
   },
   {
-   "title": "1. FSV Mainz 05 vs SC Freiburg",
-   "team1": "1. FSV Mainz 05",
-   "team2": "SC Freiburg",
-   "league": "Bundesliga",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T21:30:00",
-   "eventInfo": {
-    "league": "Bundesliga",
-    "startTime": "2026-12-13T21:30:00"
-   },
-   "idEvent": "goalzone-2008998517d1",
-   "url": "",
-   "status": "ended",
-   "source": "goalzone",
-   "players": [
-    {
-     "name": "Server 1 - DAZN BUNDESLIGA 1",
-     "server": "Server 1",
-     "stream_urls": [
-      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897895&extension=ts"
-     ],
-     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 2 - DAZN BUNDESLIGA 1",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905929&extension=ts"
-     ],
-     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 3 - DAZN BUNDESLIGA 1",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905929&extension=ts"
-     ],
-     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 4 - DAZN BUNDESLIGA 2",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897894&extension=ts"
-     ],
-     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 5 - DAZN BUNDESLIGA 2",
-     "server": "Server 5",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts"
-     ],
-     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 6 - DAZN BUNDESLIGA 2",
-     "server": "Server 6",
-     "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905928&extension=ts"
-     ],
-     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
-    }
-   ]
-  },
-  {
-   "title": "FSV Mainz 05 vs Freiburg",
-   "team1": "FSV Mainz 05",
-   "team2": "Freiburg",
-   "league": "Bundesliga",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T21:30:00",
-   "eventInfo": {
-    "league": "Bundesliga",
-    "startTime": "2026-12-13T21:30:00"
-   },
-   "idEvent": "ontv-ec112b6dab19",
-   "url": "",
-   "status": "ended",
-   "source": "ontv",
-   "players": [
-    {
-     "name": "Server 1 - DAZN BUNDESLIGA 1",
-     "server": "Server 1",
-     "stream_urls": [
-      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897895&extension=ts"
-     ],
-     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 2 - DAZN BUNDESLIGA 1",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905929&extension=ts"
-     ],
-     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 3 - DAZN BUNDESLIGA 1",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905929&extension=ts"
-     ],
-     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 4 - DAZN BUNDESLIGA 2",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897894&extension=ts"
-     ],
-     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 5 - DAZN BUNDESLIGA 2",
-     "server": "Server 5",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts"
-     ],
-     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 6 - DAZN BUNDESLIGA 2",
-     "server": "Server 6",
-     "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905928&extension=ts"
-     ],
-     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
-    }
-   ]
-  },
-  {
-   "title": "Mainz vs SC Freiburg",
-   "team1": "Mainz",
-   "team2": "SC Freiburg",
-   "league": "German Bundesliga",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T21:30:00",
-   "eventInfo": {
-    "league": "German Bundesliga",
-    "startTime": "2026-12-13T21:30:00"
-   },
-   "idEvent": "espn-401884706",
-   "url": "",
-   "status": "ended",
-   "source": "espn",
-   "players": [
-    {
-     "name": "Server 1 - DAZN BUNDESLIGA 1",
-     "server": "Server 1",
-     "stream_urls": [
-      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897895&extension=ts"
-     ],
-     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 2 - DAZN BUNDESLIGA 1",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905929&extension=ts"
-     ],
-     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 3 - DAZN BUNDESLIGA 1",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905929&extension=ts"
-     ],
-     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 4 - DAZN BUNDESLIGA 2",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897894&extension=ts"
-     ],
-     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 5 - DAZN BUNDESLIGA 2",
-     "server": "Server 5",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts"
-     ],
-     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 6 - DAZN BUNDESLIGA 2",
-     "server": "Server 6",
-     "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905928&extension=ts"
-     ],
-     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
-    }
-   ]
-  },
-  {
-   "title": "Atromitos vs Olympiacos",
-   "team1": "Atromitos",
-   "team2": "Olympiacos",
-   "league": "Greek Super League",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T22:00:00",
-   "eventInfo": {
-    "league": "Greek Super League",
-    "startTime": "2026-12-13T22:00:00"
-   },
-   "idEvent": "espn-401896712",
-   "url": "",
-   "status": "ended",
-   "source": "espn",
-   "players": [
-    {
-     "name": "Server 1 - COSMOTE SPORT 1 FHD",
-     "server": "Server 1",
-     "stream_urls": [
-      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103326&extension=ts"
-     ],
-     "source_group": "GR • Αθλητικά | SPORTS"
-    },
-    {
-     "name": "Server 2 - COSMOTE SPORT 1 FHD",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927175&extension=ts"
-     ],
-     "source_group": "GR ✨ Αθλητικά | SPORTS"
-    },
-    {
-     "name": "Server 3 - COSMOTE SPORT 1 FHD",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=927175&extension=ts"
-     ],
-     "source_group": "GR ✨ Αθλητικά | SPORTS"
-    },
-    {
-     "name": "Server 4 - COSMOTE SPORT 3 FHD",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103322&extension=ts"
-     ],
-     "source_group": "GR • Αθλητικά | SPORTS"
-    },
-    {
-     "name": "Server 5 - COSMOTE SPORT 3 FHD",
-     "server": "Server 5",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927171&extension=ts"
-     ],
-     "source_group": "GR ✨ Αθλητικά | SPORTS"
-    },
-    {
-     "name": "Server 6 - COSMOTE SPORT 3 FHD",
-     "server": "Server 6",
-     "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=927171&extension=ts"
-     ],
-     "source_group": "GR ✨ Αθλητικά | SPORTS"
-    }
-   ]
-  },
-  {
-   "title": "Club Brugge vs KVC Westerlo",
-   "team1": "Club Brugge",
-   "team2": "KVC Westerlo",
-   "league": "Belgian Pro League",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T22:00:00",
-   "eventInfo": {
-    "league": "Belgian Pro League",
-    "startTime": "2026-12-13T22:00:00"
-   },
-   "idEvent": "espn-401878918",
-   "url": "",
-   "status": "ended",
-   "source": "espn",
-   "players": [
-    {
-     "name": "Server 1 - UEFA | 09 - Napoli vs Club Brugge 20:00",
-     "server": "Server 1",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830060.ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 2 - UEFA | 09 - Napoli vs Club Brugge 20:00",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830060&extension=ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 3 - UEFA | 09 - Napoli vs Club Brugge 20:00",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830060&extension=ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    }
-   ]
-  },
-  {
    "title": "Club Brugge vs Westerlo",
    "team1": "Club Brugge",
    "team2": "Westerlo",
-   "league": "Pro League",
+   "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-13",
    "startTime": "2026-12-13T22:00:00",
    "eventInfo": {
-    "league": "Pro League",
+    "league": "",
     "startTime": "2026-12-13T22:00:00"
    },
-   "idEvent": "ontv-51ed6d18eb5d",
+   "idEvent": "playlist-51ed6d18eb5d",
    "url": "",
    "status": "ended",
-   "source": "ontv",
+   "source": "playlist",
    "players": [
     {
      "name": "Server 1 - UEFA | 09 - Napoli vs Club Brugge 20:00",
@@ -664,140 +353,6 @@
       "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830060&extension=ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
-    }
-   ]
-  },
-  {
-   "title": "Freiburg vs Vfl Wolfsburg",
-   "team1": "Freiburg",
-   "team2": "Vfl Wolfsburg",
-   "league": "Women's Bundesliga",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T22:00:00",
-   "eventInfo": {
-    "league": "Women's Bundesliga",
-    "startTime": "2026-12-13T22:00:00"
-   },
-   "idEvent": "ontv-ee601b16e1e0",
-   "url": "",
-   "status": "ended",
-   "source": "ontv",
-   "players": [
-    {
-     "name": "Server 1 - DAZN BUNDESLIGA 1",
-     "server": "Server 1",
-     "stream_urls": [
-      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897895&extension=ts"
-     ],
-     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 2 - DAZN BUNDESLIGA 1",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905929&extension=ts"
-     ],
-     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 3 - DAZN BUNDESLIGA 1",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905929&extension=ts"
-     ],
-     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 4 - DAZN BUNDESLIGA 2",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897894&extension=ts"
-     ],
-     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 5 - DAZN BUNDESLIGA 2",
-     "server": "Server 5",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts"
-     ],
-     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
-    },
-    {
-     "name": "Server 6 - DAZN BUNDESLIGA 2",
-     "server": "Server 6",
-     "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905928&extension=ts"
-     ],
-     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
-    }
-   ]
-  },
-  {
-   "title": "Heart of Midlothian vs Motherwell",
-   "team1": "Heart of Midlothian",
-   "team2": "Motherwell",
-   "league": "Scottish Premiership",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T22:00:00",
-   "eventInfo": {
-    "league": "Scottish Premiership",
-    "startTime": "2026-12-13T22:00:00"
-   },
-   "idEvent": "espn-401878311",
-   "url": "",
-   "status": "ended",
-   "source": "espn",
-   "players": [
-    {
-     "name": "Server 1 - UEFA | 24 - Heart of Midlothian vs Monaco 17:45pm",
-     "server": "Server 1",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830045.ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 2 - UEFA | 24 - Heart of Midlothian vs Monaco 17:45pm",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830045&extension=ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 3 - UEFA | 24 - Heart of Midlothian vs Monaco 17:45pm",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830045&extension=ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 4 - SKY SPORTS FOOTBALL",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665083&extension=ts"
-     ],
-     "source_group": "VIP • SPORT EU/MIX"
-    },
-    {
-     "name": "Server 5 - UK┃ SKY SPORTS FOOTBALL 50 FPS",
-     "server": "Server 5",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts"
-     ],
-     "source_group": "UK┃ SKY SPORTS RAW DOLBY"
-    },
-    {
-     "name": "Server 6 - UK┃ SKY SPORTS FOOTBALL 50 FPS",
-     "server": "Server 6",
-     "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1311997&extension=ts"
-     ],
-     "source_group": "UK┃ SKY SPORTS RAW DOLBY"
     }
    ]
   },
@@ -817,23 +372,6 @@
    "url": "",
    "status": "ended",
    "source": "playlist"
-  },
-  {
-   "title": "Hibernian vs Rangers F.C.",
-   "team1": "Hibernian",
-   "team2": "Rangers F.C.",
-   "league": "Scottish League Cup",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T22:00:00",
-   "eventInfo": {
-    "league": "Scottish League Cup",
-    "startTime": "2026-12-13T22:00:00"
-   },
-   "idEvent": "ontv-e36562ff3859",
-   "url": "",
-   "status": "ended",
-   "source": "ontv"
   },
   {
    "title": "Deportivo La CoruÃ±a vs Athletic Club",
@@ -3059,44 +2597,44 @@
      "source_group": "IT • DAZN"
     },
     {
-     "name": "Server 2 - DAZN SERIE A FIORENTINA 11",
+     "name": "Server 2 - SKY CALCIO SERIE A FHD",
      "server": "Server 2",
      "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925579&extension=ts"
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102521&extension=ts"
      ],
-     "source_group": "IT ✨ DAZN"
+     "source_group": "IT • SPORT"
     },
     {
-     "name": "Server 3 - DAZN SERIE A FIORENTINA 11",
+     "name": "Server 3 - SKY CALCIO SERIE A FHD",
      "server": "Server 3",
      "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925579&extension=ts"
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925645&extension=ts"
      ],
-     "source_group": "IT ✨ DAZN"
+     "source_group": "IT ✨ SPORT"
     },
     {
-     "name": "Server 4 - DAZN SERIE A PARMA 20",
+     "name": "Server 4 - SKY CALCIO SERIE A FHD",
      "server": "Server 4",
      "stream_urls": [
-      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102351&extension=ts"
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925645&extension=ts"
      ],
-     "source_group": "IT • DAZN"
+     "source_group": "IT ✨ SPORT"
     },
     {
-     "name": "Server 5 - DAZN SERIE A PARMA 20",
+     "name": "Server 5 - UK┃ SERIE A - FIORENTINA FHD",
      "server": "Server 5",
      "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925570&extension=ts"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1314051.ts"
      ],
-     "source_group": "IT ✨ DAZN"
+     "source_group": "UK┃ SERIE A TEAMS"
     },
     {
-     "name": "Server 6 - DAZN SERIE A PARMA 20",
+     "name": "Server 6 - UK┃ SERIE A - PARMA FHD",
      "server": "Server 6",
      "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925570&extension=ts"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1314059.ts"
      ],
-     "source_group": "IT ✨ DAZN"
+     "source_group": "UK┃ SERIE A TEAMS"
     }
    ]
   },
@@ -3126,44 +2664,20 @@
      "source_group": "IT • DAZN"
     },
     {
-     "name": "Server 2 - DAZN SERIE A FIORENTINA 11",
+     "name": "Server 2 - UK┃ SERIE A - FIORENTINA FHD",
      "server": "Server 2",
      "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925579&extension=ts"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1314051.ts"
      ],
-     "source_group": "IT ✨ DAZN"
+     "source_group": "UK┃ SERIE A TEAMS"
     },
     {
-     "name": "Server 3 - DAZN SERIE A FIORENTINA 11",
+     "name": "Server 3 - UK┃ SERIE A - PARMA FHD",
      "server": "Server 3",
      "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925579&extension=ts"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1314059.ts"
      ],
-     "source_group": "IT ✨ DAZN"
-    },
-    {
-     "name": "Server 4 - DAZN SERIE A PARMA 20",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102351&extension=ts"
-     ],
-     "source_group": "IT • DAZN"
-    },
-    {
-     "name": "Server 5 - DAZN SERIE A PARMA 20",
-     "server": "Server 5",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925570&extension=ts"
-     ],
-     "source_group": "IT ✨ DAZN"
-    },
-    {
-     "name": "Server 6 - DAZN SERIE A PARMA 20",
-     "server": "Server 6",
-     "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925570&extension=ts"
-     ],
-     "source_group": "IT ✨ DAZN"
+     "source_group": "UK┃ SERIE A TEAMS"
     }
    ]
   },
@@ -3377,12 +2891,28 @@
      "source_group": "GR ✨ Αθλητικά | SPORTS"
     },
     {
-     "name": "Server 4 - COSMOTE SPORT 3 FHD",
+     "name": "Server 4 - COSMOTE SPORT 2 FHD",
      "server": "Server 4",
      "stream_urls": [
-      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103322&extension=ts"
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103324&extension=ts"
      ],
      "source_group": "GR • Αθλητικά | SPORTS"
+    },
+    {
+     "name": "Server 5 - COSMOTE SPORT 2 FHD",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927173&extension=ts"
+     ],
+     "source_group": "GR ✨ Αθλητικά | SPORTS"
+    },
+    {
+     "name": "Server 6 - COSMOTE SPORT 2 FHD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=927173&extension=ts"
+     ],
+     "source_group": "GR ✨ Αθλητικά | SPORTS"
     }
    ]
   },
@@ -3704,7 +3234,7 @@
    },
    "idEvent": "xoilacz-356eca80056a",
    "url": "",
-   "status": "live",
+   "status": "ended",
    "source": "xoilacz",
    "players": [
     {
@@ -3747,7 +3277,7 @@
    },
    "idEvent": "playlist-ec69eec1e89e",
    "url": "",
-   "status": "live",
+   "status": "ended",
    "source": "playlist",
    "players": [
     {
@@ -3790,7 +3320,7 @@
    },
    "idEvent": "ontv-4b6dde0d585b",
    "url": "",
-   "status": "live",
+   "status": "ended",
    "source": "ontv"
   },
   {
@@ -3807,7 +3337,7 @@
    },
    "idEvent": "playlist-0ef3caa4e2ea",
    "url": "",
-   "status": "live",
+   "status": "ended",
    "source": "playlist"
   },
   {
@@ -3824,7 +3354,7 @@
    },
    "idEvent": "playlist-8e986ad7ec2d",
    "url": "",
-   "status": "live",
+   "status": "ended",
    "source": "playlist"
   },
   {
@@ -3841,7 +3371,7 @@
    },
    "idEvent": "xoilacz-aa107be22be5",
    "url": "",
-   "status": "live",
+   "status": "ended",
    "source": "xoilacz"
   },
   {
@@ -3858,7 +3388,7 @@
    },
    "idEvent": "espn-401899494",
    "url": "",
-   "status": "live",
+   "status": "ended",
    "source": "espn"
   },
   {
@@ -3875,7 +3405,7 @@
    },
    "idEvent": "goalzone-94b12c497c7f",
    "url": "",
-   "status": "live",
+   "status": "ended",
    "source": "goalzone",
    "players": [
     {
@@ -3942,7 +3472,7 @@
    },
    "idEvent": "playlist-078eaaa6a681",
    "url": "",
-   "status": "live",
+   "status": "ended",
    "source": "playlist",
    "players": [
     {
@@ -3985,7 +3515,7 @@
    },
    "idEvent": "xoilacz-7e689d06ddf1",
    "url": "",
-   "status": "live",
+   "status": "ended",
    "source": "xoilacz"
   },
   {
@@ -4002,7 +3532,7 @@
    },
    "idEvent": "espn-401884702",
    "url": "",
-   "status": "live",
+   "status": "ended",
    "source": "espn",
    "players": [
     {
@@ -4223,80 +3753,26 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - 02:00 - 14/12 - CRYSTAL PALACE VS MANCHESTER UNITED - ASTRA",
+     "name": "Server 1 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel11.flv"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1313094.ts"
      ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel11.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
+     "source_group": "UK┃ LIVE FOOTBALL"
     },
     {
-     "name": "Server 2 - 02:00 - 14/12 - CRYSTAL PALACE VS MANCHESTER UNITED - HD ASTRA",
+     "name": "Server 2 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797193254-0-0-eab7d8305b01fa97b82407f00eedf63f"
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1313094&extension=ts"
      ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797193254-0-0-eab7d8305b01fa97b82407f00eedf63f": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
+     "source_group": "UK┃ LIVE FOOTBALL"
     },
     {
-     "name": "Server 3 - 02:00 - 14/12 - CRYSTAL PALACE VS MANCHESTER UNITED - HD RIO",
+     "name": "Server 3 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
      "server": "Server 3",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797193253-0-0-fee2b1be317975855449cd1ccf117922"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797193253-0-0-fee2b1be317975855449cd1ccf117922": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 4 - 02:00 - 14/12 - CRYSTAL PALACE VS MANCHESTER UNITED - HD ROY",
-     "server": "Server 4",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193251-0-0-ee3478ef2ab35bad6a709562be1fdc04"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193251-0-0-ee3478ef2ab35bad6a709562be1fdc04": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 5 - 02:00 - 14/12 - CRYSTAL PALACE VS MANCHESTER UNITED - ROY",
-     "server": "Server 5",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel1.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel1.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 6 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
-     "server": "Server 6",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/1313094.ts"
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1313094&extension=ts"
      ],
      "source_group": "UK┃ LIVE FOOTBALL"
     }
@@ -4337,80 +3813,26 @@
    "source": "espn",
    "players": [
     {
-     "name": "Server 1 - 02:00 - 14/12 - CRYSTAL PALACE VS MANCHESTER UNITED - ASTRA",
+     "name": "Server 1 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel11.flv"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1313094.ts"
      ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel11.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
+     "source_group": "UK┃ LIVE FOOTBALL"
     },
     {
-     "name": "Server 2 - 02:00 - 14/12 - CRYSTAL PALACE VS MANCHESTER UNITED - HD ASTRA",
+     "name": "Server 2 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797193254-0-0-eab7d8305b01fa97b82407f00eedf63f"
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1313094&extension=ts"
      ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797193254-0-0-eab7d8305b01fa97b82407f00eedf63f": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
+     "source_group": "UK┃ LIVE FOOTBALL"
     },
     {
-     "name": "Server 3 - 02:00 - 14/12 - CRYSTAL PALACE VS MANCHESTER UNITED - HD RIO",
+     "name": "Server 3 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
      "server": "Server 3",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797193253-0-0-fee2b1be317975855449cd1ccf117922"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797193253-0-0-fee2b1be317975855449cd1ccf117922": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 4 - 02:00 - 14/12 - CRYSTAL PALACE VS MANCHESTER UNITED - HD ROY",
-     "server": "Server 4",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193251-0-0-ee3478ef2ab35bad6a709562be1fdc04"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193251-0-0-ee3478ef2ab35bad6a709562be1fdc04": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 5 - 02:00 - 14/12 - CRYSTAL PALACE VS MANCHESTER UNITED - ROY",
-     "server": "Server 5",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel1.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel1.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 6 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
-     "server": "Server 6",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/1313094.ts"
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1313094&extension=ts"
      ],
      "source_group": "UK┃ LIVE FOOTBALL"
     }
@@ -5932,24 +5354,8 @@
    },
    "idEvent": "xoilacz-f99bb576ca3e",
    "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "04:00 - 14/12 - ALL SAINTS UTD FC VS PIGOTTS BULLETS FC - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel13.flv?wsSecret=a15dc6dda25ca9eddbfa97ebba02c8e9&wsABSTime=1797236373"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel13.flv?wsSecret=a15dc6dda25ca9eddbfa97ebba02c8e9&wsABSTime=1797236373": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ],
-   "stream_pending": true
+   "status": "live",
+   "source": "xoilacz"
   },
   {
    "title": "COLO COLO vs UNIVERSIDAD DE CHILE",
@@ -5965,7 +5371,7 @@
    },
    "idEvent": "xoilacz-ef1a4118fbcf",
    "url": "",
-   "status": "ready",
+   "status": "live",
    "source": "xoilacz",
    "players": [
     {
@@ -6012,7 +5418,7 @@
    },
    "idEvent": "playlist-dfacb0f4035b",
    "url": "",
-   "status": "ready",
+   "status": "live",
    "source": "playlist",
    "players": [
     {
@@ -6059,24 +5465,8 @@
    },
    "idEvent": "xoilacz-b21e7290992f",
    "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "04:00 - 14/12 - MARATHON VS CD MOTAGUA - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=ec59c11b68576da863383efdea7d4a14&wsABSTime=1797236558"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=ec59c11b68576da863383efdea7d4a14&wsABSTime=1797236558": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ],
-   "stream_pending": true
+   "status": "live",
+   "source": "xoilacz"
   },
   {
    "title": "MACARA vs DEPORTIVA AUCAS",
@@ -6109,6 +5499,86 @@
      }
     }
    ]
+  },
+  {
+   "title": "Macara vs Aucas",
+   "team1": "Macara",
+   "team2": "Aucas",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-14",
+   "startTime": "2026-12-14T04:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-14T04:30:00"
+   },
+   "idEvent": "playlist-9efa7a9d978d",
+   "url": "",
+   "status": "ready",
+   "source": "playlist",
+   "players": [
+    {
+     "name": "04:30 - 14/12 - MACARA VS DEPORTIVA AUCAS - HD TONI",
+     "server": "Football",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797193359-0-0-0461afb61e21b2c27b661fe53163e2da"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797193359-0-0-0461afb61e21b2c27b661fe53163e2da": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "U Catolica vs LDU Quito",
+   "team1": "U Catolica",
+   "team2": "LDU Quito",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-14",
+   "startTime": "2026-12-14T04:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-14T04:30:00"
+   },
+   "idEvent": "playlist-86c90fd0920d",
+   "url": "",
+   "status": "ready",
+   "source": "playlist",
+   "players": [
+    {
+     "name": "Server 1 - 04:30 - 14/12 - UNIVERSIDAD CATÓLICA VS LDU QUITO - HD 1",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=209d2460b08b1e7a9b69054061ab4369&wsABSTime=1797236735"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=209d2460b08b1e7a9b69054061ab4369&wsABSTime=1797236735": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - U Catolica vs LDU Quito [5:30 PM ET]",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://193.47.62.44/hls/VGVGVGAA.m3u8"
+     ],
+     "stream_headers": {
+      "http://193.47.62.44/hls/VGVGVGAA.m3u8": {
+       "Referer": "http://www.fawanews.sc/",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      }
+     },
+     "source_group": "Ecuador Liga Pro"
+    }
+   ],
+   "stream_pending": true
   },
   {
    "title": "UNIVERSIDAD CATÓLICA vs LDU QUITO",
@@ -6865,7 +6335,8 @@
       }
      }
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "PSIM YOGYAKARTA vs AREMA FC",
@@ -6897,7 +6368,8 @@
       }
      }
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "MYAWADY vs ISPE FC",
@@ -6995,7 +6467,8 @@
       }
      }
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "RAJASTHAN UNITED FC vs BENGALURU UTD",
@@ -7110,38 +6583,8 @@
    },
    "idEvent": "xoilacz-d3357c9cc542",
    "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "Server 1 - 17:30 - 14/12 - FK VAN VS ALASHKERT YEREVAN - HD 1",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193282-0-0-fcd1ae47566efb78954943d98eba4f52"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193282-0-0-fcd1ae47566efb78954943d98eba4f52": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 18:00 - 14/12 - ARARAT ARMENIA VS ARARAT YEREVAN - HD 1",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193181-0-0-db3857e15c371ccf61dca3948151a656"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193181-0-0-db3857e15c371ccf61dca3948151a656": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    }
-   ]
+   "status": "no_stream",
+   "source": "xoilacz"
   },
   {
    "title": "ARARAT ARMENIA vs ARARAT YEREVAN",
@@ -7161,8 +6604,8 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - 18:00 - 14/12 - ARARAT ARMENIA VS ARARAT YEREVAN - HD 1",
-     "server": "Server 1",
+     "name": "18:00 - 14/12 - ARARAT ARMENIA VS ARARAT YEREVAN - HD 1",
+     "server": "Football",
      "stream_urls": [
       "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193181-0-0-db3857e15c371ccf61dca3948151a656"
      ],
@@ -7171,24 +6614,10 @@
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 17:30 - 14/12 - FK VAN VS ALASHKERT YEREVAN - HD 1",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193282-0-0-fcd1ae47566efb78954943d98eba4f52"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193282-0-0-fcd1ae47566efb78954943d98eba4f52": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
+     }
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "OBOLON KYIV vs FK EPITSENTR DUNAYIVTSI",
@@ -7220,7 +6649,8 @@
       }
      }
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "BEC TERO SASANA vs CHIANGMAI UNITED FC",
@@ -7302,7 +6732,8 @@
       }
      }
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "PERSIK KEDIRI vs PERSIJAP JEPARA",
@@ -7334,7 +6765,8 @@
       }
      }
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "AL SAQER vs AL ZULFI",
@@ -7614,7 +7046,8 @@
       }
      }
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "ES BEN AKNOUN vs MC ALGER",
@@ -7679,7 +7112,8 @@
       }
      }
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "Kerala Blasters FC vs Punjab FC",
@@ -7699,30 +7133,16 @@
    "source": "espn",
    "players": [
     {
-     "name": "Server 1 - 21:00 - 14/12 - KERALA BLASTERS FC VS MINERVA PUNJAB - HD 1",
+     "name": "Server 1 - WC┃ STAR SPORTS 1 HD",
      "server": "Server 1",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193338-0-0-67d0b383642682249d0e76793cb4ed85"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193338-0-0-67d0b383642682249d0e76793cb4ed85": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - WC┃ STAR SPORTS 1 HD",
-     "server": "Server 2",
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/809383.ts"
      ],
      "source_group": "WORLD CRICKET"
     },
     {
-     "name": "Server 3 - WC┃ STAR SPORTS 2 HD",
-     "server": "Server 3",
+     "name": "Server 2 - WC┃ STAR SPORTS 2 HD",
+     "server": "Server 2",
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/809384.ts"
      ],
@@ -7859,7 +7279,8 @@
       }
      }
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "UNIAO LEIRIA U23 vs BRAGA U23",
@@ -7908,23 +7329,8 @@
    },
    "idEvent": "xoilacz-a8ba83280659",
    "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "22:00 - 14/12 - ZED FC VS PETROJET - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193560-0-0-11ba11b637afa1efa142e14790463443"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193560-0-0-11ba11b637afa1efa142e14790463443": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ]
+   "status": "no_stream",
+   "source": "xoilacz"
   },
   {
    "title": "FC NEFTCI BAKU vs İMIŞLI FK",
@@ -7956,7 +7362,8 @@
       }
      }
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "AL-SADD SPORTS CLUB vs AL-RAYYAN SPORTS CLUB",
@@ -8054,7 +7461,8 @@
       }
      }
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "ISA TOWN vs QALALI",
@@ -8091,38 +7499,24 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - 23:00 - 14/12 - SLAVIA SOFIA VS CSKA SOFIA - HD 1",
+     "name": "Server 1 - UEFA | 07 - Bayern Munich vs Slavia Prague 20:00",
      "server": "Server 1",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193503-0-0-94d3d3348e21868b26aaeecbe1aeb759"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193503-0-0-94d3d3348e21868b26aaeecbe1aeb759": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - UEFA | 07 - Bayern Munich vs Slavia Prague 20:00",
-     "server": "Server 2",
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/830062.ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 3 - UEFA | 07 - Bayern Munich vs Slavia Prague 20:00",
-     "server": "Server 3",
+     "name": "Server 2 - UEFA | 07 - Bayern Munich vs Slavia Prague 20:00",
+     "server": "Server 2",
      "stream_urls": [
       "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830062&extension=ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 4 - UEFA | 07 - Bayern Munich vs Slavia Prague 20:00",
-     "server": "Server 4",
+     "name": "Server 3 - UEFA | 07 - Bayern Munich vs Slavia Prague 20:00",
+     "server": "Server 3",
      "stream_urls": [
       "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830062&extension=ts"
      ],
@@ -8148,38 +7542,24 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - 00:00 - 15/12 - AE KIFISIAS VS OFI CRETE FC - HD 1",
+     "name": "Server 1 - UEFA | 14 - OFI Crete vs Anderlecht 20:00pm",
      "server": "Server 1",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193149-0-0-283593e9d87eb041dfe3da8952404784"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193149-0-0-283593e9d87eb041dfe3da8952404784": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - UEFA | 14 - OFI Crete vs Anderlecht 20:00pm",
-     "server": "Server 2",
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/830055.ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 3 - UEFA | 14 - OFI Crete vs Anderlecht 20:00pm",
-     "server": "Server 3",
+     "name": "Server 2 - UEFA | 14 - OFI Crete vs Anderlecht 20:00pm",
+     "server": "Server 2",
      "stream_urls": [
       "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830055&extension=ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 4 - UEFA | 14 - OFI Crete vs Anderlecht 20:00pm",
-     "server": "Server 4",
+     "name": "Server 3 - UEFA | 14 - OFI Crete vs Anderlecht 20:00pm",
+     "server": "Server 3",
      "stream_urls": [
       "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830055&extension=ts"
      ],
@@ -8284,7 +7664,8 @@
       }
      }
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "Bayer Leverkusen vs FC Köln",
@@ -8404,8 +7785,8 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "00:00 - 15/12 - GAZIANTEP FUTBOL KULÜBÜ VS BESIKTAS JK - HD 1",
-     "server": "Football",
+     "name": "Server 1 - 00:00 - 15/12 - GAZIANTEP FUTBOL KULÜBÜ VS BESIKTAS JK - HD 1",
+     "server": "Server 1",
      "stream_urls": [
       "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193287-0-0-fca58e00c9cfb29c036175f8d0b8fa7f"
      ],
@@ -8414,9 +7795,25 @@
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
-     }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 17:00 - 14/12 - GAZISEHIR GAZIANTEP FK U19 VS BESIKTAS JK U19 - HD 1",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=2d4834d024a8c059872b7caac2498d25&wsABSTime=1797236489"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=2d4834d024a8c059872b7caac2498d25&wsABSTime=1797236489": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "GAZISEHIR GAZIANTEP FK U19 vs BESIKTAS JK U19",
@@ -8436,8 +7833,8 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "00:00 - 15/12 - GAZIANTEP FUTBOL KULÜBÜ VS BESIKTAS JK - HD 1",
-     "server": "Football",
+     "name": "Server 1 - 00:00 - 15/12 - GAZIANTEP FUTBOL KULÜBÜ VS BESIKTAS JK - HD 1",
+     "server": "Server 1",
      "stream_urls": [
       "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193287-0-0-fca58e00c9cfb29c036175f8d0b8fa7f"
      ],
@@ -8446,9 +7843,25 @@
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
-     }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 17:00 - 14/12 - GAZISEHIR GAZIANTEP FK U19 VS BESIKTAS JK U19 - HD 1",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=2d4834d024a8c059872b7caac2498d25&wsABSTime=1797236489"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=2d4834d024a8c059872b7caac2498d25&wsABSTime=1797236489": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
     }
-   ]
+   ],
+   "stream_pending": true
   },
   {
    "title": "Gaziantep FK vs Besiktas",
@@ -8468,56 +7881,50 @@
    "source": "espn",
    "players": [
     {
-     "name": "Server 1 - 00:00 - 15/12 - GAZIANTEP FUTBOL KULÜBÜ VS BESIKTAS JK - HD 1",
+     "name": "Server 1 - 8K - BEIN SPORTS 1 ENGLISH SD",
      "server": "Server 1",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193287-0-0-fca58e00c9cfb29c036175f8d0b8fa7f"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193287-0-0-fca58e00c9cfb29c036175f8d0b8fa7f": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 8K - BEIN SPORTS 1 ENGLISH SD",
-     "server": "Server 2",
      "stream_urls": [
       "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178421.ts"
      ],
      "source_group": "BEIN SPORTS 8K"
     },
     {
-     "name": "Server 3 - 8K - BEIN SPORTS 1 ENGLISH ʰᵉᵛᶜ",
-     "server": "Server 3",
+     "name": "Server 2 - 8K - BEIN SPORTS 1 ENGLISH ʰᵉᵛᶜ",
+     "server": "Server 2",
      "stream_urls": [
       "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178391.ts"
      ],
      "source_group": "BEIN SPORTS 8K"
     },
     {
-     "name": "Server 4 - 8K - BEIN SPORTS 1 ENGLISH ᴴᴰ",
-     "server": "Server 4",
+     "name": "Server 3 - 8K - BEIN SPORTS 1 ENGLISH ᴴᴰ",
+     "server": "Server 3",
      "stream_urls": [
       "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178441.ts"
      ],
      "source_group": "BEIN SPORTS 8K"
     },
     {
-     "name": "Server 5 - 8K - BEIN SPORTS 1 ENGLISH ᴿᴬᵂ",
-     "server": "Server 5",
+     "name": "Server 4 - 8K - BEIN SPORTS 1 ENGLISH ᴿᴬᵂ",
+     "server": "Server 4",
      "stream_urls": [
       "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178374.ts"
      ],
      "source_group": "BEIN SPORTS 8K"
     },
     {
-     "name": "Server 6 - 8K - BEIN SPORTS 1 LQ",
-     "server": "Server 6",
+     "name": "Server 5 - 8K - BEIN SPORTS 1 LQ",
+     "server": "Server 5",
      "stream_urls": [
       "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178416.ts"
+     ],
+     "source_group": "BEIN SPORTS 8K"
+    },
+    {
+     "name": "Server 6 - 8K - BEIN SPORTS 1 SD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178433.ts"
      ],
      "source_group": "BEIN SPORTS 8K"
     }
@@ -8541,56 +7948,50 @@
    "source": "anant",
    "players": [
     {
-     "name": "Server 1 - 00:00 - 15/12 - GAZIANTEP FUTBOL KULÜBÜ VS BESIKTAS JK - HD 1",
+     "name": "Server 1 - 8K - BEIN SPORTS 1 ENGLISH SD",
      "server": "Server 1",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193287-0-0-fca58e00c9cfb29c036175f8d0b8fa7f"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193287-0-0-fca58e00c9cfb29c036175f8d0b8fa7f": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 8K - BEIN SPORTS 1 ENGLISH SD",
-     "server": "Server 2",
      "stream_urls": [
       "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178421.ts"
      ],
      "source_group": "BEIN SPORTS 8K"
     },
     {
-     "name": "Server 3 - 8K - BEIN SPORTS 1 ENGLISH ʰᵉᵛᶜ",
-     "server": "Server 3",
+     "name": "Server 2 - 8K - BEIN SPORTS 1 ENGLISH ʰᵉᵛᶜ",
+     "server": "Server 2",
      "stream_urls": [
       "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178391.ts"
      ],
      "source_group": "BEIN SPORTS 8K"
     },
     {
-     "name": "Server 4 - 8K - BEIN SPORTS 1 ENGLISH ᴴᴰ",
-     "server": "Server 4",
+     "name": "Server 3 - 8K - BEIN SPORTS 1 ENGLISH ᴴᴰ",
+     "server": "Server 3",
      "stream_urls": [
       "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178441.ts"
      ],
      "source_group": "BEIN SPORTS 8K"
     },
     {
-     "name": "Server 5 - 8K - BEIN SPORTS 1 ENGLISH ᴿᴬᵂ",
-     "server": "Server 5",
+     "name": "Server 4 - 8K - BEIN SPORTS 1 ENGLISH ᴿᴬᵂ",
+     "server": "Server 4",
      "stream_urls": [
       "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178374.ts"
      ],
      "source_group": "BEIN SPORTS 8K"
     },
     {
-     "name": "Server 6 - 8K - BEIN SPORTS 1 LQ",
-     "server": "Server 6",
+     "name": "Server 5 - 8K - BEIN SPORTS 1 LQ",
+     "server": "Server 5",
      "stream_urls": [
       "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178416.ts"
+     ],
+     "source_group": "BEIN SPORTS 8K"
+    },
+    {
+     "name": "Server 6 - 8K - BEIN SPORTS 1 SD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178433.ts"
      ],
      "source_group": "BEIN SPORTS 8K"
     }
@@ -8614,24 +8015,18 @@
    "source": "espn",
    "players": [
     {
-     "name": "Server 1 - 00:00 - 15/12 - AE KIFISIAS VS OFI CRETE FC - HD 1",
+     "name": "Server 1 - UEFA | 14 - OFI Crete vs Anderlecht 20:00pm",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193149-0-0-283593e9d87eb041dfe3da8952404784"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830055.ts"
      ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193149-0-0-283593e9d87eb041dfe3da8952404784": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
+     "source_group": "UK┃ UEFA EVENTS"
     },
     {
      "name": "Server 2 - UEFA | 14 - OFI Crete vs Anderlecht 20:00pm",
      "server": "Server 2",
      "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830055.ts"
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830055&extension=ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
     },
@@ -8639,31 +8034,31 @@
      "name": "Server 3 - UEFA | 14 - OFI Crete vs Anderlecht 20:00pm",
      "server": "Server 3",
      "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830055&extension=ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 4 - UEFA | 14 - OFI Crete vs Anderlecht 20:00pm",
-     "server": "Server 4",
-     "stream_urls": [
       "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830055&extension=ts"
      ],
      "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 5 - COSMOTE SPORT 1 FHD",
-     "server": "Server 5",
+     "name": "Server 4 - COSMOTE SPORT 1 FHD",
+     "server": "Server 4",
      "stream_urls": [
       "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103326&extension=ts"
      ],
      "source_group": "GR • Αθλητικά | SPORTS"
     },
     {
+     "name": "Server 5 - COSMOTE SPORT 1 FHD",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927175&extension=ts"
+     ],
+     "source_group": "GR ✨ Αθλητικά | SPORTS"
+    },
+    {
      "name": "Server 6 - COSMOTE SPORT 1 FHD",
      "server": "Server 6",
      "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927175&extension=ts"
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=927175&extension=ts"
      ],
      "source_group": "GR ✨ Αθλητικά | SPORTS"
     }
@@ -9525,8 +8920,16 @@
      "source_group": "Sports"
     },
     {
-     "name": "Server 2 - FOX SPORTS 3",
+     "name": "Server 2 - FOX SPORTS 2 (FS2)",
      "server": "Server 2",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665068&extension=ts"
+     ],
+     "source_group": "VIP • SPORT EU/MIX"
+    },
+    {
+     "name": "Server 3 - FOX SPORTS 3",
+     "server": "Server 3",
      "stream_urls": [
       "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/wybgz0orr8/out/v1/2f6d1612abd44f5883917f8a585b955f/cenc.mpd"
      ],
@@ -9536,8 +8939,8 @@
      "source_group": "Sports"
     },
     {
-     "name": "Server 3 - TUDN 4K (R)",
-     "server": "Server 3",
+     "name": "Server 4 - TUDN 4K (R)",
+     "server": "Server 4",
      "stream_urls": [
       "http://go.iptvhn.net:25461/live/192/1922021/1980.ts"
      ],
@@ -9546,18 +8949,18 @@
    ],
    "streams": [
     {
-     "channel_name": "Server 4 - FOX SPORTS 2",
-     "name": "Server 4 - FOX SPORTS 2",
-     "server": "Server 4",
+     "channel_name": "Server 5 - FOX SPORTS 2",
+     "name": "Server 5 - FOX SPORTS 2",
+     "server": "Server 5",
      "url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd",
      "kid": "8836fb04d62dc64c9f8a39ef8640d5eb",
      "key": "d4f05ce56c5231b7cdf53455bea58621",
      "source_group": "Sports"
     },
     {
-     "channel_name": "Server 5 - FOX SPORTS 3",
-     "name": "Server 5 - FOX SPORTS 3",
-     "server": "Server 5",
+     "channel_name": "Server 6 - FOX SPORTS 3",
+     "name": "Server 6 - FOX SPORTS 3",
+     "server": "Server 6",
      "url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/wybgz0orr8/out/v1/2f6d1612abd44f5883917f8a585b955f/cenc.mpd",
      "kid": "11c8c1c2ef0385cf1e64d44bb9c3a395",
      "key": "5769730ffbdc4b2fd8945929d9ace063",
@@ -9613,8 +9016,16 @@
      "source_group": "Sports"
     },
     {
-     "name": "Server 4 - FOX SPORTS 3",
+     "name": "Server 4 - FOX SPORTS 2 (FS2)",
      "server": "Server 4",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665068&extension=ts"
+     ],
+     "source_group": "VIP • SPORT EU/MIX"
+    },
+    {
+     "name": "Server 5 - FOX SPORTS 3",
+     "server": "Server 5",
      "stream_urls": [
       "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/wybgz0orr8/out/v1/2f6d1612abd44f5883917f8a585b955f/cenc.mpd"
      ],
@@ -9624,25 +9035,14 @@
      "source_group": "Sports"
     },
     {
-     "name": "Server 5 - FOX SPORTS PREMIUM",
-     "server": "Server 5",
+     "name": "Server 6 - FOX SPORTS PREMIUM",
+     "server": "Server 6",
      "stream_urls": [
       "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd"
      ],
      "drm_scheme": "clearkey",
      "kid": "9f327d24c66fbd84e15ab5c9ead7c7a4",
      "key": "83837185529c0c4048f81386c2d36426",
-     "source_group": "Sports"
-    }
-   ],
-   "streams": [
-    {
-     "channel_name": "Server 6 - FOX SPORTS 1",
-     "name": "Server 6 - FOX SPORTS 1",
-     "server": "Server 6",
-     "url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/oboxe53wyo/out/v1/f7892a9d706d419a846d738fa22ea33e/cenc.mpd",
-     "kid": "2fbdaa3bea0d0323ae011b318d1db716",
-     "key": "8726ef7eaf5b9dce15fb6aa9f80bd53f",
      "source_group": "Sports"
     }
    ]
@@ -10029,80 +9429,26 @@
    "source": "anant",
    "players": [
     {
-     "name": "Server 1 - 02:00 - 14/12 - CRYSTAL PALACE VS MANCHESTER UNITED - ASTRA",
+     "name": "Server 1 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel11.flv"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1313094.ts"
      ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel11.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
+     "source_group": "UK┃ LIVE FOOTBALL"
     },
     {
-     "name": "Server 2 - 02:00 - 14/12 - CRYSTAL PALACE VS MANCHESTER UNITED - HD ASTRA",
+     "name": "Server 2 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797193254-0-0-eab7d8305b01fa97b82407f00eedf63f"
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1313094&extension=ts"
      ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797193254-0-0-eab7d8305b01fa97b82407f00eedf63f": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
+     "source_group": "UK┃ LIVE FOOTBALL"
     },
     {
-     "name": "Server 3 - 02:00 - 14/12 - CRYSTAL PALACE VS MANCHESTER UNITED - HD RIO",
+     "name": "Server 3 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
      "server": "Server 3",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797193253-0-0-fee2b1be317975855449cd1ccf117922"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797193253-0-0-fee2b1be317975855449cd1ccf117922": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 4 - 02:00 - 14/12 - CRYSTAL PALACE VS MANCHESTER UNITED - HD ROY",
-     "server": "Server 4",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193251-0-0-ee3478ef2ab35bad6a709562be1fdc04"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797193251-0-0-ee3478ef2ab35bad6a709562be1fdc04": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 5 - 02:00 - 14/12 - CRYSTAL PALACE VS MANCHESTER UNITED - ROY",
-     "server": "Server 5",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel1.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel1.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 6 - Live Football 09 : Manchester United vs Crystal Palace 12:45 pm",
-     "server": "Server 6",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/1313094.ts"
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1313094&extension=ts"
      ],
      "source_group": "UK┃ LIVE FOOTBALL"
     }

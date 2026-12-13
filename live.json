@@ -2,233 +2,3175 @@
  "title": "Pertandingan Live",
  "matches": [
   {
-   "title": "DEPORTIVO SAPRISSA vs LD ALAJUELENSE",
-   "team1": "DEPORTIVO SAPRISSA",
-   "team2": "LD ALAJUELENSE",
+   "title": "AtlÃ©tico Madrid vs Valencia",
+   "team1": "AtlÃ©tico Madrid",
+   "team2": "Valencia",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T09:00:00",
+   "startTime": "2026-12-13T20:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-13T09:00:00"
+    "startTime": "2026-12-13T20:00:00"
    },
-   "idEvent": "xoilacz-a803a0dc470c",
+   "idEvent": "playlist-3cba805a5ea3",
    "url": "",
-   "status": "ready",
-   "source": "xoilacz",
+   "status": "live",
+   "source": "playlist"
+  },
+  {
+   "title": "Atlético Madrid vs Valencia",
+   "team1": "Atlético Madrid",
+   "team2": "Valencia",
+   "league": "Spanish LALIGA",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T20:00:00",
+   "eventInfo": {
+    "league": "Spanish LALIGA",
+    "startTime": "2026-12-13T20:00:00"
+   },
+   "idEvent": "espn-401882776",
+   "url": "",
+   "status": "live",
+   "source": "espn",
    "players": [
     {
-     "name": "Server 1 - 09:00 - 13/12 - DEPORTIVO SAPRISSA VS LD ALAJUELENSE - HD JEAN",
+     "name": "Server 1 - UK┃ LA LIGA - ATLETICO MADRID FHD",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-7.flv?auth_key=3000001797132029-0-0-54bde964813629134e6087ed50ac4305"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1314025.ts"
      ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-7.flv?auth_key=3000001797132029-0-0-54bde964813629134e6087ed50ac4305": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
+     "source_group": "UK┃ LA LIGA TEAMS"
     },
     {
-     "name": "Server 2 - 09:00 - 13/12 - DEPORTIVO SAPRISSA VS LD ALAJUELENSE - JEAN",
+     "name": "Server 2 - UK┃ LA LIGA - ATLETICO MADRID FHD",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel7.flv"
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1314025&extension=ts"
      ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel7.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel7/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    }
-   ]
-  },
-  {
-   "title": "ISIDRO METAPAN vs CD FAS",
-   "team1": "ISIDRO METAPAN",
-   "team2": "CD FAS",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T09:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-13T09:00:00"
-   },
-   "idEvent": "xoilacz-cde0c9a41110",
-   "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
-  },
-  {
-   "title": "NỮ EI SALVADOR U16 vs NỮ PUERTO RICO U16",
-   "team1": "NỮ EI SALVADOR U16",
-   "team2": "NỮ PUERTO RICO U16",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T09:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-13T09:00:00"
-   },
-   "idEvent": "xoilacz-2a367842fbe5",
-   "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
-  },
-  {
-   "title": "NỮ NOJIMA STELLA vs NỮ NGU NAGOYA",
-   "team1": "NỮ NOJIMA STELLA",
-   "team2": "NỮ NGU NAGOYA",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T09:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-13T09:00:00"
-   },
-   "idEvent": "xoilacz-fc34d2b0ea9f",
-   "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
-  },
-  {
-   "title": "VANCOUVER WHITECAPS vs ST. LOUIS CITY",
-   "team1": "VANCOUVER WHITECAPS",
-   "team2": "ST. LOUIS CITY",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T09:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-13T09:00:00"
-   },
-   "idEvent": "xoilacz-7bc4ab790062",
-   "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "Server 1 - 09:00 - 13/12 - VANCOUVER WHITECAPS VS ST. LOUIS CITY - HD XMEN",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797132312-0-0-36461b51eb39f30f1ff4a69de10089fa"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797132312-0-0-36461b51eb39f30f1ff4a69de10089fa": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
+     "source_group": "UK┃ LA LIGA TEAMS"
     },
     {
-     "name": "Server 2 - 09:00 - 13/12 - VANCOUVER WHITECAPS VS ST. LOUIS CITY - XMEN",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel13.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel13.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 3 - Vancouver Whitecaps FC vs San Jose Earthquakes @ Dec 6 6:00 PM :MLS  03",
+     "name": "Server 3 - UK┃ LA LIGA - ATLETICO MADRID FHD",
      "server": "Server 3",
      "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/861598.ts"
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1314025&extension=ts"
      ],
-     "source_group": "USA┃ MLS APPLE TV+"
+     "source_group": "UK┃ LA LIGA TEAMS"
     },
     {
-     "name": "Server 4 - FC Dallas vs St Louis CITY SC @ Dec 6 3:15 PM :MLS  02",
+     "name": "Server 4 - UK┃ LA LIGA - REAL MADRID FHD",
      "server": "Server 4",
      "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/861597.ts"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1314038.ts"
      ],
-     "source_group": "USA┃ MLS APPLE TV+"
+     "source_group": "UK┃ LA LIGA TEAMS"
     },
     {
-     "name": "Server 5 - USA┃ VANCOUVER WHITECAPS FC",
+     "name": "Server 5 - UK┃ LA LIGA - REAL MADRID FHD",
      "server": "Server 5",
      "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/1367484.ts"
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1314038&extension=ts"
      ],
-     "source_group": "USA┃ MLS TEAMS"
+     "source_group": "UK┃ LA LIGA TEAMS"
+    },
+    {
+     "name": "Server 6 - UK┃ LA LIGA - REAL MADRID FHD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1314038&extension=ts"
+     ],
+     "source_group": "UK┃ LA LIGA TEAMS"
     }
    ]
   },
   {
-   "title": "NỮ ALBIREX NIIGATA vs NỮ SANFRECCE HIROSHIMA",
-   "team1": "NỮ ALBIREX NIIGATA",
-   "team2": "NỮ SANFRECCE HIROSHIMA",
+   "title": "CSKA 1948 SOFIA vs BOTEV VRATSA",
+   "team1": "CSKA 1948 SOFIA",
+   "team2": "BOTEV VRATSA",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T09:30:00",
+   "startTime": "2026-12-13T20:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-13T09:30:00"
+    "startTime": "2026-12-13T20:00:00"
    },
-   "idEvent": "xoilacz-1c60948345f7",
+   "idEvent": "xoilacz-f84e9b02fcb1",
    "url": "",
-   "status": "no_stream",
+   "status": "live",
    "source": "xoilacz"
   },
   {
-   "title": "J-LEASE FC vs OKINAWA SV",
-   "team1": "J-LEASE FC",
-   "team2": "OKINAWA SV",
+   "title": "Caykur Rizespor vs Istanbul Basaksehir",
+   "team1": "Caykur Rizespor",
+   "team2": "Istanbul Basaksehir",
+   "league": "Turkish Super Lig",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T20:00:00",
+   "eventInfo": {
+    "league": "Turkish Super Lig",
+    "startTime": "2026-12-13T20:00:00"
+   },
+   "idEvent": "espn-401888225",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 8K - BEIN SPORTS 1 ENGLISH SD",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178421.ts"
+     ],
+     "source_group": "BEIN SPORTS 8K"
+    },
+    {
+     "name": "Server 2 - 8K - BEIN SPORTS 1 ENGLISH ʰᵉᵛᶜ",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178391.ts"
+     ],
+     "source_group": "BEIN SPORTS 8K"
+    },
+    {
+     "name": "Server 3 - 8K - BEIN SPORTS 1 ENGLISH ᴴᴰ",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178441.ts"
+     ],
+     "source_group": "BEIN SPORTS 8K"
+    },
+    {
+     "name": "Server 4 - 8K - BEIN SPORTS 1 ENGLISH ᴿᴬᵂ",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178374.ts"
+     ],
+     "source_group": "BEIN SPORTS 8K"
+    },
+    {
+     "name": "Server 5 - 8K - BEIN SPORTS 1 LQ",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178416.ts"
+     ],
+     "source_group": "BEIN SPORTS 8K"
+    },
+    {
+     "name": "Server 6 - 8K - BEIN SPORTS 1 SD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178433.ts"
+     ],
+     "source_group": "BEIN SPORTS 8K"
+    }
+   ]
+  },
+  {
+   "title": "Eibar vs Sporting Gijón",
+   "team1": "Eibar",
+   "team2": "Sporting Gijón",
+   "league": "Spanish LALIGA 2",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T20:00:00",
+   "eventInfo": {
+    "league": "Spanish LALIGA 2",
+    "startTime": "2026-12-13T20:00:00"
+   },
+   "idEvent": "espn-401883091",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - DAZN LA LIGA 1",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897890&extension=ts"
+     ],
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 2 - DAZN LA LIGA 1",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 3 - DAZN LA LIGA 1",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905924&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 4 - DAZN LA LIGA 2",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897889&extension=ts"
+     ],
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 5 - DAZN LA LIGA 2",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905923&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 6 - DAZN LA LIGA 2",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905923&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    }
+   ]
+  },
+  {
+   "title": "Goztepe vs Konyaspor",
+   "team1": "Goztepe",
+   "team2": "Konyaspor",
+   "league": "Turkish Super Lig",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T20:00:00",
+   "eventInfo": {
+    "league": "Turkish Super Lig",
+    "startTime": "2026-12-13T20:00:00"
+   },
+   "idEvent": "espn-401888224",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 8K - BEIN SPORTS 1 ENGLISH SD",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178421.ts"
+     ],
+     "source_group": "BEIN SPORTS 8K"
+    },
+    {
+     "name": "Server 2 - 8K - BEIN SPORTS 1 ENGLISH ʰᵉᵛᶜ",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178391.ts"
+     ],
+     "source_group": "BEIN SPORTS 8K"
+    },
+    {
+     "name": "Server 3 - 8K - BEIN SPORTS 1 ENGLISH ᴴᴰ",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178441.ts"
+     ],
+     "source_group": "BEIN SPORTS 8K"
+    },
+    {
+     "name": "Server 4 - 8K - BEIN SPORTS 1 ENGLISH ᴿᴬᵂ",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178374.ts"
+     ],
+     "source_group": "BEIN SPORTS 8K"
+    },
+    {
+     "name": "Server 5 - 8K - BEIN SPORTS 1 LQ",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178416.ts"
+     ],
+     "source_group": "BEIN SPORTS 8K"
+    },
+    {
+     "name": "Server 6 - 8K - BEIN SPORTS 1 SD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178433.ts"
+     ],
+     "source_group": "BEIN SPORTS 8K"
+    }
+   ]
+  },
+  {
+   "title": "FC Groningen vs Feyenoord Rotterdam",
+   "team1": "FC Groningen",
+   "team2": "Feyenoord Rotterdam",
+   "league": "Dutch Eredivisie",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T20:30:00",
+   "eventInfo": {
+    "league": "Dutch Eredivisie",
+    "startTime": "2026-12-13T20:30:00"
+   },
+   "idEvent": "espn-401875518",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 20:30 - 13/12 - GRONINGEN VS FEYENOORD - HD RIO",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797175309-0-0-ed9c97a42f829c53d345c7aebcbca11b"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797175309-0-0-ed9c97a42f829c53d345c7aebcbca11b": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 20:30 - 13/12 - GRONINGEN VS FEYENOORD - RIO",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel16.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel16.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel16/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - UEFA | 01 - Viking vs Feyenoord 17:45pm",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830068.ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 4 - UEFA | 01 - Viking vs Feyenoord 17:45pm",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830068&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 5 - UEFA | 01 - Viking vs Feyenoord 17:45pm",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830068&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 6 - NL - ZIGGO SPORT 2 HD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891269.ts"
+     ],
+     "source_group": "NL SPORT"
+    }
+   ]
+  },
+  {
+   "title": "Grazer AK vs SK Sturm Graz",
+   "team1": "Grazer AK",
+   "team2": "SK Sturm Graz",
+   "league": "Austrian Bundesliga",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T20:30:00",
+   "eventInfo": {
+    "league": "Austrian Bundesliga",
+    "startTime": "2026-12-13T20:30:00"
+   },
+   "idEvent": "espn-401881728",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - UEFA | 11 - Hoffenheim vs Sturm Graz 20:00pm",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830058.ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 2 - UEFA | 11 - Hoffenheim vs Sturm Graz 20:00pm",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830058&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 3 - UEFA | 11 - Hoffenheim vs Sturm Graz 20:00pm",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830058&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 4 - DAZN BUNDESLIGA 1",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897895&extension=ts"
+     ],
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 5 - DAZN BUNDESLIGA 1",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905929&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 6 - DAZN BUNDESLIGA 1",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905929&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    }
+   ]
+  },
+  {
+   "title": "NỮ IPSWICH TOWN vs NỮ SOUTHAMPTON",
+   "team1": "NỮ IPSWICH TOWN",
+   "team2": "NỮ SOUTHAMPTON",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T11:00:00",
+   "startTime": "2026-12-13T20:30:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-13T11:00:00"
+    "startTime": "2026-12-13T20:30:00"
    },
-   "idEvent": "xoilacz-c023dff029c4",
+   "idEvent": "xoilacz-d545c906e1df",
    "url": "",
-   "status": "no_stream",
+   "status": "live",
    "source": "xoilacz"
   },
   {
-   "title": "M. YAMAGATA vs VANRAURE HACHI",
-   "team1": "M. YAMAGATA",
-   "team2": "VANRAURE HACHI",
+   "title": "RB Salzburg vs Wolfsberger",
+   "team1": "RB Salzburg",
+   "team2": "Wolfsberger",
+   "league": "Austrian Bundesliga",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T20:30:00",
+   "eventInfo": {
+    "league": "Austrian Bundesliga",
+    "startTime": "2026-12-13T20:30:00"
+   },
+   "idEvent": "espn-401881731",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - DAZN BUNDESLIGA 1",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897895&extension=ts"
+     ],
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 2 - DAZN BUNDESLIGA 1",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905929&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 3 - DAZN BUNDESLIGA 1",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905929&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 4 - DAZN BUNDESLIGA 2",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897894&extension=ts"
+     ],
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 5 - DAZN BUNDESLIGA 2",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 6 - DAZN BUNDESLIGA 2",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905928&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    }
+   ]
+  },
+  {
+   "title": "RED BULL SALZBURG vs WOLFSBERGER AC",
+   "team1": "RED BULL SALZBURG",
+   "team2": "WOLFSBERGER AC",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T11:00:00",
+   "startTime": "2026-12-13T20:30:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-13T11:00:00"
+    "startTime": "2026-12-13T20:30:00"
    },
-   "idEvent": "xoilacz-408f933bfd47",
+   "idEvent": "xoilacz-d7061ac44821",
    "url": "",
-   "status": "ready",
+   "status": "live",
+   "source": "xoilacz"
+  },
+  {
+   "title": "Willem II vs ADO Den Haag",
+   "team1": "Willem II",
+   "team2": "ADO Den Haag",
+   "league": "Dutch Eredivisie",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T20:30:00",
+   "eventInfo": {
+    "league": "Dutch Eredivisie",
+    "startTime": "2026-12-13T20:30:00"
+   },
+   "idEvent": "espn-401875512",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 20:30 - 13/12 - WILLEM II VS ADO DEN HAAG - HD ZANE",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-22.flv?auth_key=3000001797175578-0-0-209fef4b52af0c2ced7f81a314b5fece"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-22.flv?auth_key=3000001797175578-0-0-209fef4b52af0c2ced7f81a314b5fece": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 20:30 - 13/12 - WILLEM II VS ADO DEN HAAG - ZANE",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel22.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel22.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - NL - ZIGGO SPORT 2 HD",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891269.ts"
+     ],
+     "source_group": "NL SPORT"
+    },
+    {
+     "name": "Server 4 - NL - ZIGGO SPORT 3 HD",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891268.ts"
+     ],
+     "source_group": "NL SPORT"
+    },
+    {
+     "name": "Server 5 - NL - ZIGGO SPORT 4 HD",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891267.ts"
+     ],
+     "source_group": "NL SPORT"
+    },
+    {
+     "name": "Server 6 - NL - ZIGGO SPORT 5 HD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891266.ts"
+     ],
+     "source_group": "NL SPORT"
+    }
+   ]
+  },
+  {
+   "title": "Cracovia vs Lech Poznań",
+   "team1": "Cracovia",
+   "team2": "Lech Poznań",
+   "league": "Polish Ekstraklasa",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T20:45:00",
+   "eventInfo": {
+    "league": "Polish Ekstraklasa",
+    "startTime": "2026-12-13T20:45:00"
+   },
+   "idEvent": "anant-1f3b2246a0b9",
+   "url": "",
+   "status": "live",
+   "source": "anant",
+   "players": [
+    {
+     "name": "Server 1 - CANAL+ SPORT",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665102&extension=ts"
+     ],
+     "source_group": "VIP • SPORT EU/MIX"
+    },
+    {
+     "name": "Server 2 - CANAL+ SPORT 2",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665101&extension=ts"
+     ],
+     "source_group": "VIP • SPORT EU/MIX"
+    },
+    {
+     "name": "Server 3 - CANAL+ SPORT 3",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665100&extension=ts"
+     ],
+     "source_group": "VIP • SPORT EU/MIX"
+    },
+    {
+     "name": "Server 4 - CANAL+ SPORT 4",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665099&extension=ts"
+     ],
+     "source_group": "VIP • SPORT EU/MIX"
+    }
+   ]
+  },
+  {
+   "title": "AARHUS AGF vs BRABRAND",
+   "team1": "AARHUS AGF",
+   "team2": "BRABRAND",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "xoilacz-c2ae9ca753a8",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz"
+  },
+  {
+   "title": "Arsenal vs AFC Bournemouth",
+   "team1": "Arsenal",
+   "team2": "AFC Bournemouth",
+   "league": "English Premier League",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "English Premier League",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "espn-401878746",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 21:00 - 13/12 - ARSENAL VS AFC BOURNEMOUTH - HD FILIP",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-19.flv?auth_key=3000001797175165-0-0-05dedb9b365649260f68a40ef97b7c92"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-19.flv?auth_key=3000001797175165-0-0-05dedb9b365649260f68a40ef97b7c92": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 21:00 - 13/12 - ARSENAL VS AFC BOURNEMOUTH - HD JOHAN",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797175166-0-0-50e21858300cfba745acc3cb5f955c61"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797175166-0-0-50e21858300cfba745acc3cb5f955c61": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - 21:00 - 13/12 - ARSENAL VS AFC BOURNEMOUTH - HD ROY",
+     "server": "Server 3",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797175163-0-0-9ab68dbd6e7e9fcf73e5c531fc00a912"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797175163-0-0-9ab68dbd6e7e9fcf73e5c531fc00a912": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 4 - 21:00 - 13/12 - ARSENAL VS AFC BOURNEMOUTH - JOHAN",
+     "server": "Server 4",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel12.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel12.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 5 - 21:00 - 13/12 - ARSENAL VS AFC BOURNEMOUTH - ROY",
+     "server": "Server 5",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel1.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel1.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    }
+   ]
+  },
+  {
+   "title": "Birmingham City vs Liverpool",
+   "team1": "Birmingham City",
+   "team2": "Liverpool",
+   "league": "English Women's Super League",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "English Women's Super League",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "espn-401902849",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - Live Football 12 : Brighton vs Liverpool 17:15 pm",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1313098.ts"
+     ],
+     "source_group": "UK┃ LIVE FOOTBALL"
+    },
+    {
+     "name": "Server 2 - Live Football 12 : Brighton vs Liverpool 17:15 pm",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1313098&extension=ts"
+     ],
+     "source_group": "UK┃ LIVE FOOTBALL"
+    },
+    {
+     "name": "Server 3 - Live Football 12 : Brighton vs Liverpool 17:15 pm",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1313098&extension=ts"
+     ],
+     "source_group": "UK┃ LIVE FOOTBALL"
+    }
+   ]
+  },
+  {
+   "title": "Brighton & Hove Albion vs Everton",
+   "team1": "Brighton & Hove Albion",
+   "team2": "Everton",
+   "league": "English Premier League",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "English Premier League",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "espn-401878745",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 21:00 - 13/12 - BRIGHTON VS EVERTON - FULL HD MAX",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797175196-0-0-3ba3e74217b83f376c73dea861526e22"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797175196-0-0-3ba3e74217b83f376c73dea861526e22": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 21:00 - 13/12 - BRIGHTON VS EVERTON - KEN",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797175194-0-0-357629d84805c777547553e2bb459f38"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797175194-0-0-357629d84805c777547553e2bb459f38": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - 21:00 - 13/12 - BRIGHTON VS EVERTON - KEN",
+     "server": "Server 3",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel18.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel18.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 4 - UEFA | 22 - Brighton & Hove Albion vs Universitatea Craiova 17:45pm",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830047.ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 5 - UEFA | 22 - Brighton & Hove Albion vs Universitatea Craiova 17:45pm",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830047&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 6 - UEFA | 22 - Brighton & Hove Albion vs Universitatea Craiova 17:45pm",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830047&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    }
+   ]
+  },
+  {
+   "title": "Churchill Brothers vs FC GOA",
+   "team1": "Churchill Brothers",
+   "team2": "FC GOA",
+   "league": "Indian Super League",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "Indian Super League",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "espn-401925389",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - WC┃ STAR SPORTS 1 HD",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/809383.ts"
+     ],
+     "source_group": "WORLD CRICKET"
+    },
+    {
+     "name": "Server 2 - WC┃ STAR SPORTS 2 HD",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/809384.ts"
+     ],
+     "source_group": "WORLD CRICKET"
+    }
+   ]
+  },
+  {
+   "title": "Cremonese vs Carrarese",
+   "team1": "Cremonese",
+   "team2": "Carrarese",
+   "league": "Italian Serie B",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "Italian Serie B",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "espn-401899497",
+   "url": "",
+   "status": "live",
+   "source": "espn"
+  },
+  {
+   "title": "Exeter Chiefs vs Connacht",
+   "team1": "Exeter Chiefs",
+   "team2": "Connacht",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "playlist-8358da986c7b",
+   "url": "",
+   "status": "live",
+   "source": "playlist"
+  },
+  {
+   "title": "FC GANDZASAR vs FC NOAH",
+   "team1": "FC GANDZASAR",
+   "team2": "FC NOAH",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "xoilacz-c20b7c5f72e8",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz"
+  },
+  {
+   "title": "Inter vs Torino",
+   "team1": "Inter",
+   "team2": "Torino",
+   "league": "Serie A",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "Serie A",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "ontv-629362d9a25d",
+   "url": "",
+   "status": "live",
+   "source": "ontv",
+   "players": [
+    {
+     "name": "Server 1 - DAZN SERIE A TORINO 16",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102355&extension=ts"
+     ],
+     "source_group": "IT • DAZN"
+    },
+    {
+     "name": "Server 2 - DAZN SERIE A TORINO 16",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925574&extension=ts"
+     ],
+     "source_group": "IT ✨ DAZN"
+    },
+    {
+     "name": "Server 3 - DAZN SERIE A TORINO 16",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925574&extension=ts"
+     ],
+     "source_group": "IT ✨ DAZN"
+    },
+    {
+     "name": "Server 4 - UK┃ SERIE A - TORINO FHD",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1314061.ts"
+     ],
+     "source_group": "UK┃ SERIE A TEAMS"
+    },
+    {
+     "name": "Server 5 - DAZN SERIE A 1",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897885&extension=ts"
+     ],
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 6 - DAZN SERIE A 1",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905919&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    }
+   ]
+  },
+  {
+   "title": "Internazionale vs Torino",
+   "team1": "Internazionale",
+   "team2": "Torino",
+   "league": "Italian Serie A",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "Italian Serie A",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "espn-401874766",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - DAZN SERIE A TORINO 16",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102355&extension=ts"
+     ],
+     "source_group": "IT • DAZN"
+    },
+    {
+     "name": "Server 2 - DAZN SERIE A TORINO 16",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925574&extension=ts"
+     ],
+     "source_group": "IT ✨ DAZN"
+    },
+    {
+     "name": "Server 3 - DAZN SERIE A TORINO 16",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925574&extension=ts"
+     ],
+     "source_group": "IT ✨ DAZN"
+    },
+    {
+     "name": "Server 4 - UK┃ SERIE A - TORINO FHD",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1314061.ts"
+     ],
+     "source_group": "UK┃ SERIE A TEAMS"
+    },
+    {
+     "name": "Server 5 - DAZN SERIE A 1",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897885&extension=ts"
+     ],
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 6 - DAZN SERIE A 1",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905919&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    }
+   ]
+  },
+  {
+   "title": "Lincoln City vs Norwich City",
+   "team1": "Lincoln City",
+   "team2": "Norwich City",
+   "league": "English League Championship",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "English League Championship",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "espn-401880096",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 21:00 - 13/12 - LINCOLN CITY VS NORWICH CITY - BEE",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel8.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel8.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 21:00 - 13/12 - LINCOLN CITY VS NORWICH CITY - HD BEE",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797175367-0-0-128b3f15318510ccdf031bf2760c5d0b"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797175367-0-0-128b3f15318510ccdf031bf2760c5d0b": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - UEFA | 23 - Egnatia Rrogozhinë vs Lincoln Red Imps 17:45pm",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830046.ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 4 - UEFA | 23 - Egnatia Rrogozhinë vs Lincoln Red Imps 17:45pm",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830046&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 5 - UEFA | 23 - Egnatia Rrogozhinë vs Lincoln Red Imps 17:45pm",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830046&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    }
+   ]
+  },
+  {
+   "title": "Lorient vs Lille",
+   "team1": "Lorient",
+   "team2": "Lille",
+   "league": "French Ligue 1",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "French Ligue 1",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "espn-401876372",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 21:00 - 13/12 - LORIENT VS LOSC LILLE - FELIX",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel24.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel24.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 21:00 - 13/12 - LORIENT VS LOSC LILLE - HD FELIX",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797175371-0-0-bf36296a8ad139b18085effe8bc6c567"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797175371-0-0-bf36296a8ad139b18085effe8bc6c567": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - FR┃ DAZN LIGUE 1 - 1 FHD",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/941498.ts"
+     ],
+     "source_group": "FR┃ DAZN LIGUE 1"
+    },
+    {
+     "name": "Server 4 - FR┃ DAZN LIGUE 1 - 1 FHD",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:AE:6D:05&stream=941498&extension=ts"
+     ],
+     "source_group": "FR┃ DAZN LIGUE 1"
+    },
+    {
+     "name": "Server 5 - FR┃ DAZN LIGUE 1 - 2 FHD",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/941499.ts"
+     ],
+     "source_group": "FR┃ DAZN LIGUE 1"
+    },
+    {
+     "name": "Server 6 - FR┃ DAZN LIGUE 1 - 2 FHD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:AE:6D:05&stream=941499&extension=ts"
+     ],
+     "source_group": "FR┃ DAZN LIGUE 1"
+    }
+   ]
+  },
+  {
+   "title": "Luzern vs Servette",
+   "team1": "Luzern",
+   "team2": "Servette",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "playlist-53bb003d922b",
+   "url": "",
+   "status": "live",
+   "source": "playlist"
+  },
+  {
+   "title": "NỮ BIRMINGHAM vs NỮ LIVERPOOL",
+   "team1": "NỮ BIRMINGHAM",
+   "team2": "NỮ LIVERPOOL",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "xoilacz-5064132bfe7b",
+   "url": "",
+   "status": "live",
    "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - 11:00 - 13/12 - M. YAMAGATA VS VANRAURE HACHI - HD SILVA",
+     "name": "Server 1 - Live Football 12 : Brighton vs Liverpool 17:15 pm",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-20.flv?auth_key=3000001797132131-0-0-7d0e22a38533532abc685a77a984c3e6"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1313098.ts"
+     ],
+     "source_group": "UK┃ LIVE FOOTBALL"
+    },
+    {
+     "name": "Server 2 - Live Football 12 : Brighton vs Liverpool 17:15 pm",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1313098&extension=ts"
+     ],
+     "source_group": "UK┃ LIVE FOOTBALL"
+    },
+    {
+     "name": "Server 3 - Live Football 12 : Brighton vs Liverpool 17:15 pm",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1313098&extension=ts"
+     ],
+     "source_group": "UK┃ LIVE FOOTBALL"
+    }
+   ]
+  },
+  {
+   "title": "Sudtirol vs Hellas Verona",
+   "team1": "Sudtirol",
+   "team2": "Hellas Verona",
+   "league": "Italian Serie B",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "Italian Serie B",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "espn-401899491",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "IT┃ HELLAS VERONA HD",
+     "server": "IT┃ SERIE A TEAMS",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1158703.ts"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sunderland vs Nottingham Forest",
+   "team1": "Sunderland",
+   "team2": "Nottingham Forest",
+   "league": "English Premier League",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "English Premier League",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "espn-401878741",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 21:00 - 13/12 - SUNDERLAND VS NOTTINGHAM FOREST - BRADY",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel15.flv"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-20.flv?auth_key=3000001797132131-0-0-7d0e22a38533532abc685a77a984c3e6": {
+      "https://live3979.zundrixmediapipeline.com/live/channel15.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 21:00 - 13/12 - SUNDERLAND VS NOTTINGHAM FOREST - FULL HD BRADY",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797175541-0-0-b97e74ffb77a3273baae0f95a27fe673"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797175541-0-0-b97e74ffb77a3273baae0f95a27fe673": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - 21:00 - 13/12 - SUNDERLAND VS NOTTINGHAM FOREST - RAVEN",
+     "server": "Server 3",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-21.flv?auth_key=3000001797175540-0-0-4a4f309839eba398ce85a0b414360df2"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-21.flv?auth_key=3000001797175540-0-0-4a4f309839eba398ce85a0b414360df2": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 4 - DE - SKY SPORT PREMIER LEAGUE FHD",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/750142.ts"
+     ],
+     "source_group": "DE SPORT"
+    },
+    {
+     "name": "Server 5 - DE: SKY SPORT PREMIER LEAGUE",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://neodneoxqha.top:8080/live/8071778519686/83d2cb6c8bd6/61438.ts"
+     ],
+     "source_group": "DE | MIX SPORT"
+    }
+   ]
+  },
+  {
+   "title": "Vannes vs Edinburgh",
+   "team1": "Vannes",
+   "team2": "Edinburgh",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "playlist-8e4b04af786f",
+   "url": "",
+   "status": "live",
+   "source": "playlist"
+  },
+  {
+   "title": "Virtus Entella vs Arezzo",
+   "team1": "Virtus Entella",
+   "team2": "Arezzo",
+   "league": "Italian Serie B",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "Italian Serie B",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "espn-401899490",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - DAZN 7 SERIE B VIRTUS ENTELLA",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102344&extension=ts"
+     ],
+     "source_group": "IT • DAZN"
+    },
+    {
+     "name": "Server 2 - DAZN 7 SERIE B VIRTUS ENTELLA",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925563&extension=ts"
+     ],
+     "source_group": "IT ✨ DAZN"
+    },
+    {
+     "name": "Server 3 - DAZN 7 SERIE B VIRTUS ENTELLA",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925563&extension=ts"
+     ],
+     "source_group": "IT ✨ DAZN"
+    }
+   ]
+  },
+  {
+   "title": "West Ham United vs Aston Villa",
+   "team1": "West Ham United",
+   "team2": "Aston Villa",
+   "league": "English Women's Super League",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "English Women's Super League",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "espn-401902845",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 23:30 - 13/12 - COVENTRY CITY VS ASTON VILLA - FULL HD NICK",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-5.flv?auth_key=3000001797175243-0-0-641e2dfec7b2f04421a2ba2beb6b4760"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-5.flv?auth_key=3000001797175243-0-0-641e2dfec7b2f04421a2ba2beb6b4760": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 23:30 - 13/12 - COVENTRY CITY VS ASTON VILLA - RIO",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797175242-0-0-556bd3af0c6fcba619386b96bb19ac9f"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797175242-0-0-556bd3af0c6fcba619386b96bb19ac9f": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - UEFA | 05 - Aston VIlla vs PSG 20:00",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830064.ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 4 - UEFA | 05 - Aston VIlla vs PSG 20:00",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830064&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 5 - UEFA | 05 - Aston VIlla vs PSG 20:00",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830064&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 6 - UK┃ ASTON VILLA F.C (MATCH TIME)",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/794958.ts"
+     ],
+     "source_group": "UK┃ EPL PREMIER LEAGUE TEAMS"
+    }
+   ]
+  },
+  {
+   "title": "Xamax vs Wil",
+   "team1": "Xamax",
+   "team2": "Wil",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T21:00:00"
+   },
+   "idEvent": "playlist-0f7426e1ff10",
+   "url": "",
+   "status": "live",
+   "source": "playlist"
+  },
+  {
+   "title": "Afumati vs FC Bihor",
+   "team1": "Afumati",
+   "team2": "FC Bihor",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T21:30:00"
+   },
+   "idEvent": "playlist-a6d1add91836",
+   "url": "",
+   "status": "live",
+   "source": "playlist"
+  },
+  {
+   "title": "DUKLA BANSKA BYSTRICA vs FK KOSICE",
+   "team1": "DUKLA BANSKA BYSTRICA",
+   "team2": "FK KOSICE",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T21:30:00"
+   },
+   "idEvent": "xoilacz-cb37a31f601d",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz"
+  },
+  {
+   "title": "Mainz vs SC Freiburg",
+   "team1": "Mainz",
+   "team2": "SC Freiburg",
+   "league": "German Bundesliga",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:30:00",
+   "eventInfo": {
+    "league": "German Bundesliga",
+    "startTime": "2026-12-13T21:30:00"
+   },
+   "idEvent": "espn-401884706",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 21:30 - 13/12 - MAINZ 05 VS SC FREIBURG - HD TOM",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-4.flv?auth_key=3000001797175382-0-0-652f0ed03267544fe90dc7e39c330497"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-4.flv?auth_key=3000001797175382-0-0-652f0ed03267544fe90dc7e39c330497": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 21:30 - 13/12 - MAINZ 05 VS SC FREIBURG - TOM",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel4.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel4.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - DAZN BUNDESLIGA 1",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897895&extension=ts"
+     ],
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 4 - DAZN BUNDESLIGA 1",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905929&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 5 - DAZN BUNDESLIGA 1",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905929&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 6 - DAZN BUNDESLIGA 2",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897894&extension=ts"
+     ],
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    }
+   ]
+  },
+  {
+   "title": "SABAH FK vs SAFA BAKU",
+   "team1": "SABAH FK",
+   "team2": "SAFA BAKU",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T21:30:00"
+   },
+   "idEvent": "xoilacz-bfc4de16c395",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - UEFA | 02 - Villareal vs Sabah 17:45pm",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830067.ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 2 - UEFA | 02 - Villareal vs Sabah 17:45pm",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830067&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 3 - UEFA | 02 - Villareal vs Sabah 17:45pm",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830067&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    }
+   ]
+  },
+  {
+   "title": "MTK BUDAPEST vs DEBRECENI",
+   "team1": "MTK BUDAPEST",
+   "team2": "DEBRECENI",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T21:45:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T21:45:00"
+   },
+   "idEvent": "xoilacz-9e24ff85ee52",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz"
+  },
+  {
+   "title": "ATROMITOS ATHENS vs OLYMPIAKOS",
+   "team1": "ATROMITOS ATHENS",
+   "team2": "OLYMPIAKOS",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T22:00:00"
+   },
+   "idEvent": "xoilacz-a07deedcc79a",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 00:00 - 14/12 - AEK ATHENS VS VOLOS NPS - HD BEE",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797175155-0-0-658282d3d53bd28ae4c0ba32e340a90d"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797175155-0-0-658282d3d53bd28ae4c0ba32e340a90d": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - UEFA | 04 - Aek Athens vs Galatasaray 20:00",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830065.ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 3 - UEFA | 04 - Aek Athens vs Galatasaray 20:00",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830065&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 4 - UEFA | 04 - Aek Athens vs Galatasaray 20:00",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830065&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    }
+   ]
+  },
+  {
+   "title": "Anorthosis vs AEL Limassol",
+   "team1": "Anorthosis",
+   "team2": "AEL Limassol",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T22:00:00"
+   },
+   "idEvent": "playlist-4aeb87992efc",
+   "url": "",
+   "status": "live",
+   "source": "playlist"
+  },
+  {
+   "title": "Atromitos vs Olympiacos",
+   "team1": "Atromitos",
+   "team2": "Olympiacos",
+   "league": "Greek Super League",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:00:00",
+   "eventInfo": {
+    "league": "Greek Super League",
+    "startTime": "2026-12-13T22:00:00"
+   },
+   "idEvent": "espn-401896712",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - COSMOTE SPORT 1 FHD",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103326&extension=ts"
+     ],
+     "source_group": "GR • Αθλητικά | SPORTS"
+    },
+    {
+     "name": "Server 2 - COSMOTE SPORT 1 FHD",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927175&extension=ts"
+     ],
+     "source_group": "GR ✨ Αθλητικά | SPORTS"
+    },
+    {
+     "name": "Server 3 - COSMOTE SPORT 1 FHD",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=927175&extension=ts"
+     ],
+     "source_group": "GR ✨ Αθλητικά | SPORTS"
+    },
+    {
+     "name": "Server 4 - COSMOTE SPORT 2 FHD",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103324&extension=ts"
+     ],
+     "source_group": "GR • Αθλητικά | SPORTS"
+    },
+    {
+     "name": "Server 5 - COSMOTE SPORT 2 FHD",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927173&extension=ts"
+     ],
+     "source_group": "GR ✨ Αθλητικά | SPORTS"
+    },
+    {
+     "name": "Server 6 - COSMOTE SPORT 2 FHD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=927173&extension=ts"
+     ],
+     "source_group": "GR ✨ Αθλητικά | SPORTS"
+    }
+   ]
+  },
+  {
+   "title": "Club Brugge vs KVC Westerlo",
+   "team1": "Club Brugge",
+   "team2": "KVC Westerlo",
+   "league": "Belgian Pro League",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:00:00",
+   "eventInfo": {
+    "league": "Belgian Pro League",
+    "startTime": "2026-12-13T22:00:00"
+   },
+   "idEvent": "espn-401878918",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 22:00 - 13/12 - CLUB BRUGGE VS KVC WESTERLO - HD NEMO",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-17.flv?auth_key=3000001797175236-0-0-2656826406da4163b6c13c2fa280b13e"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-17.flv?auth_key=3000001797175236-0-0-2656826406da4163b6c13c2fa280b13e": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 22:00 - 13/12 - CLUB BRUGGE VS KVC WESTERLO - NEMO",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel17.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel17.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - UEFA | 09 - Napoli vs Club Brugge 20:00",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830060.ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 4 - UEFA | 09 - Napoli vs Club Brugge 20:00",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830060&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 5 - UEFA | 09 - Napoli vs Club Brugge 20:00",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830060&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    }
+   ]
+  },
+  {
+   "title": "DOGRA FC vs AL-FAISALY AMMAN",
+   "team1": "DOGRA FC",
+   "team2": "AL-FAISALY AMMAN",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T22:00:00"
+   },
+   "idEvent": "xoilacz-2332bfa4f354",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz"
+  },
+  {
+   "title": "Freiburg vs Vfl Wolfsburg",
+   "team1": "Freiburg",
+   "team2": "Vfl Wolfsburg",
+   "league": "Women's Bundesliga",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:00:00",
+   "eventInfo": {
+    "league": "Women's Bundesliga",
+    "startTime": "2026-12-13T22:00:00"
+   },
+   "idEvent": "ontv-ee601b16e1e0",
+   "url": "",
+   "status": "live",
+   "source": "ontv",
+   "players": [
+    {
+     "name": "Server 1 - DAZN BUNDESLIGA 1",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897895&extension=ts"
+     ],
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 2 - DAZN BUNDESLIGA 1",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905929&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 3 - DAZN BUNDESLIGA 1",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905929&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 4 - DAZN BUNDESLIGA 2",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897894&extension=ts"
+     ],
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 5 - DAZN BUNDESLIGA 2",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 6 - DAZN BUNDESLIGA 2",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905928&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    }
+   ]
+  },
+  {
+   "title": "Heart of Midlothian vs Motherwell",
+   "team1": "Heart of Midlothian",
+   "team2": "Motherwell",
+   "league": "Scottish Premiership",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:00:00",
+   "eventInfo": {
+    "league": "Scottish Premiership",
+    "startTime": "2026-12-13T22:00:00"
+   },
+   "idEvent": "espn-401878311",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - UEFA | 24 - Heart of Midlothian vs Monaco 17:45pm",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830045.ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 2 - UEFA | 24 - Heart of Midlothian vs Monaco 17:45pm",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830045&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 3 - UEFA | 24 - Heart of Midlothian vs Monaco 17:45pm",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830045&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 4 - IT - SKY SPORT FOOTBALL HD",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/601840.ts"
+     ],
+     "source_group": "IT SPORT"
+    },
+    {
+     "name": "Server 5 - SKY SPORTS FOOTBALL",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665083&extension=ts"
+     ],
+     "source_group": "VIP • SPORT EU/MIX"
+    },
+    {
+     "name": "Server 6 - SKY SPORTS FOOTBALL FHD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=928837&extension=ts"
+     ],
+     "source_group": "UK ✨ SKY SPORT"
+    }
+   ]
+  },
+  {
+   "title": "Hibernian vs Rangers",
+   "team1": "Hibernian",
+   "team2": "Rangers",
+   "league": "Scottish League Cup",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:00:00",
+   "eventInfo": {
+    "league": "Scottish League Cup",
+    "startTime": "2026-12-13T22:00:00"
+   },
+   "idEvent": "anant-ae1079e375ee",
+   "url": "",
+   "status": "live",
+   "source": "anant"
+  },
+  {
+   "title": "NỮ ESPANYOL vs NỮ SEVILLA FC",
+   "team1": "NỮ ESPANYOL",
+   "team2": "NỮ SEVILLA FC",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T22:00:00"
+   },
+   "idEvent": "xoilacz-db550cf8f07a",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz"
+  },
+  {
+   "title": "Panathinaikos vs Iraklis",
+   "team1": "Panathinaikos",
+   "team2": "Iraklis",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T22:00:00"
+   },
+   "idEvent": "playlist-0fd11d25ab97",
+   "url": "",
+   "status": "live",
+   "source": "playlist"
+  },
+  {
+   "title": "Zeljeznicar vs Radnik Bijeljina",
+   "team1": "Zeljeznicar",
+   "team2": "Radnik Bijeljina",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T22:00:00"
+   },
+   "idEvent": "playlist-7972df80df92",
+   "url": "",
+   "status": "live",
+   "source": "playlist"
+  },
+  {
+   "title": "DEP. LA CORUNA vs ATHLETIC BILBAO",
+   "team1": "DEP. LA CORUNA",
+   "team2": "ATHLETIC BILBAO",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:15:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T22:15:00"
+   },
+   "idEvent": "xoilacz-ae1b5e65e73e",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 22:15 - 13/12 - DEP. LA CORUNA VS ATHLETIC BILBAO - ASTRA",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 22:15 - 13/12 - DEP. LA CORUNA VS ATHLETIC BILBAO - HD ASTRA",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797175258-0-0-31f635a3d0206f6ce39749e24c1beb89"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797175258-0-0-31f635a3d0206f6ce39749e24c1beb89": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    }
+   ]
+  },
+  {
+   "title": "Deportivo vs Athletic Club",
+   "team1": "Deportivo",
+   "team2": "Athletic Club",
+   "league": "Spanish LALIGA",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:15:00",
+   "eventInfo": {
+    "league": "Spanish LALIGA",
+    "startTime": "2026-12-13T22:15:00"
+   },
+   "idEvent": "espn-401882774",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - DAZN LA LIGA 1",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897890&extension=ts"
+     ],
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 2 - DAZN LA LIGA 1",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 3 - DAZN LA LIGA 1",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905924&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 4 - DAZN LA LIGA 2",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897889&extension=ts"
+     ],
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 5 - DAZN LA LIGA 2",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905923&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 6 - DAZN LA LIGA 2",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905923&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    }
+   ]
+  },
+  {
+   "title": "Granada vs Girona",
+   "team1": "Granada",
+   "team2": "Girona",
+   "league": "Spanish LALIGA 2",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:15:00",
+   "eventInfo": {
+    "league": "Spanish LALIGA 2",
+    "startTime": "2026-12-13T22:15:00"
+   },
+   "idEvent": "espn-401883090",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - UK┃ LA LIGA - GIRONA FHD",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1314031.ts"
+     ],
+     "source_group": "UK┃ LA LIGA TEAMS"
+    },
+    {
+     "name": "Server 2 - UK┃ LA LIGA - GIRONA FHD",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1314031&extension=ts"
+     ],
+     "source_group": "UK┃ LA LIGA TEAMS"
+    },
+    {
+     "name": "Server 3 - UK┃ LA LIGA - GIRONA FHD",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1314031&extension=ts"
+     ],
+     "source_group": "UK┃ LA LIGA TEAMS"
+    },
+    {
+     "name": "Server 4 - DAZN LA LIGA 1",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897890&extension=ts"
+     ],
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 5 - DAZN LA LIGA 1",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 6 - DAZN LA LIGA 1",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905924&extension=ts"
+     ],
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    }
+   ]
+  },
+  {
+   "title": "Al Dhafra vs Al Nasr",
+   "team1": "Al Dhafra",
+   "team2": "Al Nasr",
+   "league": "UAE Pro League",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:30:00",
+   "eventInfo": {
+    "league": "UAE Pro League",
+    "startTime": "2026-12-13T22:30:00"
+   },
+   "idEvent": "anant-102c7855c086",
+   "url": "",
+   "status": "live",
+   "source": "anant",
+   "players": [
+    {
+     "name": "Server 1 - AR - AD SPORTS 3 HEVC",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/584501.ts"
+     ],
+     "source_group": "ABU DHABI SPORTS"
+    },
+    {
+     "name": "Server 2 - AR - STARZPLAY / AD SPORTS 1 UHD",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/765041.ts"
+     ],
+     "source_group": "STARZPLAY / AD SPORTS"
+    },
+    {
+     "name": "Server 3 - AR - STARZPLAY / AD SPORTS 2 UHD",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/765042.ts"
+     ],
+     "source_group": "STARZPLAY / AD SPORTS"
+    },
+    {
+     "name": "Server 4 - AR - STARZPLAY / AD SPORTS 3 UHD",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/765043.ts"
+     ],
+     "source_group": "STARZPLAY / AD SPORTS"
+    },
+    {
+     "name": "Server 5 - AR┃ STARZPLAY AD SPORTS 1 4K",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/712414.ts"
+     ],
+     "source_group": "AR┃ STARZPLAY SPORT"
+    },
+    {
+     "name": "Server 6 - AR┃ STARZPLAY AD SPORTS 1 4K",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:AE:6D:05&stream=712414&extension=ts"
+     ],
+     "source_group": "AR┃ STARZPLAY SPORT"
+    }
+   ]
+  },
+  {
+   "title": "Casa Pia vs C.D. Nacional",
+   "team1": "Casa Pia",
+   "team2": "C.D. Nacional",
+   "league": "Portuguese Primeira Liga",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:30:00",
+   "eventInfo": {
+    "league": "Portuguese Primeira Liga",
+    "startTime": "2026-12-13T22:30:00"
+   },
+   "idEvent": "espn-401885374",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 22:30 - 13/12 - CASA PIA AC VS CD NACIONAL - HD TONI",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797175213-0-0-2858698fa81de4cc97da5ef9344f2ed5"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797175213-0-0-2858698fa81de4cc97da5ef9344f2ed5": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 22:30 - 13/12 - CASA PIA AC VS CD NACIONAL - TONI",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel9.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel9.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - AR - NEW LIBYA SPORT TV LQ",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/924584.ts"
+     ],
+     "source_group": "SPORT FULL SD"
+    },
+    {
+     "name": "Server 4 - AR - OMAN SPORT TV",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/584469.ts"
+     ],
+     "source_group": "AR SPORT"
+    },
+    {
+     "name": "Server 5 - CH: SWISS SPORT TV",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=871529&extension=ts"
+     ],
+     "source_group": "CH • MYSPORT EVENT"
+    },
+    {
+     "name": "Server 6 - EXYU: SPORT TV 1",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts"
+     ],
+     "source_group": "EXYU | SPORT VIP"
+    }
+   ]
+  },
+  {
+   "title": "DUBAI UNITED vs AL-JAZIRA(UAE)",
+   "team1": "DUBAI UNITED",
+   "team2": "AL-JAZIRA(UAE)",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T22:30:00"
+   },
+   "idEvent": "xoilacz-e12398030169",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz"
+  },
+  {
+   "title": "LUGANO vs THUN",
+   "team1": "LUGANO",
+   "team2": "THUN",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T22:30:00"
+   },
+   "idEvent": "xoilacz-1a55c1665396",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 22:30 - 13/12 - LUGANO VS THUN - HD OLER",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797175375-0-0-2ba7df87b514fc0c924ff1bb42433cb9"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797175375-0-0-2ba7df87b514fc0c924ff1bb42433cb9": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 22:30 - 13/12 - LUGANO VS THUN - OLER",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel28.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel28.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - UEFA | 20 - Ajax vs Thun 17:45pm",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830049.ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 4 - UEFA | 20 - Ajax vs Thun 17:45pm",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830049&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 5 - UEFA | 20 - Ajax vs Thun 17:45pm",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830049&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 6 - UEFA | 26 - Jablonec vs Lugano 17:45pm",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830043.ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    }
+   ]
+  },
+  {
+   "title": "Moreirense vs FC Famalicao",
+   "team1": "Moreirense",
+   "team2": "FC Famalicao",
+   "league": "Portuguese Primeira Liga",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:30:00",
+   "eventInfo": {
+    "league": "Portuguese Primeira Liga",
+    "startTime": "2026-12-13T22:30:00"
+   },
+   "idEvent": "espn-401885370",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 22:30 - 13/12 - MOREIRENSE VS FC FAMALICAO - HD HIRO",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797175399-0-0-a08a2f959b3b61bae2f9e13359df7840"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797175399-0-0-a08a2f959b3b61bae2f9e13359df7840": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 22:30 - 13/12 - MOREIRENSE VS FC FAMALICAO - HIRO",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel14.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel14.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - AR - NEW LIBYA SPORT TV LQ",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/924584.ts"
+     ],
+     "source_group": "SPORT FULL SD"
+    },
+    {
+     "name": "Server 4 - AR - OMAN SPORT TV",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/584469.ts"
+     ],
+     "source_group": "AR SPORT"
+    },
+    {
+     "name": "Server 5 - CH: SWISS SPORT TV",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=871529&extension=ts"
+     ],
+     "source_group": "CH • MYSPORT EVENT"
+    },
+    {
+     "name": "Server 6 - EXYU: SPORT TV 1",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts"
+     ],
+     "source_group": "EXYU | SPORT VIP"
+    }
+   ]
+  },
+  {
+   "title": "Sion vs Basel",
+   "team1": "Sion",
+   "team2": "Basel",
+   "league": "Swiss Super League",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:30:00",
+   "eventInfo": {
+    "league": "Swiss Super League",
+    "startTime": "2026-12-13T22:30:00"
+   },
+   "idEvent": "anant-3e88a03ecab6",
+   "url": "",
+   "status": "live",
+   "source": "anant",
+   "players": [
+    {
+     "name": "Server 1 - BLUE SPORT 10",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=706397&extension=ts"
+     ],
+     "source_group": "ᴅᴇ • CHAMPIONS LEAGUE"
+    },
+    {
+     "name": "Server 2 - BLUE SPORT 10",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=860020&extension=ts"
+     ],
+     "source_group": "DE ✨ CHAMPIONS LEAGUE"
+    },
+    {
+     "name": "Server 3 - BLUE SPORT 10",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=860020&extension=ts"
+     ],
+     "source_group": "DE ✨ CHAMPIONS LEAGUE"
+    },
+    {
+     "name": "Server 4 - BLUE SPORT 2",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=706405&extension=ts"
+     ],
+     "source_group": "ᴅᴇ • CHAMPIONS LEAGUE"
+    },
+    {
+     "name": "Server 5 - BLUE SPORT 2",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=860028&extension=ts"
+     ],
+     "source_group": "DE ✨ CHAMPIONS LEAGUE"
+    },
+    {
+     "name": "Server 6 - BLUE SPORT 2",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=860028&extension=ts"
+     ],
+     "source_group": "DE ✨ CHAMPIONS LEAGUE"
+    }
+   ]
+  },
+  {
+   "title": "YVERDON vs RAPPERSWIL JONA",
+   "team1": "YVERDON",
+   "team2": "RAPPERSWIL JONA",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T22:30:00"
+   },
+   "idEvent": "xoilacz-7b442ef4646c",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz"
+  },
+  {
+   "title": "AZ Alkmaar vs NEC Nijmegen",
+   "team1": "AZ Alkmaar",
+   "team2": "NEC Nijmegen",
+   "league": "Dutch Eredivisie",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:45:00",
+   "eventInfo": {
+    "league": "Dutch Eredivisie",
+    "startTime": "2026-12-13T22:45:00"
+   },
+   "idEvent": "espn-401875519",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 22:45 - 13/12 - AZ ALKMAAR VS NEC NIJMEGEN - HD ZANE",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-22.flv?auth_key=3000001797175178-0-0-49fe3af5432da772dc4e4bc9782ca73e"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-22.flv?auth_key=3000001797175178-0-0-49fe3af5432da772dc4e4bc9782ca73e": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - UEFA | 13 - NEC Nijmegen vs Rennes 20:00pm",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830056.ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 3 - UEFA | 13 - NEC Nijmegen vs Rennes 20:00pm",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830056&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 4 - UEFA | 13 - NEC Nijmegen vs Rennes 20:00pm",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830056&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 5 - UEFA | 16 - Sparta Prague vs AZ Alkmaar 20:00pm",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830053.ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 6 - UEFA | 16 - Sparta Prague vs AZ Alkmaar 20:00pm",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830053&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    }
+   ]
+  },
+  {
+   "title": "FC VOLUNTARI vs DINAMO BUCURESTI",
+   "team1": "FC VOLUNTARI",
+   "team2": "DINAMO BUCURESTI",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:45:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T22:45:00"
+   },
+   "idEvent": "xoilacz-6a6fffba5bc3",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz"
+  },
+  {
+   "title": "MTK Budapest vs Debrecen",
+   "team1": "MTK Budapest",
+   "team2": "Debrecen",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T22:45:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T22:45:00"
+   },
+   "idEvent": "playlist-43b04b7bf78d",
+   "url": "",
+   "status": "live",
+   "source": "playlist"
+  },
+  {
+   "title": "Bodø/Glimt vs Sarpsborg 08",
+   "sport_name": "Soccer",
+   "status": "live",
+   "url": "https://www.thesportsdb.com/event/2399223",
+   "eventInfo": {
+    "event_logo": "https://r2.thesportsdb.com/images/media/team/badge/uqpwwx1449165943.png",
+    "league": "Norwegian Eliteserien",
+    "idEvent": "2399223",
+    "startTime": "2026-12-13T23:00:00"
+   },
+   "team1": "Bodø/Glimt",
+   "team2": "Sarpsborg 08",
+   "league": "Norwegian Eliteserien",
+   "idEvent": "2399223",
+   "dateEvent": "2026-12-13",
+   "players": [
+    {
+     "name": "Server 1 - DK┃ TV2 SPORT 4K",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453889.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 2 - DK┃ TV2 SPORT X 4K",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453892.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 3 - DK┃ VIAPLAY DK1 HD",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453908.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 4 - DK┃ VIAPLAY DK2 HD",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453909.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 5 - DK┃ VIAPLAY SPORT NEWS 4K",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453906.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 6 - NL - VIAPLAY TV HD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196202.ts"
+     ],
+     "source_group": "NL VIAPLAY SPORT"
+    }
+   ]
+  },
+  {
+   "title": "Brann vs Aalesund",
+   "sport_name": "Soccer",
+   "status": "live",
+   "url": "https://www.thesportsdb.com/event/2399224",
+   "eventInfo": {
+    "event_logo": "https://r2.thesportsdb.com/images/media/team/badge/ovuad71690695412.png",
+    "league": "Norwegian Eliteserien",
+    "idEvent": "2399224",
+    "startTime": "2026-12-13T23:00:00"
+   },
+   "team1": "Brann",
+   "team2": "Aalesund",
+   "league": "Norwegian Eliteserien",
+   "idEvent": "2399224",
+   "dateEvent": "2026-12-13",
+   "players": [
+    {
+     "name": "Server 1 - DK┃ TV2 SPORT 4K",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453889.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 2 - DK┃ TV2 SPORT X 4K",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453892.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 3 - DK┃ VIAPLAY DK1 HD",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453908.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 4 - DK┃ VIAPLAY DK2 HD",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453909.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 5 - DK┃ VIAPLAY SPORT NEWS 4K",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453906.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 6 - NL - VIAPLAY TV HD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196202.ts"
+     ],
+     "source_group": "NL VIAPLAY SPORT"
+    }
+   ]
+  },
+  {
+   "title": "Dender vs Lierse",
+   "team1": "Dender",
+   "team2": "Lierse",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T23:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T23:00:00"
+   },
+   "idEvent": "playlist-54fffcae5134",
+   "url": "",
+   "status": "live",
+   "source": "playlist",
+   "players": [
+    {
+     "name": "Dender vs Lierse [11:00 AM ET]",
+     "server": "Belgium Challenger Pro League",
+     "stream_urls": [
+      "http://193.47.62.44/hls/E777QQQ.m3u8"
+     ],
+     "stream_headers": {
+      "http://193.47.62.44/hls/E777QQQ.m3u8": {
+       "Referer": "http://www.fawanews.sc/",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      }
+     }
+    }
+   ],
+   "stream_pending": true
+  },
+  {
+   "title": "Fenerbahce vs Trabzonspor",
+   "team1": "Fenerbahce",
+   "team2": "Trabzonspor",
+   "league": "Turkish Super Lig",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T23:00:00",
+   "eventInfo": {
+    "league": "Turkish Super Lig",
+    "startTime": "2026-12-13T23:00:00"
+   },
+   "idEvent": "espn-401888223",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 23:00 - 13/12 - FENERBAHCE VS TRABZONSPOR - HD LOGAN",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-23.flv?auth_key=3000001797175289-0-0-fab46447e8aee5835c27d8d2243c457b"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-23.flv?auth_key=3000001797175289-0-0-fab46447e8aee5835c27d8d2243c457b": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 23:00 - 13/12 - FENERBAHCE VS TRABZONSPOR - LOGAN",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel23.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel23.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - 8K - BEIN SPORTS 1 ENGLISH SD",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178421.ts"
+     ],
+     "source_group": "BEIN SPORTS 8K"
+    },
+    {
+     "name": "Server 4 - 8K - BEIN SPORTS 1 ENGLISH ʰᵉᵛᶜ",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178391.ts"
+     ],
+     "source_group": "BEIN SPORTS 8K"
+    },
+    {
+     "name": "Server 5 - 8K - BEIN SPORTS 1 ENGLISH ᴴᴰ",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178441.ts"
+     ],
+     "source_group": "BEIN SPORTS 8K"
+    },
+    {
+     "name": "Server 6 - 8K - BEIN SPORTS 1 ENGLISH ᴿᴬᵂ",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178374.ts"
+     ],
+     "source_group": "BEIN SPORTS 8K"
+    }
+   ]
+  },
+  {
+   "title": "Fredrikstad vs Molde",
+   "sport_name": "Soccer",
+   "status": "live",
+   "url": "https://www.thesportsdb.com/event/2399225",
+   "eventInfo": {
+    "event_logo": "https://r2.thesportsdb.com/images/media/team/badge/9se6qv1690695269.png",
+    "league": "Norwegian Eliteserien",
+    "idEvent": "2399225",
+    "startTime": "2026-12-13T23:00:00"
+   },
+   "team1": "Fredrikstad",
+   "team2": "Molde",
+   "league": "Norwegian Eliteserien",
+   "idEvent": "2399225",
+   "dateEvent": "2026-12-13",
+   "players": [
+    {
+     "name": "Server 1 - 23:00 - 13/12 - FREDRIKSTAD VS MOLDE - HD SILVA",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-20.flv?auth_key=3000001797175298-0-0-e85d284f8c6137db66189a8bdc7812d3"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-20.flv?auth_key=3000001797175298-0-0-e85d284f8c6137db66189a8bdc7812d3": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -236,7 +3178,7 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - 11:00 - 13/12 - M. YAMAGATA VS VANRAURE HACHI - SILVA",
+     "name": "Server 2 - 23:00 - 13/12 - FREDRIKSTAD VS MOLDE - SILVA",
      "server": "Server 2",
      "stream_urls": [
       "https://live3979.zundrixmediapipeline.com/live/channel20.flv"
@@ -248,124 +3190,807 @@
       }
      },
      "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - DK┃ TV2 SPORT 4K",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453889.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 4 - DK┃ TV2 SPORT X 4K",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453892.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 5 - DK┃ VIAPLAY DK1 HD",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453908.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 6 - DK┃ VIAPLAY DK2 HD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453909.ts"
+     ],
+     "source_group": "DK┃ SPORT"
     }
    ]
   },
   {
-   "title": "MARUYASU vs VONDS ICHIHARA",
-   "team1": "MARUYASU",
-   "team2": "VONDS ICHIHARA",
+   "title": "Hearts vs Motherwell",
+   "team1": "Hearts",
+   "team2": "Motherwell",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T11:00:00",
+   "startTime": "2026-12-13T23:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-13T11:00:00"
+    "startTime": "2026-12-13T23:00:00"
    },
-   "idEvent": "xoilacz-1d2d77603823",
+   "idEvent": "playlist-21a69048076d",
    "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
-  },
-  {
-   "title": "MINEBEA MITSUMI vs VERSPAH OITA",
-   "team1": "MINEBEA MITSUMI",
-   "team2": "VERSPAH OITA",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T11:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-13T11:00:00"
-   },
-   "idEvent": "xoilacz-4bce1688e1a0",
-   "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
-  },
-  {
-   "title": "ROASSO KUMAMOTO vs Z. KANAZAWA",
-   "team1": "ROASSO KUMAMOTO",
-   "team2": "Z. KANAZAWA",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T11:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-13T11:00:00"
-   },
-   "idEvent": "xoilacz-39cf77d2b2bd",
-   "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
-  },
-  {
-   "title": "TIAMO HIRAKATA vs VEERTIEN MIE",
-   "team1": "TIAMO HIRAKATA",
-   "team2": "VEERTIEN MIE",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T11:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-13T11:00:00"
-   },
-   "idEvent": "xoilacz-3cd33b1415e5",
-   "url": "",
-   "status": "no_stream",
-   "source": "xoilacz"
-  },
-  {
-   "title": "YOKOHAMA MARINOS vs V-VAREN NAGASAKI",
-   "team1": "YOKOHAMA MARINOS",
-   "team2": "V-VAREN NAGASAKI",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-13",
-   "startTime": "2026-12-13T11:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-13T11:00:00"
-   },
-   "idEvent": "xoilacz-57e2e619bf55",
-   "url": "",
-   "status": "ready",
-   "source": "xoilacz",
+   "status": "live",
+   "source": "playlist",
    "players": [
     {
-     "name": "Server 1 - 11:00 - 13/12 - YOKOHAMA MARINOS VS V-VAREN NAGASAKI - HD NICK",
-     "server": "Server 1",
+     "name": "Hearts vs Motherwell [11:00 AM ET]",
+     "server": "Scottish Premiership",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-5.flv?auth_key=3000001797132324-0-0-e5a144bca182a28e2d588316e82dec2c"
+      "http://193.47.62.47/hls/POOOAAAA.m3u8"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-5.flv?auth_key=3000001797132324-0-0-e5a144bca182a28e2d588316e82dec2c": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false",
+      "http://193.47.62.47/hls/POOOAAAA.m3u8": {
+       "Referer": "http://www.fawanews.sc/",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      }
+     }
+    }
+   ],
+   "stream_pending": true
+  },
+  {
+   "title": "IK Start vs Kristiansund BK",
+   "team1": "IK Start",
+   "team2": "Kristiansund BK",
+   "league": "Norwegian Eliteserien",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T23:00:00",
+   "eventInfo": {
+    "league": "Norwegian Eliteserien",
+    "startTime": "2026-12-13T23:00:00"
+   },
+   "idEvent": "espn-401843513",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - DK┃ TV2 SPORT 4K",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453889.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 2 - DK┃ TV2 SPORT X 4K",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453892.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 3 - DK┃ VIAPLAY DK1 HD",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453908.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 4 - DK┃ VIAPLAY DK2 HD",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453909.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 5 - DK┃ VIAPLAY SPORT NEWS 4K",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453906.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 6 - NL - VIAPLAY TV HD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196202.ts"
+     ],
+     "source_group": "NL VIAPLAY SPORT"
+    }
+   ]
+  },
+  {
+   "title": "LASK Linz vs Austria Vienna",
+   "team1": "LASK Linz",
+   "team2": "Austria Vienna",
+   "league": "Austrian Bundesliga",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T23:00:00",
+   "eventInfo": {
+    "league": "Austrian Bundesliga",
+    "startTime": "2026-12-13T23:00:00"
+   },
+   "idEvent": "espn-401881730",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 23:00 - 13/12 - LASK LINZ VS AUSTRIA VIENNA - ALAN",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel25.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel25.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - 11:00 - 13/12 - YOKOHAMA MARINOS VS V-VAREN NAGASAKI - NICK",
+     "name": "Server 2 - 23:00 - 13/12 - LASK LINZ VS AUSTRIA VIENNA - HD ALAN",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel5.flv"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-25.flv?auth_key=3000001797175356-0-0-0d7685d48ed432d079254ed1d69a6240"
      ],
      "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel5.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel5/off-tvc?is_off_add=false",
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-25.flv?auth_key=3000001797175356-0-0-0d7685d48ed432d079254ed1d69a6240": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-25/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - AT┃ SKY SPORT AUSTRIA 1 FHD",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/36062.ts"
+     ],
+     "source_group": "AT┃ SPORT"
+    },
+    {
+     "name": "Server 4 - AT┃ SKY SPORT AUSTRIA 2 FHD",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/36063.ts"
+     ],
+     "source_group": "AT┃ SPORT"
+    },
+    {
+     "name": "Server 5 - AT┃ SKY SPORT AUSTRIA 3 FHD",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/36064.ts"
+     ],
+     "source_group": "AT┃ SPORT"
+    },
+    {
+     "name": "Server 6 - AT┃ SKY SPORT AUSTRIA 4 FHD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/36065.ts"
+     ],
+     "source_group": "AT┃ SPORT"
+    }
+   ]
+  },
+  {
+   "title": "LASK Linz vs Austria Wien",
+   "team1": "LASK Linz",
+   "team2": "Austria Wien",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T23:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T23:00:00"
+   },
+   "idEvent": "playlist-4a4f5eb51b1b",
+   "url": "",
+   "status": "live",
+   "source": "playlist",
+   "players": [
+    {
+     "name": "Server 1 - 23:00 - 13/12 - LASK LINZ VS AUSTRIA VIENNA - ALAN",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel25.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel25.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 23:00 - 13/12 - LASK LINZ VS AUSTRIA VIENNA - HD ALAN",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-25.flv?auth_key=3000001797175356-0-0-0d7685d48ed432d079254ed1d69a6240"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-25.flv?auth_key=3000001797175356-0-0-0d7685d48ed432d079254ed1d69a6240": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-25/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - Live Football 06 : Austria vs Republic of Ireland 19:45 pm",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1313090.ts"
+     ],
+     "source_group": "UK┃ LIVE FOOTBALL"
+    },
+    {
+     "name": "Server 4 - Live Football 06 : Austria vs Republic of Ireland 19:45 pm",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1313090&extension=ts"
+     ],
+     "source_group": "UK┃ LIVE FOOTBALL"
+    },
+    {
+     "name": "Server 5 - Live Football 06 : Austria vs Republic of Ireland 19:45 pm",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1313090&extension=ts"
+     ],
+     "source_group": "UK┃ LIVE FOOTBALL"
+    }
+   ]
+  },
+  {
+   "title": "LOKOMOTIV GO vs BOTEV PLOVDIV",
+   "team1": "LOKOMOTIV GO",
+   "team2": "BOTEV PLOVDIV",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T23:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T23:00:00"
+   },
+   "idEvent": "xoilacz-a116f3bad54d",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "23:00 - 13/12 - LOKOMOTIV GO VS BOTEV PLOVDIV - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=85e60967ef64eaaeb6fdbaae94b03663&wsABSTime=1797218562"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=85e60967ef64eaaeb6fdbaae94b03663&wsABSTime=1797218562": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ],
+   "stream_pending": true
+  },
+  {
+   "title": "Lillestrom vs Tromso",
+   "team1": "Lillestrom",
+   "team2": "Tromso",
+   "league": "Norwegian Eliteserien",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T23:00:00",
+   "eventInfo": {
+    "league": "Norwegian Eliteserien",
+    "startTime": "2026-12-13T23:00:00"
+   },
+   "idEvent": "espn-401843514",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 23:00 - 13/12 - LILLESTROM VS TROMSO IL - HD POLO",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-10.flv?auth_key=3000001797175364-0-0-a14ab0f5dd435cedbc0f14093ef7af31"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-10.flv?auth_key=3000001797175364-0-0-a14ab0f5dd435cedbc0f14093ef7af31": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 23:00 - 13/12 - LILLESTROM VS TROMSO IL - POLO",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel10.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel10.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - UEFA | 15 - Olympique Lyonnais vs Lillestrøm 20:00pm",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830054.ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 4 - UEFA | 15 - Olympique Lyonnais vs Lillestrøm 20:00pm",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830054&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 5 - UEFA | 15 - Olympique Lyonnais vs Lillestrøm 20:00pm",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830054&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 6 - DK┃ TV2 SPORT 4K",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453889.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    }
+   ]
+  },
+  {
+   "title": "Rosenborg vs KFUM Oslo",
+   "team1": "Rosenborg",
+   "team2": "KFUM Oslo",
+   "league": "Norwegian Eliteserien",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T23:00:00",
+   "eventInfo": {
+    "league": "Norwegian Eliteserien",
+    "startTime": "2026-12-13T23:00:00"
+   },
+   "idEvent": "espn-401843511",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - DK┃ TV2 SPORT 4K",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453889.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 2 - DK┃ TV2 SPORT X 4K",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453892.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 3 - DK┃ VIAPLAY DK1 HD",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453908.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 4 - DK┃ VIAPLAY DK2 HD",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453909.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 5 - DK┃ VIAPLAY SPORT NEWS 4K",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453906.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 6 - NL - VIAPLAY TV HD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196202.ts"
+     ],
+     "source_group": "NL VIAPLAY SPORT"
+    }
+   ]
+  },
+  {
+   "title": "SARIYER vs BURSASPOR",
+   "team1": "SARIYER",
+   "team2": "BURSASPOR",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T23:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T23:00:00"
+   },
+   "idEvent": "xoilacz-6f1399c09758",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "23:00 - 13/12 - SARIYER VS BURSASPOR - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=36ebb7b0c81365d5f0dd68e6d2005221&wsABSTime=1797218711"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=36ebb7b0c81365d5f0dd68e6d2005221&wsABSTime=1797218711": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ],
+   "stream_pending": true
+  },
+  {
+   "title": "START KRISTIANSAND vs KRISTIANSUND BK",
+   "team1": "START KRISTIANSAND",
+   "team2": "KRISTIANSUND BK",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T23:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T23:00:00"
+   },
+   "idEvent": "xoilacz-fa45d4f1d157",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "23:00 - 13/12 - START KRISTIANSAND VS KRISTIANSUND BK - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=2f361138cc4ded3f49f6c4fea2ab2dee&wsABSTime=1797218730"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=2f361138cc4ded3f49f6c4fea2ab2dee&wsABSTime=1797218730": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ],
+   "stream_pending": true
+  },
+  {
+   "title": "Sandefjord vs Vålerenga",
+   "team1": "Sandefjord",
+   "team2": "Vålerenga",
+   "league": "Norwegian Eliteserien",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T23:00:00",
+   "eventInfo": {
+    "league": "Norwegian Eliteserien",
+    "startTime": "2026-12-13T23:00:00"
+   },
+   "idEvent": "espn-401843512",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - DK┃ TV2 SPORT 4K",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453889.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 2 - DK┃ TV2 SPORT X 4K",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453892.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 3 - DK┃ VIAPLAY DK1 HD",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453908.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 4 - DK┃ VIAPLAY DK2 HD",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453909.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 5 - DK┃ VIAPLAY SPORT NEWS 4K",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453906.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 6 - NL - VIAPLAY TV HD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196202.ts"
+     ],
+     "source_group": "NL VIAPLAY SPORT"
+    }
+   ]
+  },
+  {
+   "title": "Spain U17 vs Italy U17",
+   "team1": "Spain U17",
+   "team2": "Italy U17",
+   "league": "U17 World Cup",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T23:00:00",
+   "eventInfo": {
+    "league": "U17 World Cup",
+    "startTime": "2026-12-13T23:00:00"
+   },
+   "idEvent": "ontv-7d6839b187b8",
+   "url": "",
+   "status": "live",
+   "source": "ontv",
+   "players": [
+    {
+     "name": "Server 1 - 23:00 - 13/12 - TÂY BAN NHA U17 VS ITALY U17 - HD XMEN",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797175545-0-0-d50f3197b5a932398ef8812b258af92c"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797175545-0-0-d50f3197b5a932398ef8812b258af92c": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 23:00 - 13/12 - TÂY BAN NHA U17 VS ITALY U17 - XMEN",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel13.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel13.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
      "source_group": "Football"
     }
    ]
+  },
+  {
+   "title": "TÂY BAN NHA U17 vs ITALY U17",
+   "team1": "TÂY BAN NHA U17",
+   "team2": "ITALY U17",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T23:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T23:00:00"
+   },
+   "idEvent": "xoilacz-80492fe63147",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 23:00 - 13/12 - TÂY BAN NHA U17 VS ITALY U17 - HD XMEN",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797175545-0-0-d50f3197b5a932398ef8812b258af92c"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797175545-0-0-d50f3197b5a932398ef8812b258af92c": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 23:00 - 13/12 - TÂY BAN NHA U17 VS ITALY U17 - XMEN",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel13.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel13.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    }
+   ]
+  },
+  {
+   "title": "VIKING vs HAM-KAM",
+   "team1": "VIKING",
+   "team2": "HAM-KAM",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T23:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-13T23:00:00"
+   },
+   "idEvent": "xoilacz-855624b0dac2",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - UEFA | 01 - Viking vs Feyenoord 17:45pm",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830068.ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 2 - UEFA | 01 - Viking vs Feyenoord 17:45pm",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830068&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 3 - UEFA | 01 - Viking vs Feyenoord 17:45pm",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830068&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    }
+   ]
+  },
+  {
+   "title": "Viking FK vs Hamarkameratene",
+   "team1": "Viking FK",
+   "team2": "Hamarkameratene",
+   "league": "Norwegian Eliteserien",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-13",
+   "startTime": "2026-12-13T23:00:00",
+   "eventInfo": {
+    "league": "Norwegian Eliteserien",
+    "startTime": "2026-12-13T23:00:00"
+   },
+   "idEvent": "espn-401843510",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - UEFA | 01 - Viking vs Feyenoord 17:45pm",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830068.ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 2 - UEFA | 01 - Viking vs Feyenoord 17:45pm",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830068&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 3 - UEFA | 01 - Viking vs Feyenoord 17:45pm",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830068&extension=ts"
+     ],
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 4 - DK┃ TV2 SPORT 4K",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453889.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 5 - DK┃ TV2 SPORT X 4K",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453892.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    },
+    {
+     "name": "Server 6 - DK┃ VIAPLAY DK1 HD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/2453908.ts"
+     ],
+     "source_group": "DK┃ SPORT"
+    }
+   ]
   }
  ],
- "generated_at": "2026-12-13T04:14:08Z"
+ "generated_at": "2026-12-13T15:57:49Z"
 }

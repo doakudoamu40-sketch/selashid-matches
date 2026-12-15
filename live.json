@@ -2,340 +2,260 @@
  "title": "Pertandingan Live",
  "matches": [
   {
-   "title": "OBOLON KYIV vs FK EPITSENTR DUNAYIVTSI",
-   "team1": "OBOLON KYIV",
-   "team2": "FK EPITSENTR DUNAYIVTSI",
+   "title": "NỮ MYAWADY FC vs NỮ AYEYAWADY UTD",
+   "team1": "NỮ MYAWADY FC",
+   "team2": "NỮ AYEYAWADY UTD",
    "league": "",
    "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T18:10:00",
+   "dateEvent": "2026-12-15",
+   "startTime": "2026-12-15T16:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-14T18:10:00"
+    "startTime": "2026-12-15T16:00:00"
    },
-   "idEvent": "xoilacz-2f0ca2603474",
+   "idEvent": "xoilacz-d8288e29549e",
    "url": "",
    "status": "live",
    "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - 18:10 - 14/12 - OBOLON KYIV VS FK EPITSENTR DUNAYIVTSI - HD XMEN",
+     "name": "16:00 - 15/12 - NỮ MYAWADY FC VS NỮ AYEYAWADY UTD - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel25.flv?wsSecret=41c62b1b227ca0c181dd967c680c5c3a&wsABSTime=1797373439"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel25.flv?wsSecret=41c62b1b227ca0c181dd967c680c5c3a&wsABSTime=1797373439": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel25/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false
+    }
+   ]
+  },
+  {
+   "title": "NỮ YANGON UNITED vs NỮ ZWEKAPIN FC",
+   "team1": "NỮ YANGON UNITED",
+   "team2": "NỮ ZWEKAPIN FC",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-15",
+   "startTime": "2026-12-15T16:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-15T16:00:00"
+   },
+   "idEvent": "xoilacz-910572a6f6ce",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "16:00 - 15/12 - NỮ YANGON UNITED VS NỮ ZWEKAPIN FC - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel24.flv?wsSecret=e11ecb896b44c5b9045a44de3470b310&wsABSTime=1797373453"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel24.flv?wsSecret=e11ecb896b44c5b9045a44de3470b310&wsABSTime=1797373453": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel24/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false
+    }
+   ]
+  },
+  {
+   "title": "KARPATY U21 vs KRYVBAS U21",
+   "team1": "KARPATY U21",
+   "team2": "KRYVBAS U21",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-15",
+   "startTime": "2026-12-15T17:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-15T17:00:00"
+   },
+   "idEvent": "xoilacz-df7c87314100",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "17:00 - 15/12 - KARPATY U21 VS KRYVBAS U21 - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=b3dd6dd04f02a95160e0651ecc2ef4da&wsABSTime=1797373344"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=b3dd6dd04f02a95160e0651ecc2ef4da&wsABSTime=1797373344": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false
+    }
+   ]
+  },
+  {
+   "title": "OBOLON KIEV U21 vs EPITSENTR U21",
+   "team1": "OBOLON KIEV U21",
+   "team2": "EPITSENTR U21",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-15",
+   "startTime": "2026-12-15T17:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-15T17:00:00"
+   },
+   "idEvent": "xoilacz-a75a203229a2",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "17:00 - 15/12 - OBOLON KIEV U21 VS EPITSENTR U21 - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=69c10674c354b6b6b716c7037ed384d2&wsABSTime=1797373455"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=69c10674c354b6b6b716c7037ed384d2&wsABSTime=1797373455": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false
+    }
+   ]
+  },
+  {
+   "title": "PHETCHABURI PBRU FC vs KHONKAEN UNITED",
+   "team1": "PHETCHABURI PBRU FC",
+   "team2": "KHONKAEN UNITED",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-15",
+   "startTime": "2026-12-15T17:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-15T17:00:00"
+   },
+   "idEvent": "xoilacz-a669ef606917",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 17:00 - 15/12 - PHETCHABURI PBRU FC VS KHONKAEN UNITED - HD RAVEN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797251066-0-0-9a9053730c7c0264a26a2b90e343e722"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-21.flv?auth_key=3000001797330301-0-0-eb1e039488c270c4a5ab6d8d9a262916"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797251066-0-0-9a9053730c7c0264a26a2b90e343e722": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-21.flv?auth_key=3000001797330301-0-0-eb1e039488c270c4a5ab6d8d9a262916": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
-     "verified": false,
+     "verified": true,
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - 18:10 - 14/12 - OBOLON KYIV VS FK EPITSENTR DUNAYIVTSI - XMEN",
+     "name": "Server 2 - 17:00 - 15/12 - PHETCHABURI PBRU FC VS KHONKAEN UNITED - RAVEN",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel13.flv"
+      "https://live3979.zundrixmediapipeline.com/live/channel21.flv"
      ],
      "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel13.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
+      "https://live3979.zundrixmediapipeline.com/live/channel21.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
-     "verified": false,
+     "verified": true,
      "source_group": "Football"
     },
     {
-     "name": "Server 3 - Obolon vs Epitsentr [7:00 AM ET]",
+     "name": "Server 3 - Phetchaburi vs Khonkaen Utd [6:00 AM ET]",
      "server": "Server 3",
      "stream_urls": [
-      "http://193.47.62.41/hls/VEEEAAAA.m3u8"
+      "http://193.47.62.59/hls/ccccaaa.m3u8"
      ],
      "stream_headers": {
-      "http://193.47.62.41/hls/VEEEAAAA.m3u8": {
+      "http://193.47.62.59/hls/ccccaaa.m3u8": {
        "Referer": "http://www.fawanews.sc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
       }
      },
      "verified": false,
-     "source_group": "Ukraine Premier League"
-    },
-    {
-     "name": "Server 4 - USA┃ PARAMOUNT+ SPORT 28 | UEFA EUROPA LEAGUE DYNAMO KYIV VS FERENCVÁROS NOV 7 2:45 PM ET",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/933190.ts"
-     ],
-     "verified": false,
-     "source_group": "USA┃ PARAMOUNT+ SPORT"
-    },
-    {
-     "name": "Server 5 - USA┃ PARAMOUNT+ SPORT 28 | UEFA EUROPA LEAGUE DYNAMO KYIV VS FERENCVÁROS NOV 7 2:45 PM ET",
-     "server": "Server 5",
-     "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=933190&extension=ts"
-     ],
-     "verified": false,
-     "source_group": "USA┃ PARAMOUNT+ SPORT"
+     "source_group": "Thailand Thai League Cup"
     }
    ]
   },
   {
-   "title": "Obolon vs Epitsentr",
-   "team1": "Obolon",
-   "team2": "Epitsentr",
+   "title": "PHÙ ĐỔNG U19 vs SLNA U19",
+   "team1": "PHÙ ĐỔNG U19",
+   "team2": "SLNA U19",
    "league": "",
    "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T18:10:00",
+   "dateEvent": "2026-12-15",
+   "startTime": "2026-12-15T17:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-14T18:10:00"
+    "startTime": "2026-12-15T17:00:00"
    },
-   "idEvent": "playlist-b98fba483419",
+   "idEvent": "xoilacz-92387cc7fed4",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "17:00 - 15/12 - PHÙ ĐỔNG U19 VS SLNA U19 - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel26.flv?wsSecret=f59c952e8ab1b9dc2c65a72771346e6e&wsABSTime=1797373500"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel26.flv?wsSecret=f59c952e8ab1b9dc2c65a72771346e6e&wsABSTime=1797373500": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel26/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false
+    }
+   ]
+  },
+  {
+   "title": "Phetchaburi vs Khonkaen Utd",
+   "team1": "Phetchaburi",
+   "team2": "Khonkaen Utd",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-15",
+   "startTime": "2026-12-15T17:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-15T17:00:00"
+   },
+   "idEvent": "playlist-65d73c0fc7ea",
    "url": "",
    "status": "live",
    "source": "playlist",
    "players": [
     {
-     "name": "Server 1 - 18:10 - 14/12 - OBOLON KYIV VS FK EPITSENTR DUNAYIVTSI - HD XMEN",
+     "name": "Server 1 - 17:00 - 15/12 - PHETCHABURI PBRU FC VS KHONKAEN UNITED - HD RAVEN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797251066-0-0-9a9053730c7c0264a26a2b90e343e722"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-21.flv?auth_key=3000001797330301-0-0-eb1e039488c270c4a5ab6d8d9a262916"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797251066-0-0-9a9053730c7c0264a26a2b90e343e722": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 18:10 - 14/12 - OBOLON KYIV VS FK EPITSENTR DUNAYIVTSI - XMEN",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel13.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel13.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 3 - Obolon vs Epitsentr [7:00 AM ET]",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://193.47.62.41/hls/VEEEAAAA.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.41/hls/VEEEAAAA.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Ukraine Premier League"
-    }
-   ]
-  },
-  {
-   "title": "Van vs Alashkert",
-   "team1": "Van",
-   "team2": "Alashkert",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T18:30:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-14T18:30:00"
-   },
-   "idEvent": "playlist-d159dd935b80",
-   "url": "",
-   "status": "live",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Server 1 - 17:30 - 14/12 - FK VAN VS ALASHKERT YEREVAN - FELIX",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel24.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel24.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 17:30 - 14/12 - FK VAN VS ALASHKERT YEREVAN - HD FELIX",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797250908-0-0-ba23b84e13c5eeb5a9f408c3eeb62682"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797250908-0-0-ba23b84e13c5eeb5a9f408c3eeb62682": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 3 - Van vs Alashkert [6:30 AM ET]",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://193.47.62.41/hls/VEEEAA.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.41/hls/VEEEAA.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Armenia Premier League"
-    }
-   ]
-  },
-  {
-   "title": "BEC TERO SASANA vs CHIANGMAI UNITED FC",
-   "team1": "BEC TERO SASANA",
-   "team2": "CHIANGMAI UNITED FC",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T19:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-14T19:00:00"
-   },
-   "idEvent": "xoilacz-3535a8cd7666",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "19:00 - 14/12 - BEC TERO SASANA VS CHIANGMAI UNITED FC - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=7050097618720607a549b8dd0999c1a3&wsABSTime=1797293996"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=7050097618720607a549b8dd0999c1a3&wsABSTime=1797293996": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false
-    }
-   ]
-  },
-  {
-   "title": "FK LOZNICA vs METALAC GORNJI MILANOVAC",
-   "team1": "FK LOZNICA",
-   "team2": "METALAC GORNJI MILANOVAC",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T19:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-14T19:00:00"
-   },
-   "idEvent": "xoilacz-f2003fb0d746",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "19:00 - 14/12 - FK LOZNICA VS METALAC GORNJI MILANOVAC - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=c77f003b5a385b9e0a23214e3af8c9ef&wsABSTime=1797294100"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=c77f003b5a385b9e0a23214e3af8c9ef&wsABSTime=1797294100": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false
-    }
-   ]
-  },
-  {
-   "title": "HONG KONG FC U22 vs SHA TIN U22",
-   "team1": "HONG KONG FC U22",
-   "team2": "SHA TIN U22",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T19:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-14T19:00:00"
-   },
-   "idEvent": "xoilacz-d5e775d673d5",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "19:00 - 14/12 - HONG KONG FC U22 VS SHA TIN U22 - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=cba2353d1907dc6dcab9844b8c1e0485&wsABSTime=1797294129"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=cba2353d1907dc6dcab9844b8c1e0485&wsABSTime=1797294129": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false
-    }
-   ]
-  },
-  {
-   "title": "PERSIB BANDUNG vs PSS SLEMAN",
-   "team1": "PERSIB BANDUNG",
-   "team2": "PSS SLEMAN",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T19:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-14T19:00:00"
-   },
-   "idEvent": "xoilacz-5f970a491315",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "Server 1 - 19:00 - 14/12 - PERSIB BANDUNG VS PSS SLEMAN - FABIO",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel2.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel2.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false",
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-21.flv?auth_key=3000001797330301-0-0-eb1e039488c270c4a5ab6d8d9a262916": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
@@ -343,14 +263,14 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - 19:00 - 14/12 - PERSIB BANDUNG VS PSS SLEMAN - HD FABIO",
+     "name": "Server 2 - 17:00 - 15/12 - PHETCHABURI PBRU FC VS KHONKAEN UNITED - RAVEN",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-2.flv?auth_key=3000001797251090-0-0-1b7c97309af3cc7709c7bc1a85405b47"
+      "https://live3979.zundrixmediapipeline.com/live/channel21.flv"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-2.flv?auth_key=3000001797251090-0-0-1b7c97309af3cc7709c7bc1a85405b47": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
+      "https://live3979.zundrixmediapipeline.com/live/channel21.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
@@ -358,171 +278,47 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 3 - Persib Bandung vs PSS Sleman [8:00 AM ET]",
+     "name": "Server 3 - Phetchaburi vs Khonkaen Utd [6:00 AM ET]",
      "server": "Server 3",
      "stream_urls": [
-      "http://193.47.62.41/hls/VEEEAAAQA.m3u8"
+      "http://193.47.62.59/hls/ccccaaa.m3u8"
      ],
      "stream_headers": {
-      "http://193.47.62.41/hls/VEEEAAAQA.m3u8": {
+      "http://193.47.62.59/hls/ccccaaa.m3u8": {
        "Referer": "http://www.fawanews.sc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
       }
      },
      "verified": false,
-     "source_group": "Indonesia Liga 1"
+     "source_group": "Thailand Thai League Cup"
     }
    ]
   },
   {
-   "title": "PERSIK KEDIRI vs PERSIJAP JEPARA",
-   "team1": "PERSIK KEDIRI",
-   "team2": "PERSIJAP JEPARA",
+   "title": "CHANMARI FC vs GOKULAM KERALA FC",
+   "team1": "CHANMARI FC",
+   "team2": "GOKULAM KERALA FC",
    "league": "",
    "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T19:00:00",
+   "dateEvent": "2026-12-15",
+   "startTime": "2026-12-15T17:30:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-14T19:00:00"
+    "startTime": "2026-12-15T17:30:00"
    },
-   "idEvent": "xoilacz-29432cb68718",
+   "idEvent": "xoilacz-49e767c89188",
    "url": "",
    "status": "live",
    "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - 19:00 - 14/12 - PERSIK KEDIRI VS PERSIJAP JEPARA - HD MIKE",
+     "name": "Server 1 - 17:30 - 15/12 - CHANMARI FC VS GOKULAM KERALA FC - HD POLO",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797251092-0-0-bba964cdcdcbc3874b4866977b61090b"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-10.flv?auth_key=3000001797330027-0-0-33574ea39f40b8500df68f2998006dde"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797251092-0-0-bba964cdcdcbc3874b4866977b61090b": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-3/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": true,
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 19:00 - 14/12 - PERSIK KEDIRI VS PERSIJAP JEPARA - MIKE",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel3.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel3.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel3/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": true,
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 3 - Persik Kediri vs Persijap Jepara [8:00 AM ET]",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://193.47.62.41/hls/VEEEAAAQQA.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.41/hls/VEEEAAAQQA.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Indonesia Liga 1"
-    }
-   ]
-  },
-  {
-   "title": "Peru vs Panama",
-   "team1": "Peru",
-   "team2": "Panama",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T19:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-14T19:00:00"
-   },
-   "idEvent": "playlist-479f408f4a9d",
-   "url": "",
-   "status": "live",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Soccer | Peru vs Panama",
-     "server": "Soccer",
-     "stream_urls": [
-      "https://tedesco.formaturamaxi.com.br/peru.m3u8"
-     ],
-     "verified": false
-    }
-   ]
-  },
-  {
-   "title": "AL ANSAR SC vs SHABAB AL GHAZIEH",
-   "team1": "AL ANSAR SC",
-   "team2": "SHABAB AL GHAZIEH",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T19:15:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-14T19:15:00"
-   },
-   "idEvent": "xoilacz-fc5de328b2cd",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "19:15 - 14/12 - AL ANSAR SC VS SHABAB AL GHAZIEH - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel23.flv?wsSecret=68ca1866c6f2535a3d68a6bafc6d48a5&wsABSTime=1797293952"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel23.flv?wsSecret=68ca1866c6f2535a3d68a6bafc6d48a5&wsABSTime=1797293952": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel23/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false
-    }
-   ]
-  },
-  {
-   "title": "AL SAQER vs AL ZULFI",
-   "team1": "AL SAQER",
-   "team2": "AL ZULFI",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T19:15:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-14T19:15:00"
-   },
-   "idEvent": "xoilacz-955298ebe184",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "Server 1 - 19:15 - 14/12 - AL SAQER VS AL ZULFI - HD POLO",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-10.flv?auth_key=3000001797250775-0-0-25d3d55de475aa65178850e4e6a603b1"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-10.flv?auth_key=3000001797250775-0-0-25d3d55de475aa65178850e4e6a603b1": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-10.flv?auth_key=3000001797330027-0-0-33574ea39f40b8500df68f2998006dde": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -531,7 +327,7 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - 19:15 - 14/12 - AL SAQER VS AL ZULFI - POLO",
+     "name": "Server 2 - 17:30 - 15/12 - CHANMARI FC VS GOKULAM KERALA FC - POLO",
      "server": "Server 2",
      "stream_urls": [
       "https://live3979.zundrixmediapipeline.com/live/channel10.flv"
@@ -548,30 +344,63 @@
    ]
   },
   {
-   "title": "TRIPOLI SPORTING CLUB vs AL NEJMEH SC",
-   "team1": "TRIPOLI SPORTING CLUB",
-   "team2": "AL NEJMEH SC",
+   "title": "BFB PATTAYA CITY vs RAYONG FC",
+   "team1": "BFB PATTAYA CITY",
+   "team2": "RAYONG FC",
    "league": "",
    "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T19:15:00",
+   "dateEvent": "2026-12-15",
+   "startTime": "2026-12-15T18:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-14T19:15:00"
+    "startTime": "2026-12-15T18:00:00"
    },
-   "idEvent": "xoilacz-92c148aeb348",
+   "idEvent": "xoilacz-d52abdaef557",
    "url": "",
    "status": "live",
    "source": "xoilacz",
    "players": [
     {
-     "name": "19:15 - 14/12 - TRIPOLI SPORTING CLUB VS AL NEJMEH SC - HD 1",
+     "name": "18:00 - 15/12 - BFB PATTAYA CITY VS RAYONG FC - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=25556ad8d456fa09637d2119d4a77e98&wsABSTime=1797294353"
+      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=ffa60c24cfa7741d16118824bb634d81&wsABSTime=1797373198"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=25556ad8d456fa09637d2119d4a77e98&wsABSTime=1797294353": {
+      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=ffa60c24cfa7741d16118824bb634d81&wsABSTime=1797373198": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false
+    }
+   ]
+  },
+  {
+   "title": "FARENSE U23 vs FELGUEIRAS U23",
+   "team1": "FARENSE U23",
+   "team2": "FELGUEIRAS U23",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-15",
+   "startTime": "2026-12-15T18:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-15T18:00:00"
+   },
+   "idEvent": "xoilacz-8775ed59fa9e",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "18:00 - 15/12 - FARENSE U23 VS FELGUEIRAS U23 - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=7781f3577476f33777c1a8fb2d146db2&wsABSTime=1797373265"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=7781f3577476f33777c1a8fb2d146db2&wsABSTime=1797373265": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -581,30 +410,82 @@
    ]
   },
   {
-   "title": "AL-TAI vs AL NAJMA(KSA)",
-   "team1": "AL-TAI",
-   "team2": "AL NAJMA(KSA)",
+   "title": "GENOA (Y) vs CAGLIARI U20",
+   "team1": "GENOA (Y)",
+   "team2": "CAGLIARI U20",
    "league": "",
    "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T19:20:00",
+   "dateEvent": "2026-12-15",
+   "startTime": "2026-12-15T18:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-14T19:20:00"
+    "startTime": "2026-12-15T18:00:00"
    },
-   "idEvent": "xoilacz-f6c6f914f6eb",
+   "idEvent": "xoilacz-a2cb6f77d054",
    "url": "",
    "status": "live",
    "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - 19:20 - 14/12 - AL-TAI VS AL NAJMA(KSA) - HD NEMO",
+     "name": "Server 1 - 18:00 - 15/12 - GENOA (Y) VS CAGLIARI U20 - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-17.flv?auth_key=3000001797250779-0-0-ec1ed6897fd4ea84ccfc13138188419e"
+      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=603f2b2fa45525856c1f700ee47595ca&wsABSTime=1797373290"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-17.flv?auth_key=3000001797250779-0-0-ec1ed6897fd4ea84ccfc13138188419e": {
+      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=603f2b2fa45525856c1f700ee47595ca&wsABSTime=1797373290": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - USA┃ PARAMOUNT+ SPORT 19 | SERIE A GENOA VS COMO NOV 7 2:35 PM ET",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/933181.ts"
+     ],
+     "verified": false,
+     "source_group": "USA┃ PARAMOUNT+ SPORT"
+    },
+    {
+     "name": "Server 3 - USA┃ PARAMOUNT+ SPORT 19 | SERIE A GENOA VS COMO NOV 7 2:35 PM ET",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=933181&extension=ts"
+     ],
+     "verified": false,
+     "source_group": "USA┃ PARAMOUNT+ SPORT"
+    }
+   ]
+  },
+  {
+   "title": "SISAKET UNITED vs SAMUI UNITED",
+   "team1": "SISAKET UNITED",
+   "team2": "SAMUI UNITED",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-15",
+   "startTime": "2026-12-15T18:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-15T18:00:00"
+   },
+   "idEvent": "xoilacz-0030b729f8fa",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 18:00 - 15/12 - SISAKET UNITED VS SAMUI UNITED - HD NEMO",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-17.flv?auth_key=3000001797330358-0-0-e9d0e1616068ada0d91a2420f341a309"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-17.flv?auth_key=3000001797330358-0-0-e9d0e1616068ada0d91a2420f341a309": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -613,7 +494,7 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - 19:20 - 14/12 - AL-TAI VS AL NAJMA(KSA) - NEMO",
+     "name": "Server 2 - 18:00 - 15/12 - SISAKET UNITED VS SAMUI UNITED - NEMO",
      "server": "Server 2",
      "stream_urls": [
       "https://live3979.zundrixmediapipeline.com/live/channel17.flv"
@@ -626,543 +507,24 @@
      },
      "verified": true,
      "source_group": "Football"
-    }
-   ]
-  },
-  {
-   "title": "AL-QALAH vs AL-QOTAH",
-   "team1": "AL-QALAH",
-   "team2": "AL-QOTAH",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T19:25:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-14T19:25:00"
-   },
-   "idEvent": "xoilacz-59aca36c6a87",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "19:25 - 14/12 - AL-QALAH VS AL-QOTAH - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=5de496f0405aa795f76f73311cb71e3e&wsABSTime=1797293961"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=5de496f0405aa795f76f73311cb71e3e&wsABSTime=1797293961": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false
-    }
-   ]
-  },
-  {
-   "title": "ETHIOPIAN INSURANCE vs HADIYA HOSSANA",
-   "team1": "ETHIOPIAN INSURANCE",
-   "team2": "HADIYA HOSSANA",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T19:30:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-14T19:30:00"
-   },
-   "idEvent": "xoilacz-f00b1d781f9d",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "19:30 - 14/12 - ETHIOPIAN INSURANCE VS HADIYA HOSSANA - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=7b37b726dfa8ea94538259191e9c34f7&wsABSTime=1797294079"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=7b37b726dfa8ea94538259191e9c34f7&wsABSTime=1797294079": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false
-    }
-   ]
-  },
-  {
-   "title": "NỮ ZAMALEK vs NỮ FC MASAR",
-   "team1": "NỮ ZAMALEK",
-   "team2": "NỮ FC MASAR",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T19:30:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-14T19:30:00"
-   },
-   "idEvent": "xoilacz-562d19dfadd5",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "Server 1 - 19:30 - 14/12 - NỮ ZAMALEK VS NỮ FC MASAR - HD 1",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel31.flv?wsSecret=061480ff07446b36a59cccc938fc03fc&wsABSTime=1797294258"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel31.flv?wsSecret=061480ff07446b36a59cccc938fc03fc&wsABSTime=1797294258": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel31/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Football"
     },
     {
-     "name": "Server 2 - 22:00 - 14/12 - SMOUHA SC VS ZAMALEK - FILIP",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel19.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel19.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 3 - 22:00 - 14/12 - SMOUHA SC VS ZAMALEK - HD FILIP",
+     "name": "Server 3 - Sisaket United vs Samui United [7:00 AM ET]",
      "server": "Server 3",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-19.flv?auth_key=3000001797251135-0-0-6afc6982885eb8f59e4a0469fb9e1277"
+      "http://193.47.62.59/hls/NDDD.m3u8"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-19.flv?auth_key=3000001797251135-0-0-6afc6982885eb8f59e4a0469fb9e1277": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 4 - Smouha vs Zamalek [11:00 AM ET]",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://193.47.62.41/hls/NGGGQQ.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.41/hls/NGGGQQ.m3u8": {
+      "http://193.47.62.59/hls/NDDD.m3u8": {
        "Referer": "http://www.fawanews.sc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
       }
      },
      "verified": false,
-     "source_group": "Egypt Premier League"
-    }
-   ]
-  },
-  {
-   "title": "ANAGENNISI KARDITSA vs NESTOS CHRYSOUPOLI F.C",
-   "team1": "ANAGENNISI KARDITSA",
-   "team2": "NESTOS CHRYSOUPOLI F.C",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T20:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-14T20:00:00"
-   },
-   "idEvent": "xoilacz-2f2084658563",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "20:00 - 14/12 - ANAGENNISI KARDITSA VS NESTOS CHRYSOUPOLI F.C - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=9ad3415f20cb535deca68ee24625d5dc&wsABSTime=1797293975"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=9ad3415f20cb535deca68ee24625d5dc&wsABSTime=1797293975": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false
-    }
-   ]
-  },
-  {
-   "title": "KATAKA FC vs NTUGASAZE FC",
-   "team1": "KATAKA FC",
-   "team2": "NTUGASAZE FC",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T20:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-14T20:00:00"
-   },
-   "idEvent": "xoilacz-32b57b6907eb",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "20:00 - 14/12 - KATAKA FC VS NTUGASAZE FC - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=6cd32e2ed2c4262850d038d67951f437&wsABSTime=1797294164"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=6cd32e2ed2c4262850d038d67951f437&wsABSTime=1797294164": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false
-    }
-   ]
-  },
-  {
-   "title": "PAOK SALONIKI U19 vs PANATHINAIKOS U19",
-   "team1": "PAOK SALONIKI U19",
-   "team2": "PANATHINAIKOS U19",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T20:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-14T20:00:00"
-   },
-   "idEvent": "xoilacz-953da930bfee",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "Server 1 - 20:00 - 14/12 - PAOK SALONIKI U19 VS PANATHINAIKOS U19 - HD 1",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel24.flv?wsSecret=2ba6129592d53f547b65d344e1620641&wsABSTime=1797294278"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel24.flv?wsSecret=2ba6129592d53f547b65d344e1620641&wsABSTime=1797294278": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel24/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - USA┃ PARAMOUNT+ SPORT 23 | UEFA CONFERENCE LEAGUE DJURGÅRDEN VS PANATHINAIKOS NOV 7 2:45 PM ET",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/933185.ts"
-     ],
-     "verified": false,
-     "source_group": "USA┃ PARAMOUNT+ SPORT"
-    },
-    {
-     "name": "Server 3 - USA┃ PARAMOUNT+ SPORT 23 | UEFA CONFERENCE LEAGUE DJURGÅRDEN VS PANATHINAIKOS NOV 7 2:45 PM ET",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=933185&extension=ts"
-     ],
-     "verified": false,
-     "source_group": "USA┃ PARAMOUNT+ SPORT"
-    },
-    {
-     "name": "Server 4 - USA┃ PARAMOUNT+ SPORT 37 | UEFA EUROPA LEAGUE MAN UNITED VS PAOK NOV 7 2:45 PM ET",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/933199.ts"
-     ],
-     "verified": false,
-     "source_group": "USA┃ PARAMOUNT+ SPORT"
-    },
-    {
-     "name": "Server 5 - USA┃ PARAMOUNT+ SPORT 37 | UEFA EUROPA LEAGUE MAN UNITED VS PAOK NOV 7 2:45 PM ET",
-     "server": "Server 5",
-     "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=933199&extension=ts"
-     ],
-     "verified": false,
-     "source_group": "USA┃ PARAMOUNT+ SPORT"
-    }
-   ]
-  },
-  {
-   "title": "SANAT-NAFT vs GOL GOHAR FC",
-   "team1": "SANAT-NAFT",
-   "team2": "GOL GOHAR FC",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T20:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-14T20:00:00"
-   },
-   "idEvent": "xoilacz-d8ce1575f10e",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "Server 1 - 20:00 - 14/12 - SANAT-NAFT VS GOL GOHAR FC - HD TONI",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797251114-0-0-175c2320e1ae0b24a6c6812b1512c924"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797251114-0-0-175c2320e1ae0b24a6c6812b1512c924": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": true,
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 20:00 - 14/12 - SANAT-NAFT VS GOL GOHAR FC - TONI",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel9.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel9.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": true,
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 3 - 18:00 - 14/12 - NAFT AL-WASSAT SC VS AL RAMADI - HD 1",
-     "server": "Server 3",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel19.flv?wsSecret=e60b28ed4f50220f983af6e2911ba15c&wsABSTime=1797294214"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel19.flv?wsSecret=e60b28ed4f50220f983af6e2911ba15c&wsABSTime=1797294214": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel19/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Football"
-    }
-   ]
-  },
-  {
-   "title": "TURAN TOVUZ vs ARAZ NAKHCHIVAN",
-   "team1": "TURAN TOVUZ",
-   "team2": "ARAZ NAKHCHIVAN",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T20:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-14T20:00:00"
-   },
-   "idEvent": "xoilacz-f8401a817f97",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "Server 1 - 20:00 - 14/12 - TURAN TOVUZ VS ARAZ NAKHCHIVAN - HD RAVEN",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-21.flv?auth_key=3000001797251161-0-0-468622fe84e2f392a04abb4fdb22290c"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-21.flv?auth_key=3000001797251161-0-0-468622fe84e2f392a04abb4fdb22290c": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": true,
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 20:00 - 14/12 - TURAN TOVUZ VS ARAZ NAKHCHIVAN - RAVEN",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel21.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel21.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": true,
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 3 - Turan Tovuz vs Araz [9:00 AM ET]",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://193.47.62.41/hls/VEEEAAAQQQA.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.41/hls/VEEEAAAQQQA.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Azerbaijan Premier League"
-    }
-   ]
-  },
-  {
-   "title": "Turan Tovuz vs Araz",
-   "team1": "Turan Tovuz",
-   "team2": "Araz",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T20:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-14T20:00:00"
-   },
-   "idEvent": "playlist-dd533148559c",
-   "url": "",
-   "status": "live",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Server 1 - 20:00 - 14/12 - TURAN TOVUZ VS ARAZ NAKHCHIVAN - HD RAVEN",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-21.flv?auth_key=3000001797251161-0-0-468622fe84e2f392a04abb4fdb22290c"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-21.flv?auth_key=3000001797251161-0-0-468622fe84e2f392a04abb4fdb22290c": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": true,
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 20:00 - 14/12 - TURAN TOVUZ VS ARAZ NAKHCHIVAN - RAVEN",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel21.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel21.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": true,
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 3 - Turan Tovuz vs Araz [9:00 AM ET]",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://193.47.62.41/hls/VEEEAAAQQQA.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.41/hls/VEEEAAAQQQA.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Azerbaijan Premier League"
-    }
-   ]
-  },
-  {
-   "title": "CHIEVO vs VILLA VALBREMBANA",
-   "team1": "CHIEVO",
-   "team2": "VILLA VALBREMBANA",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-14",
-   "startTime": "2026-12-14T20:30:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-14T20:30:00"
-   },
-   "idEvent": "xoilacz-a378c479a12f",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "Server 1 - 20:30 - 14/12 - CHIEVO VS VILLA VALBREMBANA - HD 1",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel25.flv?wsSecret=625528186a4c24fdf40bb188d53f0ca1&wsABSTime=1797294049"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel25.flv?wsSecret=625528186a4c24fdf40bb188d53f0ca1&wsABSTime=1797294049": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel25/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - UEFA | 05 - Aston VIlla vs PSG 20:00",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830064.ts"
-     ],
-     "verified": true,
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 3 - UEFA | 05 - Aston VIlla vs PSG 20:00",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830064&extension=ts"
-     ],
-     "verified": true,
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 4 - UEFA | 05 - Aston VIlla vs PSG 20:00",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830064&extension=ts"
-     ],
-     "verified": true,
-     "source_group": "UK┃ UEFA EVENTS"
+     "source_group": "Thailand Thai League Cup"
     }
    ]
   }
  ],
- "generated_at": "2026-12-14T13:16:59Z"
+ "generated_at": "2026-12-15T11:03:26Z"
 }

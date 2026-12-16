@@ -685,8 +685,17 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 5 - ASTRO ARENA 2 HD",
+     "name": "Server 5 - ASTRO ARENA",
      "server": "Server 5",
+     "stream_urls": [
+      "http://tv.cloudcdn.me/live.ts?channelId=93729&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43"
+     ],
+     "verified": true,
+     "source_group": "WORLD SPORTS"
+    },
+    {
+     "name": "Server 6 - ASTRO ARENA 2 HD",
+     "server": "Server 6",
      "stream_urls": [
       "http://tv.cloudcdn.me/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:07:07:43"
      ],
@@ -699,22 +708,26 @@
      "source_group": "CHANNEL | SPORTS"
     },
     {
-     "name": "Server 6 - ASTRO ARENA HD",
-     "server": "Server 6",
+     "name": "Server 7 - ASTRO ARENA BOLA",
+     "server": "Server 7",
      "stream_urls": [
-      "http://tv.cloudcdn.me/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:07:07:43"
+      "http://tv.cloudcdn.me/live.ts?channelId=133062&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43"
      ],
-     "stream_headers": {
-      "http://tv.cloudcdn.me/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:07:07:43": {
-       "User-Agent": "Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1"
-      }
-     },
      "verified": true,
-     "source_group": "CHANNEL | SPORTS"
+     "source_group": "WORLD SPORTS"
     },
     {
-     "name": "Server 7 - ASTRO FOOTBALL",
-     "server": "Server 7",
+     "name": "Server 8 - ASTRO ARENA BOLA 2",
+     "server": "Server 8",
+     "stream_urls": [
+      "http://tv.cloudcdn.me/live.ts?channelId=133063&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43"
+     ],
+     "verified": true,
+     "source_group": "WORLD SPORTS"
+    },
+    {
+     "name": "Server 9 - ASTRO FOOTBALL",
+     "server": "Server 9",
      "stream_urls": [
       "http://tv.cloudcdn.me/live.ts?channelId=93742&uid=10223&deviceMac=00:1A:79:07:07:43"
      ],
@@ -727,8 +740,8 @@
      "source_group": "CHANNEL | SPORTS"
     },
     {
-     "name": "Server 8 - ASTRO GRANSTAND",
-     "server": "Server 8",
+     "name": "Server 10 - ASTRO GRANSTAND",
+     "server": "Server 10",
      "stream_urls": [
       "http://tv.cloudcdn.me/live.ts?channelId=93741&uid=10223&deviceMac=00:1A:79:07:07:43"
      ],
@@ -741,8 +754,8 @@
      "source_group": "CHANNEL | SPORTS"
     },
     {
-     "name": "Server 9 - ASTRO PREMIER LEAGUE 1",
-     "server": "Server 9",
+     "name": "Server 11 - ASTRO PREMIER LEAGUE 1",
+     "server": "Server 11",
      "stream_urls": [
       "http://tv.cloudcdn.me/live.ts?channelId=133122&uid=10223&deviceMac=00:1A:79:07:07:43"
      ],
@@ -755,18 +768,13 @@
      "source_group": "CHANNEL | SPORTS"
     },
     {
-     "name": "Server 10 - ASTRO PREMIER LEAGUE 2",
-     "server": "Server 10",
+     "name": "Server 12 - ASTRO PREMIER LEAGUE 2",
+     "server": "Server 12",
      "stream_urls": [
-      "http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07:43"
+      "http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43"
      ],
-     "stream_headers": {
-      "http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07:43": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
-      }
-     },
      "verified": true,
-     "source_group": "CHANNEL | SPORTS"
+     "source_group": "WORLD SPORTS"
     }
    ]
   },
@@ -1159,26 +1167,35 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 3 - Star Sports 1 Hindi",
+     "name": "Server 3 - Star Sports 1 HD",
      "server": "Server 3",
      "stream_urls": [
-      "https://starsportshindiii.pages.dev/index.m3u8"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport"
-    },
-    {
-     "name": "Server 4 - Star Sports Select 2",
-     "server": "Server 4",
-     "stream_urls": [
-      "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148801.ts"
+      "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/9397.ts"
      ],
      "verified": true,
-     "source_group": "BDIX Multi-Sport"
+     "source_group": "Multi-Sport"
     },
     {
-     "name": "Server 5 - WC┃ STAR SPORTS 1 HD",
+     "name": "Server 4 - Star Sports 2",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
+     ],
+     "verified": false,
+     "source_group": "Multi-Sport"
+    },
+    {
+     "name": "Server 5 - Star Sports Khel (1080p)",
      "server": "Server 5",
+     "stream_urls": [
+      "http://103.175.73.12:8080/live/151/151_0.m3u8"
+     ],
+     "verified": false,
+     "source_group": "Sports"
+    },
+    {
+     "name": "Server 6 - WC┃ STAR SPORTS 1 HD",
+     "server": "Server 6",
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/809383.ts"
      ],
@@ -1186,8 +1203,8 @@
      "source_group": "WORLD CRICKET"
     },
     {
-     "name": "Server 6 - WC┃ STAR SPORTS 2 HD",
-     "server": "Server 6",
+     "name": "Server 7 - WC┃ STAR SPORTS 2 HD",
+     "server": "Server 7",
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/809384.ts"
      ],
@@ -1195,8 +1212,8 @@
      "source_group": "WORLD CRICKET"
     },
     {
-     "name": "Server 7 - |SPORTS| STAR SPORTS 1 HD ENGLISH",
-     "server": "Server 7",
+     "name": "Server 8 - |SPORTS| STAR SPORTS 1 HD ENGLISH",
+     "server": "Server 8",
      "stream_urls": [
       "http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/2756"
      ],
@@ -1204,8 +1221,8 @@
      "source_group": "CHANNEL | SPORTS"
     },
     {
-     "name": "Server 8 - |SPORTS| STAR SPORTS 1 HD HINDI",
-     "server": "Server 8",
+     "name": "Server 9 - |SPORTS| STAR SPORTS 1 HD HINDI",
+     "server": "Server 9",
      "stream_urls": [
       "http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/2755"
      ],
@@ -1213,8 +1230,8 @@
      "source_group": "CHANNEL | SPORTS"
     },
     {
-     "name": "Server 9 - |SPORTS| STAR SPORTS 2 HD",
-     "server": "Server 9",
+     "name": "Server 10 - |SPORTS| STAR SPORTS 2 HD",
+     "server": "Server 10",
      "stream_urls": [
       "http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/2754"
      ],
@@ -1222,8 +1239,8 @@
      "source_group": "CHANNEL | SPORTS"
     },
     {
-     "name": "Server 10 - |SPORTS| STAR SPORTS 3",
-     "server": "Server 10",
+     "name": "Server 11 - |SPORTS| STAR SPORTS 3",
+     "server": "Server 11",
      "stream_urls": [
       "http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/2753"
      ],
@@ -1231,19 +1248,10 @@
      "source_group": "CHANNEL | SPORTS"
     },
     {
-     "name": "Server 11 - |SPORTS| STAR SPORTS SELECT 1 HD",
-     "server": "Server 11",
-     "stream_urls": [
-      "http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/2752"
-     ],
-     "verified": true,
-     "source_group": "CHANNEL | SPORTS"
-    },
-    {
-     "name": "Server 12 - |SPORTS| STAR SPORTS SELECT 2 HD",
+     "name": "Server 12 - |SPORTS| STAR SPORTS SELECT 1 HD",
      "server": "Server 12",
      "stream_urls": [
-      "http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/2751"
+      "http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/2752"
      ],
      "verified": true,
      "source_group": "CHANNEL | SPORTS"
@@ -1331,8 +1339,17 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 3 - ASTRO ARENA 2 HD",
+     "name": "Server 3 - ASTRO ARENA",
      "server": "Server 3",
+     "stream_urls": [
+      "http://tv.cloudcdn.me/live.ts?channelId=93729&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43"
+     ],
+     "verified": true,
+     "source_group": "WORLD SPORTS"
+    },
+    {
+     "name": "Server 4 - ASTRO ARENA 2 HD",
+     "server": "Server 4",
      "stream_urls": [
       "http://tv.cloudcdn.me/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:07:07:43"
      ],
@@ -1345,22 +1362,26 @@
      "source_group": "CHANNEL | SPORTS"
     },
     {
-     "name": "Server 4 - ASTRO ARENA HD",
-     "server": "Server 4",
+     "name": "Server 5 - ASTRO ARENA BOLA",
+     "server": "Server 5",
      "stream_urls": [
-      "http://tv.cloudcdn.me/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:07:07:43"
+      "http://tv.cloudcdn.me/live.ts?channelId=133062&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43"
      ],
-     "stream_headers": {
-      "http://tv.cloudcdn.me/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:07:07:43": {
-       "User-Agent": "Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1"
-      }
-     },
      "verified": true,
-     "source_group": "CHANNEL | SPORTS"
+     "source_group": "WORLD SPORTS"
     },
     {
-     "name": "Server 5 - ASTRO FOOTBALL",
-     "server": "Server 5",
+     "name": "Server 6 - ASTRO ARENA BOLA 2",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://tv.cloudcdn.me/live.ts?channelId=133063&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43"
+     ],
+     "verified": true,
+     "source_group": "WORLD SPORTS"
+    },
+    {
+     "name": "Server 7 - ASTRO FOOTBALL",
+     "server": "Server 7",
      "stream_urls": [
       "http://tv.cloudcdn.me/live.ts?channelId=93742&uid=10223&deviceMac=00:1A:79:07:07:43"
      ],
@@ -1373,8 +1394,8 @@
      "source_group": "CHANNEL | SPORTS"
     },
     {
-     "name": "Server 6 - ASTRO GRANSTAND",
-     "server": "Server 6",
+     "name": "Server 8 - ASTRO GRANSTAND",
+     "server": "Server 8",
      "stream_urls": [
       "http://tv.cloudcdn.me/live.ts?channelId=93741&uid=10223&deviceMac=00:1A:79:07:07:43"
      ],
@@ -1387,8 +1408,8 @@
      "source_group": "CHANNEL | SPORTS"
     },
     {
-     "name": "Server 7 - ASTRO PREMIER LEAGUE 1",
-     "server": "Server 7",
+     "name": "Server 9 - ASTRO PREMIER LEAGUE 1",
+     "server": "Server 9",
      "stream_urls": [
       "http://tv.cloudcdn.me/live.ts?channelId=133122&uid=10223&deviceMac=00:1A:79:07:07:43"
      ],
@@ -1401,18 +1422,13 @@
      "source_group": "CHANNEL | SPORTS"
     },
     {
-     "name": "Server 8 - ASTRO PREMIER LEAGUE 2",
-     "server": "Server 8",
+     "name": "Server 10 - ASTRO PREMIER LEAGUE 2",
+     "server": "Server 10",
      "stream_urls": [
-      "http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07:43"
+      "http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43"
      ],
-     "stream_headers": {
-      "http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07:43": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
-      }
-     },
      "verified": true,
-     "source_group": "CHANNEL | SPORTS"
+     "source_group": "WORLD SPORTS"
     }
    ]
   },
@@ -2045,26 +2061,35 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 3 - Star Sports 1 Hindi",
+     "name": "Server 3 - Star Sports 1 HD",
      "server": "Server 3",
      "stream_urls": [
-      "https://starsportshindiii.pages.dev/index.m3u8"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport"
-    },
-    {
-     "name": "Server 4 - Star Sports Select 2",
-     "server": "Server 4",
-     "stream_urls": [
-      "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148801.ts"
+      "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/9397.ts"
      ],
      "verified": true,
-     "source_group": "BDIX Multi-Sport"
+     "source_group": "Multi-Sport"
     },
     {
-     "name": "Server 5 - WC┃ STAR SPORTS 1 HD",
+     "name": "Server 4 - Star Sports 2",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
+     ],
+     "verified": false,
+     "source_group": "Multi-Sport"
+    },
+    {
+     "name": "Server 5 - Star Sports Khel (1080p)",
      "server": "Server 5",
+     "stream_urls": [
+      "http://103.175.73.12:8080/live/151/151_0.m3u8"
+     ],
+     "verified": false,
+     "source_group": "Sports"
+    },
+    {
+     "name": "Server 6 - WC┃ STAR SPORTS 1 HD",
+     "server": "Server 6",
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/809383.ts"
      ],
@@ -2072,8 +2097,8 @@
      "source_group": "WORLD CRICKET"
     },
     {
-     "name": "Server 6 - WC┃ STAR SPORTS 2 HD",
-     "server": "Server 6",
+     "name": "Server 7 - WC┃ STAR SPORTS 2 HD",
+     "server": "Server 7",
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/809384.ts"
      ],
@@ -2081,8 +2106,8 @@
      "source_group": "WORLD CRICKET"
     },
     {
-     "name": "Server 7 - |SPORTS| STAR SPORTS 1 HD ENGLISH",
-     "server": "Server 7",
+     "name": "Server 8 - |SPORTS| STAR SPORTS 1 HD ENGLISH",
+     "server": "Server 8",
      "stream_urls": [
       "http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/2756"
      ],
@@ -2090,8 +2115,8 @@
      "source_group": "CHANNEL | SPORTS"
     },
     {
-     "name": "Server 8 - |SPORTS| STAR SPORTS 1 HD HINDI",
-     "server": "Server 8",
+     "name": "Server 9 - |SPORTS| STAR SPORTS 1 HD HINDI",
+     "server": "Server 9",
      "stream_urls": [
       "http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/2755"
      ],
@@ -2099,8 +2124,8 @@
      "source_group": "CHANNEL | SPORTS"
     },
     {
-     "name": "Server 9 - |SPORTS| STAR SPORTS 2 HD",
-     "server": "Server 9",
+     "name": "Server 10 - |SPORTS| STAR SPORTS 2 HD",
+     "server": "Server 10",
      "stream_urls": [
       "http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/2754"
      ],
@@ -2108,8 +2133,8 @@
      "source_group": "CHANNEL | SPORTS"
     },
     {
-     "name": "Server 10 - |SPORTS| STAR SPORTS 3",
-     "server": "Server 10",
+     "name": "Server 11 - |SPORTS| STAR SPORTS 3",
+     "server": "Server 11",
      "stream_urls": [
       "http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/2753"
      ],
@@ -2117,19 +2142,10 @@
      "source_group": "CHANNEL | SPORTS"
     },
     {
-     "name": "Server 11 - |SPORTS| STAR SPORTS SELECT 1 HD",
-     "server": "Server 11",
-     "stream_urls": [
-      "http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/2752"
-     ],
-     "verified": true,
-     "source_group": "CHANNEL | SPORTS"
-    },
-    {
-     "name": "Server 12 - |SPORTS| STAR SPORTS SELECT 2 HD",
+     "name": "Server 12 - |SPORTS| STAR SPORTS SELECT 1 HD",
      "server": "Server 12",
      "stream_urls": [
-      "http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/2751"
+      "http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/2752"
      ],
      "verified": true,
      "source_group": "CHANNEL | SPORTS"
@@ -7681,28 +7697,28 @@
      "name": "Server 10 - ESPN",
      "server": "Server 10",
      "stream_urls": [
-      "http://212.5.144.156:8080/espn/index.m3u8"
+      "https://tvsen5.aynaott.com/espn/index.m3u8"
      ],
      "verified": false,
-     "source_group": "BDIX Multi-Sport"
+     "source_group": "Multi-Sport"
     },
     {
      "name": "Server 11 - ESPN",
      "server": "Server 11",
      "stream_urls": [
-      "http://205.235.6.29:8000/play/a0zf/index.m3u8"
+      "http://181.205.130.194:4000/play/a07j"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "BDIX Multi-Sport"
     },
     {
      "name": "Server 12 - ESPN",
      "server": "Server 12",
      "stream_urls": [
-      "https://s2.bufaloweb.com/bufalo4/index.m3u8"
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=821927&extension=ts"
      ],
      "verified": false,
-     "source_group": "BDIX Multi-Sport"
+     "source_group": "VIP ✨ SPORTS EUROPA"
     }
    ]
   },
@@ -7724,5 +7740,5 @@
    "source": "ontv"
   }
  ],
- "generated_at": "2026-12-16T04:06:30Z"
+ "generated_at": "2026-12-16T04:26:43Z"
 }

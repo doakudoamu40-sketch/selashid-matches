@@ -232,7 +232,7 @@
      "stream_urls": [
       "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1241091&extension=ts"
      ],
-     "verified": true,
+     "verified": false,
      "source_group": "BE┃ DAZN SPORT"
     },
     {
@@ -371,7 +371,7 @@
      "stream_urls": [
       "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1241091&extension=ts"
      ],
-     "verified": true,
+     "verified": false,
      "source_group": "BE┃ DAZN SPORT"
     },
     {
@@ -704,7 +704,7 @@
        "User-Agent": "Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1"
       }
      },
-     "verified": false,
+     "verified": true,
      "source_group": "CHANNEL | SPORTS"
     },
     {
@@ -722,7 +722,7 @@
      "stream_urls": [
       "http://tv.cloudcdn.me/live.ts?channelId=133063&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "WORLD SPORTS"
     },
     {
@@ -1358,7 +1358,7 @@
        "User-Agent": "Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1"
       }
      },
-     "verified": false,
+     "verified": true,
      "source_group": "CHANNEL | SPORTS"
     },
     {
@@ -1376,7 +1376,7 @@
      "stream_urls": [
       "http://tv.cloudcdn.me/live.ts?channelId=133063&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "WORLD SPORTS"
     },
     {
@@ -3342,32 +3342,19 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 3 - Bologna vs Palermo - Dec 15 (3:00 PM EST) EST",
+     "name": "Server 3 - UK┃ UEFA EVENT | 30 - FIORENTINA VS PAFOS 20.00",
      "server": "Server 3",
      "stream_urls": [
-      "https://tedesco.formaturamaxi.com.br/cbssn.m3u8"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830039.ts"
      ],
-     "stream_headers": {
-      "https://tedesco.formaturamaxi.com.br/cbssn.m3u8": {
-       "Referer": "https://roxiestreams.info/",
-       "origin": "https://roxiestreams.info",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-       "Sec-CH-UA": "\"Chromium\";v=\"143\", \"Not?A_Brand\";v=\"8\"",
-       "Sec-CH-UA-Mobile": "?0",
-       "Sec-CH-UA-Platform": "\"Android\"",
-       "Sec-Fetch-Dest": "empty",
-       "Sec-Fetch-Mode": "cors",
-       "Sec-Fetch-Site": "cross-site"
-      }
-     },
-     "verified": false,
-     "source_group": "SOCCER RS"
+     "verified": true,
+     "source_group": "UK┃ UEFA EVENTS"
     },
     {
      "name": "Server 4 - UK┃ UEFA EVENT | 30 - FIORENTINA VS PAFOS 20.00",
      "server": "Server 4",
      "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830039.ts"
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830039&extension=ts"
      ],
      "verified": true,
      "source_group": "UK┃ UEFA EVENTS"
@@ -3376,23 +3363,14 @@
      "name": "Server 5 - UK┃ UEFA EVENT | 30 - FIORENTINA VS PAFOS 20.00",
      "server": "Server 5",
      "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830039&extension=ts"
-     ],
-     "verified": true,
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 6 - UK┃ UEFA EVENT | 30 - FIORENTINA VS PAFOS 20.00",
-     "server": "Server 6",
-     "stream_urls": [
       "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830039&extension=ts"
      ],
      "verified": true,
      "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 7 - USA┃ PARAMOUNT+ SPORT 26 | UEFA CONFERENCE LEAGUE APOEL VS FIORENTINA NOV 7 2:45 PM ET",
-     "server": "Server 7",
+     "name": "Server 6 - USA┃ PARAMOUNT+ SPORT 26 | UEFA CONFERENCE LEAGUE APOEL VS FIORENTINA NOV 7 2:45 PM ET",
+     "server": "Server 6",
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/933188.ts"
      ],
@@ -3400,8 +3378,8 @@
      "source_group": "USA┃ PARAMOUNT+ SPORT"
     },
     {
-     "name": "Server 8 - USA┃ PARAMOUNT+ SPORT 26 | UEFA CONFERENCE LEAGUE APOEL VS FIORENTINA NOV 7 2:45 PM ET",
-     "server": "Server 8",
+     "name": "Server 7 - USA┃ PARAMOUNT+ SPORT 26 | UEFA CONFERENCE LEAGUE APOEL VS FIORENTINA NOV 7 2:45 PM ET",
+     "server": "Server 7",
      "stream_urls": [
       "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=933188&extension=ts"
      ],
@@ -4368,76 +4346,37 @@
      "source_group": "UK┃ LIVE FOOTBALL"
     },
     {
-     "name": "Server 9 - Manchester City vs Bradford - Dec 15 (3:00 PM EST) EST",
+     "name": "Server 9 - UEFA | 06 - Barcelona vs manchester City 20:00",
      "server": "Server 9",
      "stream_urls": [
-      "https://admin2.formaturamaxi.com.br/main.m3u8"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830063.ts"
      ],
-     "stream_headers": {
-      "https://admin2.formaturamaxi.com.br/main.m3u8": {
-       "Referer": "https://roxiestreams.info/",
-       "origin": "https://roxiestreams.info",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-       "Sec-CH-UA": "\"Chromium\";v=\"143\", \"Not?A_Brand\";v=\"8\"",
-       "Sec-CH-UA-Mobile": "?0",
-       "Sec-CH-UA-Platform": "\"Android\"",
-       "Sec-Fetch-Dest": "empty",
-       "Sec-Fetch-Mode": "cors",
-       "Sec-Fetch-Site": "cross-site"
-      }
-     },
-     "verified": false,
-     "source_group": "SOCCER RS"
+     "verified": true,
+     "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 10 - Manchester City vs Bradford - Dec 15 (3:00 PM EST) EST (Stream 2)",
+     "name": "Server 10 - UEFA | 06 - Barcelona vs manchester City 20:00",
      "server": "Server 10",
      "stream_urls": [
-      "https://tedesco.formaturamaxi.com.br/foot.m3u8"
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830063&extension=ts"
      ],
-     "stream_headers": {
-      "https://tedesco.formaturamaxi.com.br/foot.m3u8": {
-       "Referer": "https://roxiestreams.info/",
-       "origin": "https://roxiestreams.info",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-       "Sec-CH-UA": "\"Chromium\";v=\"143\", \"Not?A_Brand\";v=\"8\"",
-       "Sec-CH-UA-Mobile": "?0",
-       "Sec-CH-UA-Platform": "\"Android\"",
-       "Sec-Fetch-Dest": "empty",
-       "Sec-Fetch-Mode": "cors",
-       "Sec-Fetch-Site": "cross-site"
-      }
-     },
-     "verified": false,
-     "source_group": "SOCCER RS"
+     "verified": true,
+     "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 11 - Manchester City vs Bradford - Dec 15 (3:00 PM EST) EST (Stream 3)",
+     "name": "Server 11 - UEFA | 06 - Barcelona vs manchester City 20:00",
      "server": "Server 11",
      "stream_urls": [
-      "https://admin2.formaturamaxi.com.br/test.m3u8"
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830063&extension=ts"
      ],
-     "stream_headers": {
-      "https://admin2.formaturamaxi.com.br/test.m3u8": {
-       "Referer": "https://roxiestreams.info/",
-       "origin": "https://roxiestreams.info",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-       "Sec-CH-UA": "\"Chromium\";v=\"143\", \"Not?A_Brand\";v=\"8\"",
-       "Sec-CH-UA-Mobile": "?0",
-       "Sec-CH-UA-Platform": "\"Android\"",
-       "Sec-Fetch-Dest": "empty",
-       "Sec-Fetch-Mode": "cors",
-       "Sec-Fetch-Site": "cross-site"
-      }
-     },
-     "verified": false,
-     "source_group": "SOCCER RS"
+     "verified": true,
+     "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 12 - UEFA | 06 - Barcelona vs manchester City 20:00",
+     "name": "Server 12 - UEFA | 08 - Manchester United vs RB Leipzig 20:00",
      "server": "Server 12",
      "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830063.ts"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830061.ts"
      ],
      "verified": true,
      "source_group": "UK┃ UEFA EVENTS"
@@ -4948,76 +4887,37 @@
      "source_group": "UK┃ LIVE FOOTBALL"
     },
     {
-     "name": "Server 9 - Manchester City vs Bradford - Dec 15 (3:00 PM EST) EST",
+     "name": "Server 9 - UEFA | 06 - Barcelona vs manchester City 20:00",
      "server": "Server 9",
      "stream_urls": [
-      "https://admin2.formaturamaxi.com.br/main.m3u8"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830063.ts"
      ],
-     "stream_headers": {
-      "https://admin2.formaturamaxi.com.br/main.m3u8": {
-       "Referer": "https://roxiestreams.info/",
-       "origin": "https://roxiestreams.info",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-       "Sec-CH-UA": "\"Chromium\";v=\"143\", \"Not?A_Brand\";v=\"8\"",
-       "Sec-CH-UA-Mobile": "?0",
-       "Sec-CH-UA-Platform": "\"Android\"",
-       "Sec-Fetch-Dest": "empty",
-       "Sec-Fetch-Mode": "cors",
-       "Sec-Fetch-Site": "cross-site"
-      }
-     },
-     "verified": false,
-     "source_group": "SOCCER RS"
+     "verified": true,
+     "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 10 - Manchester City vs Bradford - Dec 15 (3:00 PM EST) EST (Stream 2)",
+     "name": "Server 10 - UEFA | 06 - Barcelona vs manchester City 20:00",
      "server": "Server 10",
      "stream_urls": [
-      "https://tedesco.formaturamaxi.com.br/foot.m3u8"
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830063&extension=ts"
      ],
-     "stream_headers": {
-      "https://tedesco.formaturamaxi.com.br/foot.m3u8": {
-       "Referer": "https://roxiestreams.info/",
-       "origin": "https://roxiestreams.info",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-       "Sec-CH-UA": "\"Chromium\";v=\"143\", \"Not?A_Brand\";v=\"8\"",
-       "Sec-CH-UA-Mobile": "?0",
-       "Sec-CH-UA-Platform": "\"Android\"",
-       "Sec-Fetch-Dest": "empty",
-       "Sec-Fetch-Mode": "cors",
-       "Sec-Fetch-Site": "cross-site"
-      }
-     },
-     "verified": false,
-     "source_group": "SOCCER RS"
+     "verified": true,
+     "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 11 - Manchester City vs Bradford - Dec 15 (3:00 PM EST) EST (Stream 3)",
+     "name": "Server 11 - UEFA | 06 - Barcelona vs manchester City 20:00",
      "server": "Server 11",
      "stream_urls": [
-      "https://admin2.formaturamaxi.com.br/test.m3u8"
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830063&extension=ts"
      ],
-     "stream_headers": {
-      "https://admin2.formaturamaxi.com.br/test.m3u8": {
-       "Referer": "https://roxiestreams.info/",
-       "origin": "https://roxiestreams.info",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-       "Sec-CH-UA": "\"Chromium\";v=\"143\", \"Not?A_Brand\";v=\"8\"",
-       "Sec-CH-UA-Mobile": "?0",
-       "Sec-CH-UA-Platform": "\"Android\"",
-       "Sec-Fetch-Dest": "empty",
-       "Sec-Fetch-Mode": "cors",
-       "Sec-Fetch-Site": "cross-site"
-      }
-     },
-     "verified": false,
-     "source_group": "SOCCER RS"
+     "verified": true,
+     "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 12 - UEFA | 06 - Barcelona vs manchester City 20:00",
+     "name": "Server 12 - UEFA | 08 - Manchester United vs RB Leipzig 20:00",
      "server": "Server 12",
      "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830063.ts"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830061.ts"
      ],
      "verified": true,
      "source_group": "UK┃ UEFA EVENTS"
@@ -6463,52 +6363,8 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - Barcelona vs Real Zaragoza - Dec 15 (3:00 PM EST) EST",
+     "name": "Server 2 - UEFA | 06 - Barcelona vs manchester City 20:00",
      "server": "Server 2",
-     "stream_urls": [
-      "https://admin2.formaturamaxi.com.br/dep.m3u8"
-     ],
-     "stream_headers": {
-      "https://admin2.formaturamaxi.com.br/dep.m3u8": {
-       "Referer": "https://roxiestreams.info/",
-       "origin": "https://roxiestreams.info",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-       "Sec-CH-UA": "\"Chromium\";v=\"143\", \"Not?A_Brand\";v=\"8\"",
-       "Sec-CH-UA-Mobile": "?0",
-       "Sec-CH-UA-Platform": "\"Android\"",
-       "Sec-Fetch-Dest": "empty",
-       "Sec-Fetch-Mode": "cors",
-       "Sec-Fetch-Site": "cross-site"
-      }
-     },
-     "verified": false,
-     "source_group": "SOCCER RS"
-    },
-    {
-     "name": "Server 3 - Barcelona vs Real Zaragoza - Dec 15 (3:00 PM EST) EST (Stream 2)",
-     "server": "Server 3",
-     "stream_urls": [
-      "https://admin2.formaturamaxi.com.br/prem.m3u8"
-     ],
-     "stream_headers": {
-      "https://admin2.formaturamaxi.com.br/prem.m3u8": {
-       "Referer": "https://roxiestreams.info/",
-       "origin": "https://roxiestreams.info",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-       "Sec-CH-UA": "\"Chromium\";v=\"143\", \"Not?A_Brand\";v=\"8\"",
-       "Sec-CH-UA-Mobile": "?0",
-       "Sec-CH-UA-Platform": "\"Android\"",
-       "Sec-Fetch-Dest": "empty",
-       "Sec-Fetch-Mode": "cors",
-       "Sec-Fetch-Site": "cross-site"
-      }
-     },
-     "verified": false,
-     "source_group": "SOCCER RS"
-    },
-    {
-     "name": "Server 4 - UEFA | 06 - Barcelona vs manchester City 20:00",
-     "server": "Server 4",
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/830063.ts"
      ],
@@ -6516,8 +6372,8 @@
      "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 5 - UEFA | 06 - Barcelona vs manchester City 20:00",
-     "server": "Server 5",
+     "name": "Server 3 - UEFA | 06 - Barcelona vs manchester City 20:00",
+     "server": "Server 3",
      "stream_urls": [
       "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830063&extension=ts"
      ],
@@ -6525,8 +6381,8 @@
      "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 6 - UEFA | 06 - Barcelona vs manchester City 20:00",
-     "server": "Server 6",
+     "name": "Server 4 - UEFA | 06 - Barcelona vs manchester City 20:00",
+     "server": "Server 4",
      "stream_urls": [
       "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830063&extension=ts"
      ],
@@ -6534,8 +6390,8 @@
      "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 7 - UEFA | 07 - Bayern Munich vs Slavia Prague 20:00",
-     "server": "Server 7",
+     "name": "Server 5 - UEFA | 07 - Bayern Munich vs Slavia Prague 20:00",
+     "server": "Server 5",
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/830062.ts"
      ],
@@ -6543,8 +6399,8 @@
      "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 8 - UEFA | 07 - Bayern Munich vs Slavia Prague 20:00",
-     "server": "Server 8",
+     "name": "Server 6 - UEFA | 07 - Bayern Munich vs Slavia Prague 20:00",
+     "server": "Server 6",
      "stream_urls": [
       "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830062&extension=ts"
      ],
@@ -6552,8 +6408,8 @@
      "source_group": "UK┃ UEFA EVENTS"
     },
     {
-     "name": "Server 9 - UEFA | 07 - Bayern Munich vs Slavia Prague 20:00",
-     "server": "Server 9",
+     "name": "Server 7 - UEFA | 07 - Bayern Munich vs Slavia Prague 20:00",
+     "server": "Server 7",
      "stream_urls": [
       "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830062&extension=ts"
      ],
@@ -6776,26 +6632,13 @@
      "source_group": "UK┃ LIVE FOOTBALL"
     },
     {
-     "name": "Server 12 - Manchester City vs Bradford - Dec 15 (3:00 PM EST) EST",
+     "name": "Server 12 - UEFA | 06 - Barcelona vs manchester City 20:00",
      "server": "Server 12",
      "stream_urls": [
-      "https://admin2.formaturamaxi.com.br/main.m3u8"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830063.ts"
      ],
-     "stream_headers": {
-      "https://admin2.formaturamaxi.com.br/main.m3u8": {
-       "Referer": "https://roxiestreams.info/",
-       "origin": "https://roxiestreams.info",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-       "Sec-CH-UA": "\"Chromium\";v=\"143\", \"Not?A_Brand\";v=\"8\"",
-       "Sec-CH-UA-Mobile": "?0",
-       "Sec-CH-UA-Platform": "\"Android\"",
-       "Sec-Fetch-Dest": "empty",
-       "Sec-Fetch-Mode": "cors",
-       "Sec-Fetch-Site": "cross-site"
-      }
-     },
-     "verified": false,
-     "source_group": "SOCCER RS"
+     "verified": true,
+     "source_group": "UK┃ UEFA EVENTS"
     }
    ]
   },
@@ -7636,7 +7479,7 @@
      "stream_urls": [
       "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/4164971.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "Sports | Deportes"
     },
     {
@@ -7645,7 +7488,7 @@
      "stream_urls": [
       "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/4164968.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "Sports | Deportes"
     },
     {
@@ -7654,7 +7497,7 @@
      "stream_urls": [
       "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/4164630.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "Sports | Deportes"
     },
     {
@@ -7663,7 +7506,7 @@
      "stream_urls": [
       "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/4164969.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "Sports | Deportes"
     },
     {
@@ -7749,5 +7592,5 @@
    "source": "ontv"
   }
  ],
- "generated_at": "2026-12-16T06:00:04Z"
+ "generated_at": "2026-12-16T06:35:22Z"
 }

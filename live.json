@@ -2,31 +2,110 @@
  "title": "Pertandingan Live",
  "matches": [
   {
-   "title": "DEBRE BIRHAN KETEMA vs MELKA NONO",
-   "team1": "DEBRE BIRHAN KETEMA",
-   "team2": "MELKA NONO",
+   "title": "CESENA U20 vs INTER MILAN U20",
+   "team1": "CESENA U20",
+   "team2": "INTER MILAN U20",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-16",
-   "startTime": "2026-12-16T13:00:00",
+   "startTime": "2026-12-16T20:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-16T13:00:00"
+    "startTime": "2026-12-16T20:00:00"
    },
-   "idEvent": "xoilacz-1991a21e65b0",
+   "idEvent": "xoilacz-757de5e5324e",
    "url": "",
    "status": "live",
    "source": "xoilacz",
    "players": [
     {
-     "name": "13:00 - 16/12 - DEBRE BIRHAN KETEMA VS MELKA NONO - HD 1",
-     "server": "Football",
+     "name": "Server 1 - 20:00 - 16/12 - CESENA U20 VS INTER MILAN U20 - HD 1",
+     "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel21.flv?wsSecret=834ff91d54b114814ccf0bb77b0efe6b&wsABSTime=1797445270"
+      "https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=8f53224be9e483d2f8e3651113587d35&wsABSTime=1797474045"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel21.flv?wsSecret=834ff91d54b114814ccf0bb77b0efe6b&wsABSTime=1797445270": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel21/off-tvc?is_off_add=false",
+      "https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=8f53224be9e483d2f8e3651113587d35&wsABSTime=1797474045": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 00:00 - 17/12 - AC MILAN U20 VS PARMA U20 - HD 1",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=cd0d04ff2da336a564f7953121109cc9&wsABSTime=1797473967"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=cd0d04ff2da336a564f7953121109cc9&wsABSTime=1797473967": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - 03:00 - 17/12 - NỮ INTER MILAN VS NỮ ARSENAL - HD ZANE",
+     "server": "Server 3",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-22.flv?auth_key=3000001797431027-0-0-7cfd04037a7ed4b412d8b6bdedfd9af2"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-22.flv?auth_key=3000001797431027-0-0-7cfd04037a7ed4b412d8b6bdedfd9af2": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 4 - 03:00 - 17/12 - NỮ INTER MILAN VS NỮ ARSENAL - ZANE",
+     "server": "Server 4",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel22.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel22.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
+    }
+   ]
+  },
+  {
+   "title": "HUNGRY LIONS vs LERUMO LIONS",
+   "team1": "HUNGRY LIONS",
+   "team2": "LERUMO LIONS",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-16",
+   "startTime": "2026-12-16T20:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-16T20:30:00"
+   },
+   "idEvent": "xoilacz-2806a86b0eed",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "20:30 - 16/12 - HUNGRY LIONS VS LERUMO LIONS - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=a81ee0f65122c628418f5a0f7c2c846a&wsABSTime=1797474119"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=a81ee0f65122c628418f5a0f7c2c846a&wsABSTime=1797474119": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
@@ -35,96 +114,79 @@
    ]
   },
   {
-   "title": "NIB FC vs LIDETA SUB CITY",
-   "team1": "NIB FC",
-   "team2": "LIDETA SUB CITY",
+   "title": "RICHARDS BAY vs ORLANDO PIRATES",
+   "team1": "RICHARDS BAY",
+   "team2": "ORLANDO PIRATES",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-16",
-   "startTime": "2026-12-16T13:00:00",
+   "startTime": "2026-12-16T20:30:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-16T13:00:00"
+    "startTime": "2026-12-16T20:30:00"
    },
-   "idEvent": "xoilacz-ea9991de7fb3",
+   "idEvent": "xoilacz-328f14c7c33e",
    "url": "",
    "status": "live",
    "source": "xoilacz",
    "players": [
     {
-     "name": "13:00 - 16/12 - NIB FC VS LIDETA SUB CITY - HD 1",
-     "server": "Football",
+     "name": "Server 1 - 20:30 - 16/12 - RICHARDS BAY VS ORLANDO PIRATES - HD JEAN",
+     "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel20.flv?wsSecret=3f340227ccf816dd57089a9b22dc4e07&wsABSTime=1797445446"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-7.flv?auth_key=3000001797431106-0-0-9224616a14fc5dde34ad903800794a23"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel20.flv?wsSecret=3f340227ccf816dd57089a9b22dc4e07&wsABSTime=1797445446": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel20/off-tvc?is_off_add=false",
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-7.flv?auth_key=3000001797431106-0-0-9224616a14fc5dde34ad903800794a23": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
-     "verified": false
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 20:30 - 16/12 - RICHARDS BAY VS ORLANDO PIRATES - JEAN",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel7.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel7.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel7/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
     }
    ]
   },
   {
-   "title": "JIANGSU U18 vs ANHUI U18",
-   "team1": "JIANGSU U18",
-   "team2": "ANHUI U18",
+   "title": "THE BEES FC vs ORBIT COLLEGE",
+   "team1": "THE BEES FC",
+   "team2": "ORBIT COLLEGE",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-16",
-   "startTime": "2026-12-16T14:00:00",
+   "startTime": "2026-12-16T20:30:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-16T14:00:00"
+    "startTime": "2026-12-16T20:30:00"
    },
-   "idEvent": "xoilacz-742e0cb152a0",
+   "idEvent": "xoilacz-3e711c461e6a",
    "url": "",
    "status": "live",
    "source": "xoilacz",
    "players": [
     {
-     "name": "14:00 - 16/12 - JIANGSU U18 VS ANHUI U18 - HD 1",
+     "name": "20:30 - 16/12 - THE BEES FC VS ORBIT COLLEGE - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=eb12a83b303a665d8a2aa646ad504b00&wsABSTime=1797445356"
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=d14b633f7f4f0a30e59a3f52a1b50bf7&wsABSTime=1797474343"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=eb12a83b303a665d8a2aa646ad504b00&wsABSTime=1797445356": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false
-    }
-   ]
-  },
-  {
-   "title": "SHANDONG U18 vs SICHUAN U18",
-   "team1": "SHANDONG U18",
-   "team2": "SICHUAN U18",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-16",
-   "startTime": "2026-12-16T14:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-16T14:00:00"
-   },
-   "idEvent": "xoilacz-aa61cc12100b",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "14:00 - 16/12 - SHANDONG U18 VS SICHUAN U18 - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=dd54edced9e4d04de3813b491dfc61d4&wsABSTime=1797445578"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=dd54edced9e4d04de3813b491dfc61d4&wsABSTime=1797445578": {
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=d14b633f7f4f0a30e59a3f52a1b50bf7&wsABSTime=1797474343": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -132,7 +194,1120 @@
      "verified": false
     }
    ]
+  },
+  {
+   "title": "NAFT BANDAR ABBAS vs SHENAVAR SAZI QESHM",
+   "team1": "NAFT BANDAR ABBAS",
+   "team2": "SHENAVAR SAZI QESHM",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-16",
+   "startTime": "2026-12-16T20:45:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-16T20:45:00"
+   },
+   "idEvent": "xoilacz-8fc7404e8398",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "20:45 - 16/12 - NAFT BANDAR ABBAS VS SHENAVAR SAZI QESHM - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=95a3d9faa02f616eccf8cc830578920a&wsABSTime=1797474181"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=95a3d9faa02f616eccf8cc830578920a&wsABSTime=1797474181": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false
+    }
+   ]
+  },
+  {
+   "title": "ODISHA FC vs SC DELHI",
+   "team1": "ODISHA FC",
+   "team2": "SC DELHI",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-16",
+   "startTime": "2026-12-16T21:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-16T21:00:00"
+   },
+   "idEvent": "xoilacz-a1644e3d48ee",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 21:00 - 16/12 - ODISHA FC VS SC DELHI - FELIX",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel24.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel24.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 21:00 - 16/12 - ODISHA FC VS SC DELHI - HD FELIX",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797431063-0-0-48b3c8ca4aa1da29cd6aedb486f1f76d"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797431063-0-0-48b3c8ca4aa1da29cd6aedb486f1f76d": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - Odisha FC vs SC Delhi [10:00 AM ET]",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://193.47.62.41/hls/JRRRAAAAAQ.m3u8"
+     ],
+     "stream_headers": {
+      "http://193.47.62.41/hls/JRRRAAAAAQ.m3u8": {
+       "Referer": "http://www.fawanews.sc/",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "India ISL League"
+    },
+    {
+     "name": "Server 4 - Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [ENG]",
+     "server": "Server 4",
+     "stream_urls": [
+      "https://sonydaime.akamaized.net/hls/live/2120301/footlive1612/ENG/master.m3u8?hdnea=exp=1797482627~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=08d06b07a48096f78a37a4de4e0f99e0a7cea8267d887242f2ff6251c8c86d98"
+     ],
+     "verified": false,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 5 - Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [HIN]",
+     "server": "Server 5",
+     "stream_urls": [
+      "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797475958~acl=/*~id=13530229849254255838782313360276~hmac=6ccb008f6dfbff35d70a5c6fde9456cf04ba7e1f1734ff5f5888ba69646dfc6b"
+     ],
+     "verified": false,
+     "source_group": "Football"
+    }
+   ]
+  },
+  {
+   "title": "Odisha FC vs Sporting Club Delhi",
+   "team1": "Odisha FC",
+   "team2": "Sporting Club Delhi",
+   "league": "Indian Super League",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-16",
+   "startTime": "2026-12-16T21:00:00",
+   "eventInfo": {
+    "league": "Indian Super League",
+    "startTime": "2026-12-16T21:00:00"
+   },
+   "idEvent": "espn-401925386",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 21:00 - 16/12 - ODISHA FC VS SC DELHI - FELIX",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel24.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel24.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 21:00 - 16/12 - ODISHA FC VS SC DELHI - HD FELIX",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797431063-0-0-48b3c8ca4aa1da29cd6aedb486f1f76d"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797431063-0-0-48b3c8ca4aa1da29cd6aedb486f1f76d": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - Odisha FC vs SC Delhi [10:00 AM ET]",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://193.47.62.41/hls/JRRRAAAAAQ.m3u8"
+     ],
+     "stream_headers": {
+      "http://193.47.62.41/hls/JRRRAAAAAQ.m3u8": {
+       "Referer": "http://www.fawanews.sc/",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "India ISL League"
+    },
+    {
+     "name": "Server 4 - Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [ENG]",
+     "server": "Server 4",
+     "stream_urls": [
+      "https://sonydaime.akamaized.net/hls/live/2120301/footlive1612/ENG/master.m3u8?hdnea=exp=1797482627~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=08d06b07a48096f78a37a4de4e0f99e0a7cea8267d887242f2ff6251c8c86d98"
+     ],
+     "verified": false,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 5 - Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [HIN]",
+     "server": "Server 5",
+     "stream_urls": [
+      "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797475958~acl=/*~id=13530229849254255838782313360276~hmac=6ccb008f6dfbff35d70a5c6fde9456cf04ba7e1f1734ff5f5888ba69646dfc6b"
+     ],
+     "verified": false,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 6 - Star Sports 1 Hindi",
+     "server": "Server 6",
+     "stream_urls": [
+      "https://starsportshindiii.pages.dev/index.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport"
+    },
+    {
+     "name": "Server 7 - Star Sports 2",
+     "server": "Server 7",
+     "stream_urls": [
+      "http://tvsen5.aynascope.net/cXPB2LKkErN9/index.m3u8"
+     ],
+     "verified": false,
+     "source_group": "Sports"
+    },
+    {
+     "name": "Server 8 - Star Sports 2",
+     "server": "Server 8",
+     "stream_urls": [
+      "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport"
+    },
+    {
+     "name": "Server 9 - Star Sports 2",
+     "server": "Server 9",
+     "stream_urls": [
+      "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport"
+    },
+    {
+     "name": "Server 10 - Star Sports 2",
+     "server": "Server 10",
+     "stream_urls": [
+      "http://103.151.60.162:2122/play/a00v/index.m3u8?hls"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport"
+    },
+    {
+     "name": "Server 11 - Star Sports 2 Telugu",
+     "server": "Server 11",
+     "stream_urls": [
+      "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport"
+    },
+    {
+     "name": "Server 12 - Star Sports 3",
+     "server": "Server 12",
+     "stream_urls": [
+      "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/9.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport"
+    }
+   ]
+  },
+  {
+   "title": "SHTURMI vs GAGRA FC",
+   "team1": "SHTURMI",
+   "team2": "GAGRA FC",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-16",
+   "startTime": "2026-12-16T21:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-16T21:00:00"
+   },
+   "idEvent": "xoilacz-8701d7cd9263",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 21:00 - 16/12 - SHTURMI VS GAGRA FC - BEE",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel8.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel8.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 21:00 - 16/12 - SHTURMI VS GAGRA FC - HD BEE",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797431132-0-0-67d0abb97b49261f727c7ba229c5eafc"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797431132-0-0-67d0abb97b49261f727c7ba229c5eafc": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    }
+   ]
+  },
+  {
+   "title": "VIANENSE vs CD MAFRA",
+   "team1": "VIANENSE",
+   "team2": "CD MAFRA",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-16",
+   "startTime": "2026-12-16T21:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-16T21:00:00"
+   },
+   "idEvent": "xoilacz-59d69721432b",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 21:00 - 16/12 - VIANENSE VS CD MAFRA - HD JOHAN",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797431167-0-0-5d7e506bb27cc4a213ec5d3df9d01520"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797431167-0-0-5d7e506bb27cc4a213ec5d3df9d01520": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 21:00 - 16/12 - VIANENSE VS CD MAFRA - JOHAN",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel12.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel12.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    }
+   ]
+  },
+  {
+   "title": "AL-ADALAH vs HAJER",
+   "team1": "AL-ADALAH",
+   "team2": "HAJER",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-16",
+   "startTime": "2026-12-16T21:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-16T21:30:00"
+   },
+   "idEvent": "xoilacz-f0862e18e8e9",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 21:30 - 16/12 - AL-ADALAH VS HAJER - HD TOM",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-4.flv?auth_key=3000001797430780-0-0-df74e08297423676c2bfdb610c7cb594"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-4.flv?auth_key=3000001797430780-0-0-df74e08297423676c2bfdb610c7cb594": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 21:30 - 16/12 - AL-ADALAH VS HAJER - TOM",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel4.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel4.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    }
+   ]
+  },
+  {
+   "title": "Al Fateh vs Al Kholood",
+   "team1": "Al Fateh",
+   "team2": "Al Kholood",
+   "league": "Saudi Pro League",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-16",
+   "startTime": "2026-12-16T21:30:00",
+   "eventInfo": {
+    "league": "Saudi Pro League",
+    "startTime": "2026-12-16T21:30:00"
+   },
+   "idEvent": "espn-401900853",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 21:30 - 16/12 - AL FATEH VS AL KHOLOOD - HD KEN",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797430781-0-0-bdbf223786bd7fb62f42df56e2a33569"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797430781-0-0-bdbf223786bd7fb62f42df56e2a33569": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 21:30 - 16/12 - AL FATEH VS AL KHOLOOD - KEN",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel18.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel18.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - Al Fateh vs Al Kholood [10:30 AM ET]",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://193.47.62.41/hls/JRRRAAAAAQQQ.m3u8"
+     ],
+     "stream_headers": {
+      "http://193.47.62.41/hls/JRRRAAAAAQQQ.m3u8": {
+       "Referer": "http://www.fawanews.sc/",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Saudi Premier League"
+    },
+    {
+     "name": "Server 4 - AR - SHAHID 1 HD",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334741.ts"
+     ],
+     "verified": true,
+     "source_group": "SHAHID SPORTS LIVE"
+    },
+    {
+     "name": "Server 5 - AR - SHAHID 10 HD",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334732.ts"
+     ],
+     "verified": true,
+     "source_group": "SHAHID SPORTS LIVE"
+    },
+    {
+     "name": "Server 6 - AR - SHAHID 11 HD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334731.ts"
+     ],
+     "verified": true,
+     "source_group": "SHAHID SPORTS LIVE"
+    },
+    {
+     "name": "Server 7 - AR - SHAHID 12 HD",
+     "server": "Server 7",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334730.ts"
+     ],
+     "verified": true,
+     "source_group": "SHAHID SPORTS LIVE"
+    },
+    {
+     "name": "Server 8 - AR - SHAHID 2 HD",
+     "server": "Server 8",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334740.ts"
+     ],
+     "verified": true,
+     "source_group": "SHAHID SPORTS LIVE"
+    },
+    {
+     "name": "Server 9 - AR - SHAHID 3 HD",
+     "server": "Server 9",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334739.ts"
+     ],
+     "verified": true,
+     "source_group": "SHAHID SPORTS LIVE"
+    },
+    {
+     "name": "Server 10 - AR - SHAHID 4 HD",
+     "server": "Server 10",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334738.ts"
+     ],
+     "verified": true,
+     "source_group": "SHAHID SPORTS LIVE"
+    },
+    {
+     "name": "Server 11 - AR - SHAHID 5 HD",
+     "server": "Server 11",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334737.ts"
+     ],
+     "verified": true,
+     "source_group": "SHAHID SPORTS LIVE"
+    },
+    {
+     "name": "Server 12 - AR - SHAHID 6 HD",
+     "server": "Server 12",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334736.ts"
+     ],
+     "verified": true,
+     "source_group": "SHAHID SPORTS LIVE"
+    }
+   ]
+  },
+  {
+   "title": "SABAIL FC vs BAKU SPORTING FK",
+   "team1": "SABAIL FC",
+   "team2": "BAKU SPORTING FK",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-16",
+   "startTime": "2026-12-16T21:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-16T21:30:00"
+   },
+   "idEvent": "xoilacz-50842e23b8ba",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 21:30 - 16/12 - SABAIL FC VS BAKU SPORTING FK - HD OLER",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797431111-0-0-68cdf83f17b154242ae0c168c077e9ab"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797431111-0-0-68cdf83f17b154242ae0c168c077e9ab": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 21:30 - 16/12 - SABAIL FC VS BAKU SPORTING FK - OLER",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel28.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel28.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    }
+   ]
+  },
+  {
+   "title": "Al Shabab vs Neom SC",
+   "team1": "Al Shabab",
+   "team2": "Neom SC",
+   "league": "Saudi Pro League",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-16",
+   "startTime": "2026-12-16T21:45:00",
+   "eventInfo": {
+    "league": "Saudi Pro League",
+    "startTime": "2026-12-16T21:45:00"
+   },
+   "idEvent": "espn-401900847",
+   "url": "",
+   "status": "live",
+   "source": "espn",
+   "players": [
+    {
+     "name": "Server 1 - 21:45 - 16/12 - AL SHABAB VS NEOM SC - HD RIO",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797430795-0-0-54fe2c46eb2b9c47a837a33fb43ac9d1"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797430795-0-0-54fe2c46eb2b9c47a837a33fb43ac9d1": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 21:45 - 16/12 - AL SHABAB VS NEOM SC - RIO",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel16.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel16.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel16/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - Al Shabab vs Neom SC [10:45 AM ET]",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://193.47.62.41/hls/HHVV.m3u8"
+     ],
+     "stream_headers": {
+      "http://193.47.62.41/hls/HHVV.m3u8": {
+       "Referer": "http://www.fawanews.sc/",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Saudi Premier League"
+    },
+    {
+     "name": "Server 4 - 22:10 - 16/12 - MJEES VS AL-SHABAB SC (SEEB) - HD 1",
+     "server": "Server 4",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel25.flv?wsSecret=858a1aba4033795fae79a3813275d509&wsABSTime=1797474179"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel25.flv?wsSecret=858a1aba4033795fae79a3813275d509&wsABSTime=1797474179": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel25/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 5 - AR - SHAHID 1 HD",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334741.ts"
+     ],
+     "verified": true,
+     "source_group": "SHAHID SPORTS LIVE"
+    },
+    {
+     "name": "Server 6 - AR - SHAHID 10 HD",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334732.ts"
+     ],
+     "verified": true,
+     "source_group": "SHAHID SPORTS LIVE"
+    },
+    {
+     "name": "Server 7 - AR - SHAHID 11 HD",
+     "server": "Server 7",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334731.ts"
+     ],
+     "verified": true,
+     "source_group": "SHAHID SPORTS LIVE"
+    },
+    {
+     "name": "Server 8 - AR - SHAHID 12 HD",
+     "server": "Server 8",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334730.ts"
+     ],
+     "verified": true,
+     "source_group": "SHAHID SPORTS LIVE"
+    },
+    {
+     "name": "Server 9 - AR - SHAHID 2 HD",
+     "server": "Server 9",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334740.ts"
+     ],
+     "verified": true,
+     "source_group": "SHAHID SPORTS LIVE"
+    },
+    {
+     "name": "Server 10 - AR - SHAHID 3 HD",
+     "server": "Server 10",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334739.ts"
+     ],
+     "verified": true,
+     "source_group": "SHAHID SPORTS LIVE"
+    },
+    {
+     "name": "Server 11 - AR - SHAHID 4 HD",
+     "server": "Server 11",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334738.ts"
+     ],
+     "verified": true,
+     "source_group": "SHAHID SPORTS LIVE"
+    },
+    {
+     "name": "Server 12 - AR - SHAHID 5 HD",
+     "server": "Server 12",
+     "stream_urls": [
+      "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334737.ts"
+     ],
+     "verified": true,
+     "source_group": "SHAHID SPORTS LIVE"
+    }
+   ]
+  },
+  {
+   "title": "AL HUSSEIN SC vs DOGRA FC",
+   "team1": "AL HUSSEIN SC",
+   "team2": "DOGRA FC",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-16",
+   "startTime": "2026-12-16T22:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-16T22:00:00"
+   },
+   "idEvent": "xoilacz-8f2a18a70992",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "22:00 - 16/12 - AL HUSSEIN SC VS DOGRA FC - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel26.flv?wsSecret=084d15e67586d2750d5cef164d8496b9&wsABSTime=1797473981"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel26.flv?wsSecret=084d15e67586d2750d5cef164d8496b9&wsABSTime=1797473981": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel26/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false
+    }
+   ]
+  },
+  {
+   "title": "ARAB CONTRACTORS vs FUTURE FC",
+   "team1": "ARAB CONTRACTORS",
+   "team2": "FUTURE FC",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-16",
+   "startTime": "2026-12-16T22:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-16T22:00:00"
+   },
+   "idEvent": "xoilacz-f34010ab8419",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 22:00 - 16/12 - ARAB CONTRACTORS VS FUTURE FC - HD MAX",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797430808-0-0-01fc99cf907d5db1ae60d0be76736a06"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797430808-0-0-01fc99cf907d5db1ae60d0be76736a06": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 22:00 - 16/12 - ARAB CONTRACTORS VS FUTURE FC - MAX",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel6.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel6.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - Arab Contractors vs Modern Sport [11:00 AM ET]",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://193.47.62.41/hls/HHVVA.m3u8"
+     ],
+     "stream_headers": {
+      "http://193.47.62.41/hls/HHVVA.m3u8": {
+       "Referer": "http://www.fawanews.sc/",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Egypt Premier League"
+    }
+   ]
+  },
+  {
+   "title": "ATALANTA U20 vs JUVENTUS YOUTH",
+   "team1": "ATALANTA U20",
+   "team2": "JUVENTUS YOUTH",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-16",
+   "startTime": "2026-12-16T22:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-16T22:00:00"
+   },
+   "idEvent": "xoilacz-6e10e8e4ac07",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 22:00 - 16/12 - ATALANTA U20 VS JUVENTUS YOUTH - HD 1",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=65cd520971abbad5bd07717f3e0627ee&wsABSTime=1797474010"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=65cd520971abbad5bd07717f3e0627ee&wsABSTime=1797474010": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 03:00 - 17/12 - NỮ PSG VS NỮ JUVENTUS - HD JOHAN",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797431050-0-0-22ea7c630ce3a66a21655ac8a2d68688"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797431050-0-0-22ea7c630ce3a66a21655ac8a2d68688": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - UEFA | 12 - Juventus vs Omonia Nicosia 20:00pm",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830057.ts"
+     ],
+     "verified": true,
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 4 - UEFA | 12 - Juventus vs Omonia Nicosia 20:00pm",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830057&extension=ts"
+     ],
+     "verified": true,
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 5 - UEFA | 12 - Juventus vs Omonia Nicosia 20:00pm",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830057&extension=ts"
+     ],
+     "verified": true,
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 6 - UEFA | 29 - Borac Banja Luka vs Atalanta 20:00pm",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/830040.ts"
+     ],
+     "verified": true,
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 7 - UEFA | 29 - Borac Banja Luka vs Atalanta 20:00pm",
+     "server": "Server 7",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830040&extension=ts"
+     ],
+     "verified": true,
+     "source_group": "UK┃ UEFA EVENTS"
+    },
+    {
+     "name": "Server 8 - UEFA | 29 - Borac Banja Luka vs Atalanta 20:00pm",
+     "server": "Server 8",
+     "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830040&extension=ts"
+     ],
+     "verified": true,
+     "source_group": "UK┃ UEFA EVENTS"
+    }
+   ]
+  },
+  {
+   "title": "CEBRAYIL vs MINGACHEVIR",
+   "team1": "CEBRAYIL",
+   "team2": "MINGACHEVIR",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-16",
+   "startTime": "2026-12-16T22:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-16T22:00:00"
+   },
+   "idEvent": "xoilacz-f55d899bc5b8",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "22:00 - 16/12 - CEBRAYIL VS MINGACHEVIR - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=4d7b9d46f654f16746905ff7db8aaa8a&wsABSTime=1797474044"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=4d7b9d46f654f16746905ff7db8aaa8a&wsABSTime=1797474044": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false
+    }
+   ]
+  },
+  {
+   "title": "MJEES vs AL-SHABAB SC (SEEB)",
+   "team1": "MJEES",
+   "team2": "AL-SHABAB SC (SEEB)",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-16",
+   "startTime": "2026-12-16T22:10:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-16T22:10:00"
+   },
+   "idEvent": "xoilacz-d50eeec16e13",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 22:10 - 16/12 - MJEES VS AL-SHABAB SC (SEEB) - HD 1",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel25.flv?wsSecret=858a1aba4033795fae79a3813275d509&wsABSTime=1797474179"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel25.flv?wsSecret=858a1aba4033795fae79a3813275d509&wsABSTime=1797474179": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel25/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 21:45 - 16/12 - AL SHABAB VS NEOM SC - HD RIO",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797430795-0-0-54fe2c46eb2b9c47a837a33fb43ac9d1"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797430795-0-0-54fe2c46eb2b9c47a837a33fb43ac9d1": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - 21:45 - 16/12 - AL SHABAB VS NEOM SC - RIO",
+     "server": "Server 3",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel16.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel16.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel16/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 4 - Al Shabab vs Neom SC [10:45 AM ET]",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://193.47.62.41/hls/HHVV.m3u8"
+     ],
+     "stream_headers": {
+      "http://193.47.62.41/hls/HHVV.m3u8": {
+       "Referer": "http://www.fawanews.sc/",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Saudi Premier League"
+    }
+   ]
+  },
+  {
+   "title": "AL-WEHDA FC vs AL ULA FC",
+   "team1": "AL-WEHDA FC",
+   "team2": "AL ULA FC",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-16",
+   "startTime": "2026-12-16T22:15:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-16T22:15:00"
+   },
+   "idEvent": "xoilacz-8993a649daea",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 22:15 - 16/12 - AL-WEHDA FC VS AL ULA FC - HD MIKE",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797430799-0-0-85944cf2b26641d80a503a98a947a787"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797430799-0-0-85944cf2b26641d80a503a98a947a787": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-3/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 22:15 - 16/12 - AL-WEHDA FC VS AL ULA FC - MIKE",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel3.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel3.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel3/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    }
+   ]
   }
  ],
- "generated_at": "2026-12-16T07:19:59Z"
+ "generated_at": "2026-12-16T15:06:30Z"
 }

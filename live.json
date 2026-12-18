@@ -2,256 +2,6 @@
  "title": "Pertandingan Live",
  "matches": [
   {
-   "title": "Amedspor vs Goztepe",
-   "team1": "Amedspor",
-   "team2": "Goztepe",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T01:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-19T01:00:00"
-   },
-   "idEvent": "playlist-dfa2425d53ef",
-   "url": "",
-   "status": "live",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Amedspor vs Goztepe [1:00 PM ET]",
-     "server": "Turkey Super Lig",
-     "stream_urls": [
-      "http://193.47.62.41/hls/IEEEAAAQQA.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.41/hls/IEEEAAAQQA.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "title": "CFR CLUJ vs CORVINUL HUNEDOARA",
-   "team1": "CFR CLUJ",
-   "team2": "CORVINUL HUNEDOARA",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T01:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-19T01:00:00"
-   },
-   "idEvent": "xoilacz-9947a484e063",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "Server 1 - 01:00 - 19/12 - CFR CLUJ VS CORVINUL HUNEDOARA - HD HIRO",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797621616-0-0-1907082cb98851c1397e1d2d018daab1"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797621616-0-0-1907082cb98851c1397e1d2d018daab1": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 01:00 - 19/12 - CFR CLUJ VS CORVINUL HUNEDOARA - HIRO",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel14.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel14.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 3 - CFR Cluj vs Corvinul [2:00 PM ET]",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://193.47.62.55/hls/LOLOLOAAAQQQQQ.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.55/hls/LOLOLOAAAQQQQQ.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     },
-     "source_group": "Romania Superliga"
-    }
-   ]
-  },
-  {
-   "title": "CFR Cluj vs Corvinul",
-   "team1": "CFR Cluj",
-   "team2": "Corvinul",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T01:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-19T01:00:00"
-   },
-   "idEvent": "playlist-a6619f77a2c1",
-   "url": "",
-   "status": "live",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Server 1 - 01:00 - 19/12 - CFR CLUJ VS CORVINUL HUNEDOARA - HD HIRO",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797621616-0-0-1907082cb98851c1397e1d2d018daab1"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797621616-0-0-1907082cb98851c1397e1d2d018daab1": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 01:00 - 19/12 - CFR CLUJ VS CORVINUL HUNEDOARA - HIRO",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel14.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel14.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 3 - CFR Cluj vs Corvinul [2:00 PM ET]",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://193.47.62.55/hls/LOLOLOAAAQQQQQ.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.55/hls/LOLOLOAAAQQQQQ.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     },
-     "source_group": "Romania Superliga"
-    }
-   ]
-  },
-  {
-   "title": "ESTORIL U23 vs BENFICA U23",
-   "team1": "ESTORIL U23",
-   "team2": "BENFICA U23",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T01:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-19T01:00:00"
-   },
-   "idEvent": "xoilacz-9fad557e7ac6",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "01:00 - 19/12 - ESTORIL U23 VS BENFICA U23 - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=d7b9714e7647813a35e8bbe64948db54&wsABSTime=1797664850"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=d7b9714e7647813a35e8bbe64948db54&wsABSTime=1797664850": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "title": "Viktoria Koln vs Mannheim",
-   "team1": "Viktoria Koln",
-   "team2": "Mannheim",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T01:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-19T01:00:00"
-   },
-   "idEvent": "playlist-df7c7d1f58c1",
-   "url": "",
-   "status": "live",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Viktoria Koln vs Mannheim [2:00 PM ET]",
-     "server": "German 3 liga",
-     "stream_urls": [
-      "http://193.47.62.44/hls/R888.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.44/hls/R888.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "title": "Viktoria Köln vs Waldhof Mannheim",
-   "team1": "Viktoria Köln",
-   "team2": "Waldhof Mannheim",
-   "league": "3. Liga",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T01:00:00",
-   "eventInfo": {
-    "league": "3. Liga",
-    "startTime": "2026-12-19T01:00:00"
-   },
-   "idEvent": "ontv-222c50800129",
-   "url": "",
-   "status": "live",
-   "source": "ontv",
-   "players": [
-    {
-     "name": "Viktoria Koln vs Mannheim [2:00 PM ET]",
-     "server": "German 3 liga",
-     "stream_urls": [
-      "http://193.47.62.44/hls/R888.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.44/hls/R888.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     }
-    }
-   ]
-  },
-  {
    "title": "Anadolu Efes vs Olimpia Milano",
    "team1": "Anadolu Efes",
    "team2": "Olimpia Milano",
@@ -3768,7 +3518,103 @@
      "source_group": "Portugal Liga 2"
     }
    ]
+  },
+  {
+   "title": "Baskonia vs Paris",
+   "team1": "Baskonia",
+   "team2": "Paris",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T03:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T03:30:00"
+   },
+   "idEvent": "playlist-c6144aefddc7",
+   "url": "",
+   "status": "live",
+   "source": "playlist",
+   "players": [
+    {
+     "name": "Baskonia vs Paris [3:30 PM ET]",
+     "server": "Basketball Euroleague",
+     "stream_urls": [
+      "http://193.47.62.41/hls/CEEE.m3u8"
+     ],
+     "stream_headers": {
+      "http://193.47.62.41/hls/CEEE.m3u8": {
+       "Referer": "http://www.fawanews.sc/",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "Crvena Zvezda Meridianbet vs Besiktas",
+   "team1": "Crvena Zvezda Meridianbet",
+   "team2": "Besiktas",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T03:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T03:30:00"
+   },
+   "idEvent": "playlist-a625e722625c",
+   "url": "",
+   "status": "live",
+   "source": "playlist",
+   "players": [
+    {
+     "name": "Crvena Zvezda Meridianbet vs Besiktas [3:30 PM ET]",
+     "server": "Basketball Euroleague",
+     "stream_urls": [
+      "http://193.47.62.41/hls/CEEEA.m3u8"
+     ],
+     "stream_headers": {
+      "http://193.47.62.41/hls/CEEEA.m3u8": {
+       "Referer": "http://www.fawanews.sc/",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "Queens Park vs Raith",
+   "team1": "Queens Park",
+   "team2": "Raith",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T03:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T03:30:00"
+   },
+   "idEvent": "playlist-e11676281ad2",
+   "url": "",
+   "status": "live",
+   "source": "playlist",
+   "players": [
+    {
+     "name": "Queens Park vs Raith [3:30 PM ET]",
+     "server": "Scottish Championship",
+     "stream_urls": [
+      "http://193.47.62.55/hls/T666AAA.m3u8"
+     ],
+     "stream_headers": {
+      "http://193.47.62.55/hls/T666AAA.m3u8": {
+       "Referer": "http://www.fawanews.sc/",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      }
+     }
+    }
+   ]
   }
  ],
- "generated_at": "2026-12-18T20:01:54Z"
+ "generated_at": "2026-12-18T20:17:22Z"
 }

@@ -1,36 +1,4 @@
 {
- "espn-401900846": [
-  {
-   "name": "Server 1 - Eleven Sports 1",
-   "server": "Server 1",
-   "url": "http://92.114.85.87:8002/play/a00e/index.m3u8",
-   "source_group": "Sports"
-  },
-  {
-   "name": "Server 2 - Eleven Sports 2 (1080p)",
-   "server": "Server 2",
-   "url": "http://92.114.85.87:8002/play/a00f/index.m3u8",
-   "source_group": "Sports"
-  },
-  {
-   "name": "Server 3 - Eleven Sports 3 (1080p)",
-   "server": "Server 3",
-   "url": "http://92.114.85.87:8002/play/a00g/index.m3u8",
-   "source_group": "Sports"
-  },
-  {
-   "name": "Server 4 - Eleven Sports 4 (1080p)",
-   "server": "Server 4",
-   "url": "http://92.114.85.87:8002/play/a00h/index.m3u8",
-   "source_group": "Sports"
-  },
-  {
-   "name": "Server 5 - Tagesschau 24",
-   "server": "Server 5",
-   "url": "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8",
-   "source_group": "Sports"
-  }
- ],
  "espn-401932134": [
   {
    "name": "Server 1 - Strongman Champions League",

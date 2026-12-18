@@ -2,63 +2,47 @@
  "title": "Pertandingan Live",
  "matches": [
   {
-   "title": "CD OLIMPIA (R) vs CD PLATENSE (R)",
-   "team1": "CD OLIMPIA (R)",
-   "team2": "CD PLATENSE (R)",
-   "league": "",
+   "title": "Empire Strykers vs Utica City FC",
+   "team1": "Empire Strykers",
+   "team2": "Utica City FC",
+   "league": "Major Arena Soccer League",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-18",
-   "startTime": "2026-12-18T06:00:00",
+   "startTime": "2026-12-18T10:05:00",
    "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-18T06:00:00"
+    "league": "Major Arena Soccer League",
+    "startTime": "2026-12-18T10:05:00"
    },
-   "idEvent": "xoilacz-e2dd931afdfb",
+   "idEvent": "ontv-073cc673d900",
    "url": "",
    "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "06:00 - 18/12 - CD OLIMPIA (R) VS CD PLATENSE (R) - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel31.flv?wsSecret=7a6811fe73f12149d23a444c56e736ce&wsABSTime=1797592832"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel31.flv?wsSecret=7a6811fe73f12149d23a444c56e736ce&wsABSTime=1797592832": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel31/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false
-    }
-   ]
+   "source": "ontv"
   },
   {
-   "title": "NỮ CEARA vs ABC WOMEN",
-   "team1": "NỮ CEARA",
-   "team2": "ABC WOMEN",
+   "title": "GMSC vs MUMBAI PORT TRUST",
+   "team1": "GMSC",
+   "team2": "MUMBAI PORT TRUST",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-18",
-   "startTime": "2026-12-18T06:00:00",
+   "startTime": "2026-12-18T11:30:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-18T06:00:00"
+    "startTime": "2026-12-18T11:30:00"
    },
-   "idEvent": "xoilacz-e15528b1de64",
+   "idEvent": "xoilacz-2071363c1534",
    "url": "",
    "status": "live",
    "source": "xoilacz",
    "players": [
     {
-     "name": "06:00 - 18/12 - NỮ CEARA VS ABC WOMEN - HD 1",
+     "name": "11:30 - 18/12 - GMSC VS MUMBAI PORT TRUST - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel30.flv?wsSecret=6eb5e7a0244ce5922446a8b7b4de2927&wsABSTime=1797593031"
+      "https://live1.quickscoreboardz.com/live/channel30.flv?wsSecret=4aad5b697effeb338a274dc24cedd32b&wsABSTime=1797607273"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel30.flv?wsSecret=6eb5e7a0244ce5922446a8b7b4de2927&wsABSTime=1797593031": {
+      "https://live1.quickscoreboardz.com/live/channel30.flv?wsSecret=4aad5b697effeb338a274dc24cedd32b&wsABSTime=1797607273": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel30/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -68,5 +52,5 @@
    ]
   }
  ],
- "generated_at": "2026-12-18T00:34:07Z"
+ "generated_at": "2026-12-18T04:21:08Z"
 }

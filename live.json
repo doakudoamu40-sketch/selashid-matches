@@ -2,55 +2,69 @@
  "title": "Pertandingan Live",
  "matches": [
   {
-   "title": "Empire Strykers vs Utica City FC",
-   "team1": "Empire Strykers",
-   "team2": "Utica City FC",
-   "league": "Major Arena Soccer League",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-18",
-   "startTime": "2026-12-18T10:05:00",
-   "eventInfo": {
-    "league": "Major Arena Soccer League",
-    "startTime": "2026-12-18T10:05:00"
-   },
-   "idEvent": "ontv-073cc673d900",
-   "url": "",
-   "status": "live",
-   "source": "ontv"
-  },
-  {
-   "title": "GMSC vs MUMBAI PORT TRUST",
-   "team1": "GMSC",
-   "team2": "MUMBAI PORT TRUST",
+   "title": "ANHUI U18 vs HEBEI U18",
+   "team1": "ANHUI U18",
+   "team2": "HEBEI U18",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-18",
-   "startTime": "2026-12-18T11:30:00",
+   "startTime": "2026-12-18T14:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-18T11:30:00"
+    "startTime": "2026-12-18T14:00:00"
    },
-   "idEvent": "xoilacz-2071363c1534",
+   "idEvent": "xoilacz-b4c19e26b824",
    "url": "",
    "status": "live",
    "source": "xoilacz",
    "players": [
     {
-     "name": "11:30 - 18/12 - GMSC VS MUMBAI PORT TRUST - HD 1",
+     "name": "14:00 - 18/12 - ANHUI U18 VS HEBEI U18 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel30.flv?wsSecret=4aad5b697effeb338a274dc24cedd32b&wsABSTime=1797607273"
+      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=5186a752de6112995961a0187dfe15be&wsABSTime=1797617984"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel30.flv?wsSecret=4aad5b697effeb338a274dc24cedd32b&wsABSTime=1797607273": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel30/off-tvc?is_off_add=false",
+      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=5186a752de6112995961a0187dfe15be&wsABSTime=1797617984": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
-     },
-     "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "title": "SHAANXI U18 vs GUANGDONG U18",
+   "team1": "SHAANXI U18",
+   "team2": "GUANGDONG U18",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-18",
+   "startTime": "2026-12-18T14:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-18T14:00:00"
+   },
+   "idEvent": "xoilacz-6236860bc42c",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "14:00 - 18/12 - SHAANXI U18 VS GUANGDONG U18 - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=d9c7d6589ca7c5732db466c68b91813a&wsABSTime=1797618356"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=d9c7d6589ca7c5732db466c68b91813a&wsABSTime=1797618356": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
     }
    ]
   }
  ],
- "generated_at": "2026-12-18T04:21:08Z"
+ "generated_at": "2026-12-18T07:29:09Z"
 }

@@ -32,7 +32,7 @@
    },
    "idEvent": "xoilacz-6af0f0b18851",
    "url": "",
-   "status": "live",
+   "status": "ended",
    "source": "xoilacz",
    "players": [
     {
@@ -121,7 +121,7 @@
    },
    "idEvent": "xoilacz-dc702aa6d6b6",
    "url": "",
-   "status": "live",
+   "status": "ended",
    "source": "xoilacz",
    "players": [
     {
@@ -210,7 +210,7 @@
    },
    "idEvent": "xoilacz-c3b5ec5ba2b1",
    "url": "",
-   "status": "live",
+   "status": "ended",
    "source": "xoilacz",
    "players": [
     {
@@ -10648,6 +10648,75 @@
      "source_group": "Sports"
     }
    ]
+  },
+  {
+   "matchId": "1036303",
+   "streamId": "1036303",
+   "siteType": "2001",
+   "name": "1X",
+   "continent": "EU",
+   "country": "EU",
+   "status": "live",
+   "idEvent": "1036303"
+  },
+  {
+   "matchId": "1036441",
+   "streamId": "1036441",
+   "siteType": "2001",
+   "name": "YT FC",
+   "continent": "EU",
+   "country": "GB",
+   "status": "live",
+   "idEvent": "1036441"
+  },
+  {
+   "matchId": "1033595",
+   "streamId": "1033595",
+   "siteType": "2001",
+   "name": "Fubo US",
+   "continent": "EU",
+   "country": "US",
+   "status": "live",
+   "idEvent": "1033595"
+  },
+  {
+   "matchId": "1032555",
+   "streamId": "1032555",
+   "name": "AI TH",
+   "continent": "AS",
+   "country": "TH",
+   "status": "live",
+   "idEvent": "1032555"
+  },
+  {
+   "matchId": "1032501",
+   "streamId": "1032501",
+   "siteType": "2001",
+   "name": "Fubo US",
+   "continent": "EU",
+   "country": "US",
+   "status": "live",
+   "idEvent": "1032501"
+  },
+  {
+   "matchId": "1033741",
+   "streamId": "1033741",
+   "siteType": "2001",
+   "name": "TV VN",
+   "continent": "AS",
+   "country": "VN",
+   "status": "live",
+   "idEvent": "1033741"
+  },
+  {
+   "matchId": "1033717",
+   "streamId": "1033717",
+   "siteType": "2001",
+   "name": "1X",
+   "continent": "EU",
+   "country": "EU",
+   "status": "live",
+   "idEvent": "1033717"
   }
  ]
 }

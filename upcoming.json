@@ -2,149 +2,6 @@
  "title": "Pertandingan Live",
  "matches": [
   {
-   "title": "Barcelona vs Virtus Bologna",
-   "team1": "Barcelona",
-   "team2": "Virtus Bologna",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T03:45:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-19T03:45:00"
-   },
-   "idEvent": "playlist-374c9f30af99",
-   "url": "",
-   "status": "ready",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Barcelona vs Virtus Bologna [3:45 PM ET]",
-     "server": "Basketball Euroleague",
-     "stream_urls": [
-      "http://193.47.62.44/hls/J555.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.44/hls/J555.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "title": "Munster vs Scarlets",
-   "team1": "Munster",
-   "team2": "Scarlets",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T03:45:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-19T03:45:00"
-   },
-   "idEvent": "playlist-e69fddf894fc",
-   "url": "",
-   "status": "ready",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Munster vs Scarlets [3:45 PM ET]",
-     "server": "United Rugby Championship",
-     "stream_urls": [
-      "http://193.47.62.44/hls/KVVVAAAQQQQ.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.44/hls/KVVVAAAQQQQ.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "title": "Newcastle Red Bulls vs Bath",
-   "team1": "Newcastle Red Bulls",
-   "team2": "Bath",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T03:45:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-19T03:45:00"
-   },
-   "idEvent": "playlist-0beaa65c7938",
-   "url": "",
-   "status": "ready",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Server 1 - Newcastle Red Bulls vs Bath [3:45 PM ET]",
-     "server": "Server 1",
-     "stream_urls": [
-      "http://193.47.62.44/hls/KVVVAAAQQQ.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.44/hls/KVVVAAAQQQ.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     },
-     "source_group": "English Premiership Rugby"
-    },
-    {
-     "name": "Server 2 - 13:00 - 19/12 - NỮ CANBERRA UNITED VS NỮ NEWCASTLE JETS - HD MIKE",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797621778-0-0-bacfa99cf19eea41ac98b3df36930e68"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797621778-0-0-bacfa99cf19eea41ac98b3df36930e68": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-3/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    }
-   ]
-  },
-  {
-   "title": "Ulster vs Ospreys",
-   "team1": "Ulster",
-   "team2": "Ospreys",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T03:45:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-19T03:45:00"
-   },
-   "idEvent": "playlist-d8637316926d",
-   "url": "",
-   "status": "ready",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Ulster vs Ospreys [3:45 PM ET]",
-     "server": "United Rugby Championship",
-     "stream_urls": [
-      "http://193.47.62.44/hls/KVVVAAAQQQQQ.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.44/hls/KVVVAAAQQQQQ.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     }
-    }
-   ]
-  },
-  {
    "title": "Academica vs AFS",
    "team1": "Academica",
    "team2": "AFS",
@@ -165,10 +22,10 @@
      "name": "Server 1 - 03:15 - 19/12 - ACADEMICA COIMBRA VS A VS FUTEBOL - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel22.flv?wsSecret=58e936e38fb2fac0938715045d9ebd49&wsABSTime=1797664751"
+      "https://live1.quickscoreboardz.com/live/channel22.flv?wsSecret=e98ceda5317fc13c7cfd71c802258bc8&wsABSTime=1797668359"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel22.flv?wsSecret=58e936e38fb2fac0938715045d9ebd49&wsABSTime=1797664751": {
+      "https://live1.quickscoreboardz.com/live/channel22.flv?wsSecret=e98ceda5317fc13c7cfd71c802258bc8&wsABSTime=1797668359": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel22/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -179,10 +36,10 @@
      "name": "Server 2 - Academica vs AFS [4:15 PM ET]",
      "server": "Server 2",
      "stream_urls": [
-      "http://193.47.62.55/hls/J555AAQQQQA.m3u8"
+      "http://193.47.62.52/hls/J555AAQQQQA.m3u8"
      ],
      "stream_headers": {
-      "http://193.47.62.55/hls/J555AAQQQQA.m3u8": {
+      "http://193.47.62.52/hls/J555AAQQQQA.m3u8": {
        "Referer": "http://www.fawanews.sc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
       }
@@ -229,10 +86,10 @@
      "name": "Server 1 - Queens Park vs Raith [3:30 PM ET]",
      "server": "Server 1",
      "stream_urls": [
-      "http://193.47.62.55/hls/T666AAA.m3u8"
+      "http://193.47.62.52/hls/T666AAA.m3u8"
      ],
      "stream_headers": {
-      "http://193.47.62.55/hls/T666AAA.m3u8": {
+      "http://193.47.62.52/hls/T666AAA.m3u8": {
        "Referer": "http://www.fawanews.sc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
       }
@@ -294,10 +151,10 @@
      "name": "Server 1 - 11:00 - 19/12 - WELLINGTON PHOENIX VS AUCKLAND FC - HD TONI",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797621916-0-0-48a1727b95b0fb0baee31f2488578ce8"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797625557-0-0-e7a5f8eaf4d2e302f0badf73ed985d70"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797621916-0-0-48a1727b95b0fb0baee31f2488578ce8": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797625557-0-0-e7a5f8eaf4d2e302f0badf73ed985d70": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -441,10 +298,10 @@
      "name": "Server 1 - 07:30 - 19/12 - SV DAKOTA VS SV DEPORTIVO NACIONAL - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=6ae6a64700bc4161bfdd46bea163d31c&wsABSTime=1797665065"
+      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=ef849523c7a7bade4703d7764f98faf8&wsABSTime=1797668700"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=6ae6a64700bc4161bfdd46bea163d31c&wsABSTime=1797665065": {
+      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=ef849523c7a7bade4703d7764f98faf8&wsABSTime=1797668700": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -455,10 +312,10 @@
      "name": "Server 2 - 02:00 - 19/12 - NỮ DEPORTIVO CORUNA VS NỮ ATHLETIC CLUB - HD 1",
      "server": "Server 2",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=1d639f4edfabfa6c65a69ca1eaaf9add&wsABSTime=1797664975"
+      "https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=6d644deaa91d3a44129522d56f8dcba7&wsABSTime=1797668602"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=1d639f4edfabfa6c65a69ca1eaaf9add&wsABSTime=1797664975": {
+      "https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=6d644deaa91d3a44129522d56f8dcba7&wsABSTime=1797668602": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -505,10 +362,10 @@
      "name": "09:00 - 19/12 - HÀN QUỐC U18 VS COSTA RICA U18 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=0913c813034a73e7124b1b984be55232&wsABSTime=1797664887"
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=016d90bd4d4f4802f9bc5beaea6a8702&wsABSTime=1797668501"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=0913c813034a73e7124b1b984be55232&wsABSTime=1797664887": {
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=016d90bd4d4f4802f9bc5beaea6a8702&wsABSTime=1797668501": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -551,10 +408,10 @@
      "name": "Server 2 - 09:00 - 19/12 - NỮ MONTERREY VS NỮ CLUB AMERICA - HD BEE",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797621795-0-0-f117648eee6681d2ef8ba16853b38883"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797625421-0-0-2115380cd1304938f55be199e15759f9"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797621795-0-0-f117648eee6681d2ef8ba16853b38883": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797625421-0-0-2115380cd1304938f55be199e15759f9": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -616,10 +473,10 @@
      "name": "09:00 - 19/12 - NỮ GUANGDONG U18 VS NỮ SHAANXI U18 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=e17f3d5f78b918b2ba8407ab97398c62&wsABSTime=1797664979"
+      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=dac6bdc2214316ac67d50712cff6efbd&wsABSTime=1797668605"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=e17f3d5f78b918b2ba8407ab97398c62&wsABSTime=1797664979": {
+      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=dac6bdc2214316ac67d50712cff6efbd&wsABSTime=1797668605": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -662,10 +519,10 @@
      "name": "Server 2 - 09:00 - 19/12 - NỮ MONTERREY VS NỮ CLUB AMERICA - HD BEE",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797621795-0-0-f117648eee6681d2ef8ba16853b38883"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797625421-0-0-2115380cd1304938f55be199e15759f9"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797621795-0-0-f117648eee6681d2ef8ba16853b38883": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797625421-0-0-2115380cd1304938f55be199e15759f9": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -695,10 +552,10 @@
      "name": "Server 1 - 09:00 - 19/12 - VANCOUVER WHITECAPS VS NEW ENGLAND - HD JOHAN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797621902-0-0-290dd7d84fe904a9a6b5cd5e8860f33d"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797625542-0-0-9f829aed4ba893db1000a333ccb153cb"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797621902-0-0-290dd7d84fe904a9a6b5cd5e8860f33d": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797625542-0-0-9f829aed4ba893db1000a333ccb153cb": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -784,10 +641,10 @@
      "name": "Server 1 - 09:00 - 19/12 - VANCOUVER WHITECAPS VS NEW ENGLAND - HD JOHAN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797621902-0-0-290dd7d84fe904a9a6b5cd5e8860f33d"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797625542-0-0-9f829aed4ba893db1000a333ccb153cb"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797621902-0-0-290dd7d84fe904a9a6b5cd5e8860f33d": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797625542-0-0-9f829aed4ba893db1000a333ccb153cb": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -873,10 +730,10 @@
      "name": "Server 1 - 09:00 - 19/12 - VANCOUVER WHITECAPS VS NEW ENGLAND - HD JOHAN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797621902-0-0-290dd7d84fe904a9a6b5cd5e8860f33d"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797625542-0-0-9f829aed4ba893db1000a333ccb153cb"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797621902-0-0-290dd7d84fe904a9a6b5cd5e8860f33d": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797625542-0-0-9f829aed4ba893db1000a333ccb153cb": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -995,10 +852,10 @@
      "name": "Server 1 - 10:00 - 19/12 - URAWA RED DIAMONDS U21 VS FAGIANO OKAYAMA U21 - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=dff87615a544c6a60cac4b2b40b4a375&wsABSTime=1797665092"
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=4d4b52cebd5835aa91c675d7768dcb7b&wsABSTime=1797668732"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=dff87615a544c6a60cac4b2b40b4a375&wsABSTime=1797665092": {
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=4d4b52cebd5835aa91c675d7768dcb7b&wsABSTime=1797668732": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -1009,10 +866,10 @@
      "name": "Server 2 - 11:00 - 19/12 - KYOTO SANGA VS FAGIANO OKAYAMA - HD OLER",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797621712-0-0-4aba3350170dae339d8af7456503c667"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797625336-0-0-4bc87ed1316cf179ce11cfaa9ff1d022"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797621712-0-0-4aba3350170dae339d8af7456503c667": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797625336-0-0-4bc87ed1316cf179ce11cfaa9ff1d022": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -1034,13 +891,27 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 4 - 12:30 - 19/12 - V-VAREN NAGASAKI VS URAWA RED - HD FELIX",
+     "name": "Server 4 - 12:30 - 19/12 - V-VAREN NAGASAKI VS URAWA RED - FELIX",
      "server": "Server 4",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797621900-0-0-e263564e29cd436848f5ccfd28fc9b45"
+      "https://live3979.zundrixmediapipeline.com/live/channel24.flv"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797621900-0-0-e263564e29cd436848f5ccfd28fc9b45": {
+      "https://live3979.zundrixmediapipeline.com/live/channel24.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 5 - 12:30 - 19/12 - V-VAREN NAGASAKI VS URAWA RED - HD FELIX",
+     "server": "Server 5",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797625540-0-0-ff2f9d3264bded292038cbb7689bf262"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797625540-0-0-ff2f9d3264bded292038cbb7689bf262": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -1058,7 +929,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1074,7 +945,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1090,7 +961,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1106,7 +977,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1122,7 +993,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1138,7 +1009,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1154,7 +1025,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1170,7 +1041,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1186,7 +1057,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1202,7 +1073,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1218,7 +1089,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1234,7 +1105,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1250,7 +1121,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1266,7 +1137,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1282,7 +1153,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1298,7 +1169,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1314,7 +1185,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1330,7 +1201,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1346,7 +1217,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1362,7 +1233,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1378,7 +1249,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1394,7 +1265,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1410,7 +1281,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1426,7 +1297,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1442,7 +1313,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1458,7 +1329,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1474,7 +1345,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1490,7 +1361,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1506,7 +1377,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1522,7 +1393,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1538,7 +1409,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1554,7 +1425,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1570,7 +1441,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1586,7 +1457,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1602,7 +1473,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1618,7 +1489,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1634,7 +1505,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1650,7 +1521,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1666,7 +1537,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1682,7 +1553,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1698,7 +1569,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1714,7 +1585,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1730,7 +1601,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1746,7 +1617,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1762,7 +1633,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1778,7 +1649,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1794,7 +1665,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1810,7 +1681,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1826,7 +1697,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1842,7 +1713,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1858,7 +1729,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1874,7 +1745,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1890,7 +1761,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1906,7 +1777,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1922,7 +1793,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1938,7 +1809,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1954,7 +1825,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1970,7 +1841,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -1986,7 +1857,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2002,7 +1873,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2018,7 +1889,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2034,7 +1905,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2050,7 +1921,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2066,7 +1937,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2082,7 +1953,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2098,7 +1969,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2114,7 +1985,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2130,7 +2001,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2146,7 +2017,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2162,7 +2033,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2178,7 +2049,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2194,7 +2065,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2210,7 +2081,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2226,7 +2097,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2242,7 +2113,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2258,7 +2129,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2274,7 +2145,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2290,7 +2161,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2306,7 +2177,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2322,7 +2193,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2338,7 +2209,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2354,7 +2225,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2370,7 +2241,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2386,7 +2257,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2402,7 +2273,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2418,7 +2289,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2434,7 +2305,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2450,7 +2321,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2466,7 +2337,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2482,7 +2353,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2498,7 +2369,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2514,7 +2385,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2530,7 +2401,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2546,7 +2417,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2562,7 +2433,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2578,7 +2449,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2594,7 +2465,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2610,7 +2481,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2626,7 +2497,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2642,7 +2513,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2658,7 +2529,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2674,7 +2545,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2690,7 +2561,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2706,7 +2577,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2722,7 +2593,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2738,7 +2609,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2754,7 +2625,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2770,7 +2641,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2786,7 +2657,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2802,7 +2673,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2818,7 +2689,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2834,7 +2705,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2850,7 +2721,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2866,7 +2737,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2882,7 +2753,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2898,7 +2769,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2914,7 +2785,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2930,7 +2801,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2946,7 +2817,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2962,7 +2833,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2978,7 +2849,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -2994,7 +2865,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3010,7 +2881,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3026,7 +2897,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3042,7 +2913,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3058,7 +2929,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3074,7 +2945,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3090,7 +2961,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3106,7 +2977,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3122,7 +2993,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3138,7 +3009,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3154,7 +3025,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3170,7 +3041,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3186,7 +3057,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3202,7 +3073,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3218,7 +3089,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3234,7 +3105,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3250,7 +3121,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3266,7 +3137,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3282,7 +3153,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3298,7 +3169,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3314,7 +3185,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3330,7 +3201,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3346,7 +3217,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3362,7 +3233,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3378,7 +3249,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3394,7 +3265,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3410,7 +3281,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3426,7 +3297,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3442,7 +3313,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3458,7 +3329,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3474,7 +3345,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3490,7 +3361,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3506,7 +3377,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3522,7 +3393,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3538,7 +3409,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3554,7 +3425,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3570,7 +3441,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3586,7 +3457,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3602,7 +3473,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3618,7 +3489,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3634,7 +3505,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3650,7 +3521,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3666,7 +3537,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3682,7 +3553,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3698,7 +3569,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3714,7 +3585,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3730,7 +3601,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3746,7 +3617,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3762,7 +3633,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3778,7 +3649,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3794,7 +3665,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3810,7 +3681,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3826,7 +3697,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3842,7 +3713,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3858,7 +3729,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3874,7 +3745,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3890,7 +3761,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3906,7 +3777,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3922,7 +3793,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3938,7 +3809,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3954,7 +3825,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3970,7 +3841,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -3986,7 +3857,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -4002,7 +3873,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -4018,7 +3889,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -4034,7 +3905,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -4050,7 +3921,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -4066,7 +3937,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -4082,7 +3953,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -4098,7 +3969,7 @@
    "dateEvent": "2026-12-19",
    "eventInfo": {
     "league": "AS",
-    "startTime": "2026-12-19T10:15:07"
+    "startTime": "2026-12-19T10:41:17"
    },
    "team1": "",
    "team2": "",
@@ -4126,10 +3997,10 @@
      "name": "Server 1 - 11:00 - 19/12 - JEF UNITED VS CEREZO OSAKA - HD XMEN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797621696-0-0-4bd2e9cdc75d1d27e86a33667f982013"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797625314-0-0-b124c1b89b3aa1197c961f5b1ff8fc94"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797621696-0-0-4bd2e9cdc75d1d27e86a33667f982013": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797625314-0-0-b124c1b89b3aa1197c961f5b1ff8fc94": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4154,10 +4025,10 @@
      "name": "Server 3 - 12:00 - 19/12 - JUBILO IWATA U21 VS GAMBA OSAKA U21 - HD 1",
      "server": "Server 3",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=14182586b2a146660ac6e55b3b7c3657&wsABSTime=1797664898"
+      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=9b373c0b3748cbd348cd0c6fa2eab067&wsABSTime=1797668516"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=14182586b2a146660ac6e55b3b7c3657&wsABSTime=1797664898": {
+      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=9b373c0b3748cbd348cd0c6fa2eab067&wsABSTime=1797668516": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4168,10 +4039,10 @@
      "name": "Server 4 - 14:00 - 19/12 - GAMBA OSAKA VS MACHIDA ZELVIA - HD RIO",
      "server": "Server 4",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797621674-0-0-d8491993634abd59d5c2e4dd4d6ee064"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797625287-0-0-a572f88337047109de761b3111386a23"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797621674-0-0-d8491993634abd59d5c2e4dd4d6ee064": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797625287-0-0-a572f88337047109de761b3111386a23": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4201,10 +4072,10 @@
      "name": "Server 1 - 11:00 - 19/12 - JEF UNITED VS CEREZO OSAKA - HD XMEN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797621696-0-0-4bd2e9cdc75d1d27e86a33667f982013"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797625314-0-0-b124c1b89b3aa1197c961f5b1ff8fc94"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797621696-0-0-4bd2e9cdc75d1d27e86a33667f982013": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797625314-0-0-b124c1b89b3aa1197c961f5b1ff8fc94": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4229,10 +4100,10 @@
      "name": "Server 3 - 11:00 - 19/12 - VONDS ICHIHARA VS HONDA FC - HD 1",
      "server": "Server 3",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=0aae398211f8200bdd9fbfb14ace1c85&wsABSTime=1797665105"
+      "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=0007be556f2bdb63a3fce3f19bed08ce&wsABSTime=1797668746"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=0aae398211f8200bdd9fbfb14ace1c85&wsABSTime=1797665105": {
+      "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=0007be556f2bdb63a3fce3f19bed08ce&wsABSTime=1797668746": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4243,10 +4114,10 @@
      "name": "Server 4 - 12:00 - 19/12 - JUBILO IWATA U21 VS GAMBA OSAKA U21 - HD 1",
      "server": "Server 4",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=14182586b2a146660ac6e55b3b7c3657&wsABSTime=1797664898"
+      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=9b373c0b3748cbd348cd0c6fa2eab067&wsABSTime=1797668516"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=14182586b2a146660ac6e55b3b7c3657&wsABSTime=1797664898": {
+      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=9b373c0b3748cbd348cd0c6fa2eab067&wsABSTime=1797668516": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4257,10 +4128,10 @@
      "name": "Server 5 - 14:00 - 19/12 - GAMBA OSAKA VS MACHIDA ZELVIA - HD RIO",
      "server": "Server 5",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797621674-0-0-d8491993634abd59d5c2e4dd4d6ee064"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797625287-0-0-a572f88337047109de761b3111386a23"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797621674-0-0-d8491993634abd59d5c2e4dd4d6ee064": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797625287-0-0-a572f88337047109de761b3111386a23": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4298,10 +4169,10 @@
      "name": "Server 1 - 11:00 - 19/12 - KYOTO SANGA VS FAGIANO OKAYAMA - HD OLER",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797621712-0-0-4aba3350170dae339d8af7456503c667"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797625336-0-0-4bc87ed1316cf179ce11cfaa9ff1d022"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797621712-0-0-4aba3350170dae339d8af7456503c667": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797625336-0-0-4bc87ed1316cf179ce11cfaa9ff1d022": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4326,10 +4197,10 @@
      "name": "Server 3 - 10:00 - 19/12 - URAWA RED DIAMONDS U21 VS FAGIANO OKAYAMA U21 - HD 1",
      "server": "Server 3",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=dff87615a544c6a60cac4b2b40b4a375&wsABSTime=1797665092"
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=4d4b52cebd5835aa91c675d7768dcb7b&wsABSTime=1797668732"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=dff87615a544c6a60cac4b2b40b4a375&wsABSTime=1797665092": {
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=4d4b52cebd5835aa91c675d7768dcb7b&wsABSTime=1797668732": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4395,10 +4266,10 @@
      "name": "11:00 - 19/12 - VERSPAH OITA VS VEERTIEN MIE - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=940ab9f31f5c48d84787f6c748e75b18&wsABSTime=1797665101"
+      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=a83a853b594e7233da199b5096e32dee&wsABSTime=1797668742"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=940ab9f31f5c48d84787f6c748e75b18&wsABSTime=1797665101": {
+      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=a83a853b594e7233da199b5096e32dee&wsABSTime=1797668742": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4427,10 +4298,10 @@
      "name": "11:00 - 19/12 - VONDS ICHIHARA VS HONDA FC - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=0aae398211f8200bdd9fbfb14ace1c85&wsABSTime=1797665105"
+      "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=0007be556f2bdb63a3fce3f19bed08ce&wsABSTime=1797668746"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=0aae398211f8200bdd9fbfb14ace1c85&wsABSTime=1797665105": {
+      "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=0007be556f2bdb63a3fce3f19bed08ce&wsABSTime=1797668746": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4459,10 +4330,10 @@
      "name": "Server 1 - 11:00 - 19/12 - WELLINGTON PHOENIX VS AUCKLAND FC - HD TONI",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797621916-0-0-48a1727b95b0fb0baee31f2488578ce8"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797625557-0-0-e7a5f8eaf4d2e302f0badf73ed985d70"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797621916-0-0-48a1727b95b0fb0baee31f2488578ce8": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797625557-0-0-e7a5f8eaf4d2e302f0badf73ed985d70": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4538,10 +4409,10 @@
      "name": "11:00 - 19/12 - YOKOGAWA MUSA VS J-LEASE FC - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=0342b26402dcc037d30d8d872e9e977d&wsABSTime=1797665119"
+      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=0183b194600f7d4e41b888251b148ba7&wsABSTime=1797668762"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=0342b26402dcc037d30d8d872e9e977d&wsABSTime=1797665119": {
+      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=0183b194600f7d4e41b888251b148ba7&wsABSTime=1797668762": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4570,10 +4441,10 @@
      "name": "Server 1 - 11:00 - 19/12 - YOKOHAMA SCC VS MARUYASU - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=f370dd758698c26a2009db92c926dc73&wsABSTime=1797665120"
+      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=4ccb7dc0464107dd4ccd424353ed067b&wsABSTime=1797668766"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=f370dd758698c26a2009db92c926dc73&wsABSTime=1797665120": {
+      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=4ccb7dc0464107dd4ccd424353ed067b&wsABSTime=1797668766": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4584,10 +4455,10 @@
      "name": "Server 2 - 13:00 - 19/12 - VISSEL KOBE VS YOKOHAMA MARINOS - HD BEE",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797621909-0-0-7b2473388b0896adb7fa55ee96096ff0"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797625550-0-0-4d164787aad0f2822e4325bb4c3072fe"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797621909-0-0-7b2473388b0896adb7fa55ee96096ff0": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797625550-0-0-4d164787aad0f2822e4325bb4c3072fe": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4617,10 +4488,10 @@
      "name": "Server 1 - 12:00 - 19/12 - JUBILO IWATA U21 VS GAMBA OSAKA U21 - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=14182586b2a146660ac6e55b3b7c3657&wsABSTime=1797664898"
+      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=9b373c0b3748cbd348cd0c6fa2eab067&wsABSTime=1797668516"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=14182586b2a146660ac6e55b3b7c3657&wsABSTime=1797664898": {
+      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=9b373c0b3748cbd348cd0c6fa2eab067&wsABSTime=1797668516": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4631,10 +4502,10 @@
      "name": "Server 2 - 14:00 - 19/12 - GAMBA OSAKA VS MACHIDA ZELVIA - HD RIO",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797621674-0-0-d8491993634abd59d5c2e4dd4d6ee064"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797625287-0-0-a572f88337047109de761b3111386a23"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797621674-0-0-d8491993634abd59d5c2e4dd4d6ee064": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797625287-0-0-a572f88337047109de761b3111386a23": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4645,10 +4516,10 @@
      "name": "Server 3 - 11:00 - 19/12 - JEF UNITED VS CEREZO OSAKA - HD XMEN",
      "server": "Server 3",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797621696-0-0-4bd2e9cdc75d1d27e86a33667f982013"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797625314-0-0-b124c1b89b3aa1197c961f5b1ff8fc94"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797621696-0-0-4bd2e9cdc75d1d27e86a33667f982013": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797625314-0-0-b124c1b89b3aa1197c961f5b1ff8fc94": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4692,10 +4563,10 @@
      "name": "Server 1 - 12:00 - 19/12 - MITO HOLLYHOCK VS FC TOKYO - HD MAX",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797621750-0-0-694fb36a0a7fb93f3cee0cd238fa7aae"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797625377-0-0-afb7ad482770c74d9e5768b4d53c106d"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797621750-0-0-694fb36a0a7fb93f3cee0cd238fa7aae": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797625377-0-0-afb7ad482770c74d9e5768b4d53c106d": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4720,10 +4591,10 @@
      "name": "Server 3 - 13:00 - 19/12 - FC TOKYO U21 VS NAGOYA GRAMPUS U21 - HD 1",
      "server": "Server 3",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=3994b2c52acc106e624cf0a0722b3208&wsABSTime=1797664851"
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=1a90f90c8fe26500fdba01be57ed5af5&wsABSTime=1797668466"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=3994b2c52acc106e624cf0a0722b3208&wsABSTime=1797664851": {
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=1a90f90c8fe26500fdba01be57ed5af5&wsABSTime=1797668466": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4734,11 +4605,25 @@
      "name": "Server 4 - 13:00 - 19/12 - KASHIMA ANTLERS VS TOKYO VERDY - HD HIRO",
      "server": "Server 4",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797621705-0-0-fbb2b34063f1df8cccd4557dd15dd65e"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797625325-0-0-7c525a684b2b613237bc805bff2c41db"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797621705-0-0-fbb2b34063f1df8cccd4557dd15dd65e": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797625325-0-0-7c525a684b2b613237bc805bff2c41db": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 5 - 13:00 - 19/12 - KASHIMA ANTLERS VS TOKYO VERDY - HIRO",
+     "server": "Server 5",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel14.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel14.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
@@ -4764,13 +4649,27 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - 12:00 - 19/12 - NAGOYA GRAMPUS VS SANFRECCE HIROSHIMA - HD ASTRA",
+     "name": "Server 1 - 12:00 - 19/12 - NAGOYA GRAMPUS VS SANFRECCE HIROSHIMA - ASTRA",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797621763-0-0-fa0baf9545e36986123eeaad032dc9d0"
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797621763-0-0-fa0baf9545e36986123eeaad032dc9d0": {
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 12:00 - 19/12 - NAGOYA GRAMPUS VS SANFRECCE HIROSHIMA - HD ASTRA",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797625391-0-0-06e634927cc1257a32f7fb372b9932fe"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797625391-0-0-06e634927cc1257a32f7fb372b9932fe": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4778,13 +4677,13 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - 13:00 - 19/12 - FC TOKYO U21 VS NAGOYA GRAMPUS U21 - HD 1",
-     "server": "Server 2",
+     "name": "Server 3 - 13:00 - 19/12 - FC TOKYO U21 VS NAGOYA GRAMPUS U21 - HD 1",
+     "server": "Server 3",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=3994b2c52acc106e624cf0a0722b3208&wsABSTime=1797664851"
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=1a90f90c8fe26500fdba01be57ed5af5&wsABSTime=1797668466"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=3994b2c52acc106e624cf0a0722b3208&wsABSTime=1797664851": {
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=1a90f90c8fe26500fdba01be57ed5af5&wsABSTime=1797668466": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4811,17 +4710,32 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "12:30 - 19/12 - AVISPA FUKUOKA VS SHIMIZU S-PULSE - HD FABIO",
-     "server": "Football",
+     "name": "Server 1 - 12:30 - 19/12 - AVISPA FUKUOKA VS SHIMIZU S-PULSE - FABIO",
+     "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-2.flv?auth_key=3000001797621573-0-0-a1204803468b9d8c703a0315f7659491"
+      "https://live3979.zundrixmediapipeline.com/live/channel2.flv"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-2.flv?auth_key=3000001797621573-0-0-a1204803468b9d8c703a0315f7659491": {
+      "https://live3979.zundrixmediapipeline.com/live/channel2.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 12:30 - 19/12 - AVISPA FUKUOKA VS SHIMIZU S-PULSE - HD FABIO",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-2.flv?auth_key=3000001797625183-0-0-6743a53a15c34678f63c881da2b0b6d3"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-2.flv?auth_key=3000001797625183-0-0-6743a53a15c34678f63c881da2b0b6d3": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
-     }
+     },
+     "source_group": "Football"
     }
    ]
   },
@@ -4843,13 +4757,27 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - 12:30 - 19/12 - V-VAREN NAGASAKI VS URAWA RED - HD FELIX",
+     "name": "Server 1 - 12:30 - 19/12 - V-VAREN NAGASAKI VS URAWA RED - FELIX",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797621900-0-0-e263564e29cd436848f5ccfd28fc9b45"
+      "https://live3979.zundrixmediapipeline.com/live/channel24.flv"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797621900-0-0-e263564e29cd436848f5ccfd28fc9b45": {
+      "https://live3979.zundrixmediapipeline.com/live/channel24.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 12:30 - 19/12 - V-VAREN NAGASAKI VS URAWA RED - HD FELIX",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797625540-0-0-ff2f9d3264bded292038cbb7689bf262"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797625540-0-0-ff2f9d3264bded292038cbb7689bf262": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4857,13 +4785,13 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - 10:00 - 19/12 - URAWA RED DIAMONDS U21 VS FAGIANO OKAYAMA U21 - HD 1",
-     "server": "Server 2",
+     "name": "Server 3 - 10:00 - 19/12 - URAWA RED DIAMONDS U21 VS FAGIANO OKAYAMA U21 - HD 1",
+     "server": "Server 3",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=dff87615a544c6a60cac4b2b40b4a375&wsABSTime=1797665092"
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=4d4b52cebd5835aa91c675d7768dcb7b&wsABSTime=1797668732"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=dff87615a544c6a60cac4b2b40b4a375&wsABSTime=1797665092": {
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=4d4b52cebd5835aa91c675d7768dcb7b&wsABSTime=1797668732": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4893,10 +4821,10 @@
      "name": "Server 1 - 12:55 - 19/12 - NỮ MELBOURNE CITY VS NỮ MELBOURNE VICTORY - HD JOHAN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797621793-0-0-3eb5c21bd095d2fba30f597cf40b44b2"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797625420-0-0-013071d4dcc8b627052f0a9d482d3670"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797621793-0-0-3eb5c21bd095d2fba30f597cf40b44b2": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797625420-0-0-013071d4dcc8b627052f0a9d482d3670": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4907,10 +4835,10 @@
      "name": "Server 2 - 15:40 - 19/12 - MELBOURNE CITY VS MELBOURNE VICTORY - HD ROY",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797621732-0-0-46b5df5b94bf59de6dd55a4173f2eb7a"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797625354-0-0-b8a0ba0846eb1e35d4cd84268953d004"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797621732-0-0-46b5df5b94bf59de6dd55a4173f2eb7a": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797625354-0-0-b8a0ba0846eb1e35d4cd84268953d004": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4940,10 +4868,10 @@
      "name": "Server 1 - 12:55 - 19/12 - NỮ MELBOURNE CITY VS NỮ MELBOURNE VICTORY - HD JOHAN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797621793-0-0-3eb5c21bd095d2fba30f597cf40b44b2"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797625420-0-0-013071d4dcc8b627052f0a9d482d3670"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797621793-0-0-3eb5c21bd095d2fba30f597cf40b44b2": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797625420-0-0-013071d4dcc8b627052f0a9d482d3670": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4954,10 +4882,10 @@
      "name": "Server 2 - 15:40 - 19/12 - MELBOURNE CITY VS MELBOURNE VICTORY - HD ROY",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797621732-0-0-46b5df5b94bf59de6dd55a4173f2eb7a"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797625354-0-0-b8a0ba0846eb1e35d4cd84268953d004"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797621732-0-0-46b5df5b94bf59de6dd55a4173f2eb7a": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797625354-0-0-b8a0ba0846eb1e35d4cd84268953d004": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4987,10 +4915,10 @@
      "name": "Server 1 - 13:00 - 19/12 - BRISBANE ROAR VS WESTERN SYDNEY WANDERERS FC - HD NICK",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-5.flv?auth_key=3000001797621599-0-0-55613ce674b048413e9d5405cf44caf3"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-5.flv?auth_key=3000001797625213-0-0-2e15327a7faa297e217bd5805ae0d418"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-5.flv?auth_key=3000001797621599-0-0-55613ce674b048413e9d5405cf44caf3": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-5.flv?auth_key=3000001797625213-0-0-2e15327a7faa297e217bd5805ae0d418": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5034,10 +4962,10 @@
      "name": "Server 1 - 13:00 - 19/12 - NỮ CANBERRA UNITED VS NỮ NEWCASTLE JETS - HD MIKE",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797621778-0-0-bacfa99cf19eea41ac98b3df36930e68"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797625405-0-0-093503090ecbad8ec5b89d7eb64b341c"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797621778-0-0-bacfa99cf19eea41ac98b3df36930e68": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797625405-0-0-093503090ecbad8ec5b89d7eb64b341c": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-3/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5048,10 +4976,10 @@
      "name": "Server 2 - Newcastle Red Bulls vs Bath [3:45 PM ET]",
      "server": "Server 2",
      "stream_urls": [
-      "http://193.47.62.44/hls/KVVVAAAQQQ.m3u8"
+      "http://193.47.62.47/hls/KVVVAAAQQQ.m3u8"
      ],
      "stream_headers": {
-      "http://193.47.62.44/hls/KVVVAAAQQQ.m3u8": {
+      "http://193.47.62.47/hls/KVVVAAAQQQ.m3u8": {
        "Referer": "http://www.fawanews.sc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
       }
@@ -5113,10 +5041,10 @@
      "name": "Server 1 - 13:00 - 19/12 - FC TOKYO U21 VS NAGOYA GRAMPUS U21 - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=3994b2c52acc106e624cf0a0722b3208&wsABSTime=1797664851"
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=1a90f90c8fe26500fdba01be57ed5af5&wsABSTime=1797668466"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=3994b2c52acc106e624cf0a0722b3208&wsABSTime=1797664851": {
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=1a90f90c8fe26500fdba01be57ed5af5&wsABSTime=1797668466": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5124,13 +5052,27 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - 12:00 - 19/12 - NAGOYA GRAMPUS VS SANFRECCE HIROSHIMA - HD ASTRA",
+     "name": "Server 2 - 12:00 - 19/12 - NAGOYA GRAMPUS VS SANFRECCE HIROSHIMA - ASTRA",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797621763-0-0-fa0baf9545e36986123eeaad032dc9d0"
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797621763-0-0-fa0baf9545e36986123eeaad032dc9d0": {
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - 12:00 - 19/12 - NAGOYA GRAMPUS VS SANFRECCE HIROSHIMA - HD ASTRA",
+     "server": "Server 3",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797625391-0-0-06e634927cc1257a32f7fb372b9932fe"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797625391-0-0-06e634927cc1257a32f7fb372b9932fe": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5138,13 +5080,13 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 3 - 12:00 - 19/12 - MITO HOLLYHOCK VS FC TOKYO - HD MAX",
-     "server": "Server 3",
+     "name": "Server 4 - 12:00 - 19/12 - MITO HOLLYHOCK VS FC TOKYO - HD MAX",
+     "server": "Server 4",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797621750-0-0-694fb36a0a7fb93f3cee0cd238fa7aae"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797625377-0-0-afb7ad482770c74d9e5768b4d53c106d"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797621750-0-0-694fb36a0a7fb93f3cee0cd238fa7aae": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797625377-0-0-afb7ad482770c74d9e5768b4d53c106d": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5152,8 +5094,8 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 4 - 12:00 - 19/12 - MITO HOLLYHOCK VS FC TOKYO - MAX",
-     "server": "Server 4",
+     "name": "Server 5 - 12:00 - 19/12 - MITO HOLLYHOCK VS FC TOKYO - MAX",
+     "server": "Server 5",
      "stream_urls": [
       "https://live3979.zundrixmediapipeline.com/live/channel6.flv"
      ],
@@ -5166,13 +5108,13 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 5 - 13:00 - 19/12 - KASHIMA ANTLERS VS TOKYO VERDY - HD HIRO",
-     "server": "Server 5",
+     "name": "Server 6 - 13:00 - 19/12 - KASHIMA ANTLERS VS TOKYO VERDY - HD HIRO",
+     "server": "Server 6",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797621705-0-0-fbb2b34063f1df8cccd4557dd15dd65e"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797625325-0-0-7c525a684b2b613237bc805bff2c41db"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797621705-0-0-fbb2b34063f1df8cccd4557dd15dd65e": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797625325-0-0-7c525a684b2b613237bc805bff2c41db": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5202,10 +5144,10 @@
      "name": "Server 1 - 13:00 - 19/12 - KASHIMA ANTLERS VS TOKYO VERDY - HD HIRO",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797621705-0-0-fbb2b34063f1df8cccd4557dd15dd65e"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797625325-0-0-7c525a684b2b613237bc805bff2c41db"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797621705-0-0-fbb2b34063f1df8cccd4557dd15dd65e": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797625325-0-0-7c525a684b2b613237bc805bff2c41db": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5213,13 +5155,27 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - 12:00 - 19/12 - MITO HOLLYHOCK VS FC TOKYO - HD MAX",
+     "name": "Server 2 - 13:00 - 19/12 - KASHIMA ANTLERS VS TOKYO VERDY - HIRO",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797621750-0-0-694fb36a0a7fb93f3cee0cd238fa7aae"
+      "https://live3979.zundrixmediapipeline.com/live/channel14.flv"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797621750-0-0-694fb36a0a7fb93f3cee0cd238fa7aae": {
+      "https://live3979.zundrixmediapipeline.com/live/channel14.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - 12:00 - 19/12 - MITO HOLLYHOCK VS FC TOKYO - HD MAX",
+     "server": "Server 3",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797625377-0-0-afb7ad482770c74d9e5768b4d53c106d"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797625377-0-0-afb7ad482770c74d9e5768b4d53c106d": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5227,8 +5183,8 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 3 - 12:00 - 19/12 - MITO HOLLYHOCK VS FC TOKYO - MAX",
-     "server": "Server 3",
+     "name": "Server 4 - 12:00 - 19/12 - MITO HOLLYHOCK VS FC TOKYO - MAX",
+     "server": "Server 4",
      "stream_urls": [
       "https://live3979.zundrixmediapipeline.com/live/channel6.flv"
      ],
@@ -5241,13 +5197,13 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 4 - 13:00 - 19/12 - FC TOKYO U21 VS NAGOYA GRAMPUS U21 - HD 1",
-     "server": "Server 4",
+     "name": "Server 5 - 13:00 - 19/12 - FC TOKYO U21 VS NAGOYA GRAMPUS U21 - HD 1",
+     "server": "Server 5",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=3994b2c52acc106e624cf0a0722b3208&wsABSTime=1797664851"
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=1a90f90c8fe26500fdba01be57ed5af5&wsABSTime=1797668466"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=3994b2c52acc106e624cf0a0722b3208&wsABSTime=1797664851": {
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=1a90f90c8fe26500fdba01be57ed5af5&wsABSTime=1797668466": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5277,10 +5233,10 @@
      "name": "Server 1 - 13:00 - 19/12 - NỮ CANBERRA UNITED VS NỮ NEWCASTLE JETS - HD MIKE",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797621778-0-0-bacfa99cf19eea41ac98b3df36930e68"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797625405-0-0-093503090ecbad8ec5b89d7eb64b341c"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797621778-0-0-bacfa99cf19eea41ac98b3df36930e68": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797625405-0-0-093503090ecbad8ec5b89d7eb64b341c": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-3/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5291,10 +5247,10 @@
      "name": "Server 2 - Newcastle Red Bulls vs Bath [3:45 PM ET]",
      "server": "Server 2",
      "stream_urls": [
-      "http://193.47.62.44/hls/KVVVAAAQQQ.m3u8"
+      "http://193.47.62.47/hls/KVVVAAAQQQ.m3u8"
      ],
      "stream_headers": {
-      "http://193.47.62.44/hls/KVVVAAAQQQ.m3u8": {
+      "http://193.47.62.47/hls/KVVVAAAQQQ.m3u8": {
        "Referer": "http://www.fawanews.sc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
       }
@@ -5324,10 +5280,10 @@
      "name": "Server 1 - 13:00 - 19/12 - VISSEL KOBE VS YOKOHAMA MARINOS - HD BEE",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797621909-0-0-7b2473388b0896adb7fa55ee96096ff0"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797625550-0-0-4d164787aad0f2822e4325bb4c3072fe"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797621909-0-0-7b2473388b0896adb7fa55ee96096ff0": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797625550-0-0-4d164787aad0f2822e4325bb4c3072fe": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5338,10 +5294,10 @@
      "name": "Server 2 - 11:00 - 19/12 - YOKOHAMA SCC VS MARUYASU - HD 1",
      "server": "Server 2",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=f370dd758698c26a2009db92c926dc73&wsABSTime=1797665120"
+      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=4ccb7dc0464107dd4ccd424353ed067b&wsABSTime=1797668766"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=f370dd758698c26a2009db92c926dc73&wsABSTime=1797665120": {
+      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=4ccb7dc0464107dd4ccd424353ed067b&wsABSTime=1797668766": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5371,10 +5327,10 @@
      "name": "Server 1 - 13:30 - 19/12 - ABA PREFECTURE TEAM VS LIANGSHAN TEAM - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=013a038f9cf63384ce4d9bed6fe21360&wsABSTime=1797664745"
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=8f0ec63faec6aed1a97f42a3eea9a1a5&wsABSTime=1797668352"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=013a038f9cf63384ce4d9bed6fe21360&wsABSTime=1797664745": {
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=8f0ec63faec6aed1a97f42a3eea9a1a5&wsABSTime=1797668352": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5385,10 +5341,10 @@
      "name": "Server 2 - 13:30 - 19/12 - GANZI TEAM VS ZIYANG TEAM - HD 1",
      "server": "Server 2",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=1b943c1ec978a5586c823dd84aacab0b&wsABSTime=1797664871"
+      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=67dbf0989097d81455ae27e90b3d5fad&wsABSTime=1797668486"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=1b943c1ec978a5586c823dd84aacab0b&wsABSTime=1797664871": {
+      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=67dbf0989097d81455ae27e90b3d5fad&wsABSTime=1797668486": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5399,10 +5355,10 @@
      "name": "Server 3 - 14:30 - 19/12 - CHANGJIANG TEAM VS LEDONG TEAM - HD 1",
      "server": "Server 3",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=67a97df0307320c7891e12eb98df559a&wsABSTime=1797664813"
+      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=96d29d9670a250264b33c92fdd36ad89&wsABSTime=1797668426"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=67a97df0307320c7891e12eb98df559a&wsABSTime=1797664813": {
+      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=96d29d9670a250264b33c92fdd36ad89&wsABSTime=1797668426": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5413,10 +5369,10 @@
      "name": "Server 4 - 14:30 - 19/12 - SANYA TEAM VS LINGSHUI TEAM - HD 1",
      "server": "Server 4",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=8abc351cff9179dd85b5b3d53b80c804&wsABSTime=1797665038"
+      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=76aeeb3a51ce5b93e77f892778c89cd3&wsABSTime=1797668671"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=8abc351cff9179dd85b5b3d53b80c804&wsABSTime=1797665038": {
+      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=76aeeb3a51ce5b93e77f892778c89cd3&wsABSTime=1797668671": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5454,10 +5410,10 @@
      "name": "Server 1 - 13:30 - 19/12 - ABA PREFECTURE TEAM VS LIANGSHAN TEAM - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=013a038f9cf63384ce4d9bed6fe21360&wsABSTime=1797664745"
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=8f0ec63faec6aed1a97f42a3eea9a1a5&wsABSTime=1797668352"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=013a038f9cf63384ce4d9bed6fe21360&wsABSTime=1797664745": {
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=8f0ec63faec6aed1a97f42a3eea9a1a5&wsABSTime=1797668352": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5468,10 +5424,10 @@
      "name": "Server 2 - 13:30 - 19/12 - GANZI TEAM VS ZIYANG TEAM - HD 1",
      "server": "Server 2",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=1b943c1ec978a5586c823dd84aacab0b&wsABSTime=1797664871"
+      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=67dbf0989097d81455ae27e90b3d5fad&wsABSTime=1797668486"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=1b943c1ec978a5586c823dd84aacab0b&wsABSTime=1797664871": {
+      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=67dbf0989097d81455ae27e90b3d5fad&wsABSTime=1797668486": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5482,10 +5438,10 @@
      "name": "Server 3 - 14:30 - 19/12 - CHANGJIANG TEAM VS LEDONG TEAM - HD 1",
      "server": "Server 3",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=67a97df0307320c7891e12eb98df559a&wsABSTime=1797664813"
+      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=96d29d9670a250264b33c92fdd36ad89&wsABSTime=1797668426"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=67a97df0307320c7891e12eb98df559a&wsABSTime=1797664813": {
+      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=96d29d9670a250264b33c92fdd36ad89&wsABSTime=1797668426": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5496,10 +5452,10 @@
      "name": "Server 4 - 14:30 - 19/12 - SANYA TEAM VS LINGSHUI TEAM - HD 1",
      "server": "Server 4",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=8abc351cff9179dd85b5b3d53b80c804&wsABSTime=1797665038"
+      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=76aeeb3a51ce5b93e77f892778c89cd3&wsABSTime=1797668671"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=8abc351cff9179dd85b5b3d53b80c804&wsABSTime=1797665038": {
+      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=76aeeb3a51ce5b93e77f892778c89cd3&wsABSTime=1797668671": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5537,10 +5493,10 @@
      "name": "14:00 - 19/12 - EASTERN AA VS LEE MAN - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=6089f12a9ca0ae6c867bcc4c30258bae&wsABSTime=1797664839"
+      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=178b334871eee539baab342c77fc4da5&wsABSTime=1797668456"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=6089f12a9ca0ae6c867bcc4c30258bae&wsABSTime=1797664839": {
+      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=178b334871eee539baab342c77fc4da5&wsABSTime=1797668456": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5569,10 +5525,10 @@
      "name": "Server 1 - 14:00 - 19/12 - GAMBA OSAKA VS MACHIDA ZELVIA - HD RIO",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797621674-0-0-d8491993634abd59d5c2e4dd4d6ee064"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797625287-0-0-a572f88337047109de761b3111386a23"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797621674-0-0-d8491993634abd59d5c2e4dd4d6ee064": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797625287-0-0-a572f88337047109de761b3111386a23": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5583,10 +5539,10 @@
      "name": "Server 2 - 12:00 - 19/12 - JUBILO IWATA U21 VS GAMBA OSAKA U21 - HD 1",
      "server": "Server 2",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=14182586b2a146660ac6e55b3b7c3657&wsABSTime=1797664898"
+      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=9b373c0b3748cbd348cd0c6fa2eab067&wsABSTime=1797668516"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=14182586b2a146660ac6e55b3b7c3657&wsABSTime=1797664898": {
+      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=9b373c0b3748cbd348cd0c6fa2eab067&wsABSTime=1797668516": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5597,10 +5553,10 @@
      "name": "Server 3 - 11:00 - 19/12 - JEF UNITED VS CEREZO OSAKA - HD XMEN",
      "server": "Server 3",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797621696-0-0-4bd2e9cdc75d1d27e86a33667f982013"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797625314-0-0-b124c1b89b3aa1197c961f5b1ff8fc94"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797621696-0-0-4bd2e9cdc75d1d27e86a33667f982013": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797625314-0-0-b124c1b89b3aa1197c961f5b1ff8fc94": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5644,10 +5600,10 @@
      "name": "14:00 - 19/12 - KAWASAKI FRONTALE VS KASHIWA REYSOL - HD XMEN",
      "server": "Football",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797621707-0-0-190852754255d2dbb1673df1fae5e510"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797625328-0-0-9458774797911c8940458b728630f115"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797621707-0-0-190852754255d2dbb1673df1fae5e510": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797625328-0-0-9458774797911c8940458b728630f115": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5676,10 +5632,10 @@
      "name": "14:00 - 19/12 - LIANGJIANG VS JIANGJIN YUNCHEN NEW ENERGY - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=0466bb0171e95a00ef30a39c7cc7f6e9&wsABSTime=1797664911"
+      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=155f0416263b1ebb51ba027f8477fd13&wsABSTime=1797668534"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=0466bb0171e95a00ef30a39c7cc7f6e9&wsABSTime=1797664911": {
+      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=155f0416263b1ebb51ba027f8477fd13&wsABSTime=1797668534": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5708,10 +5664,10 @@
      "name": "14:00 - 19/12 - NỮ AC TAIPEI VS NỮ HUALIEN - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=18d4232b8e864e13db19cddc5d61ebbe&wsABSTime=1797664968"
+      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=da95cc5e840c5860ee716d55960e5f72&wsABSTime=1797668595"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=18d4232b8e864e13db19cddc5d61ebbe&wsABSTime=1797664968": {
+      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=da95cc5e840c5860ee716d55960e5f72&wsABSTime=1797668595": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5740,10 +5696,10 @@
      "name": "Server 1 - 13:30 - 19/12 - ABA PREFECTURE TEAM VS LIANGSHAN TEAM - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=013a038f9cf63384ce4d9bed6fe21360&wsABSTime=1797664745"
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=8f0ec63faec6aed1a97f42a3eea9a1a5&wsABSTime=1797668352"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=013a038f9cf63384ce4d9bed6fe21360&wsABSTime=1797664745": {
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=8f0ec63faec6aed1a97f42a3eea9a1a5&wsABSTime=1797668352": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5754,10 +5710,10 @@
      "name": "Server 2 - 13:30 - 19/12 - GANZI TEAM VS ZIYANG TEAM - HD 1",
      "server": "Server 2",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=1b943c1ec978a5586c823dd84aacab0b&wsABSTime=1797664871"
+      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=67dbf0989097d81455ae27e90b3d5fad&wsABSTime=1797668486"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=1b943c1ec978a5586c823dd84aacab0b&wsABSTime=1797664871": {
+      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=67dbf0989097d81455ae27e90b3d5fad&wsABSTime=1797668486": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5768,10 +5724,10 @@
      "name": "Server 3 - 14:30 - 19/12 - CHANGJIANG TEAM VS LEDONG TEAM - HD 1",
      "server": "Server 3",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=67a97df0307320c7891e12eb98df559a&wsABSTime=1797664813"
+      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=96d29d9670a250264b33c92fdd36ad89&wsABSTime=1797668426"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=67a97df0307320c7891e12eb98df559a&wsABSTime=1797664813": {
+      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=96d29d9670a250264b33c92fdd36ad89&wsABSTime=1797668426": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5782,10 +5738,10 @@
      "name": "Server 4 - 14:30 - 19/12 - SANYA TEAM VS LINGSHUI TEAM - HD 1",
      "server": "Server 4",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=8abc351cff9179dd85b5b3d53b80c804&wsABSTime=1797665038"
+      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=76aeeb3a51ce5b93e77f892778c89cd3&wsABSTime=1797668671"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=8abc351cff9179dd85b5b3d53b80c804&wsABSTime=1797665038": {
+      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=76aeeb3a51ce5b93e77f892778c89cd3&wsABSTime=1797668671": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5823,10 +5779,10 @@
      "name": "Server 1 - 14:30 - 19/12 - NỮ TAICHUNG BLUE VS NỮ KAOHSIUNG ATTA - HD TOM",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-4.flv?auth_key=3000001797621802-0-0-7c97bc952bb46f3eaaece5eabf1fd001"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-4.flv?auth_key=3000001797625431-0-0-c2146d3aa422e7633059251d8a4857cc"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-4.flv?auth_key=3000001797621802-0-0-7c97bc952bb46f3eaaece5eabf1fd001": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-4.flv?auth_key=3000001797625431-0-0-c2146d3aa422e7633059251d8a4857cc": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5851,10 +5807,10 @@
      "name": "Server 3 - 16:00 - 19/12 - NỮ TAICHUNG SAKURA VS NỮ HANG YUAN - HD 1",
      "server": "Server 3",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=4492a456a1a764cf7d63c75796c1970f&wsABSTime=1797664999"
+      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=d9380fd099e820ae36784e53c707393a&wsABSTime=1797668628"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=4492a456a1a764cf7d63c75796c1970f&wsABSTime=1797664999": {
+      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=d9380fd099e820ae36784e53c707393a&wsABSTime=1797668628": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5884,10 +5840,10 @@
      "name": "Server 1 - 13:30 - 19/12 - ABA PREFECTURE TEAM VS LIANGSHAN TEAM - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=013a038f9cf63384ce4d9bed6fe21360&wsABSTime=1797664745"
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=8f0ec63faec6aed1a97f42a3eea9a1a5&wsABSTime=1797668352"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=013a038f9cf63384ce4d9bed6fe21360&wsABSTime=1797664745": {
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=8f0ec63faec6aed1a97f42a3eea9a1a5&wsABSTime=1797668352": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5898,10 +5854,10 @@
      "name": "Server 2 - 13:30 - 19/12 - GANZI TEAM VS ZIYANG TEAM - HD 1",
      "server": "Server 2",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=1b943c1ec978a5586c823dd84aacab0b&wsABSTime=1797664871"
+      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=67dbf0989097d81455ae27e90b3d5fad&wsABSTime=1797668486"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=1b943c1ec978a5586c823dd84aacab0b&wsABSTime=1797664871": {
+      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=67dbf0989097d81455ae27e90b3d5fad&wsABSTime=1797668486": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5912,10 +5868,10 @@
      "name": "Server 3 - 14:30 - 19/12 - CHANGJIANG TEAM VS LEDONG TEAM - HD 1",
      "server": "Server 3",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=67a97df0307320c7891e12eb98df559a&wsABSTime=1797664813"
+      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=96d29d9670a250264b33c92fdd36ad89&wsABSTime=1797668426"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=67a97df0307320c7891e12eb98df559a&wsABSTime=1797664813": {
+      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=96d29d9670a250264b33c92fdd36ad89&wsABSTime=1797668426": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5926,10 +5882,10 @@
      "name": "Server 4 - 14:30 - 19/12 - SANYA TEAM VS LINGSHUI TEAM - HD 1",
      "server": "Server 4",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=8abc351cff9179dd85b5b3d53b80c804&wsABSTime=1797665038"
+      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=76aeeb3a51ce5b93e77f892778c89cd3&wsABSTime=1797668671"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=8abc351cff9179dd85b5b3d53b80c804&wsABSTime=1797665038": {
+      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=76aeeb3a51ce5b93e77f892778c89cd3&wsABSTime=1797668671": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5967,10 +5923,10 @@
      "name": "Server 1 - 15:30 - 19/12 - ABAHANI LIMITED VS MOHAMMEDAN DHAKA - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=df52408fa2a0c5dd6b58db7e66d28907&wsABSTime=1797664745"
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=c652ee0c9427c2615f27b5ce87d4a316&wsABSTime=1797668353"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=df52408fa2a0c5dd6b58db7e66d28907&wsABSTime=1797664745": {
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=c652ee0c9427c2615f27b5ce87d4a316&wsABSTime=1797668353": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5981,10 +5937,10 @@
      "name": "Server 2 - 15:30 - 19/12 - MSPCC CITY CLUB VS DHAKA WANDERERS - HD 1",
      "server": "Server 2",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=750c7c208264f18e8c23b317851c7163&wsABSTime=1797664949"
+      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=f29dccdda8c04642c97a5cea838a30fd&wsABSTime=1797668575"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=750c7c208264f18e8c23b317851c7163&wsABSTime=1797664949": {
+      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=f29dccdda8c04642c97a5cea838a30fd&wsABSTime=1797668575": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -6014,10 +5970,10 @@
      "name": "15:30 - 19/12 - DE RED FC VS PERSELA LAMONGAN - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=0c9781326ae5063f1aa5d71b6a827ba4&wsABSTime=1797664828"
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=0b17df101dc6a8f2135bfe189a4291b8&wsABSTime=1797668444"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=0c9781326ae5063f1aa5d71b6a827ba4&wsABSTime=1797664828": {
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=0b17df101dc6a8f2135bfe189a4291b8&wsABSTime=1797668444": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -6046,10 +6002,10 @@
      "name": "Server 1 - 15:30 - 19/12 - MSPCC CITY CLUB VS DHAKA WANDERERS - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=750c7c208264f18e8c23b317851c7163&wsABSTime=1797664949"
+      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=f29dccdda8c04642c97a5cea838a30fd&wsABSTime=1797668575"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=750c7c208264f18e8c23b317851c7163&wsABSTime=1797664949": {
+      "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=f29dccdda8c04642c97a5cea838a30fd&wsABSTime=1797668575": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -6060,10 +6016,10 @@
      "name": "Server 2 - 15:30 - 19/12 - ABAHANI LIMITED VS MOHAMMEDAN DHAKA - HD 1",
      "server": "Server 2",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=df52408fa2a0c5dd6b58db7e66d28907&wsABSTime=1797664745"
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=c652ee0c9427c2615f27b5ce87d4a316&wsABSTime=1797668353"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=df52408fa2a0c5dd6b58db7e66d28907&wsABSTime=1797664745": {
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=c652ee0c9427c2615f27b5ce87d4a316&wsABSTime=1797668353": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -6093,10 +6049,10 @@
      "name": "15:30 - 19/12 - PENANG FC VS NEGERI SEMBILAN - HD KEN",
      "server": "Football",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797621824-0-0-ee5c7ea44773168aa222834ed1f87b3b"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797625453-0-0-d902ca10a26d068d16f05ef2e5851264"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797621824-0-0-ee5c7ea44773168aa222834ed1f87b3b": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797625453-0-0-d902ca10a26d068d16f05ef2e5851264": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -6139,10 +6095,10 @@
      "name": "Server 2 - 15:30 - 19/12 - ĐỒNG TÂM LONG AN VS BECAMEX HỒ CHÍ MINH - HD BRADY",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797621642-0-0-2e429a50fd86ff5b87c2cb1bf055f41f"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797625258-0-0-f489fde0dba325431c2ca09c2bce45d7"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797621642-0-0-2e429a50fd86ff5b87c2cb1bf055f41f": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797625258-0-0-f489fde0dba325431c2ca09c2bce45d7": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -6172,10 +6128,10 @@
      "name": "16:00 - 19/12 - AYEYAWADY VS SAGAING UNITED - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=1faf7d934322b9424992547b551de905&wsABSTime=1797664771"
+      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=727731b079e892ffa4641511e6ffd104&wsABSTime=1797668377"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=1faf7d934322b9424992547b551de905&wsABSTime=1797664771": {
+      "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=727731b079e892ffa4641511e6ffd104&wsABSTime=1797668377": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -6204,10 +6160,10 @@
      "name": "Server 1 - 16:00 - 19/12 - MYAWADY VS DAGON STAR UNITED - HD JEAN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-7.flv?auth_key=3000001797621759-0-0-cb9c55ace8a1b31307086b5bc96f9430"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-7.flv?auth_key=3000001797625385-0-0-7790609a1a1b50e01602f65550b94459"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-7.flv?auth_key=3000001797621759-0-0-cb9c55ace8a1b31307086b5bc96f9430": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-7.flv?auth_key=3000001797625385-0-0-7790609a1a1b50e01602f65550b94459": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -6251,10 +6207,10 @@
      "name": "Server 1 - 16:00 - 19/12 - NỮ TAICHUNG SAKURA VS NỮ HANG YUAN - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=4492a456a1a764cf7d63c75796c1970f&wsABSTime=1797664999"
+      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=d9380fd099e820ae36784e53c707393a&wsABSTime=1797668628"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=4492a456a1a764cf7d63c75796c1970f&wsABSTime=1797664999": {
+      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=d9380fd099e820ae36784e53c707393a&wsABSTime=1797668628": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -6265,10 +6221,10 @@
      "name": "Server 2 - 14:30 - 19/12 - NỮ TAICHUNG BLUE VS NỮ KAOHSIUNG ATTA - HD TOM",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-4.flv?auth_key=3000001797621802-0-0-7c97bc952bb46f3eaaece5eabf1fd001"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-4.flv?auth_key=3000001797625431-0-0-c2146d3aa422e7633059251d8a4857cc"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-4.flv?auth_key=3000001797621802-0-0-7c97bc952bb46f3eaaece5eabf1fd001": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-4.flv?auth_key=3000001797625431-0-0-c2146d3aa422e7633059251d8a4857cc": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -6312,10 +6268,10 @@
      "name": "16:00 - 19/12 - THITSAR ARMAN FC VS YANGON CITY - HD OLER",
      "server": "Football",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797621883-0-0-1020591217d16c9ac571cd5bd4cd4df2"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797625522-0-0-9e27ec05a09f60d947c167d4b5cb07f1"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797621883-0-0-1020591217d16c9ac571cd5bd4cd4df2": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797625522-0-0-9e27ec05a09f60d947c167d4b5cb07f1": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -6344,10 +6300,10 @@
      "name": "17:00 - 19/12 - ARAZ NAKHCHIVAN VS SHAMAKHI FK - HD TONI",
      "server": "Football",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797621566-0-0-6f50a1a1e9014206ab66440a690b0087"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797625174-0-0-13a5547cbba52915e6cc7a65f555417e"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797621566-0-0-6f50a1a1e9014206ab66440a690b0087": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797625174-0-0-13a5547cbba52915e6cc7a65f555417e": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -6376,10 +6332,10 @@
      "name": "17:00 - 19/12 - EMPOLI YOUTH VS GENOA (Y) - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=8b03968672718980fe27e4bce79d3f06&wsABSTime=1797664841"
+      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=dc6434e394fbee85ab49cf4972202134&wsABSTime=1797668458"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=8b03968672718980fe27e4bce79d3f06&wsABSTime=1797664841": {
+      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=dc6434e394fbee85ab49cf4972202134&wsABSTime=1797668458": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -6408,11 +6364,107 @@
      "name": "17:00 - 19/12 - KHÁNH HÒA VS VĂN HIẾN - HD FILIP",
      "server": "Football",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-19.flv?auth_key=3000001797621709-0-0-75f66b1122fcf8b42a00f31835f8d1c0"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-19.flv?auth_key=3000001797625329-0-0-439ca77d572512e9fb63804659b2a52d"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-19.flv?auth_key=3000001797621709-0-0-75f66b1122fcf8b42a00f31835f8d1c0": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-19.flv?auth_key=3000001797625329-0-0-439ca77d572512e9fb63804659b2a52d": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "YENI MALATYASPOR vs YENI MERSIN İDMAN YURDU AŞ",
+   "team1": "YENI MALATYASPOR",
+   "team2": "YENI MERSIN İDMAN YURDU AŞ",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T17:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T17:00:00"
+   },
+   "idEvent": "xoilacz-280f9fb953f9",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "17:00 - 19/12 - YENI MALATYASPOR VS YENI MERSIN İDMAN YURDU AŞ - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=83dbed24a2de74d69320d5a0b3acae9f&wsABSTime=1797668761"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=83dbed24a2de74d69320d5a0b3acae9f&wsABSTime=1797668761": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "BATMAN PETROLSPOR vs ANTALYASPOR",
+   "team1": "BATMAN PETROLSPOR",
+   "team2": "ANTALYASPOR",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T17:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T17:30:00"
+   },
+   "idEvent": "xoilacz-25547cb4f575",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "17:30 - 19/12 - BATMAN PETROLSPOR VS ANTALYASPOR - HD POLO",
+     "server": "Football",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-10.flv?auth_key=3000001797625191-0-0-6f9711a92bbe34cbc538249f32858598"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-10.flv?auth_key=3000001797625191-0-0-6f9711a92bbe34cbc538249f32858598": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "KONYASPOR vs EYUPSPOR",
+   "team1": "KONYASPOR",
+   "team2": "EYUPSPOR",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T17:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T17:30:00"
+   },
+   "idEvent": "xoilacz-aa82ee16f86c",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "17:30 - 19/12 - KONYASPOR VS EYUPSPOR - HD NEMO",
+     "server": "Football",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-17.flv?auth_key=3000001797625332-0-0-6654eadbad2d2771e9d434d95650b5a1"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-17.flv?auth_key=3000001797625332-0-0-6654eadbad2d2771e9d434d95650b5a1": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      }
@@ -6448,30 +6500,16 @@
      "source_group": "Sports"
     },
     {
-     "name": "Server 2 - Viktoria Koln vs Mannheim [2:00 PM ET]",
+     "name": "Server 2 - DAZN 3",
      "server": "Server 2",
-     "stream_urls": [
-      "http://193.47.62.44/hls/R888.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.44/hls/R888.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     },
-     "source_group": "German 3 liga"
-    },
-    {
-     "name": "Server 3 - DAZN 3",
-     "server": "Server 3",
      "stream_urls": [
       "http://23.237.104.106:8080/DAZN_3/index.m3u8"
      ],
      "source_group": "Sports"
     },
     {
-     "name": "Server 4 - DAZN ACB 1",
-     "server": "Server 4",
+     "name": "Server 3 - DAZN ACB 1",
+     "server": "Server 3",
      "stream_urls": [
       "http://vx8460-src72e0.cdne.orangetv.orange.es/session/aae3141a-f7ee-11f1-9635-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb1-res-tm/dash_medium.mpd?token=e3065728ae7792f89c4e4d756dd5b633_1797317186_1797274001&cid=96386587&did=202622872"
      ],
@@ -6484,8 +6522,8 @@
      "source_group": "DEPORTES"
     },
     {
-     "name": "Server 5 - DAZN ACB 2",
-     "server": "Server 5",
+     "name": "Server 4 - DAZN ACB 2",
+     "server": "Server 4",
      "stream_urls": [
       "http://vx8460-src72e0.cdne.orangetv.orange.es/session/acd43f2e-f7ee-11f1-aec9-20677cd29f5e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb2-res-tm/dash_medium.mpd?token=160e58e38689f155346060734345a4fa_1797317189_1797274004&cid=96386587&did=202622872"
      ],
@@ -6498,8 +6536,8 @@
      "source_group": "DEPORTES"
     },
     {
-     "name": "Server 6 - DAZN ACB 3",
-     "server": "Server 6",
+     "name": "Server 5 - DAZN ACB 3",
+     "server": "Server 5",
      "stream_urls": [
       "http://vx8460-src72e0.cdne.orangetv.orange.es/session/aec572c6-f7ee-11f1-9635-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb3-res-tm/dash_medium.mpd?token=ff51071b8f524b237a6c22f142225a85_1797317193_1797274008&cid=96386587&did=202622872"
      ],
@@ -6510,6 +6548,14 @@
       }
      },
      "source_group": "DEPORTES"
+    },
+    {
+     "name": "Server 6 - DAZN Combat",
+     "server": "Server 6",
+     "stream_urls": [
+      "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8"
+     ],
+     "source_group": "Sports"
     }
    ],
    "streams": [
@@ -6521,6 +6567,70 @@
      "kid": "c88dc6c668cac3b468d4a4c7e176ff3d",
      "key": "1aeb739de2c14ed0ad658ca8043208d8",
      "source_group": "Sports"
+    }
+   ]
+  },
+  {
+   "title": "HƯNG YÊN vs BÀ RỊA VŨNG TÀU",
+   "team1": "HƯNG YÊN",
+   "team2": "BÀ RỊA VŨNG TÀU",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T18:00:00"
+   },
+   "idEvent": "xoilacz-e641c269055a",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "18:00 - 19/12 - HƯNG YÊN VS BÀ RỊA VŨNG TÀU - HD MAX",
+     "server": "Football",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797625314-0-0-8c2e7f3b471cbe898d396bec1e45b877"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797625314-0-0-8c2e7f3b471cbe898d396bec1e45b877": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "NỮ PERTH GLORY vs NỮ WS WANDERERS",
+   "team1": "NỮ PERTH GLORY",
+   "team2": "NỮ WS WANDERERS",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T18:00:00"
+   },
+   "idEvent": "xoilacz-22fb8c9fab18",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "18:00 - 19/12 - NỮ PERTH GLORY VS NỮ WS WANDERERS - HD ASTRA",
+     "server": "Football",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797625424-0-0-0d86701fe4c8131cbea116beb373be0d"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797625424-0-0-0d86701fe4c8131cbea116beb373be0d": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
     }
    ]
   },
@@ -6545,10 +6655,10 @@
      "name": "Server 1 - 13:00 - 19/12 - BRISBANE ROAR VS WESTERN SYDNEY WANDERERS FC - HD NICK",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-5.flv?auth_key=3000001797621599-0-0-55613ce674b048413e9d5405cf44caf3"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-5.flv?auth_key=3000001797625213-0-0-2e15327a7faa297e217bd5805ae0d418"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-5.flv?auth_key=3000001797621599-0-0-55613ce674b048413e9d5405cf44caf3": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-5.flv?auth_key=3000001797625213-0-0-2e15327a7faa297e217bd5805ae0d418": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -6570,36 +6680,106 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 3 - 450 Fox Sports",
+     "name": "Server 3 - 18:00 - 19/12 - NỮ PERTH GLORY VS NỮ WS WANDERERS - HD ASTRA",
      "server": "Server 3",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797625424-0-0-0d86701fe4c8131cbea116beb373be0d"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797625424-0-0-0d86701fe4c8131cbea116beb373be0d": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 4 - 450 Fox Sports",
+     "server": "Server 4",
      "stream_urls": [
       "https://amg02855-foxsports-amg02855c1-lg-us-1388.playouts.now.amagi.tv/playlist/amg02855-foxnewsnetwork-foxsports-lgus/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]"
      ],
      "source_group": "Sports"
     },
     {
-     "name": "Server 4 - [BD] Sony Ten Sports 1 HD",
-     "server": "Server 4",
+     "name": "Server 5 - [BD] Sony Ten Sports 1 HD",
+     "server": "Server 5",
      "stream_urls": [
       "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
      ],
      "source_group": "BDIX Multi-Sport"
     },
     {
-     "name": "Server 5 - [BD] Sony Ten Sports 5 HD",
-     "server": "Server 5",
+     "name": "Server 6 - [BD] Sony Ten Sports 5 HD",
+     "server": "Server 6",
      "stream_urls": [
       "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
      ],
      "source_group": "BDIX Multi-Sport"
-    },
+    }
+   ]
+  },
+  {
+   "title": "RAYONG FC vs BANGKOK UNITED",
+   "team1": "RAYONG FC",
+   "team2": "BANGKOK UNITED",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T18:00:00"
+   },
+   "idEvent": "xoilacz-0d69bb7d76a3",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
     {
-     "name": "Server 6 - FOX Sports",
-     "server": "Server 6",
+     "name": "18:00 - 19/12 - RAYONG FC VS BANGKOK UNITED - HD XMEN",
+     "server": "Football",
      "stream_urls": [
-      "https://jmp2.uk/rok-0fc01f1136055d89bae495ba92eff445.m3u8"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797625464-0-0-96ada3cba2eee962a460ca09f12782ab"
      ],
-     "source_group": "Sports"
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797625464-0-0-96ada3cba2eee962a460ca09f12782ab": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "THÉP CẦN THƠ vs HUDA HUẾ",
+   "team1": "THÉP CẦN THƠ",
+   "team2": "HUDA HUẾ",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T18:00:00"
+   },
+   "idEvent": "xoilacz-cfaf99e801ee",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "18:00 - 19/12 - THÉP CẦN THƠ VS HUDA HUẾ - HD HIRO",
+     "server": "Football",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797625517-0-0-c82b005c28a75e1dcdf59e51c4462064"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797625517-0-0-c82b005c28a75e1dcdf59e51c4462064": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     }
     }
    ]
   },
@@ -6723,10 +6903,10 @@
      "name": "14:00 - 19/12 - EASTERN AA VS LEE MAN - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=6089f12a9ca0ae6c867bcc4c30258bae&wsABSTime=1797664839"
+      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=178b334871eee539baab342c77fc4da5&wsABSTime=1797668456"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=6089f12a9ca0ae6c867bcc4c30258bae&wsABSTime=1797664839": {
+      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=178b334871eee539baab342c77fc4da5&wsABSTime=1797668456": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -7086,10 +7266,10 @@
      "name": "Server 1 - 03:00 - 19/12 - WEST BROM VS SHEFFIELD UNITED - HD KEN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797621917-0-0-0fc48bc8a9df8bdc3baa283caeec8a10"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797625559-0-0-3b7fe5aed05a2f5aa073523a6842b079"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797621917-0-0-0fc48bc8a9df8bdc3baa283caeec8a10": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797625559-0-0-3b7fe5aed05a2f5aa073523a6842b079": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -7135,10 +7315,10 @@
      "name": "Server 4 - West Bromwich vs Sheffield United [4:00 PM ET]",
      "server": "Server 4",
      "stream_urls": [
-      "http://193.47.62.55/hls/J555AAQQQQ.m3u8"
+      "http://193.47.62.52/hls/J555AAQQQQX.m3u8"
      ],
      "stream_headers": {
-      "http://193.47.62.55/hls/J555AAQQQQ.m3u8": {
+      "http://193.47.62.52/hls/J555AAQQQQX.m3u8": {
        "Referer": "http://www.fawanews.sc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
       }
@@ -7193,10 +7373,10 @@
      "name": "Server 2 - 13:00 - 19/12 - NỮ CANBERRA UNITED VS NỮ NEWCASTLE JETS - HD MIKE",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797621778-0-0-bacfa99cf19eea41ac98b3df36930e68"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797625405-0-0-093503090ecbad8ec5b89d7eb64b341c"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797621778-0-0-bacfa99cf19eea41ac98b3df36930e68": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797625405-0-0-093503090ecbad8ec5b89d7eb64b341c": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-3/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -7207,10 +7387,10 @@
      "name": "Server 3 - Newcastle Red Bulls vs Bath [3:45 PM ET]",
      "server": "Server 3",
      "stream_urls": [
-      "http://193.47.62.44/hls/KVVVAAAQQQ.m3u8"
+      "http://193.47.62.47/hls/KVVVAAAQQQ.m3u8"
      ],
      "stream_headers": {
-      "http://193.47.62.44/hls/KVVVAAAQQQ.m3u8": {
+      "http://193.47.62.47/hls/KVVVAAAQQQ.m3u8": {
        "Referer": "http://www.fawanews.sc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
       }
@@ -7298,10 +7478,10 @@
      "name": "Server 1 - 03:00 - 19/12 - WEST BROM VS SHEFFIELD UNITED - HD KEN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797621917-0-0-0fc48bc8a9df8bdc3baa283caeec8a10"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797625559-0-0-3b7fe5aed05a2f5aa073523a6842b079"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797621917-0-0-0fc48bc8a9df8bdc3baa283caeec8a10": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797625559-0-0-3b7fe5aed05a2f5aa073523a6842b079": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -7347,10 +7527,10 @@
      "name": "Server 4 - West Bromwich vs Sheffield United [4:00 PM ET]",
      "server": "Server 4",
      "stream_urls": [
-      "http://193.47.62.55/hls/J555AAQQQQ.m3u8"
+      "http://193.47.62.52/hls/J555AAQQQQX.m3u8"
      ],
      "stream_headers": {
-      "http://193.47.62.55/hls/J555AAQQQQ.m3u8": {
+      "http://193.47.62.52/hls/J555AAQQQQX.m3u8": {
        "Referer": "http://www.fawanews.sc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
       }
@@ -7431,10 +7611,10 @@
      "name": "Server 1 - 03:00 - 19/12 - WEST BROM VS SHEFFIELD UNITED - HD KEN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797621917-0-0-0fc48bc8a9df8bdc3baa283caeec8a10"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797625559-0-0-3b7fe5aed05a2f5aa073523a6842b079"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797621917-0-0-0fc48bc8a9df8bdc3baa283caeec8a10": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797625559-0-0-3b7fe5aed05a2f5aa073523a6842b079": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -7480,10 +7660,10 @@
      "name": "Server 4 - West Bromwich vs Sheffield United [4:00 PM ET]",
      "server": "Server 4",
      "stream_urls": [
-      "http://193.47.62.55/hls/J555AAQQQQ.m3u8"
+      "http://193.47.62.52/hls/J555AAQQQQX.m3u8"
      ],
      "stream_headers": {
-      "http://193.47.62.55/hls/J555AAQQQQ.m3u8": {
+      "http://193.47.62.52/hls/J555AAQQQQX.m3u8": {
        "Referer": "http://www.fawanews.sc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
       }
@@ -7641,10 +7821,10 @@
      "name": "Server 1 - 02:30 - 19/12 - NỮ LEVANTE PLANAS VS NỮ SEVILLA FC - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=185f33facc765f69f5f00f6cd17713c3&wsABSTime=1797664981"
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=289b9b3b91979fa85907c1d6db9b022c&wsABSTime=1797668607"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=185f33facc765f69f5f00f6cd17713c3&wsABSTime=1797664981": {
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=289b9b3b91979fa85907c1d6db9b022c&wsABSTime=1797668607": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -7698,10 +7878,10 @@
      "name": "Server 1 - 02:30 - 19/12 - NỮ LEVANTE PLANAS VS NỮ SEVILLA FC - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=185f33facc765f69f5f00f6cd17713c3&wsABSTime=1797664981"
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=289b9b3b91979fa85907c1d6db9b022c&wsABSTime=1797668607"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=185f33facc765f69f5f00f6cd17713c3&wsABSTime=1797664981": {
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=289b9b3b91979fa85907c1d6db9b022c&wsABSTime=1797668607": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -7755,10 +7935,10 @@
      "name": "Server 1 - 02:30 - 19/12 - NỮ LEVANTE PLANAS VS NỮ SEVILLA FC - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=185f33facc765f69f5f00f6cd17713c3&wsABSTime=1797664981"
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=289b9b3b91979fa85907c1d6db9b022c&wsABSTime=1797668607"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=185f33facc765f69f5f00f6cd17713c3&wsABSTime=1797664981": {
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=289b9b3b91979fa85907c1d6db9b022c&wsABSTime=1797668607": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -7971,30 +8151,16 @@
      "source_group": "Sports"
     },
     {
-     "name": "Server 2 - Viktoria Koln vs Mannheim [2:00 PM ET]",
+     "name": "Server 2 - DAZN 3",
      "server": "Server 2",
-     "stream_urls": [
-      "http://193.47.62.44/hls/R888.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.44/hls/R888.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     },
-     "source_group": "German 3 liga"
-    },
-    {
-     "name": "Server 3 - DAZN 3",
-     "server": "Server 3",
      "stream_urls": [
       "http://23.237.104.106:8080/DAZN_3/index.m3u8"
      ],
      "source_group": "Sports"
     },
     {
-     "name": "Server 4 - DAZN ACB 1",
-     "server": "Server 4",
+     "name": "Server 3 - DAZN ACB 1",
+     "server": "Server 3",
      "stream_urls": [
       "http://vx8460-src72e0.cdne.orangetv.orange.es/session/aae3141a-f7ee-11f1-9635-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb1-res-tm/dash_medium.mpd?token=e3065728ae7792f89c4e4d756dd5b633_1797317186_1797274001&cid=96386587&did=202622872"
      ],
@@ -8007,8 +8173,8 @@
      "source_group": "DEPORTES"
     },
     {
-     "name": "Server 5 - DAZN ACB 2",
-     "server": "Server 5",
+     "name": "Server 4 - DAZN ACB 2",
+     "server": "Server 4",
      "stream_urls": [
       "http://vx8460-src72e0.cdne.orangetv.orange.es/session/acd43f2e-f7ee-11f1-aec9-20677cd29f5e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb2-res-tm/dash_medium.mpd?token=160e58e38689f155346060734345a4fa_1797317189_1797274004&cid=96386587&did=202622872"
      ],
@@ -8021,8 +8187,8 @@
      "source_group": "DEPORTES"
     },
     {
-     "name": "Server 6 - DAZN ACB 3",
-     "server": "Server 6",
+     "name": "Server 5 - DAZN ACB 3",
+     "server": "Server 5",
      "stream_urls": [
       "http://vx8460-src72e0.cdne.orangetv.orange.es/session/aec572c6-f7ee-11f1-9635-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb3-res-tm/dash_medium.mpd?token=ff51071b8f524b237a6c22f142225a85_1797317193_1797274008&cid=96386587&did=202622872"
      ],
@@ -8033,6 +8199,14 @@
       }
      },
      "source_group": "DEPORTES"
+    },
+    {
+     "name": "Server 6 - DAZN Combat",
+     "server": "Server 6",
+     "stream_urls": [
+      "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8"
+     ],
+     "source_group": "Sports"
     }
    ],
    "streams": [
@@ -8164,36 +8338,8 @@
    "source": "goalzone",
    "players": [
     {
-     "name": "Server 1 - 00:30 - 19/12 - NỮ EINTRACHT FRANKFURT VS NỮ FREIBURG - HD 1",
+     "name": "Server 1 - SKY SPORTS BUNDESLIGA",
      "server": "Server 1",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=687fe3daff4b1c7268dab94b105ac27b&wsABSTime=1797664977"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=687fe3daff4b1c7268dab94b105ac27b&wsABSTime=1797664977": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - Eintracht Frankfurt W vs Freiburg W [1:30 PM ET]",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://193.47.62.41/hls/ynnnqqQ.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.41/hls/ynnnqqQ.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     },
-     "source_group": "German Women Bundesliga"
-    },
-    {
-     "name": "Server 3 - SKY SPORTS BUNDESLIGA",
-     "server": "Server 3",
      "stream_urls": [
       "https://zap-live1-ott.izzigo.tv/5/out/u/dash/SKYSPORTS24HD/default.mpd"
      ],
@@ -8203,16 +8349,16 @@
      "source_group": "Sports"
     },
     {
-     "name": "Server 4 - DAZN 3",
-     "server": "Server 4",
+     "name": "Server 2 - DAZN 3",
+     "server": "Server 2",
      "stream_urls": [
       "http://23.237.104.106:8080/DAZN_3/index.m3u8"
      ],
      "source_group": "Sports"
     },
     {
-     "name": "Server 5 - DAZN ACB 1",
-     "server": "Server 5",
+     "name": "Server 3 - DAZN ACB 1",
+     "server": "Server 3",
      "stream_urls": [
       "http://vx8460-src72e0.cdne.orangetv.orange.es/session/aae3141a-f7ee-11f1-9635-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb1-res-tm/dash_medium.mpd?token=e3065728ae7792f89c4e4d756dd5b633_1797317186_1797274001&cid=96386587&did=202622872"
      ],
@@ -8225,8 +8371,8 @@
      "source_group": "DEPORTES"
     },
     {
-     "name": "Server 6 - DAZN ACB 2",
-     "server": "Server 6",
+     "name": "Server 4 - DAZN ACB 2",
+     "server": "Server 4",
      "stream_urls": [
       "http://vx8460-src72e0.cdne.orangetv.orange.es/session/acd43f2e-f7ee-11f1-aec9-20677cd29f5e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb2-res-tm/dash_medium.mpd?token=160e58e38689f155346060734345a4fa_1797317189_1797274004&cid=96386587&did=202622872"
      ],
@@ -8237,6 +8383,28 @@
       }
      },
      "source_group": "DEPORTES"
+    },
+    {
+     "name": "Server 5 - DAZN ACB 3",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://vx8460-src72e0.cdne.orangetv.orange.es/session/aec572c6-f7ee-11f1-9635-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb3-res-tm/dash_medium.mpd?token=ff51071b8f524b237a6c22f142225a85_1797317193_1797274008&cid=96386587&did=202622872"
+     ],
+     "stream_headers": {
+      "http://vx8460-src72e0.cdne.orangetv.orange.es/session/aec572c6-f7ee-11f1-9635-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb3-res-tm/dash_medium.mpd?token=ff51071b8f524b237a6c22f142225a85_1797317193_1797274008&cid=96386587&did=202622872": {
+       "http-header": "x-tcdn-token=ff51071b8f524b237a6c22f142225a85_1797317193_1797274008",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "DEPORTES"
+    },
+    {
+     "name": "Server 6 - DAZN Combat",
+     "server": "Server 6",
+     "stream_urls": [
+      "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8"
+     ],
+     "source_group": "Sports"
     }
    ],
    "streams": [
@@ -8269,36 +8437,8 @@
    "source": "anant",
    "players": [
     {
-     "name": "Server 1 - 00:30 - 19/12 - NỮ EINTRACHT FRANKFURT VS NỮ FREIBURG - HD 1",
+     "name": "Server 1 - SKY SPORTS BUNDESLIGA",
      "server": "Server 1",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=687fe3daff4b1c7268dab94b105ac27b&wsABSTime=1797664977"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=687fe3daff4b1c7268dab94b105ac27b&wsABSTime=1797664977": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - Eintracht Frankfurt W vs Freiburg W [1:30 PM ET]",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://193.47.62.41/hls/ynnnqqQ.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.41/hls/ynnnqqQ.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     },
-     "source_group": "German Women Bundesliga"
-    },
-    {
-     "name": "Server 3 - SKY SPORTS BUNDESLIGA",
-     "server": "Server 3",
      "stream_urls": [
       "https://zap-live1-ott.izzigo.tv/5/out/u/dash/SKYSPORTS24HD/default.mpd"
      ],
@@ -8308,16 +8448,16 @@
      "source_group": "Sports"
     },
     {
-     "name": "Server 4 - DAZN 3",
-     "server": "Server 4",
+     "name": "Server 2 - DAZN 3",
+     "server": "Server 2",
      "stream_urls": [
       "http://23.237.104.106:8080/DAZN_3/index.m3u8"
      ],
      "source_group": "Sports"
     },
     {
-     "name": "Server 5 - DAZN ACB 1",
-     "server": "Server 5",
+     "name": "Server 3 - DAZN ACB 1",
+     "server": "Server 3",
      "stream_urls": [
       "http://vx8460-src72e0.cdne.orangetv.orange.es/session/aae3141a-f7ee-11f1-9635-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb1-res-tm/dash_medium.mpd?token=e3065728ae7792f89c4e4d756dd5b633_1797317186_1797274001&cid=96386587&did=202622872"
      ],
@@ -8330,8 +8470,8 @@
      "source_group": "DEPORTES"
     },
     {
-     "name": "Server 6 - DAZN ACB 2",
-     "server": "Server 6",
+     "name": "Server 4 - DAZN ACB 2",
+     "server": "Server 4",
      "stream_urls": [
       "http://vx8460-src72e0.cdne.orangetv.orange.es/session/acd43f2e-f7ee-11f1-aec9-20677cd29f5e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb2-res-tm/dash_medium.mpd?token=160e58e38689f155346060734345a4fa_1797317189_1797274004&cid=96386587&did=202622872"
      ],
@@ -8342,6 +8482,28 @@
       }
      },
      "source_group": "DEPORTES"
+    },
+    {
+     "name": "Server 5 - DAZN ACB 3",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://vx8460-src72e0.cdne.orangetv.orange.es/session/aec572c6-f7ee-11f1-9635-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb3-res-tm/dash_medium.mpd?token=ff51071b8f524b237a6c22f142225a85_1797317193_1797274008&cid=96386587&did=202622872"
+     ],
+     "stream_headers": {
+      "http://vx8460-src72e0.cdne.orangetv.orange.es/session/aec572c6-f7ee-11f1-9635-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb3-res-tm/dash_medium.mpd?token=ff51071b8f524b237a6c22f142225a85_1797317193_1797274008&cid=96386587&did=202622872": {
+       "http-header": "x-tcdn-token=ff51071b8f524b237a6c22f142225a85_1797317193_1797274008",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "DEPORTES"
+    },
+    {
+     "name": "Server 6 - DAZN Combat",
+     "server": "Server 6",
+     "stream_urls": [
+      "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8"
+     ],
+     "source_group": "Sports"
     }
    ],
    "streams": [
@@ -8682,30 +8844,16 @@
      "source_group": "Sports"
     },
     {
-     "name": "Server 2 - Viktoria Koln vs Mannheim [2:00 PM ET]",
+     "name": "Server 2 - DAZN 3",
      "server": "Server 2",
-     "stream_urls": [
-      "http://193.47.62.44/hls/R888.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.44/hls/R888.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     },
-     "source_group": "German 3 liga"
-    },
-    {
-     "name": "Server 3 - DAZN 3",
-     "server": "Server 3",
      "stream_urls": [
       "http://23.237.104.106:8080/DAZN_3/index.m3u8"
      ],
      "source_group": "Sports"
     },
     {
-     "name": "Server 4 - DAZN ACB 1",
-     "server": "Server 4",
+     "name": "Server 3 - DAZN ACB 1",
+     "server": "Server 3",
      "stream_urls": [
       "http://vx8460-src72e0.cdne.orangetv.orange.es/session/aae3141a-f7ee-11f1-9635-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb1-res-tm/dash_medium.mpd?token=e3065728ae7792f89c4e4d756dd5b633_1797317186_1797274001&cid=96386587&did=202622872"
      ],
@@ -8718,8 +8866,8 @@
      "source_group": "DEPORTES"
     },
     {
-     "name": "Server 5 - DAZN ACB 2",
-     "server": "Server 5",
+     "name": "Server 4 - DAZN ACB 2",
+     "server": "Server 4",
      "stream_urls": [
       "http://vx8460-src72e0.cdne.orangetv.orange.es/session/acd43f2e-f7ee-11f1-aec9-20677cd29f5e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb2-res-tm/dash_medium.mpd?token=160e58e38689f155346060734345a4fa_1797317189_1797274004&cid=96386587&did=202622872"
      ],
@@ -8732,8 +8880,8 @@
      "source_group": "DEPORTES"
     },
     {
-     "name": "Server 6 - DAZN ACB 3",
-     "server": "Server 6",
+     "name": "Server 5 - DAZN ACB 3",
+     "server": "Server 5",
      "stream_urls": [
       "http://vx8460-src72e0.cdne.orangetv.orange.es/session/aec572c6-f7ee-11f1-9635-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb3-res-tm/dash_medium.mpd?token=ff51071b8f524b237a6c22f142225a85_1797317193_1797274008&cid=96386587&did=202622872"
      ],
@@ -8744,6 +8892,14 @@
       }
      },
      "source_group": "DEPORTES"
+    },
+    {
+     "name": "Server 6 - DAZN Combat",
+     "server": "Server 6",
+     "stream_urls": [
+      "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8"
+     ],
+     "source_group": "Sports"
     }
    ],
    "streams": [
@@ -8787,30 +8943,16 @@
      "source_group": "Sports"
     },
     {
-     "name": "Server 2 - Viktoria Koln vs Mannheim [2:00 PM ET]",
+     "name": "Server 2 - DAZN 3",
      "server": "Server 2",
-     "stream_urls": [
-      "http://193.47.62.44/hls/R888.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.44/hls/R888.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     },
-     "source_group": "German 3 liga"
-    },
-    {
-     "name": "Server 3 - DAZN 3",
-     "server": "Server 3",
      "stream_urls": [
       "http://23.237.104.106:8080/DAZN_3/index.m3u8"
      ],
      "source_group": "Sports"
     },
     {
-     "name": "Server 4 - DAZN ACB 1",
-     "server": "Server 4",
+     "name": "Server 3 - DAZN ACB 1",
+     "server": "Server 3",
      "stream_urls": [
       "http://vx8460-src72e0.cdne.orangetv.orange.es/session/aae3141a-f7ee-11f1-9635-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb1-res-tm/dash_medium.mpd?token=e3065728ae7792f89c4e4d756dd5b633_1797317186_1797274001&cid=96386587&did=202622872"
      ],
@@ -8823,8 +8965,8 @@
      "source_group": "DEPORTES"
     },
     {
-     "name": "Server 5 - DAZN ACB 2",
-     "server": "Server 5",
+     "name": "Server 4 - DAZN ACB 2",
+     "server": "Server 4",
      "stream_urls": [
       "http://vx8460-src72e0.cdne.orangetv.orange.es/session/acd43f2e-f7ee-11f1-aec9-20677cd29f5e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb2-res-tm/dash_medium.mpd?token=160e58e38689f155346060734345a4fa_1797317189_1797274004&cid=96386587&did=202622872"
      ],
@@ -8837,8 +8979,8 @@
      "source_group": "DEPORTES"
     },
     {
-     "name": "Server 6 - DAZN ACB 3",
-     "server": "Server 6",
+     "name": "Server 5 - DAZN ACB 3",
+     "server": "Server 5",
      "stream_urls": [
       "http://vx8460-src72e0.cdne.orangetv.orange.es/session/aec572c6-f7ee-11f1-9635-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb3-res-tm/dash_medium.mpd?token=ff51071b8f524b237a6c22f142225a85_1797317193_1797274008&cid=96386587&did=202622872"
      ],
@@ -8849,6 +8991,14 @@
       }
      },
      "source_group": "DEPORTES"
+    },
+    {
+     "name": "Server 6 - DAZN Combat",
+     "server": "Server 6",
+     "stream_urls": [
+      "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8"
+     ],
+     "source_group": "Sports"
     }
    ],
    "streams": [
@@ -9261,10 +9411,10 @@
      "name": "Server 2 - 14:00 - 19/12 - EASTERN AA VS LEE MAN - HD 1",
      "server": "Server 2",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=6089f12a9ca0ae6c867bcc4c30258bae&wsABSTime=1797664839"
+      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=178b334871eee539baab342c77fc4da5&wsABSTime=1797668456"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=6089f12a9ca0ae6c867bcc4c30258bae&wsABSTime=1797664839": {
+      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=178b334871eee539baab342c77fc4da5&wsABSTime=1797668456": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -9445,10 +9595,10 @@
      "name": "Queens Park vs Raith [3:30 PM ET]",
      "server": "Scottish Championship",
      "stream_urls": [
-      "http://193.47.62.55/hls/T666AAA.m3u8"
+      "http://193.47.62.52/hls/T666AAA.m3u8"
      ],
      "stream_headers": {
-      "http://193.47.62.55/hls/T666AAA.m3u8": {
+      "http://193.47.62.52/hls/T666AAA.m3u8": {
        "Referer": "http://www.fawanews.sc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
       }
@@ -9537,10 +9687,10 @@
      "name": "Server 1 - Barcelona vs Virtus Bologna [3:45 PM ET]",
      "server": "Server 1",
      "stream_urls": [
-      "http://193.47.62.44/hls/J555.m3u8"
+      "http://193.47.62.47/hls/J555.m3u8"
      ],
      "stream_headers": {
-      "http://193.47.62.44/hls/J555.m3u8": {
+      "http://193.47.62.47/hls/J555.m3u8": {
        "Referer": "http://www.fawanews.sc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
       }
@@ -9928,10 +10078,10 @@
      "name": "Server 1 - 02:45 - 19/12 - LECCE VS INTER MILAN - BRADY",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=f8c6f82cd1c7280698923d5cb4812dd9&wsABSTime=1797664909"
+      "https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=6de7bd32f49988b513ad84df59316eec&wsABSTime=1797668532"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=f8c6f82cd1c7280698923d5cb4812dd9&wsABSTime=1797664909": {
+      "https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=6de7bd32f49988b513ad84df59316eec&wsABSTime=1797668532": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -9942,10 +10092,10 @@
      "name": "Server 2 - 02:45 - 19/12 - LECCE VS INTER MILAN - FULL HD BRADY",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797621715-0-0-bd213c6b9f3d78ce57ae438f487b6d1c"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797625338-0-0-7aac3a1d7e18478374e6b542057137f0"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797621715-0-0-bd213c6b9f3d78ce57ae438f487b6d1c": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797625338-0-0-7aac3a1d7e18478374e6b542057137f0": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -9956,10 +10106,10 @@
      "name": "Server 3 - 02:45 - 19/12 - LECCE VS INTER MILAN - RIO",
      "server": "Server 3",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797621714-0-0-598a6acf55323b5fbceaa1169246879b"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797625337-0-0-80d6e4cb55479ee4a60eb726a04b7947"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797621714-0-0-598a6acf55323b5fbceaa1169246879b": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797625337-0-0-80d6e4cb55479ee4a60eb726a04b7947": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -10019,10 +10169,10 @@
      "name": "Server 1 - 02:45 - 19/12 - LECCE VS INTER MILAN - BRADY",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=f8c6f82cd1c7280698923d5cb4812dd9&wsABSTime=1797664909"
+      "https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=6de7bd32f49988b513ad84df59316eec&wsABSTime=1797668532"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=f8c6f82cd1c7280698923d5cb4812dd9&wsABSTime=1797664909": {
+      "https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=6de7bd32f49988b513ad84df59316eec&wsABSTime=1797668532": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -10033,10 +10183,10 @@
      "name": "Server 2 - 02:45 - 19/12 - LECCE VS INTER MILAN - FULL HD BRADY",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797621715-0-0-bd213c6b9f3d78ce57ae438f487b6d1c"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797625338-0-0-7aac3a1d7e18478374e6b542057137f0"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797621715-0-0-bd213c6b9f3d78ce57ae438f487b6d1c": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797625338-0-0-7aac3a1d7e18478374e6b542057137f0": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -10047,10 +10197,10 @@
      "name": "Server 3 - 02:45 - 19/12 - LECCE VS INTER MILAN - RIO",
      "server": "Server 3",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797621714-0-0-598a6acf55323b5fbceaa1169246879b"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797625337-0-0-80d6e4cb55479ee4a60eb726a04b7947"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797621714-0-0-598a6acf55323b5fbceaa1169246879b": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797625337-0-0-80d6e4cb55479ee4a60eb726a04b7947": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -11028,10 +11178,10 @@
      "name": "Server 1 - Barcelona vs Virtus Bologna [3:45 PM ET]",
      "server": "Server 1",
      "stream_urls": [
-      "http://193.47.62.44/hls/J555.m3u8"
+      "http://193.47.62.47/hls/J555.m3u8"
      ],
      "stream_headers": {
-      "http://193.47.62.44/hls/J555.m3u8": {
+      "http://193.47.62.47/hls/J555.m3u8": {
        "Referer": "http://www.fawanews.sc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
       }
@@ -11085,10 +11235,10 @@
      "name": "Server 1 - Barcelona vs Virtus Bologna [3:45 PM ET]",
      "server": "Server 1",
      "stream_urls": [
-      "http://193.47.62.44/hls/J555.m3u8"
+      "http://193.47.62.47/hls/J555.m3u8"
      ],
      "stream_headers": {
-      "http://193.47.62.44/hls/J555.m3u8": {
+      "http://193.47.62.47/hls/J555.m3u8": {
        "Referer": "http://www.fawanews.sc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
       }
@@ -11159,10 +11309,10 @@
      "name": "Baskonia vs Paris [3:30 PM ET]",
      "server": "Basketball Euroleague",
      "stream_urls": [
-      "http://193.47.62.41/hls/CEEE.m3u8"
+      "http://193.47.62.43/hls/CEEE.m3u8"
      ],
      "stream_headers": {
-      "http://193.47.62.41/hls/CEEE.m3u8": {
+      "http://193.47.62.43/hls/CEEE.m3u8": {
        "Referer": "http://www.fawanews.sc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
       }
@@ -11188,5 +11338,5 @@
    "source": "anant"
   }
  ],
- "generated_at": "2026-12-18T20:17:22Z"
+ "generated_at": "2026-12-18T20:43:14Z"
 }

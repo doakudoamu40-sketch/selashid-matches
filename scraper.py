@@ -249,6 +249,32 @@ def parse(html):
     return matches
 
 
+def _ts_of(entry):
+    """Timestamp UTC satu entri; fallback ke startTime (WIB -7 jam).
+
+    Sumber berbeda pakai field berbeda (Yalla: start_timestamp, pipeline:
+    startTime), jadi merge tidak membuang entri cuma karena field-nya beda.
+    """
+    ts = entry.get("start_timestamp")
+    if ts:
+        try:
+            ts = int(ts)
+            if ts:
+                return ts
+        except (ValueError, TypeError):
+            pass
+    raw = (entry.get("eventInfo") or {}).get("startTime") or entry.get("startTime") or ""
+    for fmt in ("%Y-%m-%dT%H:%M:%S", "%Y-%m-%dT%H:%M", "%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M"):
+        try:
+            dt = datetime.strptime(raw, fmt)
+            # WIB -> UTC
+            utc = dt - timedelta(hours=7)
+            return int((utc - datetime(1970, 1, 1)).total_seconds())
+        except ValueError:
+            continue
+    return 0
+
+
 def _norm_key(title):
     t = (title or "").split("—")[0].lower()
     t = unicodedata.normalize("NFKD", t)
@@ -290,21 +316,23 @@ def merge_preserve(matches, existing):
         k = _norm_key(e.get("title", ""))
         if k in yalla_keys:
             continue
-        ts = e.get("start_timestamp") or 0
-        # Entri dengan stream (playable) selalu diselamatkan, biar penonton
-        # tidak kehilangan link nonton cuma karena jadwal di-refresh.
-        if _playable_players(e):
-            if ts and ts < now_ts - 24 * 3600:
-                continue   # stream >24 jam lewat tidak perlu disimpan
+        # Entri pipeline (punya field 'source') adalah sumber stream utama.
+        # Selalu diselamatkan agar penonton tidak kehilangan link nonton,
+        # kecuali sudah sangat lama (>48 jam).
+        if e.get("source"):
+            ts = _ts_of(e)
+            if ts and ts < now_ts - 48 * 3600:
+                continue
             matches.append(e)
             kept += 1
-        elif ts and now_ts - 24 * 3600 <= ts <= now_ts + 30 * 60:
-            # Jadwal yang masih dalam 24 jam (lalu/mendatang) ikut
-            # dipertahankan sebagai cadangan, walau belum punya stream.
+            continue
+        # Entri Yalla lama: simpan kalau masih dalam jendela 24 jam.
+        ts = _ts_of(e)
+        if ts and now_ts - 24 * 3600 <= ts <= now_ts + 30 * 60:
             matches.append(e)
             kept_sched += 1
     if kept:
-        print("Merge: %d entri playable lama dipertahankan" % kept)
+        print("Merge: %d entri pipeline lama dipertahankan" % kept)
     if kept_sched:
         print("Merge: %d entri jadwal lama dipertahankan" % kept_sched)
     matches.sort(key=lambda x: x.get("start_timestamp") or 0)

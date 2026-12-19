@@ -2,7 +2,7 @@ name: Update Yalla Matches
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "0 */3 * * *   # tiap 3 jam, jangan terlalu sering ngecek"
   workflow_dispatch:
 
 permissions:

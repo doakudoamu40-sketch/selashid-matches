@@ -285,20 +285,28 @@ def merge_preserve(matches, existing):
         if not m.get("players") and k in players_map:
             m["players"] = players_map[k]
 
-    kept = 0
+    kept, kept_sched = 0, 0
     for e in existing:
-        if not _playable_players(e):
-            continue
         k = _norm_key(e.get("title", ""))
         if k in yalla_keys:
             continue
         ts = e.get("start_timestamp") or 0
-        if ts and ts < now_ts - 4 * 3600:
-            continue
-        matches.append(e)
-        kept += 1
+        # Entri dengan stream (playable) selalu diselamatkan, biar penonton
+        # tidak kehilangan link nonton cuma karena jadwal di-refresh.
+        if _playable_players(e):
+            if ts and ts < now_ts - 24 * 3600:
+                continue   # stream >24 jam lewat tidak perlu disimpan
+            matches.append(e)
+            kept += 1
+        elif ts and now_ts - 24 * 3600 <= ts <= now_ts + 30 * 60:
+            # Jadwal yang masih dalam 24 jam (lalu/mendatang) ikut
+            # dipertahankan sebagai cadangan, walau belum punya stream.
+            matches.append(e)
+            kept_sched += 1
     if kept:
         print("Merge: %d entri playable lama dipertahankan" % kept)
+    if kept_sched:
+        print("Merge: %d entri jadwal lama dipertahankan" % kept_sched)
     matches.sort(key=lambda x: x.get("start_timestamp") or 0)
     return matches
 

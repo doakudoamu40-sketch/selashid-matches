@@ -2,57 +2,352 @@
  "title": "Pertandingan Live",
  "matches": [
   {
-   "title": "Stanford vs San Jose State",
-   "team1": "Stanford",
-   "team2": "San Jose State",
-   "league": "Women's College Soccer",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T10:00:00",
-   "eventInfo": {
-    "league": "Women's College Soccer",
-    "startTime": "2026-12-19T10:00:00"
-   },
-   "idEvent": "ontv-e6ec0dc172f2",
-   "url": "",
-   "status": "live",
-   "source": "ontv",
-   "players": [
-    {
-     "name": "Vancouver Whitecaps FC vs San Jose Earthquakes @ Dec 6 6:00 PM :MLS  03",
-     "server": "USA┃ MLS APPLE TV+",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/861598.ts"
-     ],
-     "verified": true
-    }
-   ]
-  },
-  {
-   "title": "URAWA RED DIAMONDS U21 vs FAGIANO OKAYAMA U21",
-   "team1": "URAWA RED DIAMONDS U21",
-   "team2": "FAGIANO OKAYAMA U21",
+   "title": "EMPOLI YOUTH vs GENOA (Y)",
+   "team1": "EMPOLI YOUTH",
+   "team2": "GENOA (Y)",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T10:00:00",
+   "startTime": "2026-12-19T17:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-19T10:00:00"
+    "startTime": "2026-12-19T17:00:00"
    },
-   "idEvent": "xoilacz-2f30b2c712e9",
+   "idEvent": "xoilacz-2fb1da261233",
    "url": "",
    "status": "live",
    "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - 10:00 - 19/12 - URAWA RED DIAMONDS U21 VS FAGIANO OKAYAMA U21 - HD 1",
+     "name": "Server 1 - 17:00 - 19/12 - EMPOLI YOUTH VS GENOA (Y) - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=0454a0313da93a2f7f767d025a0f5d51&wsABSTime=1797693883"
+      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=38b58e9b1cdda81af5a4cad48f610456&wsABSTime=1797722470"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=0454a0313da93a2f7f767d025a0f5d51&wsABSTime=1797693883": {
+      "https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=38b58e9b1cdda81af5a4cad48f610456&wsABSTime=1797722470": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - USA┃ PARAMOUNT+ SPORT 19 | SERIE A GENOA VS COMO NOV 7 2:35 PM ET",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/933181.ts"
+     ],
+     "verified": false,
+     "source_group": "USA┃ PARAMOUNT+ SPORT"
+    },
+    {
+     "name": "Server 3 - USA┃ PARAMOUNT+ SPORT 19 | SERIE A GENOA VS COMO NOV 7 2:35 PM ET",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=933181&extension=ts"
+     ],
+     "verified": false,
+     "source_group": "USA┃ PARAMOUNT+ SPORT"
+    }
+   ]
+  },
+  {
+   "title": "KHÁNH HÒA vs VĂN HIẾN",
+   "team1": "KHÁNH HÒA",
+   "team2": "VĂN HIẾN",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T17:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T17:00:00"
+   },
+   "idEvent": "xoilacz-95273a73ac2f",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 17:00 - 19/12 - KHÁNH HÒA VS VĂN HIẾN - FILIP",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel19.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel19.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 17:00 - 19/12 - KHÁNH HÒA VS VĂN HIẾN - HD FILIP",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-19.flv?auth_key=3000001797679346-0-0-9415e559b44ceb60525e4e4924bb1ac5"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-19.flv?auth_key=3000001797679346-0-0-9415e559b44ceb60525e4e4924bb1ac5": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
+    }
+   ]
+  },
+  {
+   "title": "YENI MALATYASPOR vs YENI MERSIN İDMAN YURDU AŞ",
+   "team1": "YENI MALATYASPOR",
+   "team2": "YENI MERSIN İDMAN YURDU AŞ",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T17:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T17:00:00"
+   },
+   "idEvent": "xoilacz-280f9fb953f9",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "17:00 - 19/12 - YENI MALATYASPOR VS YENI MERSIN İDMAN YURDU AŞ - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=bc59ce35dfdd87d37dd2c2dd2d92b8d4&wsABSTime=1797722775"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=bc59ce35dfdd87d37dd2c2dd2d92b8d4&wsABSTime=1797722775": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false
+    }
+   ]
+  },
+  {
+   "title": "FC Köln vs Stuttgart",
+   "team1": "FC Köln",
+   "team2": "Stuttgart",
+   "league": "Women's Bundesliga",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:00:00",
+   "eventInfo": {
+    "league": "Women's Bundesliga",
+    "startTime": "2026-12-19T18:00:00"
+   },
+   "idEvent": "ontv-ef410696d0ca",
+   "url": "",
+   "status": "live",
+   "source": "ontv",
+   "players": [
+    {
+     "name": "Server 1 - DAZN BUNDESLIGA 1",
+     "server": "Server 1",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897895&extension=ts"
+     ],
+     "verified": true,
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 2 - DAZN BUNDESLIGA 1",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905929&extension=ts"
+     ],
+     "verified": true,
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 3 - DAZN BUNDESLIGA 1",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905929&extension=ts"
+     ],
+     "verified": true,
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 4 - DAZN BUNDESLIGA 2",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897894&extension=ts"
+     ],
+     "verified": true,
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 5 - DAZN BUNDESLIGA 2",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts"
+     ],
+     "verified": true,
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 6 - DAZN BUNDESLIGA 2",
+     "server": "Server 6",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905928&extension=ts"
+     ],
+     "verified": true,
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 7 - DAZN BUNDESLIGA 3",
+     "server": "Server 7",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897893&extension=ts"
+     ],
+     "verified": true,
+     "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 8 - DAZN BUNDESLIGA 3",
+     "server": "Server 8",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts"
+     ],
+     "verified": true,
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 9 - DAZN BUNDESLIGA 3",
+     "server": "Server 9",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905927&extension=ts"
+     ],
+     "verified": true,
+     "source_group": "DE ✨ DAZN FUSSBALL LIGA"
+    },
+    {
+     "name": "Server 10 - Koln W vs Stuttgart W [7:00 AM ET]",
+     "server": "Server 10",
+     "stream_urls": [
+      "http://193.47.62.41/hls/FIIIAAQQA.m3u8"
+     ],
+     "stream_headers": {
+      "http://193.47.62.41/hls/FIIIAAQQA.m3u8": {
+       "Referer": "http://www.fawanews.sc/",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "German Women Bundesliga"
+    },
+    {
+     "name": "Server 11 - BUNDESLIGA 2",
+     "server": "Server 11",
+     "stream_urls": [
+      "https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8"
+     ],
+     "verified": false,
+     "source_group": "LIGA BOLA DUNIA"
+    },
+    {
+     "name": "Server 12 - 18:00 - 19/12 - NỮ KOLN VS NỮ VFB STUTTGART - HD 1",
+     "server": "Server 12",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=f53d63cbbca58133a60327f672d26e45&wsABSTime=1797722635"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=f53d63cbbca58133a60327f672d26e45&wsABSTime=1797722635": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
+    }
+   ]
+  },
+  {
+   "title": "HƯNG YÊN vs BÀ RỊA VŨNG TÀU",
+   "team1": "HƯNG YÊN",
+   "team2": "BÀ RỊA VŨNG TÀU",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T18:00:00"
+   },
+   "idEvent": "xoilacz-e641c269055a",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 18:00 - 19/12 - HƯNG YÊN VS BÀ RỊA VŨNG TÀU - HD MAX",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797679324-0-0-512344be4c59a20dd1cb3695618535b1"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.flv?auth_key=3000001797679324-0-0-512344be4c59a20dd1cb3695618535b1": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 18:00 - 19/12 - HƯNG YÊN VS BÀ RỊA VŨNG TÀU - MAX",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel6.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel6.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    }
+   ]
+  },
+  {
+   "title": "Koln W vs Stuttgart W",
+   "team1": "Koln W",
+   "team2": "Stuttgart W",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T18:00:00"
+   },
+   "idEvent": "playlist-c96218287893",
+   "url": "",
+   "status": "live",
+   "source": "playlist",
+   "players": [
+    {
+     "name": "Server 1 - 18:00 - 19/12 - NỮ KOLN VS NỮ VFB STUTTGART - HD 1",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=f53d63cbbca58133a60327f672d26e45&wsABSTime=1797722635"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=f53d63cbbca58133a60327f672d26e45&wsABSTime=1797722635": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -61,100 +356,3982 @@
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - 11:00 - 19/12 - KYOTO SANGA VS FAGIANO OKAYAMA - HD OLER",
+     "name": "Server 2 - 21:30 - 19/12 - MAINZ 05 VS FC KÖLN - HD JOHAN",
      "server": "Server 2",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797650487-0-0-4e4213c198bf691b66a9f0d8560b716e"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797679379-0-0-2617d3b7b1f3439c14294a0ad66d6764"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797650487-0-0-4e4213c198bf691b66a9f0d8560b716e": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797679379-0-0-2617d3b7b1f3439c14294a0ad66d6764": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
-     "verified": true,
+     "verified": false,
      "source_group": "Football"
     },
     {
-     "name": "Server 3 - 11:00 - 19/12 - KYOTO SANGA VS FAGIANO OKAYAMA - OLER",
+     "name": "Server 3 - Koln W vs Stuttgart W [7:00 AM ET]",
      "server": "Server 3",
      "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel28.flv"
+      "http://193.47.62.41/hls/FIIIAAQQA.m3u8"
      ],
      "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel28.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": true,
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 4 - 12:30 - 19/12 - V-VAREN NAGASAKI VS URAWA RED - FELIX",
-     "server": "Server 4",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel24.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel24.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      "http://193.47.62.41/hls/FIIIAAQQA.m3u8": {
+       "Referer": "http://www.fawanews.sc/",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
       }
      },
      "verified": false,
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 5 - 12:30 - 19/12 - V-VAREN NAGASAKI VS URAWA RED - HD FELIX",
-     "server": "Server 5",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797650691-0-0-7a383fe95b106472da101e430cb5465d"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797650691-0-0-7a383fe95b106472da101e430cb5465d": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Football"
+     "source_group": "German Women Bundesliga"
     }
    ]
   },
   {
-   "title": "YOKOGAWA MUSA vs J-LEASE FC",
-   "team1": "YOKOGAWA MUSA",
-   "team2": "J-LEASE FC",
+   "title": "NAGAWORLD vs PHNOM PENH CROWN",
+   "team1": "NAGAWORLD",
+   "team2": "PHNOM PENH CROWN",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T11:00:00",
+   "startTime": "2026-12-19T18:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-19T11:00:00"
+    "startTime": "2026-12-19T18:00:00"
    },
-   "idEvent": "xoilacz-4dd9886d0aa2",
+   "idEvent": "xoilacz-cd03cea3ec70",
    "url": "",
    "status": "live",
    "source": "xoilacz",
    "players": [
     {
-     "name": "11:00 - 19/12 - YOKOGAWA MUSA VS J-LEASE FC - HD 1",
+     "name": "18:00 - 19/12 - NAGAWORLD VS PHNOM PENH CROWN - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=8507511e86e70079176edbbf4b6cf1d6&wsABSTime=1797693913"
+      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=54727131bc3dd49ffc8e98b4b1bcc1b6&wsABSTime=1797722603"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=8507511e86e70079176edbbf4b6cf1d6&wsABSTime=1797693913": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
+      "https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=54727131bc3dd49ffc8e98b4b1bcc1b6&wsABSTime=1797722603": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
      "verified": false
     }
    ]
+  },
+  {
+   "title": "NONGBUA PITCHAYA vs SONGKHLA FC",
+   "team1": "NONGBUA PITCHAYA",
+   "team2": "SONGKHLA FC",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T18:00:00"
+   },
+   "idEvent": "xoilacz-18035a847319",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "18:00 - 19/12 - NONGBUA PITCHAYA VS SONGKHLA FC - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=4e0ae687a0ea55ef242671fdda926544&wsABSTime=1797722616"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=4e0ae687a0ea55ef242671fdda926544&wsABSTime=1797722616": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false
+    }
+   ]
+  },
+  {
+   "title": "NỮ KOLN vs NỮ VFB STUTTGART",
+   "team1": "NỮ KOLN",
+   "team2": "NỮ VFB STUTTGART",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T18:00:00"
+   },
+   "idEvent": "xoilacz-20ab5d2b9be9",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 18:00 - 19/12 - NỮ KOLN VS NỮ VFB STUTTGART - HD 1",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=f53d63cbbca58133a60327f672d26e45&wsABSTime=1797722635"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=f53d63cbbca58133a60327f672d26e45&wsABSTime=1797722635": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 21:30 - 19/12 - MAINZ 05 VS FC KÖLN - HD JOHAN",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797679379-0-0-2617d3b7b1f3439c14294a0ad66d6764"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797679379-0-0-2617d3b7b1f3439c14294a0ad66d6764": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - Koln W vs Stuttgart W [7:00 AM ET]",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://193.47.62.41/hls/FIIIAAQQA.m3u8"
+     ],
+     "stream_headers": {
+      "http://193.47.62.41/hls/FIIIAAQQA.m3u8": {
+       "Referer": "http://www.fawanews.sc/",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "German Women Bundesliga"
+    }
+   ]
+  },
+  {
+   "title": "NỮ PERTH GLORY vs NỮ WS WANDERERS",
+   "team1": "NỮ PERTH GLORY",
+   "team2": "NỮ WS WANDERERS",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T18:00:00"
+   },
+   "idEvent": "xoilacz-22fb8c9fab18",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 18:00 - 19/12 - NỮ PERTH GLORY VS NỮ WS WANDERERS - ASTRA",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 18:00 - 19/12 - NỮ PERTH GLORY VS NỮ WS WANDERERS - HD ASTRA",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797679443-0-0-7417e1b1376bdfb31b8f79f3a86ba3c7"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797679443-0-0-7417e1b1376bdfb31b8f79f3a86ba3c7": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - Perth W vs WS Wanderers W [7:00 AM ET]",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://193.47.62.41/hls/FIIIAAQQQA.m3u8"
+     ],
+     "stream_headers": {
+      "http://193.47.62.41/hls/FIIIAAQQQA.m3u8": {
+       "Referer": "http://www.fawanews.sc/",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Australia A-League"
+    }
+   ]
+  },
+  {
+   "title": "POLICE COMMISSARY vs ANGKOR TIGER",
+   "team1": "POLICE COMMISSARY",
+   "team2": "ANGKOR TIGER",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T18:00:00"
+   },
+   "idEvent": "xoilacz-055d882b5b3e",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "18:00 - 19/12 - POLICE COMMISSARY VS ANGKOR TIGER - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel30.flv?wsSecret=6e732b725437a1bc82c65dfd3305d9c3&wsABSTime=1797722667"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel30.flv?wsSecret=6e732b725437a1bc82c65dfd3305d9c3&wsABSTime=1797722667": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel30/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false
+    }
+   ]
+  },
+  {
+   "title": "Perth Glory FC (W) vs Western Sydney Wanderers FC (W)",
+   "idEvent": "xr3ed-bee15b386b1a",
+   "team1": "Perth Glory FC (W)",
+   "team2": "Western Sydney Wanderers FC (W)",
+   "league": "Hot Event",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:00:00",
+   "eventInfo": {
+    "league": "Hot Event",
+    "startTime": "2026-12-19T18:00:00"
+   },
+   "url": "",
+   "status": "live",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "Server 1 - 🔴 [S1] Perth Glory FC (W) vs Western Sydney Wanderers FC (W)",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live.vivo155.com/live/sd-1-4625706.m3u8?txSecret=0c0d75c18166cb942ca060528d970c52&txTime=6B267582"
+     ],
+     "stream_headers": {
+      "https://live.vivo155.com/live/sd-1-4625706.m3u8?txSecret=0c0d75c18166cb942ca060528d970c52&txTime=6B267582": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+       "Referer": "https://player.online909.com/"
+      }
+     },
+     "source_group": "🔥 Hot Event"
+    },
+    {
+     "name": "Server 2 - 🔴 [S1] Perth Glory FC (W) vs Western Sydney Wanderers FC (W)",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live.vivo155.com/live/sd-1-4625706.m3u8?txSecret=0c0d75c18166cb942ca060528d970c52&txTime=6B267582"
+     ],
+     "stream_headers": {
+      "https://live.vivo155.com/live/sd-1-4625706.m3u8?txSecret=0c0d75c18166cb942ca060528d970c52&txTime=6B267582": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+       "Referer": "https://player.online909.com/"
+      }
+     },
+     "source_group": "🔴 Live Event"
+    }
+   ]
+  },
+  {
+   "title": "Perth Glory vs Western Sydney Wanderers",
+   "team1": "Perth Glory",
+   "team2": "Western Sydney Wanderers",
+   "league": "A-League Women",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:00:00",
+   "eventInfo": {
+    "league": "A-League Women",
+    "startTime": "2026-12-19T18:00:00"
+   },
+   "idEvent": "ontv-f880f72446bb",
+   "url": "",
+   "status": "live",
+   "source": "ontv",
+   "players": [
+    {
+     "name": "Server 1 - 18:00 - 19/12 - NỮ PERTH GLORY VS NỮ WS WANDERERS - ASTRA",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 18:00 - 19/12 - NỮ PERTH GLORY VS NỮ WS WANDERERS - HD ASTRA",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797679443-0-0-7417e1b1376bdfb31b8f79f3a86ba3c7"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797679443-0-0-7417e1b1376bdfb31b8f79f3a86ba3c7": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - Perth W vs WS Wanderers W [7:00 AM ET]",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://193.47.62.41/hls/FIIIAAQQQA.m3u8"
+     ],
+     "stream_headers": {
+      "http://193.47.62.41/hls/FIIIAAQQQA.m3u8": {
+       "Referer": "http://www.fawanews.sc/",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Australia A-League"
+    },
+    {
+     "name": "Server 4 - 450 Fox Sports",
+     "server": "Server 4",
+     "stream_urls": [
+      "https://amg02855-foxsports-amg02855c1-lg-us-1388.playouts.now.amagi.tv/playlist/amg02855-foxnewsnetwork-foxsports-lgus/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]"
+     ],
+     "verified": false,
+     "source_group": "Sports"
+    },
+    {
+     "name": "Server 5 - [BD] Sony Ten Sports 1 HD",
+     "server": "Server 5",
+     "stream_urls": [
+      "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport"
+    },
+    {
+     "name": "Server 6 - [BD] Sony Ten Sports 5 HD",
+     "server": "Server 6",
+     "stream_urls": [
+      "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport"
+    },
+    {
+     "name": "Server 7 - FOX Sports",
+     "server": "Server 7",
+     "stream_urls": [
+      "https://jmp2.uk/rok-0fc01f1136055d89bae495ba92eff445.m3u8"
+     ],
+     "verified": false,
+     "source_group": "Sports"
+    },
+    {
+     "name": "Server 8 - FOX Sports",
+     "server": "Server 8",
+     "stream_urls": [
+      "https://dbrb49pjoymg4.cloudfront.net/10001/99991196/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991196&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=FoxSports&ads.csid=xumo_[PLATFORM]_FoxSports_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=[CONTENT_IMDB_GENRE]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=[content_genre]&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=142&ads.xumo_contentName=FoxSports&ads.xumo_providerId=142&ads.xumo_providerName=FoxSports&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99991196&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]"
+     ],
+     "verified": false,
+     "source_group": "Sports"
+    },
+    {
+     "name": "Server 9 - FOX Sports",
+     "server": "Server 9",
+     "stream_urls": [
+      "https://s11host1.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config13/lg.m3u8?ads.cdnhost=s11host1.localnow.api.cms.amdvids.com&ads.playbackid=2D77A7BA-2E3D-42AA-95DD-72494995A81E&ads.n1=rule_id&ads.v1=CA34390D-452C-4830-B084-998E2DB1A079-1755113457&ads.n3=qp_content_id&ads.v3=2D77A7BA-2E3D-42AA-95DD-72494995A81E&ads.n4=content_name&ads.v4=FOX%20Sports&ads.n21=channel_id&ads.v21=2D77A7BA-2E3D-42AA-95DD-72494995A81E&ads.n22=did&ads.v22=&ads.n23=ua&ads.v23=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n24=content_producer_name&ads.v24=Fox%20News%20Network&ads.n25=app_store_url&ads.v25=&ads.n26=channel_rating&ads.v26=TV-PG&ads.n27=cust_devicename&ads.v27=desktop_web&ads.n28=channel_ext_id&ads.v28=&ads.n29=us_privacy&ads.v29=1YNY&ads.n30=h&ads.v30=1080&ads.n31=content_custom_1_param&ads.v31=2D77A7BA-2E3D-42AA-95DD-72494995A81E&ads.n32=network_name&ads.v32=fox-sports&ads.n33=channel_title&ads.v33=FOX%20Sports&ads.n34=gpp&ads.v34=&ads.n35=dnt&ads.v35=&ads.n36=pos&ads.v36=midroll&ads.n37=channel_company_id&ads.v37=AMDP500565&ads.n38=device_model&ads.v38=&ads.n39=w&ads.v39=1920&ads.n40=channel_brand_id&ads.v40=AMDB013655&ads.n41=content_custom_2_param&ads.v41=AMDB013655&ads.n42=channel_name&ads.v42=FOX%20Sports&ads.n43=content_custom_3_param&ads.v43=channel&ads.n44=channel_language&ads.v44=en&ads.n45=content_provider&ads.v45=fox-sports&ads.n46=gpp_sid&ads.v46=&ads.n47=device_make&ads.v47=&ads.n48=content_livestream&ads.v48=1&ads.n49=app_version&ads.v49=0.0.0&ads.n50=app_name&ads.v50=&ads.n51=url&ads.v51=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n52=app_bundle&ads.v52=&ads.n53=channel_genre&ads.v53=Sports&ads.n54=ifa_type&ads.v54=&ads.n55=device_type&ads.v55=&ads.n56=ip&ads.v56=185.217.168.164&ads.n57=content_type&ads.v57=channel&ads.n58=channel_corp&ads.v58=Fox%20News%20Network"
+     ],
+     "verified": false,
+     "source_group": "Sports"
+    },
+    {
+     "name": "Server 10 - FOX Sports",
+     "server": "Server 10",
+     "stream_urls": [
+      "https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8"
+     ],
+     "verified": false,
+     "source_group": "Sports"
+    },
+    {
+     "name": "Server 11 - FOX Sports",
+     "server": "Server 11",
+     "stream_urls": [
+      "https://astatv.karaa.web.id/api/s/6825.m3u8"
+     ],
+     "verified": false,
+     "source_group": "Sports"
+    },
+    {
+     "name": "Server 12 - Fox Sports (1080p)",
+     "server": "Server 12",
+     "stream_urls": [
+      "http://138.59.227.20:8000/play/a085/index.m3u8"
+     ],
+     "verified": false,
+     "source_group": "Sports"
+    }
+   ]
+  },
+  {
+   "title": "Perth W vs WS Wanderers W",
+   "team1": "Perth W",
+   "team2": "WS Wanderers W",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T18:00:00"
+   },
+   "idEvent": "playlist-86a3de70f0f1",
+   "url": "",
+   "status": "live",
+   "source": "playlist",
+   "players": [
+    {
+     "name": "Server 1 - 18:00 - 19/12 - NỮ PERTH GLORY VS NỮ WS WANDERERS - ASTRA",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel11.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 18:00 - 19/12 - NỮ PERTH GLORY VS NỮ WS WANDERERS - HD ASTRA",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797679443-0-0-7417e1b1376bdfb31b8f79f3a86ba3c7"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797679443-0-0-7417e1b1376bdfb31b8f79f3a86ba3c7": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 3 - Perth W vs WS Wanderers W [7:00 AM ET]",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://193.47.62.41/hls/FIIIAAQQQA.m3u8"
+     ],
+     "stream_headers": {
+      "http://193.47.62.41/hls/FIIIAAQQQA.m3u8": {
+       "Referer": "http://www.fawanews.sc/",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Australia A-League"
+    }
+   ]
+  },
+  {
+   "title": "THÉP CẦN THƠ vs HUDA HUẾ",
+   "team1": "THÉP CẦN THƠ",
+   "team2": "HUDA HUẾ",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T18:00:00"
+   },
+   "idEvent": "xoilacz-cfaf99e801ee",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "Server 1 - 18:00 - 19/12 - THÉP CẦN THƠ VS HUDA HUẾ - HD HIRO",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797679550-0-0-22203e66cf02b1fedb01dfecec512714"
+     ],
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797679550-0-0-22203e66cf02b1fedb01dfecec512714": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
+    },
+    {
+     "name": "Server 2 - 18:00 - 19/12 - THÉP CẦN THƠ VS HUDA HUẾ - HIRO",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live3979.zundrixmediapipeline.com/live/channel14.flv"
+     ],
+     "stream_headers": {
+      "https://live3979.zundrixmediapipeline.com/live/channel14.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": true,
+     "source_group": "Football"
+    }
+   ]
+  },
+  {
+   "title": "CHIANGMAI UNITED FC vs MUANG LOEI UNITED",
+   "team1": "CHIANGMAI UNITED FC",
+   "team2": "MUANG LOEI UNITED",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T18:30:00"
+   },
+   "idEvent": "xoilacz-6746c655bda9",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "18:30 - 19/12 - CHIANGMAI UNITED FC VS MUANG LOEI UNITED - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=ff11e5e8b46ae2c1c83fcce846f394a6&wsABSTime=1797722447"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=ff11e5e8b46ae2c1c83fcce846f394a6&wsABSTime=1797722447": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false
+    }
+   ]
+  },
+  {
+   "title": "RUDES vs HNK GORICA",
+   "team1": "RUDES",
+   "team2": "HNK GORICA",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:30:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-19T18:30:00"
+   },
+   "idEvent": "xoilacz-e612ae483ec9",
+   "url": "",
+   "status": "live",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "18:30 - 19/12 - RUDES VS HNK GORICA - HD 1",
+     "server": "Football",
+     "stream_urls": [
+      "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=c4b0bf6e6721f24aa86bf2855b6bf0b0&wsABSTime=1797722680"
+     ],
+     "stream_headers": {
+      "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=c4b0bf6e6721f24aa86bf2855b6bf0b0&wsABSTime=1797722680": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false
+    }
+   ]
+  },
+  {
+   "title": "13 Eme Rue",
+   "idEvent": "100",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "1X",
+   "idEvent": "4671018",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "1X",
+   "idEvent": "1033717",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "6ter",
+   "idEvent": "156",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "ACTION HD",
+   "idEvent": "125",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "AI TH",
+   "idEvent": "1032555",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "AL24 News",
+   "idEvent": "091",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Al Anis TV",
+   "idEvent": "093",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Al Arabiya",
+   "idEvent": "126027",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Al Ghadeer TV",
+   "idEvent": "16881423",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Al Insen TV",
+   "idEvent": "067",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Al Janoubia TV",
+   "idEvent": "024",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Al Mustakillah",
+   "idEvent": "065",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Alerth Alnabawi",
+   "idEvent": "7307",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Algerie 3",
+   "idEvent": "002",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Algerie 4",
+   "idEvent": "003",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Algerie 5",
+   "idEvent": "004",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Algerie 6",
+   "idEvent": "005",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Algerie 7",
+   "idEvent": "069",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Algerie 8",
+   "idEvent": "090",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Alhurra",
+   "idEvent": "2038904",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Alkass 1",
+   "idEvent": "17975010",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Animaux TV",
+   "idEvent": "005581",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Arte",
+   "idEvent": "102",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Asharq News",
+   "idEvent": "62033119",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Attessia TV",
+   "idEvent": "017",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Bahia TV",
+   "idEvent": "007",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Bahrain TV",
+   "idEvent": "68316294",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Beur TV",
+   "idEvent": "008",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "CANAL J",
+   "idEvent": "110",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "CANAL PLUS",
+   "idEvent": "106",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "CANAL+ CINEMA",
+   "idEvent": "107",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "CANAL+ DECALE",
+   "idEvent": "108",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "CANAL+ FAMILY",
+   "idEvent": "109",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "CANAL+ SERIES",
+   "idEvent": "116",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "CANAL+ SPORT",
+   "idEvent": "117",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "CANALPLAY 1",
+   "idEvent": "111",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "CANALPLAY 2",
+   "idEvent": "112",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "CANALPLAY 3",
+   "idEvent": "113",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "CANALPLAY 4",
+   "idEvent": "114",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "CANALPLAY 5",
+   "idEvent": "115",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "CINE Emotion",
+   "idEvent": "119",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "CINE PREMIER",
+   "idEvent": "120",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "CN Arabic",
+   "idEvent": "87372374",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Canal Algerie",
+   "idEvent": "010",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Carthage TV",
+   "idEvent": "011",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Cartoon Network",
+   "idEvent": "118",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Contact fell",
+   "idEvent": "321283",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "DW Arabia",
+   "idEvent": "2015526",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Desi Play",
+   "idEvent": "8099779",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Disney JR",
+   "idEvent": "121",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Disney XD",
+   "idEvent": "122",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "ENTV",
+   "idEvent": "016",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Echourouk News",
+   "idEvent": "014",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Echourouk TV",
+   "idEvent": "015",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "El Bilad TV",
+   "idEvent": "009",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "El Fadjr TV",
+   "idEvent": "018",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "El Heddaf TV",
+   "idEvent": "022",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "El Mourabiton TV",
+   "idEvent": "47750493",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "El Mourabiton TV",
+   "idEvent": "49314394",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "El Mourabiton TV",
+   "idEvent": "2304879",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "El Mourabiton TV",
+   "idEvent": "50656942",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "El Mourabiton TV",
+   "idEvent": "26584044",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "El Mourabiton TV",
+   "idEvent": "4269953",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "El Mourabiton TV",
+   "idEvent": "40383556",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "El Watania TV",
+   "idEvent": "068",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Elhiwar Ettounsi",
+   "idEvent": "023",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Ennahar TV",
+   "idEvent": "092",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Eurosport 1",
+   "idEvent": "123",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Eurosport 2",
+   "idEvent": "124",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "France 2",
+   "idEvent": "143",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "France 3",
+   "idEvent": "144",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "France 4",
+   "idEvent": "145",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "France 5",
+   "idEvent": "146",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "France Info",
+   "idEvent": "152",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Francophonie",
+   "idEvent": "54211753",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Fubo US",
+   "idEvent": "1033595",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Fubo US",
+   "idEvent": "1032501",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Gulli",
+   "idEvent": "129",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Gulli Arabic",
+   "idEvent": "40073095",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Hannibal TV",
+   "idEvent": "021",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Ishtar TV",
+   "idEvent": "88883047",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "KTO",
+   "idEvent": "2033284",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Karameesh",
+   "idEvent": "085",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "L'Equipe 21",
+   "idEvent": "151",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Le Figaro Live",
+   "idEvent": "29489674",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Libya Al Hadath",
+   "idEvent": "8103",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "M Tunisia",
+   "idEvent": "027",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "MANGAS",
+   "idEvent": "130",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "MBC 1",
+   "idEvent": "141533",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "MBC 3",
+   "idEvent": "142657",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "MBC 3",
+   "idEvent": "967431",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "MBC 4",
+   "idEvent": "9346439",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "MBC 5",
+   "idEvent": "0629411",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "MBC Bollywood",
+   "idEvent": "209255",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "MBC FM",
+   "idEvent": "91961468",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "MBC IRAQ",
+   "idEvent": "90203691",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "MBC Masr 2",
+   "idEvent": "75493185",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Makan",
+   "idEvent": "747613",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Monde du Loisir",
+   "idEvent": "28097114",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "NRJ Hits",
+   "idEvent": "155",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Nabaa",
+   "idEvent": "824154",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Naser Al Qassaby",
+   "idEvent": "003242",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Nat Geo Wild",
+   "idEvent": "128",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Nessma TV",
+   "idEvent": "087",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Nick JR",
+   "idEvent": "133",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Nickelodeon FR",
+   "idEvent": "132",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "ON Time Sports",
+   "idEvent": "006900",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "ON Time Sports 2",
+   "idEvent": "007000",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "OSN Kids",
+   "idEvent": "045",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Panorama FM",
+   "idEvent": "824475",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Paris Premier",
+   "idEvent": "134",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Planete + CI",
+   "idEvent": "135",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Qatar TV",
+   "idEvent": "20000609",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Qatar TV 2",
+   "idEvent": "20000611",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Qatar TV Quran",
+   "idEvent": "20000612",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "RMC Decouv",
+   "idEvent": "136",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "RMC Decouv",
+   "idEvent": "17975011",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "RMC Sport 1",
+   "idEvent": "137000",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "RMC Sport 2",
+   "idEvent": "138",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Ragel We Set Settat",
+   "idEvent": "83284647",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Rotana +",
+   "idEvent": "6103458",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Rotana Cinema",
+   "idEvent": "91106776",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Rotana Classic",
+   "idEvent": "84412283",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Rotana Drama",
+   "idEvent": "743589",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Rotana Khalejia",
+   "idEvent": "398101",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Samira TV",
+   "idEvent": "054",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Shahid Al Meerath",
+   "idEvent": "1027326",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Shahid Bab Al Hara",
+   "idEvent": "594944",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Shahid Fareej",
+   "idEvent": "182645",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Shahid Maraya",
+   "idEvent": "602270",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Shahid Masrah Misr",
+   "idEvent": "64942450",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Shahid Movies Action",
+   "idEvent": "7731168",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Shahid Selfie",
+   "idEvent": "81367462",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Shahid Tash",
+   "idEvent": "2534543",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Shahid Top Chef",
+   "idEvent": "099394",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Syria TV",
+   "idEvent": "50245997",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "TECH&CO",
+   "idEvent": "492790",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "TF1",
+   "idEvent": "00000",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "TV VN",
+   "idEvent": "1033741",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Telvza TV",
+   "idEvent": "058",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Tunisna TV",
+   "idEvent": "057",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "ViàVosges",
+   "idEvent": "89453286",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "W9",
+   "idEvent": "150",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "YT FC",
+   "idEvent": "545072",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Zahra TV",
+   "idEvent": "029",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN BOX OFFICE",
+   "idEvent": "801",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN Baraem",
+   "idEvent": "070",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN Boomerang",
+   "idEvent": "082",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN Drama",
+   "idEvent": "072",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN Fatafeat",
+   "idEvent": "073",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN Gourmet",
+   "idEvent": "074",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN Jeem",
+   "idEvent": "075",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN Movies 1",
+   "idEvent": "076",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN Movies 2",
+   "idEvent": "077",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN Movies 3",
+   "idEvent": "078",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN Movies 4",
+   "idEvent": "079",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN News",
+   "idEvent": "674534",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS",
+   "idEvent": "5756345",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 1",
+   "idEvent": "918454578001",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 1",
+   "idEvent": "978480008877005",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 1",
+   "idEvent": "31009988005",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 2",
+   "idEvent": "69854211",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 2",
+   "idEvent": "10011244",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 2",
+   "idEvent": "4798998070",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 3",
+   "idEvent": "645587700",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 3",
+   "idEvent": "161988840",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 3",
+   "idEvent": "551818447",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 4",
+   "idEvent": "9787488847",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 4",
+   "idEvent": "0103088447",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 4",
+   "idEvent": "131326625",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 5",
+   "idEvent": "610303030",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 5",
+   "idEvent": "115451004",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 5",
+   "idEvent": "181818444",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 6",
+   "idEvent": "1515000000",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 6",
+   "idEvent": "788550011",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 6",
+   "idEvent": "9883322",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 7",
+   "idEvent": "33523510",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 7",
+   "idEvent": "14066007",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 7",
+   "idEvent": "79247621",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 8",
+   "idEvent": "996251000",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 8",
+   "idEvent": "500021000",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 8",
+   "idEvent": "770001000",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN SPORTS 9",
+   "idEvent": "34114434",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN Series 1",
+   "idEvent": "080",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN Series 2",
+   "idEvent": "081",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN XTRA 2",
+   "idEvent": "515141000",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN XTRA 2",
+   "idEvent": "99821000",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN XTRA 3",
+   "idEvent": "61512788878",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN XTRA 3",
+   "idEvent": "179885588",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "beIN XTRA 3",
+   "idEvent": "8197978778",
+   "status": "live",
+   "sport_name": "Soccer",
+   "league": "AS",
+   "dateEvent": "2026-12-19",
+   "eventInfo": {
+    "league": "AS",
+    "startTime": "2026-12-19T18:33:29"
+   },
+   "team1": "",
+   "team2": "",
+   "url": "",
+   "source": "rbtv",
+   "startTime": "2026-12-19T18:33:29"
+  },
+  {
+   "title": "Fujian Sturgeons vs Zhejiang Golden Bulls",
+   "idEvent": "xr3ed-d3e9dd107b58",
+   "team1": "Fujian Sturgeons",
+   "team2": "Zhejiang Golden Bulls",
+   "league": "Upcoming Event",
+   "sport_name": "Basketball",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:35:00",
+   "eventInfo": {
+    "league": "Upcoming Event",
+    "startTime": "2026-12-19T18:35:00"
+   },
+   "url": "",
+   "status": "live",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "⏳ 18:35 [S1] Fujian Sturgeons vs Zhejiang Golden Bulls",
+     "server": "⏳ Upcoming Event",
+     "stream_urls": [
+      "https://live.vivo155.com/live/sd-2-3941186.m3u8?txSecret=d948b4f516411065740aca01a98a62d4&txTime=6B267D8C"
+     ],
+     "stream_headers": {
+      "https://live.vivo155.com/live/sd-2-3941186.m3u8?txSecret=d948b4f516411065740aca01a98a62d4&txTime=6B267D8C": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+       "Referer": "https://player.online909.com/"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "Guangdong Southern Tigers vs Beijing Royal Fighters",
+   "idEvent": "xr3ed-55cd931851fa",
+   "team1": "Guangdong Southern Tigers",
+   "team2": "Beijing Royal Fighters",
+   "league": "Upcoming Event",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:35:00",
+   "eventInfo": {
+    "league": "Upcoming Event",
+    "startTime": "2026-12-19T18:35:00"
+   },
+   "url": "",
+   "status": "live",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "⏳ 18:35 [S1] Guangdong Southern Tigers vs Beijing Royal Fighters",
+     "server": "⏳ Upcoming Event",
+     "stream_urls": [
+      "https://live.vivo155.com/live/sd-2-3941187.m3u8?txSecret=ac8dff2c8a889a54a24bf943386b8527&txTime=6B267D8C"
+     ],
+     "stream_headers": {
+      "https://live.vivo155.com/live/sd-2-3941187.m3u8?txSecret=ac8dff2c8a889a54a24bf943386b8527&txTime=6B267D8C": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+       "Referer": "https://player.online909.com/"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "Zhejiang Guangsha Lions vs Sichuan Blue Whales",
+   "idEvent": "xr3ed-5e9c273ad14d",
+   "team1": "Zhejiang Guangsha Lions",
+   "team2": "Sichuan Blue Whales",
+   "league": "Upcoming Event",
+   "sport_name": "Basketball",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T18:35:00",
+   "eventInfo": {
+    "league": "Upcoming Event",
+    "startTime": "2026-12-19T18:35:00"
+   },
+   "url": "",
+   "status": "live",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "⏳ 18:35 [S1] Zhejiang Guangsha Lions vs Sichuan Blue Whales",
+     "server": "⏳ Upcoming Event",
+     "stream_urls": [
+      "https://live.vivo155.com/live/sd-2-3941188.m3u8?txSecret=8decb78bca1797948765e6345e437617&txTime=6B267D8C"
+     ],
+     "stream_headers": {
+      "https://live.vivo155.com/live/sd-2-3941188.m3u8?txSecret=8decb78bca1797948765e6345e437617&txTime=6B267D8C": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+       "Referer": "https://player.online909.com/"
+      }
+     }
+    }
+   ]
   }
  ],
- "generated_at": "2026-12-19T04:38:08Z"
+ "generated_at": "2026-12-19T11:40:26Z"
 }

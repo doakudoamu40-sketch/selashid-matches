@@ -2,62 +2,6 @@
   "title": "Yalla Shoot Live Matches",
   "matches": [
     {
-      "title": "FSV Mainz 05 vs 1. FC Köln — Bundesliga",
-      "url": "",
-      "sport_name": "Bundesliga",
-      "status": "live",
-      "start_timestamp": 1797690600,
-      "start_time": "19/12/2026 21:30",
-      "logo": "https://yalla-shoot-as.de/wp-content/uploads/2026/12/alba_img_6b25c6d2aa5a5.png",
-      "players": [],
-      "score": {
-        "teamA": "2",
-        "teamB": "2"
-      }
-    },
-    {
-      "title": "Elversberg vs Hamburg — Bundesliga",
-      "url": "",
-      "sport_name": "Bundesliga",
-      "status": "live",
-      "start_timestamp": 1797690600,
-      "start_time": "19/12/2026 21:30",
-      "logo": "https://yalla-shoot-as.de/wp-content/uploads/2026/12/alba_img_6b25c6d2e0f54.png",
-      "players": [],
-      "score": {
-        "teamA": "1",
-        "teamB": "1"
-      }
-    },
-    {
-      "title": "Bayer Leverkusen vs Frankfurt — Bundesliga",
-      "url": "",
-      "sport_name": "Bundesliga",
-      "status": "live",
-      "start_timestamp": 1797690600,
-      "start_time": "19/12/2026 21:30",
-      "logo": "https://yalla-shoot-as.de/wp-content/uploads/2026/12/alba_img_6b25c6d38db82.png",
-      "players": [],
-      "score": {
-        "teamA": "1",
-        "teamB": "0"
-      }
-    },
-    {
-      "title": "FC Augsburg vs Paderborn — Bundesliga",
-      "url": "",
-      "sport_name": "Bundesliga",
-      "status": "live",
-      "start_timestamp": 1797690600,
-      "start_time": "19/12/2026 21:30",
-      "logo": "https://yalla-shoot-as.de/wp-content/uploads/2026/12/alba_img_6b25c6d403a32.png",
-      "players": [],
-      "score": {
-        "teamA": "3",
-        "teamB": "1"
-      }
-    },
-    {
       "title": "Manchester City vs Hull City — Premier League",
       "url": "",
       "sport_name": "Premier League",
@@ -100,6 +44,117 @@
       }
     },
     {
+      "title": "مان سيتي vs هال سيتي — Premier League",
+      "url": "",
+      "sport_name": "Premier League",
+      "status": "live",
+      "start_timestamp": 1797692400,
+      "start_time": "19/12/2026 22:00",
+      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/z44l-a0W1v5FmgPnemV6Xw_96x96.png",
+      "players": [
+        {
+          "name": "beIN SPORTS 1",
+          "server": "beIN SPORTS 1",
+          "stream_urls": [
+            "http://x10.new-redirect.online/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8?evtid=2863227628"
+          ],
+          "stream_headers": {
+            "http://x10.new-redirect.online/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8?evtid=2863227628": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        },
+        {
+          "name": "beIN SPORTS 1 #2",
+          "server": "beIN SPORTS 1",
+          "stream_urls": [
+            "http://x32.new-redirect.online/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8?evtid=2863227628"
+          ],
+          "stream_headers": {
+            "http://x32.new-redirect.online/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8?evtid=2863227628": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "ليدز يونايتد vs فولهام — Premier League",
+      "url": "",
+      "sport_name": "Premier League",
+      "status": "live",
+      "start_timestamp": 1797692400,
+      "start_time": "19/12/2026 22:00",
+      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/5dqfOKpjjW6EwTAx_FysKQ_96x96.png",
+      "players": [
+        {
+          "name": "beIN SPORTS 3",
+          "server": "beIN SPORTS 3",
+          "stream_urls": [
+            "http://x5.new-redirect.online/page/ed5d74ada0e14fdfbf542f4891ee280c/index.m3u8?evtid=2863227629"
+          ],
+          "stream_headers": {
+            "http://x5.new-redirect.online/page/ed5d74ada0e14fdfbf542f4891ee280c/index.m3u8?evtid=2863227629": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        },
+        {
+          "name": "beIN SPORTS 3 #2",
+          "server": "beIN SPORTS 3",
+          "stream_urls": [
+            "http://x34.new-redirect.online/page/ed5d74ada0e14fdfbf542f4891ee280c/index.m3u8?evtid=2863227629"
+          ],
+          "stream_headers": {
+            "http://x34.new-redirect.online/page/ed5d74ada0e14fdfbf542f4891ee280c/index.m3u8?evtid=2863227629": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "بورنموث vs كوفنتري سيتي — Premier League",
+      "url": "",
+      "sport_name": "Premier League",
+      "status": "live",
+      "start_timestamp": 1797692400,
+      "start_time": "19/12/2026 22:00",
+      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/IcOt-hrK04B-RlRwI3R0yA_96x96.png",
+      "players": [
+        {
+          "name": "beIN SPORTS 4",
+          "server": "beIN SPORTS 4",
+          "stream_urls": [
+            "http://x6.new-redirect.online/page/cb16edd6d91e4cec8325f5a4b610d069/index.m3u8?evtid=2863227630"
+          ],
+          "stream_headers": {
+            "http://x6.new-redirect.online/page/cb16edd6d91e4cec8325f5a4b610d069/index.m3u8?evtid=2863227630": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        },
+        {
+          "name": "beIN SPORTS 4 #2",
+          "server": "beIN SPORTS 4",
+          "stream_urls": [
+            "http://x11.new-redirect.online/page/cb16edd6d91e4cec8325f5a4b610d069/index.m3u8?evtid=2863227630"
+          ],
+          "stream_headers": {
+            "http://x11.new-redirect.online/page/cb16edd6d91e4cec8325f5a4b610d069/index.m3u8?evtid=2863227630": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        }
+      ]
+    },
+    {
       "title": "Valencia vs Espanyol — La Liga",
       "url": "",
       "sport_name": "La Liga",
@@ -114,32 +169,41 @@
       }
     },
     {
-      "title": "Al Zamalek vs Young Africans — CAF Champions League",
+      "title": "فالنسيا vs اسبانيول — الدوري الإسباني",
       "url": "",
-      "sport_name": "CAF Champions League",
+      "sport_name": "الدوري الإسباني",
       "status": "live",
-      "start_timestamp": 1797696000,
-      "start_time": "19/12/2026 23:00",
-      "logo": "https://yalla-shoot-as.de/wp-content/uploads/2026/12/alba_img_6b25c6fb47256.png",
-      "players": [],
-      "score": {
-        "teamA": "1",
-        "teamB": "0"
-      }
-    },
-    {
-      "title": "Club Africain vs MC Alger — CAF Champions League",
-      "url": "",
-      "sport_name": "CAF Champions League",
-      "status": "live",
-      "start_timestamp": 1797696000,
-      "start_time": "19/12/2026 23:00",
-      "logo": "https://yalla-shoot-as.de/wp-content/uploads/2026/12/alba_img_6b25c6fe233c6.png",
-      "players": [],
-      "score": {
-        "teamA": "0",
-        "teamB": "0"
-      }
+      "start_timestamp": 1797693300,
+      "start_time": "19/12/2026 22:15",
+      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/QPbjvDwI_0Wuu4tCS2O6uw_96x96.png",
+      "players": [
+        {
+          "name": "beIN SPORTS 9",
+          "server": "beIN SPORTS 9",
+          "stream_urls": [
+            "https://h24.uploadnexus.cfd/live/34114434/index.m3u8?t=m8Qhee6tW1WqebiG34U7eQ&e=1797699754&evtid=2863227633"
+          ],
+          "stream_headers": {
+            "https://h24.uploadnexus.cfd/live/34114434/index.m3u8?t=m8Qhee6tW1WqebiG34U7eQ&e=1797699754&evtid=2863227633": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        },
+        {
+          "name": "beIN SPORTS 9 #2",
+          "server": "beIN SPORTS 9",
+          "stream_urls": [
+            "https://h24.uploadnexus.cfd/live/34114434/index.m3u8?t=SCKOBziWZ7JqlCT3yXKvjw&e=1797699758&evtid=2863227633"
+          ],
+          "stream_headers": {
+            "https://h24.uploadnexus.cfd/live/34114434/index.m3u8?t=SCKOBziWZ7JqlCT3yXKvjw&e=1797699758&evtid=2863227633": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        }
+      ]
     },
     {
       "title": "Ittihad Tanger vs Tawarga Union — Moroccan National Championship",
@@ -166,18 +230,147 @@
       "players": [],
       "score": {
         "teamA": "0",
+        "teamB": "1"
+      }
+    },
+    {
+      "title": "Al Zamalek vs Young Africans — CAF Champions League",
+      "url": "",
+      "sport_name": "CAF Champions League",
+      "status": "live",
+      "start_timestamp": 1797696000,
+      "start_time": "19/12/2026 23:00",
+      "logo": "https://yalla-shoot-as.de/wp-content/uploads/2026/12/alba_img_6b25c6fb47256.png",
+      "players": [],
+      "score": {
+        "teamA": "2",
         "teamB": "0"
       }
     },
     {
-      "title": "Milan vs Como — Serie A",
+      "title": "Club Africain vs MC Alger — CAF Champions League",
       "url": "",
-      "sport_name": "Serie A",
-      "status": "upcoming",
-      "start_timestamp": 1797699600,
-      "start_time": "20/12/2026 00:00",
-      "logo": "https://yalla-shoot-as.de/wp-content/uploads/2026/12/alba_img_6b25c6d7ee712.png",
-      "players": []
+      "sport_name": "CAF Champions League",
+      "status": "live",
+      "start_timestamp": 1797696000,
+      "start_time": "19/12/2026 23:00",
+      "logo": "https://yalla-shoot-as.de/wp-content/uploads/2026/12/alba_img_6b25c6fe233c6.png",
+      "players": [],
+      "score": {
+        "teamA": "0",
+        "teamB": "0"
+      }
+    },
+    {
+      "title": "الزمالك vs يانغ أفريكانز — كأس الكونفدرالية الأفريقية",
+      "url": "",
+      "sport_name": "كأس الكونفدرالية الأفريقية",
+      "status": "live",
+      "start_timestamp": 1797696000,
+      "start_time": "19/12/2026 23:00",
+      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/RDTXHVLGhO3Emt27QslOCw_96x96.png",
+      "players": [
+        {
+          "name": "beIN SPORTS 2",
+          "server": "beIN SPORTS 2",
+          "stream_urls": [
+            "http://x14.new-redirect.online/page/232f38398bb5487e8fbe3ac55d287219/index.m3u8?evtid=2863227640"
+          ],
+          "stream_headers": {
+            "http://x14.new-redirect.online/page/232f38398bb5487e8fbe3ac55d287219/index.m3u8?evtid=2863227640": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        },
+        {
+          "name": "beIN SPORTS 2 #2",
+          "server": "beIN SPORTS 2",
+          "stream_urls": [
+            "http://x24.new-redirect.online/page/232f38398bb5487e8fbe3ac55d287219/index.m3u8?evtid=2863227640"
+          ],
+          "stream_headers": {
+            "http://x24.new-redirect.online/page/232f38398bb5487e8fbe3ac55d287219/index.m3u8?evtid=2863227640": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "دوربان سيتي vs اهلي طرابلس — كأس الكونفدرالية الأفريقية",
+      "url": "",
+      "sport_name": "كأس الكونفدرالية الأفريقية",
+      "status": "live",
+      "start_timestamp": 1797696000,
+      "start_time": "19/12/2026 23:00",
+      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/LajzEYrm7qxhLpeC--XrgQ_96x96.png",
+      "players": [
+        {
+          "name": "beIN SPORTS 6",
+          "server": "beIN SPORTS 6",
+          "stream_urls": [
+            "http://x6.new-redirect.online/page/6b3a8080a1f64be6910f5d9e4657615f/index.m3u8?evtid=2863227638"
+          ],
+          "stream_headers": {
+            "http://x6.new-redirect.online/page/6b3a8080a1f64be6910f5d9e4657615f/index.m3u8?evtid=2863227638": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        },
+        {
+          "name": "beIN SPORTS 6 #2",
+          "server": "beIN SPORTS 6",
+          "stream_urls": [
+            "http://x10.new-redirect.online/page/6b3a8080a1f64be6910f5d9e4657615f/index.m3u8?evtid=2863227638"
+          ],
+          "stream_headers": {
+            "http://x10.new-redirect.online/page/6b3a8080a1f64be6910f5d9e4657615f/index.m3u8?evtid=2863227638": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "مولودية الجزائر vs النادي الافريقي — CAF Champions League",
+      "url": "",
+      "sport_name": "CAF Champions League",
+      "status": "live",
+      "start_timestamp": 1797696600,
+      "start_time": "19/12/2026 23:10",
+      "logo": "https://thumb.wikimedia.org/wikipedia/ar/thumb/6/61/MC_Alger.svg/250px-MC_Alger.svg.png?utm_source=ar.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "players": [
+        {
+          "name": "beIN SPORTS 5",
+          "server": "beIN SPORTS 5",
+          "stream_urls": [
+            "http://x5.new-redirect.online/page/a54b4ad135ad4bfeb118e2270594d7e2/index.m3u8?evtid=2863227644"
+          ],
+          "stream_headers": {
+            "http://x5.new-redirect.online/page/a54b4ad135ad4bfeb118e2270594d7e2/index.m3u8?evtid=2863227644": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        },
+        {
+          "name": "beIN SPORTS 5 #2",
+          "server": "beIN SPORTS 5",
+          "stream_urls": [
+            "http://x10.new-redirect.online/page/a54b4ad135ad4bfeb118e2270594d7e2/index.m3u8?evtid=2863227644"
+          ],
+          "stream_headers": {
+            "http://x10.new-redirect.online/page/a54b4ad135ad4bfeb118e2270594d7e2/index.m3u8?evtid=2863227644": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        }
+      ]
     },
     {
       "title": "Châteaubriant vs Brest — Coupe de France",
@@ -187,6 +380,16 @@
       "start_timestamp": 1797699600,
       "start_time": "20/12/2026 00:00",
       "logo": "https://yalla-shoot-as.de/wp-content/uploads/2026/12/alba_img_6b25c6ebcc616.png",
+      "players": []
+    },
+    {
+      "title": "Milan vs Como — Serie A",
+      "url": "",
+      "sport_name": "Serie A",
+      "status": "upcoming",
+      "start_timestamp": 1797699600,
+      "start_time": "20/12/2026 00:00",
+      "logo": "https://yalla-shoot-as.de/wp-content/uploads/2026/12/alba_img_6b25c6d7ee712.png",
       "players": []
     },
     {
@@ -220,6 +423,90 @@
       "players": []
     },
     {
+      "title": "اوساسونا vs فياريال — الدوري الإسباني",
+      "url": "",
+      "sport_name": "الدوري الإسباني",
+      "status": "upcoming",
+      "start_timestamp": 1797701400,
+      "start_time": "20/12/2026 00:30",
+      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/pk-hNCNpGM_JDoHHvLVF-Q_96x96.png",
+      "players": [
+        {
+          "name": "beIN SPORTS 3",
+          "server": "beIN SPORTS 3",
+          "stream_urls": [
+            "http://x5.new-redirect.online/page/ed5d74ada0e14fdfbf542f4891ee280c/index.m3u8?evtid=2863227634"
+          ],
+          "stream_headers": {
+            "http://x5.new-redirect.online/page/ed5d74ada0e14fdfbf542f4891ee280c/index.m3u8?evtid=2863227634": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        },
+        {
+          "name": "beIN SPORTS 3 #2",
+          "server": "beIN SPORTS 3",
+          "stream_urls": [
+            "http://x34.new-redirect.online/page/ed5d74ada0e14fdfbf542f4891ee280c/index.m3u8?evtid=2863227634"
+          ],
+          "stream_headers": {
+            "http://x34.new-redirect.online/page/ed5d74ada0e14fdfbf542f4891ee280c/index.m3u8?evtid=2863227634": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "ليفربول vs توتنهام — Premier League",
+      "url": "",
+      "sport_name": "Premier League",
+      "status": "upcoming",
+      "start_timestamp": 1797701400,
+      "start_time": "20/12/2026 00:30",
+      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/nGfV05dipbAc7zzojivKew_96x96.png",
+      "players": [
+        {
+          "name": "beIN SPORTS 1",
+          "server": "beIN SPORTS 1",
+          "stream_urls": [
+            "http://x10.new-redirect.online/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8?evtid=2863227631"
+          ],
+          "stream_headers": {
+            "http://x10.new-redirect.online/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8?evtid=2863227631": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        },
+        {
+          "name": "beIN SPORTS 1 #2",
+          "server": "beIN SPORTS 1",
+          "stream_urls": [
+            "http://x32.new-redirect.online/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8?evtid=2863227631"
+          ],
+          "stream_headers": {
+            "http://x32.new-redirect.online/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8?evtid=2863227631": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Durban City vs Al-Ahly Tripoli — CAF Confederation Cup",
+      "url": "",
+      "sport_name": "CAF Confederation Cup",
+      "status": "upcoming",
+      "start_timestamp": 1797706800,
+      "start_time": "20/12/2026 02:00",
+      "logo": "https://yalla-shoot-as.de/wp-content/uploads/2026/12/alba_img_6b26a4ecc4523.png",
+      "players": []
+    },
+    {
       "title": "FAR Rabat vs Azzam United — CAF Confederation Cup",
       "url": "",
       "sport_name": "CAF Confederation Cup",
@@ -250,14 +537,115 @@
       "players": []
     },
     {
-      "title": "Durban City vs Al-Ahly Tripoli — CAF Confederation Cup",
+      "title": "الجيش الملكي vs أزام — كأس الكونفدرالية الأفريقية",
       "url": "",
-      "sport_name": "CAF Confederation Cup",
+      "sport_name": "كأس الكونفدرالية الأفريقية",
       "status": "upcoming",
       "start_timestamp": 1797706800,
       "start_time": "20/12/2026 02:00",
-      "logo": "https://yalla-shoot-as.de/wp-content/uploads/2026/12/alba_img_6b26a4ecc4523.png",
-      "players": []
+      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/46IyqkwqaCmBQ_g9-awcTQ_96x96.png",
+      "players": [
+        {
+          "name": "beIN SPORTS 4",
+          "server": "beIN SPORTS 4",
+          "stream_urls": [
+            "http://x6.new-redirect.online/page/cb16edd6d91e4cec8325f5a4b610d069/index.m3u8?evtid=2863227639"
+          ],
+          "stream_headers": {
+            "http://x6.new-redirect.online/page/cb16edd6d91e4cec8325f5a4b610d069/index.m3u8?evtid=2863227639": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        },
+        {
+          "name": "beIN SPORTS 4 #2",
+          "server": "beIN SPORTS 4",
+          "stream_urls": [
+            "http://x11.new-redirect.online/page/cb16edd6d91e4cec8325f5a4b610d069/index.m3u8?evtid=2863227639"
+          ],
+          "stream_headers": {
+            "http://x11.new-redirect.online/page/cb16edd6d91e4cec8325f5a4b610d069/index.m3u8?evtid=2863227639": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "المغرب الفاسي vs حوريا كوناكري — كأس الكونفدرالية الأفريقية",
+      "url": "",
+      "sport_name": "كأس الكونفدرالية الأفريقية",
+      "status": "upcoming",
+      "start_timestamp": 1797706800,
+      "start_time": "20/12/2026 02:00",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d3/MAS_de_Fes.png?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=original",
+      "players": [
+        {
+          "name": "beIN SPORTS 5",
+          "server": "beIN SPORTS 5",
+          "stream_urls": [
+            "http://x5.new-redirect.online/page/a54b4ad135ad4bfeb118e2270594d7e2/index.m3u8?evtid=2863227642"
+          ],
+          "stream_headers": {
+            "http://x5.new-redirect.online/page/a54b4ad135ad4bfeb118e2270594d7e2/index.m3u8?evtid=2863227642": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        },
+        {
+          "name": "beIN SPORTS 5 #2",
+          "server": "beIN SPORTS 5",
+          "stream_urls": [
+            "http://x10.new-redirect.online/page/a54b4ad135ad4bfeb118e2270594d7e2/index.m3u8?evtid=2863227642"
+          ],
+          "stream_headers": {
+            "http://x10.new-redirect.online/page/a54b4ad135ad4bfeb118e2270594d7e2/index.m3u8?evtid=2863227642": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "نهضة بركان vs سيمبا — كأس الكونفدرالية الأفريقية",
+      "url": "",
+      "sport_name": "كأس الكونفدرالية الأفريقية",
+      "status": "upcoming",
+      "start_timestamp": 1797706800,
+      "start_time": "20/12/2026 02:00",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/d/de/RS_Berkane_%28logo%29.png",
+      "players": [
+        {
+          "name": "beIN SPORTS 2",
+          "server": "beIN SPORTS 2",
+          "stream_urls": [
+            "http://x14.new-redirect.online/page/232f38398bb5487e8fbe3ac55d287219/index.m3u8?evtid=2863227643"
+          ],
+          "stream_headers": {
+            "http://x14.new-redirect.online/page/232f38398bb5487e8fbe3ac55d287219/index.m3u8?evtid=2863227643": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        },
+        {
+          "name": "beIN SPORTS 2 #2",
+          "server": "beIN SPORTS 2",
+          "stream_urls": [
+            "http://x24.new-redirect.online/page/232f38398bb5487e8fbe3ac55d287219/index.m3u8?evtid=2863227643"
+          ],
+          "stream_headers": {
+            "http://x24.new-redirect.online/page/232f38398bb5487e8fbe3ac55d287219/index.m3u8?evtid=2863227643": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        }
+      ]
     },
     {
       "title": "Rome vs Juventus F.C. — Serie A",
@@ -267,6 +655,16 @@
       "start_timestamp": 1797709500,
       "start_time": "20/12/2026 02:45",
       "logo": "https://yalla-shoot-as.de/wp-content/uploads/2026/12/alba_img_6b25c6d7a2934.png",
+      "players": []
+    },
+    {
+      "title": "Saint-Pierre vs Paris — Coupe de France",
+      "url": "",
+      "sport_name": "Coupe de France",
+      "status": "upcoming",
+      "start_timestamp": 1797710400,
+      "start_time": "20/12/2026 03:00",
+      "logo": "https://yalla-shoot-as.de/wp-content/uploads/2026/12/alba_img_6b25c6eea8954.png",
       "players": []
     },
     {
@@ -280,14 +678,78 @@
       "players": []
     },
     {
-      "title": "Saint-Pierre vs Paris — Coupe de France",
+      "title": "سان بيير ميليزاك vs باريس — Coupe de France",
       "url": "",
       "sport_name": "Coupe de France",
       "status": "upcoming",
       "start_timestamp": 1797710400,
       "start_time": "20/12/2026 03:00",
-      "logo": "https://yalla-shoot-as.de/wp-content/uploads/2026/12/alba_img_6b25c6eea8954.png",
-      "players": []
+      "logo": "https://upload.wikimedia.org/wikipedia/fr/b/be/Logo_Saint-Pierre_Milizac_Pays_Iroise_-_2021.svg?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original",
+      "players": [
+        {
+          "name": "beIN SPORTS 3",
+          "server": "beIN SPORTS 3",
+          "stream_urls": [
+            "http://x5.new-redirect.online/page/ed5d74ada0e14fdfbf542f4891ee280c/index.m3u8?evtid=2863227636"
+          ],
+          "stream_headers": {
+            "http://x5.new-redirect.online/page/ed5d74ada0e14fdfbf542f4891ee280c/index.m3u8?evtid=2863227636": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        },
+        {
+          "name": "beIN SPORTS 3 #2",
+          "server": "beIN SPORTS 3",
+          "stream_urls": [
+            "http://x34.new-redirect.online/page/ed5d74ada0e14fdfbf542f4891ee280c/index.m3u8?evtid=2863227636"
+          ],
+          "stream_headers": {
+            "http://x34.new-redirect.online/page/ed5d74ada0e14fdfbf542f4891ee280c/index.m3u8?evtid=2863227636": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "برشلونة vs ريال سوسيداد — الدوري الإسباني",
+      "url": "",
+      "sport_name": "الدوري الإسباني",
+      "status": "upcoming",
+      "start_timestamp": 1797710400,
+      "start_time": "20/12/2026 03:00",
+      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/paYnEE8hcrP96neHRNofhQ_96x96.png",
+      "players": [
+        {
+          "name": "beIN SPORTS 1",
+          "server": "beIN SPORTS 1",
+          "stream_urls": [
+            "http://x10.new-redirect.online/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8?evtid=2863227635"
+          ],
+          "stream_headers": {
+            "http://x10.new-redirect.online/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8?evtid=2863227635": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        },
+        {
+          "name": "beIN SPORTS 1 #2",
+          "server": "beIN SPORTS 1",
+          "stream_urls": [
+            "http://x32.new-redirect.online/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8?evtid=2863227635"
+          ],
+          "stream_headers": {
+            "http://x32.new-redirect.online/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8?evtid=2863227635": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Referer": "http://yacinneeee.live"
+            }
+          }
+        }
+      ]
     }
   ]
 }

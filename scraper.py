@@ -19,6 +19,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 import urllib.parse
 import urllib.request
 import urllib.error
@@ -248,6 +249,69 @@ def parse(html):
     return matches
 
 
+def _norm_key(title):
+    t = (title or "").split("—")[0].lower()
+    t = unicodedata.normalize("NFKD", t)
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    t = re.sub(r"[^a-z0-9 ]+", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def _playable_players(entry):
+    pls = [p for p in (entry.get("players") or []) if p.get("stream_urls")]
+    return pls
+
+
+def merge_preserve(matches, existing):
+    """Tempel players dari file lama ke jadwal baru; pertahankan entri playable lama.
+
+    Mencegah update jadwal menimpa/hilangkan stream yang sudah ada di repo.
+    Entri lama yang dipertahankan hanya yang kickoff-nya < 4 jam lewat
+    (sejalan dengan prune di MatchesLoader).
+    """
+    if not existing:
+        return matches
+    now_ts = int(datetime.now(timezone.utc).timestamp())
+    players_map = {}
+    for e in existing:
+        pls = _playable_players(e)
+        if pls:
+            players_map[_norm_key(e.get("title", ""))] = pls
+
+    yalla_keys = set()
+    for m in matches:
+        k = _norm_key(m.get("title", ""))
+        yalla_keys.add(k)
+        if not m.get("players") and k in players_map:
+            m["players"] = players_map[k]
+
+    kept = 0
+    for e in existing:
+        if not _playable_players(e):
+            continue
+        k = _norm_key(e.get("title", ""))
+        if k in yalla_keys:
+            continue
+        ts = e.get("start_timestamp") or 0
+        if ts and ts < now_ts - 4 * 3600:
+            continue
+        matches.append(e)
+        kept += 1
+    if kept:
+        print("Merge: %d entri playable lama dipertahankan" % kept)
+    matches.sort(key=lambda x: x.get("start_timestamp") or 0)
+    return matches
+
+
+def load_existing(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+        return data.get("matches") or []
+    except Exception:
+        return []
+
+
 def main():
     out_path = sys.argv[1] if len(sys.argv) > 1 else "matches.json"
     print("Mengambil %s ..." % BASE_URL)
@@ -262,6 +326,9 @@ def main():
     if not matches:
         print("GAGAL: tidak ada match terparse — output TIDAK ditimpa (anti file kosong).")
         sys.exit(1)
+
+    # Merge: jangan sampai jadwal baru menghapus stream yang sudah ada di file.
+    matches = merge_preserve(matches, load_existing(out_path))
 
     result = {"title": "Yalla Shoot Live Matches", "matches": matches}
     with open(out_path, "w", encoding="utf-8") as f:

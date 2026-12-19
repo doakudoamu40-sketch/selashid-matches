@@ -375,7 +375,8 @@ def main():
     live = sum(1 for m in matches if m["status"] == "live")
     print("Disimpan ke %s (%d live, %d upcoming)" % (out_path, live, len(matches) - live))
     for m in matches[:10]:
-        print("  [%s] %s | %s" % (m["status"], m["title"], m["start_time"]))
+        st = m.get("start_time") or (m.get("startTime") or "")
+        print("  [%s] %s | %s" % (m["status"], m["title"], st))
 
 
 if __name__ == "__main__":

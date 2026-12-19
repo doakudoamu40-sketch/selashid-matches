@@ -2,700 +2,159 @@
  "title": "Pertandingan Live",
  "matches": [
   {
-   "title": "ACADEMICA COIMBRA vs A",
-   "team1": "ACADEMICA COIMBRA",
-   "team2": "A",
+   "title": "Stanford vs San Jose State",
+   "team1": "Stanford",
+   "team2": "San Jose State",
+   "league": "Women's College Soccer",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-19",
+   "startTime": "2026-12-19T10:00:00",
+   "eventInfo": {
+    "league": "Women's College Soccer",
+    "startTime": "2026-12-19T10:00:00"
+   },
+   "idEvent": "ontv-e6ec0dc172f2",
+   "url": "",
+   "status": "live",
+   "source": "ontv",
+   "players": [
+    {
+     "name": "Vancouver Whitecaps FC vs San Jose Earthquakes @ Dec 6 6:00 PM :MLS  03",
+     "server": "USA┃ MLS APPLE TV+",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/861598.ts"
+     ],
+     "verified": true
+    }
+   ]
+  },
+  {
+   "title": "URAWA RED DIAMONDS U21 vs FAGIANO OKAYAMA U21",
+   "team1": "URAWA RED DIAMONDS U21",
+   "team2": "FAGIANO OKAYAMA U21",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T03:15:00",
+   "startTime": "2026-12-19T10:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-19T03:15:00"
+    "startTime": "2026-12-19T10:00:00"
    },
-   "idEvent": "xoilacz-6e208e951e8b",
+   "idEvent": "xoilacz-2f30b2c712e9",
    "url": "",
    "status": "live",
    "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - 03:15 - 19/12 - ACADEMICA COIMBRA VS A VS FUTEBOL - HD 1",
+     "name": "Server 1 - 10:00 - 19/12 - URAWA RED DIAMONDS U21 VS FAGIANO OKAYAMA U21 - HD 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel22.flv?wsSecret=af090624411d3e4660141ddf74fa57db&wsABSTime=1797671962"
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=0454a0313da93a2f7f767d025a0f5d51&wsABSTime=1797693883"
      ],
      "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel22.flv?wsSecret=af090624411d3e4660141ddf74fa57db&wsABSTime=1797671962": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel22/off-tvc?is_off_add=false",
+      "https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=0454a0313da93a2f7f767d025a0f5d51&wsABSTime=1797693883": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
+     "verified": false,
      "source_group": "Football"
     },
     {
-     "name": "Server 2 - Academica vs AFS [4:15 PM ET]",
+     "name": "Server 2 - 11:00 - 19/12 - KYOTO SANGA VS FAGIANO OKAYAMA - HD OLER",
      "server": "Server 2",
      "stream_urls": [
-      "http://193.47.62.52/hls/J555AAQQQQA.m3u8"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797650487-0-0-4e4213c198bf691b66a9f0d8560b716e"
      ],
      "stream_headers": {
-      "http://193.47.62.52/hls/J555AAQQQQA.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-28.flv?auth_key=3000001797650487-0-0-4e4213c198bf691b66a9f0d8560b716e": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
-     "source_group": "Portugal Liga 2"
-    }
-   ]
-  },
-  {
-   "title": "Aarau vs Winterthur",
-   "team1": "Aarau",
-   "team2": "Winterthur",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T03:15:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-19T03:15:00"
-   },
-   "idEvent": "playlist-ff3a13a09f52",
-   "url": "",
-   "status": "live",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Aarau vs Winterthur [3:15 PM ET]",
-     "server": "Switzerland Challenge League",
-     "stream_urls": [
-      "http://193.47.62.52/hls/T666.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.52/hls/T666.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "title": "Baskonia vs Paris",
-   "team1": "Baskonia",
-   "team2": "Paris",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T03:30:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-19T03:30:00"
-   },
-   "idEvent": "playlist-c6144aefddc7",
-   "url": "",
-   "status": "live",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Baskonia vs Paris [3:30 PM ET]",
-     "server": "Basketball Euroleague",
-     "stream_urls": [
-      "http://193.47.62.43/hls/CEEE.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.43/hls/CEEE.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "title": "Crvena Zvezda Meridianbet vs Besiktas",
-   "team1": "Crvena Zvezda Meridianbet",
-   "team2": "Besiktas",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T03:30:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-19T03:30:00"
-   },
-   "idEvent": "playlist-a625e722625c",
-   "url": "",
-   "status": "live",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Crvena Zvezda Meridianbet vs Besiktas [3:30 PM ET]",
-     "server": "Basketball Euroleague",
-     "stream_urls": [
-      "http://193.47.62.43/hls/CEEEA.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.43/hls/CEEEA.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "title": "Queens Park vs Raith",
-   "team1": "Queens Park",
-   "team2": "Raith",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T03:30:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-19T03:30:00"
-   },
-   "idEvent": "playlist-e11676281ad2",
-   "url": "",
-   "status": "live",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Server 1 - Queens Park vs Raith [3:30 PM ET]",
-     "server": "Server 1",
-     "stream_urls": [
-      "http://193.47.62.52/hls/T666AAA.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.52/hls/T666AAA.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     },
-     "source_group": "Scottish Championship"
+     "verified": true,
+     "source_group": "Football"
     },
     {
-     "name": "Server 2 - UK┃ CHAMP | QUEENS PARK RANGERS",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1837538&extension=ts"
-     ],
-     "source_group": "UK┃ CHAMPIONSHIP"
-    },
-    {
-     "name": "Server 3 - UK┃ CHAMP | QUEENS PARK RANGERS",
+     "name": "Server 3 - 11:00 - 19/12 - KYOTO SANGA VS FAGIANO OKAYAMA - OLER",
      "server": "Server 3",
      "stream_urls": [
-      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1837538&extension=ts"
-     ],
-     "source_group": "UK┃ CHAMPIONSHIP"
-    }
-   ]
-  },
-  {
-   "title": "Barcelona vs Virtus Bologna",
-   "team1": "Barcelona",
-   "team2": "Virtus Bologna",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T03:45:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-19T03:45:00"
-   },
-   "idEvent": "playlist-374c9f30af99",
-   "url": "",
-   "status": "live",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Server 1 - Barcelona vs Virtus Bologna [3:45 PM ET]",
-     "server": "Server 1",
-     "stream_urls": [
-      "http://193.47.62.47/hls/J555.m3u8"
+      "https://live3979.zundrixmediapipeline.com/live/channel28.flv"
      ],
      "stream_headers": {
-      "http://193.47.62.47/hls/J555.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      "https://live3979.zundrixmediapipeline.com/live/channel28.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
-     "source_group": "Basketball Euroleague"
+     "verified": true,
+     "source_group": "Football"
     },
     {
-     "name": "Server 2 - UEFA | 06 - Barcelona vs manchester City 20:00",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/830063.ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 3 - UEFA | 06 - Barcelona vs manchester City 20:00",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=830063&extension=ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    },
-    {
-     "name": "Server 4 - UEFA | 06 - Barcelona vs manchester City 20:00",
+     "name": "Server 4 - 12:30 - 19/12 - V-VAREN NAGASAKI VS URAWA RED - FELIX",
      "server": "Server 4",
      "stream_urls": [
-      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=830063&extension=ts"
-     ],
-     "source_group": "UK┃ UEFA EVENTS"
-    }
-   ]
-  },
-  {
-   "title": "Munster vs Scarlets",
-   "team1": "Munster",
-   "team2": "Scarlets",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T03:45:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-19T03:45:00"
-   },
-   "idEvent": "playlist-e69fddf894fc",
-   "url": "",
-   "status": "live",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Munster vs Scarlets [3:45 PM ET]",
-     "server": "United Rugby Championship",
-     "stream_urls": [
-      "http://193.47.62.47/hls/KVVVAAAQQQQ.m3u8"
+      "https://live3979.zundrixmediapipeline.com/live/channel24.flv"
      ],
      "stream_headers": {
-      "http://193.47.62.47/hls/KVVVAAAQQQQ.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "title": "Newcastle Red Bulls vs Bath",
-   "team1": "Newcastle Red Bulls",
-   "team2": "Bath",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T03:45:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-19T03:45:00"
-   },
-   "idEvent": "playlist-0beaa65c7938",
-   "url": "",
-   "status": "live",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Server 1 - Newcastle Red Bulls vs Bath [3:45 PM ET]",
-     "server": "Server 1",
-     "stream_urls": [
-      "http://193.47.62.47/hls/KVVVAAAQQQ.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.47/hls/KVVVAAAQQQ.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     },
-     "source_group": "English Premiership Rugby"
-    },
-    {
-     "name": "Server 2 - 13:00 - 19/12 - NỮ CANBERRA UNITED VS NỮ NEWCASTLE JETS - HD MIKE",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797629005-0-0-a868ac4d4f7eac6e35d3e80c3bfdf11e"
-     ],
-     "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=3000001797629005-0-0-a868ac4d4f7eac6e35d3e80c3bfdf11e": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-3/off-tvc?is_off_add=false",
+      "https://live3979.zundrixmediapipeline.com/live/channel24.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
+     "verified": false,
      "source_group": "Football"
     },
     {
-     "name": "Server 3 - 13:00 - 19/12 - NỮ CANBERRA UNITED VS NỮ NEWCASTLE JETS - MIKE",
-     "server": "Server 3",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel3.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel3.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel3/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    }
-   ]
-  },
-  {
-   "title": "Ulster vs Ospreys",
-   "team1": "Ulster",
-   "team2": "Ospreys",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T03:45:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-19T03:45:00"
-   },
-   "idEvent": "playlist-d8637316926d",
-   "url": "",
-   "status": "live",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Ulster vs Ospreys [3:45 PM ET]",
-     "server": "United Rugby Championship",
-     "stream_urls": [
-      "http://193.47.62.47/hls/KVVVAAAQQQQQ.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.47/hls/KVVVAAAQQQQQ.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "title": "Academica vs AFS",
-   "team1": "Academica",
-   "team2": "AFS",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T04:15:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-19T04:15:00"
-   },
-   "idEvent": "playlist-627c42b20a34",
-   "url": "",
-   "status": "live",
-   "source": "playlist",
-   "players": [
-    {
-     "name": "Server 1 - 03:15 - 19/12 - ACADEMICA COIMBRA VS A VS FUTEBOL - HD 1",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel22.flv?wsSecret=af090624411d3e4660141ddf74fa57db&wsABSTime=1797671962"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel22.flv?wsSecret=af090624411d3e4660141ddf74fa57db&wsABSTime=1797671962": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel22/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - Academica vs AFS [4:15 PM ET]",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://193.47.62.52/hls/J555AAQQQQA.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.52/hls/J555AAQQQQA.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     },
-     "source_group": "Portugal Liga 2"
-    }
-   ]
-  },
-  {
-   "title": "Nevada vs Colorado State",
-   "team1": "Nevada",
-   "team2": "Colorado State",
-   "league": "Women's College Soccer",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T04:30:00",
-   "eventInfo": {
-    "league": "Women's College Soccer",
-    "startTime": "2026-12-19T04:30:00"
-   },
-   "idEvent": "ontv-a4f3053e07c8",
-   "url": "",
-   "status": "live",
-   "source": "ontv"
-  },
-  {
-   "title": "Eagles FC vs Queen’s Park Cricket Club FC",
-   "team1": "Eagles FC",
-   "team2": "Queen’s Park Cricket Club FC",
-   "league": "Trinidad and Tobago - T & T Pro League",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T05:00:00",
-   "eventInfo": {
-    "league": "Trinidad and Tobago - T & T Pro League",
-    "startTime": "2026-12-19T05:00:00"
-   },
-   "idEvent": "anant-2c3e13b27d08",
-   "url": "",
-   "status": "live",
-   "source": "anant",
-   "players": [
-    {
-     "name": "Server 1 - Queens Park vs Raith [3:30 PM ET]",
-     "server": "Server 1",
-     "stream_urls": [
-      "http://193.47.62.52/hls/T666AAA.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.52/hls/T666AAA.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-      }
-     },
-     "source_group": "Scottish Championship"
-    },
-    {
-     "name": "Server 2 - BE | ELEVEN PRO LEAGUE 1 FHD",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=435448&extension=ts"
-     ],
-     "source_group": "BE ✨ SPORT"
-    },
-    {
-     "name": "Server 3 - BE | ELEVEN PRO LEAGUE 1 FHD",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=435448&extension=ts"
-     ],
-     "source_group": "BE ✨ SPORT"
-    },
-    {
-     "name": "Server 4 - BE | ELEVEN PRO LEAGUE 2 FHD",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=435447&extension=ts"
-     ],
-     "source_group": "BE ✨ SPORT"
-    },
-    {
-     "name": "Server 5 - BE | ELEVEN PRO LEAGUE 2 FHD",
+     "name": "Server 5 - 12:30 - 19/12 - V-VAREN NAGASAKI VS URAWA RED - HD FELIX",
      "server": "Server 5",
      "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=435447&extension=ts"
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797650691-0-0-7a383fe95b106472da101e430cb5465d"
      ],
-     "source_group": "BE ✨ SPORT"
-    },
-    {
-     "name": "Server 6 - BE | ELEVEN PRO LEAGUE 3 FHD",
-     "server": "Server 6",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=435446&extension=ts"
-     ],
-     "source_group": "BE ✨ SPORT"
+     "stream_headers": {
+      "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797650691-0-0-7a383fe95b106472da101e430cb5465d": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football"
     }
    ]
   },
   {
-   "title": "FC Phoenix vs San Juan Jabloteh",
-   "team1": "FC Phoenix",
-   "team2": "San Juan Jabloteh",
-   "league": "Trinidad and Tobago - T & T Pro League",
+   "title": "YOKOGAWA MUSA vs J-LEASE FC",
+   "team1": "YOKOGAWA MUSA",
+   "team2": "J-LEASE FC",
+   "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T05:00:00",
+   "startTime": "2026-12-19T11:00:00",
    "eventInfo": {
-    "league": "Trinidad and Tobago - T & T Pro League",
-    "startTime": "2026-12-19T05:00:00"
+    "league": "",
+    "startTime": "2026-12-19T11:00:00"
    },
-   "idEvent": "anant-6c32801ccb48",
+   "idEvent": "xoilacz-4dd9886d0aa2",
    "url": "",
    "status": "live",
-   "source": "anant",
+   "source": "xoilacz",
    "players": [
     {
-     "name": "Server 1 - 11:00 - 19/12 - WELLINGTON PHOENIX VS AUCKLAND FC - HD TONI",
-     "server": "Server 1",
+     "name": "11:00 - 19/12 - YOKOGAWA MUSA VS J-LEASE FC - HD 1",
+     "server": "Football",
      "stream_urls": [
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797629160-0-0-cc95fe376a4a441d9b5875151707c204"
+      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=8507511e86e70079176edbbf4b6cf1d6&wsABSTime=1797693913"
      ],
      "stream_headers": {
-      "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797629160-0-0-cc95fe376a4a441d9b5875151707c204": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
+      "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=8507511e86e70079176edbbf4b6cf1d6&wsABSTime=1797693913": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - 11:00 - 19/12 - WELLINGTON PHOENIX VS AUCKLAND FC - TONI",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live3979.zundrixmediapipeline.com/live/channel9.flv"
-     ],
-     "stream_headers": {
-      "https://live3979.zundrixmediapipeline.com/live/channel9.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 3 - WNBA 03: Postgame Press Conference: Las Vegas Aces vs. Phoenix Mercury (Game 4) @ Oct 10 10:00PM ET",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=861628&extension=ts"
-     ],
-     "source_group": "USA┃ WNBA"
-    },
-    {
-     "name": "Server 4 - BE | ELEVEN PRO LEAGUE 1 FHD",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=435448&extension=ts"
-     ],
-     "source_group": "BE ✨ SPORT"
-    },
-    {
-     "name": "Server 5 - BE | ELEVEN PRO LEAGUE 1 FHD",
-     "server": "Server 5",
-     "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=435448&extension=ts"
-     ],
-     "source_group": "BE ✨ SPORT"
-    },
-    {
-     "name": "Server 6 - BE | ELEVEN PRO LEAGUE 2 FHD",
-     "server": "Server 6",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=435447&extension=ts"
-     ],
-     "source_group": "BE ✨ SPORT"
-    }
-   ]
-  },
-  {
-   "title": "Police vs St. Ann's Rangers",
-   "team1": "Police",
-   "team2": "St. Ann's Rangers",
-   "league": "Trinidad and Tobago - T & T Pro League",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T05:00:00",
-   "eventInfo": {
-    "league": "Trinidad and Tobago - T & T Pro League",
-    "startTime": "2026-12-19T05:00:00"
-   },
-   "idEvent": "anant-bf69c2d77fcd",
-   "url": "",
-   "status": "live",
-   "source": "anant",
-   "players": [
-    {
-     "name": "Server 1 - 18:00 - 19/12 - POLICE COMMISSARY VS ANGKOR TIGER - HD 1",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live1.quickscoreboardz.com/live/channel30.flv?wsSecret=cd91068b1653e674173f21e673099926&wsABSTime=1797672249"
-     ],
-     "stream_headers": {
-      "https://live1.quickscoreboardz.com/live/channel30.flv?wsSecret=cd91068b1653e674173f21e673099926&wsABSTime=1797672249": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel30/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "Football"
-    },
-    {
-     "name": "Server 2 - BE | ELEVEN PRO LEAGUE 1 FHD",
-     "server": "Server 2",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=435448&extension=ts"
-     ],
-     "source_group": "BE ✨ SPORT"
-    },
-    {
-     "name": "Server 3 - BE | ELEVEN PRO LEAGUE 1 FHD",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=435448&extension=ts"
-     ],
-     "source_group": "BE ✨ SPORT"
-    },
-    {
-     "name": "Server 4 - BE | ELEVEN PRO LEAGUE 2 FHD",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=435447&extension=ts"
-     ],
-     "source_group": "BE ✨ SPORT"
-    },
-    {
-     "name": "Server 5 - BE | ELEVEN PRO LEAGUE 2 FHD",
-     "server": "Server 5",
-     "stream_urls": [
-      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=435447&extension=ts"
-     ],
-     "source_group": "BE ✨ SPORT"
-    },
-    {
-     "name": "Server 6 - BE | ELEVEN PRO LEAGUE 3 FHD",
-     "server": "Server 6",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=435446&extension=ts"
-     ],
-     "source_group": "BE ✨ SPORT"
-    }
-   ]
-  },
-  {
-   "title": "Indiana Hoosiers vs Missouri Tigers",
-   "idEvent": "xr3ed-00c8c5b374c4",
-   "team1": "Indiana Hoosiers",
-   "team2": "Missouri Tigers",
-   "league": "Upcoming Event",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-19",
-   "startTime": "2026-12-19T05:30:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-19T05:30:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "⏳ 05:30 [S1] Indiana Hoosiers vs Missouri Tigers",
-     "server": "⏳ Upcoming Event",
-     "stream_urls": [
-      "https://stream-cdn-box-w3.xr3ed-cdn3.workers.dev/live/MWhvjYnuwmTqYctlmJ6rSLqEOtYar0gryT9GObcVQFyKYCdAv92ypwi7.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w3.xr3ed-cdn3.workers.dev/live/MWhvjYnuwmTqYctlmJ6rSLqEOtYar0gryT9GObcVQFyKYCdAv92ypwi7.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     }
+     "verified": false
     }
    ]
   }
  ],
- "generated_at": "2026-12-18T22:17:27Z"
+ "generated_at": "2026-12-19T04:38:08Z"
 }

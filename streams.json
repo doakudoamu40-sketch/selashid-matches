@@ -212,54 +212,38 @@
   {
    "name": "[GOALZONE] Server 2 - DAZN SERIE A BOLOGNA 9",
    "server": "Server 2",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925581&extension=ts",
-   "source_group": "IT ✨ DAZN",
-   "verified": true,
-   "source": "goalzone"
-  },
-  {
-   "name": "[GOALZONE] Server 3 - DAZN SERIE A BOLOGNA 9",
-   "server": "Server 3",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925581&extension=ts",
    "source_group": "IT ✨ DAZN",
    "verified": true,
    "source": "goalzone"
   },
   {
-   "name": "[GOALZONE] Server 4 - DAZN SERIE A FIORENTINA 11",
-   "server": "Server 4",
+   "name": "[GOALZONE] Server 3 - DAZN SERIE A FIORENTINA 11",
+   "server": "Server 3",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102360&extension=ts",
    "source_group": "IT • DAZN",
    "verified": true,
    "source": "goalzone"
   },
   {
-   "name": "[GOALZONE] Server 5 - DAZN SERIE A FIORENTINA 11",
-   "server": "Server 5",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925579&extension=ts",
-   "source_group": "IT ✨ DAZN",
-   "verified": true,
-   "source": "goalzone"
-  },
-  {
-   "name": "[GOALZONE] Server 6 - DAZN SERIE A FIORENTINA 11",
-   "server": "Server 6",
+   "name": "[GOALZONE] Server 4 - DAZN SERIE A FIORENTINA 11",
+   "server": "Server 4",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925579&extension=ts",
    "source_group": "IT ✨ DAZN",
    "verified": true,
    "source": "goalzone"
   },
   {
-   "name": "[GOALZONE] Server 7 - UK┃ SERIE A - BOLOGNA FHD",
-   "server": "Server 7",
+   "name": "[GOALZONE] Server 5 - UK┃ SERIE A - BOLOGNA FHD",
+   "server": "Server 5",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314047.ts",
    "source_group": "UK┃ SERIE A TEAMS",
    "verified": true,
    "source": "goalzone"
   },
   {
-   "name": "[GOALZONE] Server 8 - Fiorentina vs Bologna - Dec 20 (6:30 AM EST) EST",
-   "server": "Server 8",
+   "name": "[GOALZONE] Server 6 - Fiorentina vs Bologna - Dec 20 (6:30 AM EST) EST",
+   "server": "Server 6",
    "url": "https://admin2.formaturamaxi.com.br/beinhk.m3u8",
    "headers": {
     "Referer": "https://roxiestreams.info/",
@@ -273,6 +257,22 @@
     "Sec-Fetch-Site": "cross-site"
    },
    "source_group": "SOCCER RS",
+   "verified": false,
+   "source": "goalzone"
+  },
+  {
+   "name": "[GOALZONE] Server 7 - DAZN SERIE A BOLOGNA 9",
+   "server": "Server 7",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925581&extension=ts",
+   "source_group": "IT ✨ DAZN",
+   "verified": false,
+   "source": "goalzone"
+  },
+  {
+   "name": "[GOALZONE] Server 8 - DAZN SERIE A FIORENTINA 11",
+   "server": "Server 8",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925579&extension=ts",
+   "source_group": "IT ✨ DAZN",
    "verified": false,
    "source": "goalzone"
   },
@@ -337,54 +337,38 @@
   {
    "name": "[UNKNOWN] Server 2 - DAZN SERIE A BOLOGNA 9",
    "server": "Server 2",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925581&extension=ts",
-   "source_group": "IT ✨ DAZN",
-   "verified": true,
-   "source": "unknown"
-  },
-  {
-   "name": "[UNKNOWN] Server 3 - DAZN SERIE A BOLOGNA 9",
-   "server": "Server 3",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925581&extension=ts",
    "source_group": "IT ✨ DAZN",
    "verified": true,
    "source": "unknown"
   },
   {
-   "name": "[UNKNOWN] Server 4 - DAZN SERIE A FIORENTINA 11",
-   "server": "Server 4",
+   "name": "[UNKNOWN] Server 3 - DAZN SERIE A FIORENTINA 11",
+   "server": "Server 3",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102360&extension=ts",
    "source_group": "IT • DAZN",
    "verified": true,
    "source": "unknown"
   },
   {
-   "name": "[UNKNOWN] Server 5 - DAZN SERIE A FIORENTINA 11",
-   "server": "Server 5",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925579&extension=ts",
-   "source_group": "IT ✨ DAZN",
-   "verified": true,
-   "source": "unknown"
-  },
-  {
-   "name": "[UNKNOWN] Server 6 - DAZN SERIE A FIORENTINA 11",
-   "server": "Server 6",
+   "name": "[UNKNOWN] Server 4 - DAZN SERIE A FIORENTINA 11",
+   "server": "Server 4",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925579&extension=ts",
    "source_group": "IT ✨ DAZN",
    "verified": true,
    "source": "unknown"
   },
   {
-   "name": "[UNKNOWN] Server 7 - UK┃ SERIE A - BOLOGNA FHD",
-   "server": "Server 7",
+   "name": "[UNKNOWN] Server 5 - UK┃ SERIE A - BOLOGNA FHD",
+   "server": "Server 5",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314047.ts",
    "source_group": "UK┃ SERIE A TEAMS",
    "verified": true,
    "source": "unknown"
   },
   {
-   "name": "[UNKNOWN] Server 8 - Fiorentina vs Bologna - Dec 20 (6:30 AM EST) EST",
-   "server": "Server 8",
+   "name": "[UNKNOWN] Server 6 - Fiorentina vs Bologna - Dec 20 (6:30 AM EST) EST",
+   "server": "Server 6",
    "url": "https://admin2.formaturamaxi.com.br/beinhk.m3u8",
    "headers": {
     "Referer": "https://roxiestreams.info/",
@@ -398,6 +382,22 @@
     "Sec-Fetch-Site": "cross-site"
    },
    "source_group": "SOCCER RS",
+   "verified": false,
+   "source": "unknown"
+  },
+  {
+   "name": "[UNKNOWN] Server 7 - DAZN SERIE A BOLOGNA 9",
+   "server": "Server 7",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925581&extension=ts",
+   "source_group": "IT ✨ DAZN",
+   "verified": false,
+   "source": "unknown"
+  },
+  {
+   "name": "[UNKNOWN] Server 8 - DAZN SERIE A FIORENTINA 11",
+   "server": "Server 8",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925579&extension=ts",
+   "source_group": "IT ✨ DAZN",
    "verified": false,
    "source": "unknown"
   },
@@ -524,7 +524,7 @@
   {
    "name": "[XOILACZ] Server 5 - Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [HIN]",
    "server": "Server 5",
-   "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797816447~acl=/*~id=01942669596244848925713917896242~hmac=3aa3ec5e47db2a11e9dd3fa8cda5b1858f56d60e4591bab5b2091fc484c30fca",
+   "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797817054~acl=/*~id=98389420366969617401817396184989~hmac=9ce4f85abd8df77ba3a7c5852613bcc8ab664933ab8f6411baed78af209a7bc3",
    "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
@@ -562,7 +562,7 @@
   {
    "name": "[ESPN] Server 4 - Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [HIN]",
    "server": "Server 4",
-   "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797816447~acl=/*~id=01942669596244848925713917896242~hmac=3aa3ec5e47db2a11e9dd3fa8cda5b1858f56d60e4591bab5b2091fc484c30fca",
+   "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797817054~acl=/*~id=98389420366969617401817396184989~hmac=9ce4f85abd8df77ba3a7c5852613bcc8ab664933ab8f6411baed78af209a7bc3",
    "source_group": "Football",
    "verified": false,
    "source": "espn"
@@ -825,7 +825,7 @@
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -837,7 +837,7 @@
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -863,7 +863,7 @@
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
-   "verified": true,
+   "verified": false,
    "source": "playlist"
   },
   {
@@ -875,7 +875,7 @@
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
-   "verified": true,
+   "verified": false,
    "source": "playlist"
   },
   {
@@ -930,6 +930,44 @@
    "source": "xoilacz"
   }
  ],
+ "playlist-eb3b8056655b": [
+  {
+   "name": "[PLAYLIST] Server 1 - 19:00 - 20/12 - NỮ MANCHESTER CITY VS NỮ EVERTON - HD TONI",
+   "server": "Server 1",
+   "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797772976-0-0-def7e292999828d5baa364e2c370e144",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": true,
+   "source": "playlist"
+  },
+  {
+   "name": "[PLAYLIST] Server 2 - 19:00 - 20/12 - NỮ MANCHESTER CITY VS NỮ EVERTON - TONI",
+   "server": "Server 2",
+   "url": "https://live3979.zundrixmediapipeline.com/live/channel9.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": true,
+   "source": "playlist"
+  },
+  {
+   "name": "[PLAYLIST] Server 3 - Manchester City W vs Everton W [8:00 AM ET]",
+   "server": "Server 3",
+   "url": "http://193.47.62.41/hls/QYYYAAAQQQ.m3u8",
+   "headers": {
+    "Referer": "http://www.fawanews.sc/",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+   },
+   "source_group": "English Women Super League",
+   "verified": false,
+   "source": "playlist"
+  }
+ ],
  "espn-401902839": [
   {
    "name": "[ESPN] Server 1 - 19:00 - 20/12 - NỮ MANCHESTER CITY VS NỮ EVERTON - HD TONI",
@@ -978,7 +1016,7 @@
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
-   "verified": true,
+   "verified": false,
    "source": "xoilacz"
   },
   {
@@ -990,7 +1028,7 @@
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
-   "verified": true,
+   "verified": false,
    "source": "xoilacz"
   },
   {
@@ -1182,38 +1220,22 @@
   {
    "name": "[ANANT] Server 5 - DAZN BUNDESLIGA 2",
    "server": "Server 5",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "anant"
-  },
-  {
-   "name": "[ANANT] Server 6 - DAZN BUNDESLIGA 2",
-   "server": "Server 6",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905928&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 7 - DAZN BUNDESLIGA 3",
-   "server": "Server 7",
+   "name": "[ANANT] Server 6 - DAZN BUNDESLIGA 3",
+   "server": "Server 6",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897893&extension=ts",
    "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 8 - DAZN BUNDESLIGA 3",
-   "server": "Server 8",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "anant"
-  },
-  {
-   "name": "[ANANT] Server 9 - Darmstadt vs Greuther Furth [8:30 AM ET]",
-   "server": "Server 9",
+   "name": "[ANANT] Server 7 - Darmstadt vs Greuther Furth [8:30 AM ET]",
+   "server": "Server 7",
    "url": "http://193.47.62.50/hls/QYYYAAAQQQQA.m3u8",
    "headers": {
     "Referer": "http://www.fawanews.sc/",
@@ -1224,10 +1246,26 @@
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 10 - BUNDESLIGA 2",
-   "server": "Server 10",
+   "name": "[ANANT] Server 8 - BUNDESLIGA 2",
+   "server": "Server 8",
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8",
    "source_group": "LIGA BOLA DUNIA",
+   "verified": false,
+   "source": "anant"
+  },
+  {
+   "name": "[ANANT] Server 9 - DAZN BUNDESLIGA 2",
+   "server": "Server 9",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
+   "verified": false,
+   "source": "anant"
+  },
+  {
+   "name": "[ANANT] Server 10 - DAZN BUNDESLIGA 3",
+   "server": "Server 10",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": false,
    "source": "anant"
   },
@@ -1368,38 +1406,22 @@
   {
    "name": "[ANANT] Server 5 - DAZN BUNDESLIGA 2",
    "server": "Server 5",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "anant"
-  },
-  {
-   "name": "[ANANT] Server 6 - DAZN BUNDESLIGA 2",
-   "server": "Server 6",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905928&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 7 - DAZN BUNDESLIGA 3",
-   "server": "Server 7",
+   "name": "[ANANT] Server 6 - DAZN BUNDESLIGA 3",
+   "server": "Server 6",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897893&extension=ts",
    "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 8 - DAZN BUNDESLIGA 3",
-   "server": "Server 8",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "anant"
-  },
-  {
-   "name": "[ANANT] Server 9 - Heidenheim vs Braunschweig [8:30 AM ET]",
-   "server": "Server 9",
+   "name": "[ANANT] Server 7 - Heidenheim vs Braunschweig [8:30 AM ET]",
+   "server": "Server 7",
    "url": "http://193.47.62.50/hls/QYYYAAAQQQQAAA.m3u8",
    "headers": {
     "Referer": "http://www.fawanews.sc/",
@@ -1410,10 +1432,26 @@
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 10 - BUNDESLIGA 2",
-   "server": "Server 10",
+   "name": "[ANANT] Server 8 - BUNDESLIGA 2",
+   "server": "Server 8",
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8",
    "source_group": "LIGA BOLA DUNIA",
+   "verified": false,
+   "source": "anant"
+  },
+  {
+   "name": "[ANANT] Server 9 - DAZN BUNDESLIGA 2",
+   "server": "Server 9",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
+   "verified": false,
+   "source": "anant"
+  },
+  {
+   "name": "[ANANT] Server 10 - DAZN BUNDESLIGA 3",
+   "server": "Server 10",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": false,
    "source": "anant"
   },
@@ -1527,6 +1565,19 @@
    },
    "verified": false,
    "source": "xoilacz"
+  }
+ ],
+ "playlist-0e0a21acb25e": [
+  {
+   "name": "[PLAYLIST] Honved vs Gyor [8:00 AM ET]",
+   "server": "Hungary NB 1 Liga",
+   "url": "http://193.47.62.41/hls/QYYYAAAQQ.m3u8",
+   "headers": {
+    "Referer": "http://www.fawanews.sc/",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+   },
+   "verified": false,
+   "source": "playlist"
   }
  ],
  "xoilacz-1502a0c045f7": [
@@ -1975,6 +2026,19 @@
    "source": "anant"
   }
  ],
+ "xoilacz-bf2cb117496e": [
+  {
+   "name": "[XOILACZ] 20:45 - 20/12 - PARIS FC VS SOCHAUX - HD 1",
+   "server": "Football",
+   "url": "https://live1.quickscoreboardz.com/live/channel30.flv?wsSecret=450133e9b7e55d04ff3c017b7679b0c8&wsABSTime=1797816211",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel30/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
  "xoilacz-70e78c513397": [
   {
    "name": "[XOILACZ] 20:45 - 20/12 - SABLE SUR SARTHE VS RENNES - HD 1",
@@ -2012,6 +2076,19 @@
    },
    "verified": false,
    "source": "xoilacz"
+  }
+ ],
+ "anant-b490498e47dd": [
+  {
+   "name": "[ANANT] 20:45 - 20/12 - VALENCIENNES VS LOSC LILLE - HD 1",
+   "server": "Football",
+   "url": "https://live1.quickscoreboardz.com/live/channel33.flv?wsSecret=4e893a21caa236718136d59c42a125cc&wsABSTime=1797816317",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel33/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "anant"
   }
  ],
  "playlist-b92ec5e95e2d": [
@@ -2614,7 +2691,7 @@
   {
    "name": "[ESPN] Server 4 - Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [HIN]",
    "server": "Server 4",
-   "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797816447~acl=/*~id=01942669596244848925713917896242~hmac=3aa3ec5e47db2a11e9dd3fa8cda5b1858f56d60e4591bab5b2091fc484c30fca",
+   "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797817054~acl=/*~id=98389420366969617401817396184989~hmac=9ce4f85abd8df77ba3a7c5852613bcc8ab664933ab8f6411baed78af209a7bc3",
    "source_group": "Football",
    "verified": false,
    "source": "espn"
@@ -2622,7 +2699,7 @@
   {
    "name": "[ESPN] Server 5 - Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [MAL]",
    "server": "Server 5",
-   "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797816447~acl=/*~id=01942669596244848925713917896242~hmac=3aa3ec5e47db2a11e9dd3fa8cda5b1858f56d60e4591bab5b2091fc484c30fca",
+   "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797817054~acl=/*~id=98389420366969617401817396184989~hmac=9ce4f85abd8df77ba3a7c5852613bcc8ab664933ab8f6411baed78af209a7bc3",
    "source_group": "Football",
    "verified": false,
    "source": "espn"
@@ -2799,82 +2876,82 @@
  ],
  "goalzone-ded3da16aaeb": [
   {
-   "name": "[GOALZONE] Server 1 - SKY CALCIO SERIE A FHD",
+   "name": "[GOALZONE] Server 1 - DAZN SERIE A CAGLIARI 19",
    "server": "Server 1",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102352&extension=ts",
+   "source_group": "IT • DAZN",
+   "verified": true,
+   "source": "goalzone"
+  },
+  {
+   "name": "[GOALZONE] Server 2 - DAZN SERIE A CAGLIARI 19",
+   "server": "Server 2",
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925571&extension=ts",
+   "source_group": "IT ✨ DAZN",
+   "verified": true,
+   "source": "goalzone"
+  },
+  {
+   "name": "[GOALZONE] Server 3 - DAZN SERIE A TORINO 16",
+   "server": "Server 3",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102355&extension=ts",
+   "source_group": "IT • DAZN",
+   "verified": true,
+   "source": "goalzone"
+  },
+  {
+   "name": "[GOALZONE] Server 4 - DAZN SERIE A TORINO 16",
+   "server": "Server 4",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925574&extension=ts",
+   "source_group": "IT ✨ DAZN",
+   "verified": true,
+   "source": "goalzone"
+  },
+  {
+   "name": "[GOALZONE] Server 5 - DAZN SERIE A TORINO 16",
+   "server": "Server 5",
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925574&extension=ts",
+   "source_group": "IT ✨ DAZN",
+   "verified": true,
+   "source": "goalzone"
+  },
+  {
+   "name": "[GOALZONE] Server 6 - SKY CALCIO SERIE A FHD",
+   "server": "Server 6",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102521&extension=ts",
    "source_group": "IT • SPORT",
    "verified": true,
    "source": "goalzone"
   },
   {
-   "name": "[GOALZONE] Server 2 - SKY CALCIO SERIE A FHD",
-   "server": "Server 2",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925645&extension=ts",
-   "source_group": "IT ✨ SPORT",
-   "verified": true,
-   "source": "goalzone"
-  },
-  {
-   "name": "[GOALZONE] Server 3 - SKY CALCIO SERIE A FHD",
-   "server": "Server 3",
+   "name": "[GOALZONE] Server 7 - SKY CALCIO SERIE A FHD",
+   "server": "Server 7",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925645&extension=ts",
    "source_group": "IT ✨ SPORT",
    "verified": true,
    "source": "goalzone"
   },
   {
-   "name": "[GOALZONE] Server 4 - UK┃ SERIE A - CAGLIARI FHD",
-   "server": "Server 4",
+   "name": "[GOALZONE] Server 8 - UK┃ SERIE A - CAGLIARI FHD",
+   "server": "Server 8",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314048.ts",
    "source_group": "UK┃ SERIE A TEAMS",
    "verified": true,
    "source": "goalzone"
   },
   {
-   "name": "[GOALZONE] Server 5 - DAZN SERIE A CAGLIARI 19",
-   "server": "Server 5",
-   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102352&extension=ts",
-   "source_group": "IT • DAZN",
-   "verified": false,
-   "source": "goalzone"
-  },
-  {
-   "name": "[GOALZONE] Server 6 - DAZN SERIE A CAGLIARI 19",
-   "server": "Server 6",
+   "name": "[GOALZONE] Server 9 - DAZN SERIE A CAGLIARI 19",
+   "server": "Server 9",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925571&extension=ts",
    "source_group": "IT ✨ DAZN",
    "verified": false,
    "source": "goalzone"
   },
   {
-   "name": "[GOALZONE] Server 7 - DAZN SERIE A CAGLIARI 19",
-   "server": "Server 7",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925571&extension=ts",
-   "source_group": "IT ✨ DAZN",
-   "verified": false,
-   "source": "goalzone"
-  },
-  {
-   "name": "[GOALZONE] Server 8 - DAZN SERIE A TORINO 16",
-   "server": "Server 8",
-   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102355&extension=ts",
-   "source_group": "IT • DAZN",
-   "verified": false,
-   "source": "goalzone"
-  },
-  {
-   "name": "[GOALZONE] Server 9 - DAZN SERIE A TORINO 16",
-   "server": "Server 9",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925574&extension=ts",
-   "source_group": "IT ✨ DAZN",
-   "verified": false,
-   "source": "goalzone"
-  },
-  {
-   "name": "[GOALZONE] Server 10 - DAZN SERIE A TORINO 16",
+   "name": "[GOALZONE] Server 10 - SKY CALCIO SERIE A FHD",
    "server": "Server 10",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925574&extension=ts",
-   "source_group": "IT ✨ DAZN",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925645&extension=ts",
+   "source_group": "IT ✨ SPORT",
    "verified": false,
    "source": "goalzone"
   },
@@ -2905,65 +2982,65 @@
  ],
  "espn-401874785": [
   {
-   "name": "[ESPN] Server 1 - UK┃ SERIE A - CAGLIARI FHD",
+   "name": "[ESPN] Server 1 - DAZN SERIE A CAGLIARI 19",
    "server": "Server 1",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102352&extension=ts",
+   "source_group": "IT • DAZN",
+   "verified": true,
+   "source": "espn"
+  },
+  {
+   "name": "[ESPN] Server 2 - DAZN SERIE A CAGLIARI 19",
+   "server": "Server 2",
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925571&extension=ts",
+   "source_group": "IT ✨ DAZN",
+   "verified": true,
+   "source": "espn"
+  },
+  {
+   "name": "[ESPN] Server 3 - DAZN SERIE A TORINO 16",
+   "server": "Server 3",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102355&extension=ts",
+   "source_group": "IT • DAZN",
+   "verified": true,
+   "source": "espn"
+  },
+  {
+   "name": "[ESPN] Server 4 - DAZN SERIE A TORINO 16",
+   "server": "Server 4",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925574&extension=ts",
+   "source_group": "IT ✨ DAZN",
+   "verified": true,
+   "source": "espn"
+  },
+  {
+   "name": "[ESPN] Server 5 - DAZN SERIE A TORINO 16",
+   "server": "Server 5",
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925574&extension=ts",
+   "source_group": "IT ✨ DAZN",
+   "verified": true,
+   "source": "espn"
+  },
+  {
+   "name": "[ESPN] Server 6 - UK┃ SERIE A - CAGLIARI FHD",
+   "server": "Server 6",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314048.ts",
    "source_group": "UK┃ SERIE A TEAMS",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 2 - UK┃ SERIE A - TORINO FHD",
-   "server": "Server 2",
+   "name": "[ESPN] Server 7 - UK┃ SERIE A - TORINO FHD",
+   "server": "Server 7",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314061.ts",
    "source_group": "UK┃ SERIE A TEAMS",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 3 - DAZN SERIE A CAGLIARI 19",
-   "server": "Server 3",
-   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102352&extension=ts",
-   "source_group": "IT • DAZN",
-   "verified": false,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 4 - DAZN SERIE A CAGLIARI 19",
-   "server": "Server 4",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925571&extension=ts",
-   "source_group": "IT ✨ DAZN",
-   "verified": false,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 5 - DAZN SERIE A CAGLIARI 19",
-   "server": "Server 5",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925571&extension=ts",
-   "source_group": "IT ✨ DAZN",
-   "verified": false,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 6 - DAZN SERIE A TORINO 16",
-   "server": "Server 6",
-   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102355&extension=ts",
-   "source_group": "IT • DAZN",
-   "verified": false,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 7 - DAZN SERIE A TORINO 16",
-   "server": "Server 7",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925574&extension=ts",
-   "source_group": "IT ✨ DAZN",
-   "verified": false,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 8 - DAZN SERIE A TORINO 16",
+   "name": "[ESPN] Server 8 - DAZN SERIE A CAGLIARI 19",
    "server": "Server 8",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925574&extension=ts",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925571&extension=ts",
    "source_group": "IT ✨ DAZN",
    "verified": false,
    "source": "espn"
@@ -3021,56 +3098,56 @@
   {
    "name": "[GOALZONE] Server 2 - DAZN SERIE A 1",
    "server": "Server 2",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905919&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "goalzone"
-  },
-  {
-   "name": "[GOALZONE] Server 3 - DAZN SERIE A 1",
-   "server": "Server 3",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905919&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "goalzone"
   },
   {
-   "name": "[GOALZONE] Server 4 - CH┃ SKY SPORT SERIE A 1 HD (IT)",
-   "server": "Server 4",
+   "name": "[GOALZONE] Server 3 - CH┃ SKY SPORT SERIE A 1 HD (IT)",
+   "server": "Server 3",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/622643.ts",
    "source_group": "CH┃ SPORT",
    "verified": false,
    "source": "goalzone"
   },
   {
-   "name": "[GOALZONE] Server 5 - CH┃ SKY SPORT SERIE A 2 HD (IT)",
-   "server": "Server 5",
+   "name": "[GOALZONE] Server 4 - CH┃ SKY SPORT SERIE A 2 HD (IT)",
+   "server": "Server 4",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/622642.ts",
    "source_group": "CH┃ SPORT",
    "verified": false,
    "source": "goalzone"
   },
   {
-   "name": "[GOALZONE] Server 6 - CH┃ SKY SPORT SERIE A 3 HD (IT)",
-   "server": "Server 6",
+   "name": "[GOALZONE] Server 5 - CH┃ SKY SPORT SERIE A 3 HD (IT)",
+   "server": "Server 5",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/622641.ts",
    "source_group": "CH┃ SPORT",
    "verified": false,
    "source": "goalzone"
   },
   {
-   "name": "[GOALZONE] Server 7 - CH┃ SKY SPORT SERIE A 4 HD (IT)",
-   "server": "Server 7",
+   "name": "[GOALZONE] Server 6 - CH┃ SKY SPORT SERIE A 4 HD (IT)",
+   "server": "Server 6",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/622640.ts",
    "source_group": "CH┃ SPORT",
    "verified": false,
    "source": "goalzone"
   },
   {
-   "name": "[GOALZONE] Server 8 - CH┃ SKY SPORT SERIE A 5 HD (IT)",
-   "server": "Server 8",
+   "name": "[GOALZONE] Server 7 - CH┃ SKY SPORT SERIE A 5 HD (IT)",
+   "server": "Server 7",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/622639.ts",
    "source_group": "CH┃ SPORT",
+   "verified": false,
+   "source": "goalzone"
+  },
+  {
+   "name": "[GOALZONE] Server 8 - DAZN SERIE A 1",
+   "server": "Server 8",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905919&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": false,
    "source": "goalzone"
   },
@@ -3127,56 +3204,56 @@
   {
    "name": "[ESPN] Server 2 - DAZN SERIE A 1",
    "server": "Server 2",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905919&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 3 - DAZN SERIE A 1",
-   "server": "Server 3",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905919&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 4 - CH┃ SKY SPORT SERIE A 1 HD (IT)",
-   "server": "Server 4",
+   "name": "[ESPN] Server 3 - CH┃ SKY SPORT SERIE A 1 HD (IT)",
+   "server": "Server 3",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/622643.ts",
    "source_group": "CH┃ SPORT",
    "verified": false,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 5 - CH┃ SKY SPORT SERIE A 2 HD (IT)",
-   "server": "Server 5",
+   "name": "[ESPN] Server 4 - CH┃ SKY SPORT SERIE A 2 HD (IT)",
+   "server": "Server 4",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/622642.ts",
    "source_group": "CH┃ SPORT",
    "verified": false,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 6 - CH┃ SKY SPORT SERIE A 3 HD (IT)",
-   "server": "Server 6",
+   "name": "[ESPN] Server 5 - CH┃ SKY SPORT SERIE A 3 HD (IT)",
+   "server": "Server 5",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/622641.ts",
    "source_group": "CH┃ SPORT",
    "verified": false,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 7 - CH┃ SKY SPORT SERIE A 4 HD (IT)",
-   "server": "Server 7",
+   "name": "[ESPN] Server 6 - CH┃ SKY SPORT SERIE A 4 HD (IT)",
+   "server": "Server 6",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/622640.ts",
    "source_group": "CH┃ SPORT",
    "verified": false,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 8 - CH┃ SKY SPORT SERIE A 5 HD (IT)",
-   "server": "Server 8",
+   "name": "[ESPN] Server 7 - CH┃ SKY SPORT SERIE A 5 HD (IT)",
+   "server": "Server 7",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/622639.ts",
    "source_group": "CH┃ SPORT",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "[ESPN] Server 8 - DAZN SERIE A 1",
+   "server": "Server 8",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905919&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": false,
    "source": "espn"
   },
@@ -3335,38 +3412,22 @@
   {
    "name": "[ANANT] Server 5 - DAZN BUNDESLIGA 2",
    "server": "Server 5",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "anant"
-  },
-  {
-   "name": "[ANANT] Server 6 - DAZN BUNDESLIGA 2",
-   "server": "Server 6",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905928&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 7 - DAZN BUNDESLIGA 3",
-   "server": "Server 7",
+   "name": "[ANANT] Server 6 - DAZN BUNDESLIGA 3",
+   "server": "Server 6",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897893&extension=ts",
    "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 8 - DAZN BUNDESLIGA 3",
-   "server": "Server 8",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "anant"
-  },
-  {
-   "name": "[ANANT] Server 9 - Freiburg vs Stuttgart [10:30 AM ET]",
-   "server": "Server 9",
+   "name": "[ANANT] Server 7 - Freiburg vs Stuttgart [10:30 AM ET]",
+   "server": "Server 7",
    "url": "http://193.47.62.50/hls/RPPPAAAA.m3u8",
    "headers": {
     "Referer": "http://www.fawanews.sc/",
@@ -3377,8 +3438,8 @@
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 10 - Freiburg vs Stuttgart - Dec 20 (9:30 AM EST) EST",
-   "server": "Server 10",
+   "name": "[ANANT] Server 8 - Freiburg vs Stuttgart - Dec 20 (9:30 AM EST) EST",
+   "server": "Server 8",
    "url": "https://admin2.formaturamaxi.com.br/one.m3u8",
    "headers": {
     "Referer": "https://roxiestreams.info/",
@@ -3396,10 +3457,26 @@
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 11 - BUNDESLIGA 2",
-   "server": "Server 11",
+   "name": "[ANANT] Server 9 - BUNDESLIGA 2",
+   "server": "Server 9",
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8",
    "source_group": "LIGA BOLA DUNIA",
+   "verified": false,
+   "source": "anant"
+  },
+  {
+   "name": "[ANANT] Server 10 - DAZN BUNDESLIGA 2",
+   "server": "Server 10",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
+   "verified": false,
+   "source": "anant"
+  },
+  {
+   "name": "[ANANT] Server 11 - DAZN BUNDESLIGA 3",
+   "server": "Server 11",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": false,
    "source": "anant"
   },
@@ -3426,7 +3503,7 @@
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
-   "verified": false,
+   "verified": true,
    "source": "espn"
   },
   {
@@ -3438,7 +3515,7 @@
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
-   "verified": false,
+   "verified": true,
    "source": "espn"
   },
   {
@@ -3464,7 +3541,7 @@
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
-   "verified": false,
+   "verified": true,
    "source": "playlist"
   },
   {
@@ -3476,7 +3553,7 @@
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
-   "verified": false,
+   "verified": true,
    "source": "playlist"
   },
   {
@@ -3502,7 +3579,7 @@
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
-   "verified": false,
+   "verified": true,
    "source": "xoilacz"
   },
   {
@@ -3514,7 +3591,7 @@
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
-   "verified": false,
+   "verified": true,
    "source": "xoilacz"
   },
   {
@@ -3592,7 +3669,7 @@
    "server": "Server 5",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=928837&extension=ts",
    "source_group": "UK ✨ SKY SPORT",
-   "verified": true,
+   "verified": false,
    "source": "ontv"
   },
   {
@@ -3693,7 +3770,7 @@
    "server": "Server 5",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=928837&extension=ts",
    "source_group": "UK ✨ SKY SPORT",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   },
   {
@@ -3743,6 +3820,19 @@
    "source_group": "UK┃ SKY SPORTS FHD",
    "verified": true,
    "source": "anant"
+  }
+ ],
+ "playlist-388447ffe26b": [
+  {
+   "name": "[PLAYLIST] Richards Bay vs Siwelele [9:30 AM ET]",
+   "server": "South Africa Betway Premiership",
+   "url": "http://193.47.62.50/hls/ZIIIA.m3u8",
+   "headers": {
+    "Referer": "http://www.fawanews.sc/",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+   },
+   "verified": false,
+   "source": "playlist"
   }
  ],
  "xoilacz-fc8b97558a51": [
@@ -3804,7 +3894,7 @@
    "server": "Server 6",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "ontv"
   },
   {
@@ -3828,7 +3918,7 @@
    "server": "Server 9",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "ontv"
   },
   {
@@ -3852,7 +3942,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905926&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "ontv"
   }
  ],
@@ -3917,7 +4007,7 @@
    "server": "Server 3",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927175&extension=ts",
    "source_group": "GR ✨ Αθλητικά | SPORTS",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -3941,7 +4031,7 @@
    "server": "Server 6",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927173&extension=ts",
    "source_group": "GR ✨ Αθλητικά | SPORTS",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -3965,7 +4055,7 @@
    "server": "Server 9",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927171&extension=ts",
    "source_group": "GR ✨ Αθλητικά | SPORTS",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -3989,7 +4079,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927169&extension=ts",
    "source_group": "GR ✨ Αθλητικά | SPORTS",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   }
  ],
@@ -4477,66 +4567,66 @@
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 4 - EXYU: SPORT TV 2",
+   "name": "[ANANT] Server 4 - EXYU: SPORT TV 1",
    "server": "Server 4",
+   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts",
+   "source_group": "EXYU | SPORT VIP",
+   "verified": true,
+   "source": "anant"
+  },
+  {
+   "name": "[ANANT] Server 5 - EXYU: SPORT TV 2",
+   "server": "Server 5",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144558.ts",
    "source_group": "EXYU | SPORT VIP",
    "verified": true,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 5 - ACI Sport TV",
-   "server": "Server 5",
+   "name": "[ANANT] Server 6 - EXYU: SPORT TV 3",
+   "server": "Server 6",
+   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144559.ts",
+   "source_group": "EXYU | SPORT VIP",
+   "verified": true,
+   "source": "anant"
+  },
+  {
+   "name": "[ANANT] Server 7 - ACI Sport TV",
+   "server": "Server 7",
    "url": "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8",
    "source_group": "Sports",
    "verified": false,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 6 - ACI Sport TV",
-   "server": "Server 6",
+   "name": "[ANANT] Server 8 - ACI Sport TV",
+   "server": "Server 8",
    "url": "https://astatv.karaa.web.id/api/s/7103.m3u8",
    "source_group": "Sports",
    "verified": false,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 7 - AS3 Sport TV (1080p)",
-   "server": "Server 7",
+   "name": "[ANANT] Server 9 - AS3 Sport TV (1080p)",
+   "server": "Server 9",
    "url": "https://streamtv.as3sport.online:3394/hybrid/play.m3u8",
    "source_group": "Sports",
    "verified": false,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 8 - AVA SPORT TV",
-   "server": "Server 8",
+   "name": "[ANANT] Server 10 - AVA SPORT TV",
+   "server": "Server 10",
    "url": "https://andam.uk/ytlive/dang/index.m3u8",
    "source_group": "Kurdish Channels",
    "verified": false,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 9 - DUHOK SPORT TV",
-   "server": "Server 9",
+   "name": "[ANANT] Server 11 - DUHOK SPORT TV",
+   "server": "Server 11",
    "url": "http://line.trxdnscloud.ru:80/live/1naebx0n1p/en1cy28eqj/987920.ts",
    "source_group": "Sports",
-   "verified": false,
-   "source": "anant"
-  },
-  {
-   "name": "[ANANT] Server 10 - EXYU: SPORT TV 1",
-   "server": "Server 10",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts",
-   "source_group": "EXYU | SPORT VIP",
-   "verified": false,
-   "source": "anant"
-  },
-  {
-   "name": "[ANANT] Server 11 - EXYU: SPORT TV 3",
-   "server": "Server 11",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144559.ts",
-   "source_group": "EXYU | SPORT VIP",
    "verified": false,
    "source": "anant"
   },
@@ -4562,7 +4652,7 @@
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
-   "verified": true,
+   "verified": false,
    "source": "xoilacz"
   }
  ],
@@ -4612,19 +4702,6 @@
    "url": "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=fe4a5b5cd9401201d99750cfc961e51f&wsABSTime=1797816180",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "verified": false,
-   "source": "xoilacz"
-  }
- ],
- "xoilacz-2c8a55c3f6de": [
-  {
-   "name": "[XOILACZ] 23:00 - 20/12 - AL AHLY FC VS RAJA CASABLANCA - HD 1",
-   "server": "Football",
-   "url": "https://live1.quickscoreboardz.com/live/channel13.flv?wsSecret=cc67338213b6467397331009b8291097&wsABSTime=1797815947",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "verified": false,
@@ -4766,100 +4843,6 @@
    "source": "xoilacz"
   }
  ],
- "espn-401888215": [
-  {
-   "name": "[ESPN] Server 1 - 8K - BEIN SPORTS 1 ENGLISH SD",
-   "server": "Server 1",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178421.ts",
-   "source_group": "BEIN SPORTS 8K",
-   "verified": true,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 2 - 8K - BEIN SPORTS 1 ENGLISH ʰᵉᵛᶜ",
-   "server": "Server 2",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178391.ts",
-   "source_group": "BEIN SPORTS 8K",
-   "verified": true,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 3 - 8K - BEIN SPORTS 1 ENGLISH ᴴᴰ",
-   "server": "Server 3",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178441.ts",
-   "source_group": "BEIN SPORTS 8K",
-   "verified": true,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 4 - 8K - BEIN SPORTS 1 ENGLISH ᴿᴬᵂ",
-   "server": "Server 4",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178374.ts",
-   "source_group": "BEIN SPORTS 8K",
-   "verified": true,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 5 - 8K - BEIN SPORTS 1 LQ",
-   "server": "Server 5",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178416.ts",
-   "source_group": "BEIN SPORTS 8K",
-   "verified": true,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 6 - 8K - BEIN SPORTS 1 SD",
-   "server": "Server 6",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178433.ts",
-   "source_group": "BEIN SPORTS 8K",
-   "verified": true,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 7 - 8K - BEIN SPORTS 1 XTRA LQ",
-   "server": "Server 7",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178407.ts",
-   "source_group": "BEIN SPORTS 8K",
-   "verified": true,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 8 - 8K - BEIN SPORTS 1 XTRA SD",
-   "server": "Server 8",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178424.ts",
-   "source_group": "BEIN SPORTS 8K",
-   "verified": true,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 9 - 8K - BEIN SPORTS 1 FRANCE ᴴᴰ",
-   "server": "Server 9",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178439.ts",
-   "source_group": "BEIN SPORTS 8K",
-   "verified": false,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 10 - 8K - BEIN SPORTS 1 FRANCE ᴿᴬᵂ",
-   "server": "Server 10",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178372.ts",
-   "source_group": "BEIN SPORTS 8K",
-   "verified": false,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 11 - 23:00 - 20/12 - BESIKTAS JK VS CAYKUR RIZESPOR - HD HIRO",
-   "server": "Server 11",
-   "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-14.flv?auth_key=3000001797772782-0-0-cf95ce4f0a768ca917af9bde173c7ec8",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football",
-   "verified": true,
-   "source": "espn"
-  }
- ],
  "anant-589d6f441f9b": [
   {
    "name": "[ANANT] Server 1 - 8K - BEIN SPORTS 1 ENGLISH SD",
@@ -4980,7 +4963,7 @@
    "server": "Server 5",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196414.ts",
    "source_group": "M+ LIGA DE CAMPEONES",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -4988,7 +4971,7 @@
    "server": "Server 6",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196413.ts",
    "source_group": "M+ LIGA DE CAMPEONES",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -4996,7 +4979,7 @@
    "server": "Server 7",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196412.ts",
    "source_group": "M+ LIGA DE CAMPEONES",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -5078,7 +5061,7 @@
    "server": "Server 5",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196414.ts",
    "source_group": "M+ LIGA DE CAMPEONES",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   },
   {
@@ -5086,7 +5069,7 @@
    "server": "Server 6",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196413.ts",
    "source_group": "M+ LIGA DE CAMPEONES",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   },
   {
@@ -5094,7 +5077,7 @@
    "server": "Server 7",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196412.ts",
    "source_group": "M+ LIGA DE CAMPEONES",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   },
   {
@@ -5176,7 +5159,7 @@
    "server": "Server 5",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196414.ts",
    "source_group": "M+ LIGA DE CAMPEONES",
-   "verified": true,
+   "verified": false,
    "source": "ontv"
   },
   {
@@ -5184,7 +5167,7 @@
    "server": "Server 6",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196413.ts",
    "source_group": "M+ LIGA DE CAMPEONES",
-   "verified": true,
+   "verified": false,
    "source": "ontv"
   },
   {
@@ -5192,7 +5175,7 @@
    "server": "Server 7",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196412.ts",
    "source_group": "M+ LIGA DE CAMPEONES",
-   "verified": true,
+   "verified": false,
    "source": "ontv"
   },
   {
@@ -5300,7 +5283,7 @@
    "server": "Server 5",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196414.ts",
    "source_group": "M+ LIGA DE CAMPEONES",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -5308,7 +5291,7 @@
    "server": "Server 6",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196413.ts",
    "source_group": "M+ LIGA DE CAMPEONES",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -5316,7 +5299,7 @@
    "server": "Server 7",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196412.ts",
    "source_group": "M+ LIGA DE CAMPEONES",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -5472,48 +5455,48 @@
   {
    "name": "[GOALZONE] Server 5 - DAZN BUNDESLIGA 2",
    "server": "Server 5",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "goalzone"
-  },
-  {
-   "name": "[GOALZONE] Server 6 - DAZN BUNDESLIGA 2",
-   "server": "Server 6",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905928&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "goalzone"
   },
   {
-   "name": "[GOALZONE] Server 7 - DAZN BUNDESLIGA 3",
-   "server": "Server 7",
+   "name": "[GOALZONE] Server 6 - DAZN BUNDESLIGA 3",
+   "server": "Server 6",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897893&extension=ts",
    "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "goalzone"
   },
   {
-   "name": "[GOALZONE] Server 8 - DAZN BUNDESLIGA 3",
-   "server": "Server 8",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "goalzone"
-  },
-  {
-   "name": "[GOALZONE] Server 9 - DAZN BUNDESLIGA 3",
-   "server": "Server 9",
+   "name": "[GOALZONE] Server 7 - DAZN BUNDESLIGA 3",
+   "server": "Server 7",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905927&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "goalzone"
   },
   {
-   "name": "[GOALZONE] Server 10 - BUNDESLIGA 2",
-   "server": "Server 10",
+   "name": "[GOALZONE] Server 8 - BUNDESLIGA 2",
+   "server": "Server 8",
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8",
    "source_group": "LIGA BOLA DUNIA",
+   "verified": false,
+   "source": "goalzone"
+  },
+  {
+   "name": "[GOALZONE] Server 9 - DAZN BUNDESLIGA 2",
+   "server": "Server 9",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
+   "verified": false,
+   "source": "goalzone"
+  },
+  {
+   "name": "[GOALZONE] Server 10 - DAZN BUNDESLIGA 3",
+   "server": "Server 10",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": false,
    "source": "goalzone"
   },
@@ -5578,48 +5561,48 @@
   {
    "name": "[ESPN] Server 5 - DAZN BUNDESLIGA 2",
    "server": "Server 5",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 6 - DAZN BUNDESLIGA 2",
-   "server": "Server 6",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905928&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 7 - DAZN BUNDESLIGA 3",
-   "server": "Server 7",
+   "name": "[ESPN] Server 6 - DAZN BUNDESLIGA 3",
+   "server": "Server 6",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897893&extension=ts",
    "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 8 - DAZN BUNDESLIGA 3",
-   "server": "Server 8",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 9 - DAZN BUNDESLIGA 3",
-   "server": "Server 9",
+   "name": "[ESPN] Server 7 - DAZN BUNDESLIGA 3",
+   "server": "Server 7",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905927&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 10 - BUNDESLIGA 2",
-   "server": "Server 10",
+   "name": "[ESPN] Server 8 - BUNDESLIGA 2",
+   "server": "Server 8",
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8",
    "source_group": "LIGA BOLA DUNIA",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "[ESPN] Server 9 - DAZN BUNDESLIGA 2",
+   "server": "Server 9",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "[ESPN] Server 10 - DAZN BUNDESLIGA 3",
+   "server": "Server 10",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": false,
    "source": "espn"
   },
@@ -5799,56 +5782,56 @@
   {
    "name": "[ESPN] Server 2 - COSMOTE SPORT 1 FHD",
    "server": "Server 2",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927175&extension=ts",
-   "source_group": "GR ✨ Αθλητικά | SPORTS",
-   "verified": true,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 3 - COSMOTE SPORT 1 FHD",
-   "server": "Server 3",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=927175&extension=ts",
    "source_group": "GR ✨ Αθλητικά | SPORTS",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 4 - COSMOTE SPORT 2 FHD",
-   "server": "Server 4",
+   "name": "[ESPN] Server 3 - COSMOTE SPORT 2 FHD",
+   "server": "Server 3",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103324&extension=ts",
    "source_group": "GR • Αθλητικά | SPORTS",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 5 - COSMOTE SPORT 2 FHD",
-   "server": "Server 5",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927173&extension=ts",
-   "source_group": "GR ✨ Αθλητικά | SPORTS",
-   "verified": true,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 6 - COSMOTE SPORT 2 FHD",
-   "server": "Server 6",
+   "name": "[ESPN] Server 4 - COSMOTE SPORT 2 FHD",
+   "server": "Server 4",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=927173&extension=ts",
    "source_group": "GR ✨ Αθλητικά | SPORTS",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 7 - COSMOTE SPORT 3 FHD",
-   "server": "Server 7",
+   "name": "[ESPN] Server 5 - COSMOTE SPORT 3 FHD",
+   "server": "Server 5",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103322&extension=ts",
    "source_group": "GR • Αθλητικά | SPORTS",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 8 - BG | Nova Sports HD [7405]",
-   "server": "Server 8",
+   "name": "[ESPN] Server 6 - BG | Nova Sports HD [7405]",
+   "server": "Server 6",
    "url": "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/344615.ts",
    "source_group": "Sports | Deportes",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "[ESPN] Server 7 - COSMOTE SPORT 1 FHD",
+   "server": "Server 7",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927175&extension=ts",
+   "source_group": "GR ✨ Αθλητικά | SPORTS",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "[ESPN] Server 8 - COSMOTE SPORT 2 FHD",
+   "server": "Server 8",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927173&extension=ts",
+   "source_group": "GR ✨ Αθλητικά | SPORTS",
    "verified": false,
    "source": "espn"
   },
@@ -5877,80 +5860,80 @@
   {
    "name": "[ANANT] Server 2 - COSMOTE SPORT 1 FHD",
    "server": "Server 2",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927175&extension=ts",
-   "source_group": "GR ✨ Αθλητικά | SPORTS",
-   "verified": true,
-   "source": "anant"
-  },
-  {
-   "name": "[ANANT] Server 3 - COSMOTE SPORT 1 FHD",
-   "server": "Server 3",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=927175&extension=ts",
    "source_group": "GR ✨ Αθλητικά | SPORTS",
    "verified": true,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 4 - COSMOTE SPORT 2 FHD",
-   "server": "Server 4",
+   "name": "[ANANT] Server 3 - COSMOTE SPORT 2 FHD",
+   "server": "Server 3",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103324&extension=ts",
    "source_group": "GR • Αθλητικά | SPORTS",
    "verified": true,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 5 - COSMOTE SPORT 2 FHD",
-   "server": "Server 5",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927173&extension=ts",
-   "source_group": "GR ✨ Αθλητικά | SPORTS",
-   "verified": true,
-   "source": "anant"
-  },
-  {
-   "name": "[ANANT] Server 6 - COSMOTE SPORT 2 FHD",
-   "server": "Server 6",
+   "name": "[ANANT] Server 4 - COSMOTE SPORT 2 FHD",
+   "server": "Server 4",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=927173&extension=ts",
    "source_group": "GR ✨ Αθλητικά | SPORTS",
    "verified": true,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 7 - COSMOTE SPORT 3 FHD",
-   "server": "Server 7",
+   "name": "[ANANT] Server 5 - COSMOTE SPORT 3 FHD",
+   "server": "Server 5",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103322&extension=ts",
    "source_group": "GR • Αθλητικά | SPORTS",
    "verified": true,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 8 - COSMOTE SPORT 3 FHD",
-   "server": "Server 8",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927171&extension=ts",
-   "source_group": "GR ✨ Αθλητικά | SPORTS",
-   "verified": true,
-   "source": "anant"
-  },
-  {
-   "name": "[ANANT] Server 9 - COSMOTE SPORT 3 FHD",
-   "server": "Server 9",
+   "name": "[ANANT] Server 6 - COSMOTE SPORT 3 FHD",
+   "server": "Server 6",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=927171&extension=ts",
    "source_group": "GR ✨ Αθλητικά | SPORTS",
    "verified": true,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 10 - COSMOTE SPORT 4 FHD",
-   "server": "Server 10",
+   "name": "[ANANT] Server 7 - COSMOTE SPORT 4 FHD",
+   "server": "Server 7",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1103320&extension=ts",
    "source_group": "GR • Αθλητικά | SPORTS",
    "verified": true,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 11 - BG | Nova Sports HD [7405]",
-   "server": "Server 11",
+   "name": "[ANANT] Server 8 - BG | Nova Sports HD [7405]",
+   "server": "Server 8",
    "url": "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/344615.ts",
    "source_group": "Sports | Deportes",
+   "verified": false,
+   "source": "anant"
+  },
+  {
+   "name": "[ANANT] Server 9 - COSMOTE SPORT 1 FHD",
+   "server": "Server 9",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927175&extension=ts",
+   "source_group": "GR ✨ Αθλητικά | SPORTS",
+   "verified": false,
+   "source": "anant"
+  },
+  {
+   "name": "[ANANT] Server 10 - COSMOTE SPORT 2 FHD",
+   "server": "Server 10",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927173&extension=ts",
+   "source_group": "GR ✨ Αθλητικά | SPORTS",
+   "verified": false,
+   "source": "anant"
+  },
+  {
+   "name": "[ANANT] Server 11 - COSMOTE SPORT 3 FHD",
+   "server": "Server 11",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927171&extension=ts",
+   "source_group": "GR ✨ Αθλητικά | SPORTS",
    "verified": false,
    "source": "anant"
   },
@@ -6107,48 +6090,48 @@
   {
    "name": "[ANANT] Server 5 - DAZN BUNDESLIGA 2",
    "server": "Server 5",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "anant"
-  },
-  {
-   "name": "[ANANT] Server 6 - DAZN BUNDESLIGA 2",
-   "server": "Server 6",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905928&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 7 - DAZN BUNDESLIGA 3",
-   "server": "Server 7",
+   "name": "[ANANT] Server 6 - DAZN BUNDESLIGA 3",
+   "server": "Server 6",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897893&extension=ts",
    "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 8 - DAZN BUNDESLIGA 3",
-   "server": "Server 8",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "anant"
-  },
-  {
-   "name": "[ANANT] Server 9 - DAZN BUNDESLIGA 3",
-   "server": "Server 9",
+   "name": "[ANANT] Server 7 - DAZN BUNDESLIGA 3",
+   "server": "Server 7",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905927&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 10 - BUNDESLIGA 2",
-   "server": "Server 10",
+   "name": "[ANANT] Server 8 - BUNDESLIGA 2",
+   "server": "Server 8",
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8",
    "source_group": "LIGA BOLA DUNIA",
+   "verified": false,
+   "source": "anant"
+  },
+  {
+   "name": "[ANANT] Server 9 - DAZN BUNDESLIGA 2",
+   "server": "Server 9",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
+   "verified": false,
+   "source": "anant"
+  },
+  {
+   "name": "[ANANT] Server 10 - DAZN BUNDESLIGA 3",
+   "server": "Server 10",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": false,
    "source": "anant"
   },
@@ -6213,48 +6196,48 @@
   {
    "name": "[ONTV] Server 5 - DAZN BUNDESLIGA 2",
    "server": "Server 5",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 6 - DAZN BUNDESLIGA 2",
-   "server": "Server 6",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905928&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "ontv"
   },
   {
-   "name": "[ONTV] Server 7 - DAZN BUNDESLIGA 3",
-   "server": "Server 7",
+   "name": "[ONTV] Server 6 - DAZN BUNDESLIGA 3",
+   "server": "Server 6",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897893&extension=ts",
    "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "ontv"
   },
   {
-   "name": "[ONTV] Server 8 - DAZN BUNDESLIGA 3",
-   "server": "Server 8",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 9 - DAZN BUNDESLIGA 3",
-   "server": "Server 9",
+   "name": "[ONTV] Server 7 - DAZN BUNDESLIGA 3",
+   "server": "Server 7",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905927&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": true,
    "source": "ontv"
   },
   {
-   "name": "[ONTV] Server 10 - BUNDESLIGA 2",
-   "server": "Server 10",
+   "name": "[ONTV] Server 8 - BUNDESLIGA 2",
+   "server": "Server 8",
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8",
    "source_group": "LIGA BOLA DUNIA",
+   "verified": false,
+   "source": "ontv"
+  },
+  {
+   "name": "[ONTV] Server 9 - DAZN BUNDESLIGA 2",
+   "server": "Server 9",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
+   "verified": false,
+   "source": "ontv"
+  },
+  {
+   "name": "[ONTV] Server 10 - DAZN BUNDESLIGA 3",
+   "server": "Server 10",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts",
+   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
    "verified": false,
    "source": "ontv"
   },
@@ -6364,7 +6347,7 @@
    "server": "Server 9",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925645&extension=ts",
    "source_group": "IT ✨ SPORT",
-   "verified": true,
+   "verified": false,
    "source": "goalzone"
   },
   {
@@ -6563,7 +6546,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   }
  ],
@@ -6589,7 +6572,7 @@
    "server": "Server 3",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927175&extension=ts",
    "source_group": "GR ✨ Αθλητικά | SPORTS",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -6613,7 +6596,7 @@
    "server": "Server 6",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=927173&extension=ts",
    "source_group": "GR ✨ Αθλητικά | SPORTS",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -6727,7 +6710,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   }
  ],
@@ -6801,7 +6784,7 @@
    "server": "Server 9",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -6825,7 +6808,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905923&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   }
  ],
@@ -6923,7 +6906,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "goalzone"
   }
  ],
@@ -7021,7 +7004,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   }
  ],
@@ -7071,7 +7054,7 @@
    "server": "Server 6",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -7095,7 +7078,7 @@
    "server": "Server 9",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905923&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -7119,7 +7102,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905922&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   }
  ],
@@ -7309,7 +7292,7 @@
    "server": "Server 9",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts",
    "source_group": "EXYU | SPORT VIP",
-   "verified": false,
+   "verified": true,
    "source": "anant"
   },
   {
@@ -7325,7 +7308,7 @@
    "server": "Server 11",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144559.ts",
    "source_group": "EXYU | SPORT VIP",
-   "verified": false,
+   "verified": true,
    "source": "anant"
   },
   {
@@ -7407,7 +7390,7 @@
    "server": "Server 9",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts",
    "source_group": "EXYU | SPORT VIP",
-   "verified": false,
+   "verified": true,
    "source": "espn"
   },
   {
@@ -7423,7 +7406,7 @@
    "server": "Server 11",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144559.ts",
    "source_group": "EXYU | SPORT VIP",
-   "verified": false,
+   "verified": true,
    "source": "espn"
   },
   {
@@ -7629,7 +7612,7 @@
    "server": "Server 6",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   },
   {
@@ -7653,7 +7636,7 @@
    "server": "Server 9",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   },
   {
@@ -7677,7 +7660,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905926&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   }
  ],
@@ -7727,7 +7710,7 @@
    "server": "Server 6",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -7751,7 +7734,7 @@
    "server": "Server 9",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -7775,7 +7758,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905926&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   }
  ],
@@ -8217,7 +8200,7 @@
    "server": "Server 6",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -8241,7 +8224,7 @@
    "server": "Server 9",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905923&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -8265,7 +8248,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905922&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   }
  ],
@@ -8363,7 +8346,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "ontv"
   }
  ],
@@ -8461,7 +8444,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   }
  ],
@@ -8559,7 +8542,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   }
  ],
@@ -8657,7 +8640,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "goalzone"
   }
  ],
@@ -8731,7 +8714,7 @@
    "server": "Server 9",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts",
    "source_group": "EXYU | SPORT VIP",
-   "verified": false,
+   "verified": true,
    "source": "espn"
   },
   {
@@ -8842,19 +8825,6 @@
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
    },
    "source_group": "German 2 Bundesliga",
-   "verified": false,
-   "source": "playlist"
-  }
- ],
- "playlist-0e0a21acb25e": [
-  {
-   "name": "[PLAYLIST] Honved vs Gyor [8:00 AM ET]",
-   "server": "Hungary NB 1 Liga",
-   "url": "http://193.47.62.41/hls/QYYYAAAQQ.m3u8",
-   "headers": {
-    "Referer": "http://www.fawanews.sc/",
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-   },
    "verified": false,
    "source": "playlist"
   }
@@ -9150,7 +9120,7 @@
    "server": "Server 1",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334741.ts",
    "source_group": "SHAHID SPORTS LIVE",
-   "verified": false,
+   "verified": true,
    "source": "espn"
   },
   {
@@ -9248,7 +9218,7 @@
    "server": "Server 1",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334741.ts",
    "source_group": "SHAHID SPORTS LIVE",
-   "verified": false,
+   "verified": true,
    "source": "espn"
   },
   {
@@ -9476,7 +9446,7 @@
    "server": "Server 6",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905928&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "ontv"
   },
   {
@@ -9500,7 +9470,7 @@
    "server": "Server 9",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905927&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "ontv"
   },
   {
@@ -9672,7 +9642,7 @@
    "server": "Server 10",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts",
    "source_group": "EXYU | SPORT VIP",
-   "verified": false,
+   "verified": true,
    "source": "espn"
   },
   {
@@ -9688,7 +9658,7 @@
    "server": "Server 12",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144559.ts",
    "source_group": "EXYU | SPORT VIP",
-   "verified": false,
+   "verified": true,
    "source": "espn"
   }
  ],
@@ -9762,7 +9732,7 @@
    "server": "Server 9",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   },
   {
@@ -9786,7 +9756,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905923&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   }
  ],
@@ -9860,7 +9830,7 @@
    "server": "Server 9",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "ontv"
   },
   {
@@ -9942,7 +9912,7 @@
    "server": "Server 9",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -9966,7 +9936,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905923&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   }
  ],
@@ -10064,7 +10034,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   }
  ],
@@ -10138,7 +10108,7 @@
    "server": "Server 9",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -10162,7 +10132,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905923&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   }
  ],
@@ -10236,7 +10206,7 @@
    "server": "Server 9",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "goalzone"
   },
   {
@@ -10260,7 +10230,7 @@
    "server": "Server 12",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905923&extension=ts",
    "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": true,
+   "verified": false,
    "source": "goalzone"
   }
  ],
@@ -10411,7 +10381,7 @@
    "server": "Server 9",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts",
    "source_group": "EXYU | SPORT VIP",
-   "verified": false,
+   "verified": true,
    "source": "espn"
   },
   {

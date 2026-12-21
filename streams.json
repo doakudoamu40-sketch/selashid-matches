@@ -1,518 +1,9 @@
 {
- "ontv-f453584bc397": [
-  {
-   "name": "[ONTV] Server 1 - NL - ZIGGO SPORT 2 HD",
-   "server": "Server 1",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891269.ts",
-   "source_group": "NL SPORT",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 2 - NL - ZIGGO SPORT 3 HD",
-   "server": "Server 2",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891268.ts",
-   "source_group": "NL SPORT",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 3 - NL - ZIGGO SPORT 4 HD",
-   "server": "Server 3",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891267.ts",
-   "source_group": "NL SPORT",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 4 - NL - ZIGGO SPORT 5 HD",
-   "server": "Server 4",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891266.ts",
-   "source_group": "NL SPORT",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 5 - NL - ZIGGO SPORT 6 HD",
-   "server": "Server 5",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891263.ts",
-   "source_group": "NL SPORT",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 6 - NL - ZIGGO SPORT HD ◉",
-   "server": "Server 6",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/891271.ts",
-   "source_group": "NL SPORT",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 7 - NL: ZIGGO SPORT",
-   "server": "Server 7",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/128986.ts",
-   "source_group": "NL | SPORT VIP",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 8 - NL: ZIGGO SPORT 2",
-   "server": "Server 8",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/128987.ts",
-   "source_group": "NL | SPORT VIP",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 9 - NL: ZIGGO SPORT 3",
-   "server": "Server 9",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/128988.ts",
-   "source_group": "NL | SPORT VIP",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 10 - NL: ZIGGO SPORT 4",
-   "server": "Server 10",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/128994.ts",
-   "source_group": "NL | SPORT VIP",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 11 - NL: ZIGGO SPORT 5",
-   "server": "Server 11",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/128995.ts",
-   "source_group": "NL | SPORT VIP",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 12 - NL: ZIGGO SPORT 6",
-   "server": "Server 12",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/128996.ts",
-   "source_group": "NL | SPORT VIP",
-   "verified": false,
-   "source": "ontv"
-  }
- ],
- "ontv-38484006d9fe": [
-  {
-   "name": "[ONTV] Server 1 - DAZN SERIE A ATALANTA 8",
-   "server": "Server 1",
-   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102363&extension=ts",
-   "source_group": "IT • DAZN",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 2 - DAZN SERIE A ATALANTA 8",
-   "server": "Server 2",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925582&extension=ts",
-   "source_group": "IT ✨ DAZN",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 3 - DAZN SERIE A ATALANTA 8",
-   "server": "Server 3",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925582&extension=ts",
-   "source_group": "IT ✨ DAZN",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 4 - DAZN SERIE A NAPOLI 4",
-   "server": "Server 4",
-   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102367&extension=ts",
-   "source_group": "IT • DAZN",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 5 - DAZN SERIE A NAPOLI 4",
-   "server": "Server 5",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925586&extension=ts",
-   "source_group": "IT ✨ DAZN",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 6 - DAZN SERIE A NAPOLI 4",
-   "server": "Server 6",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925586&extension=ts",
-   "source_group": "IT ✨ DAZN",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 7 - UK┃ SERIE A - ATALANTA FHD",
-   "server": "Server 7",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314046.ts",
-   "source_group": "UK┃ SERIE A TEAMS",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 8 - UK┃ SERIE A - NAPOLI FHD",
-   "server": "Server 8",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314058.ts",
-   "source_group": "UK┃ SERIE A TEAMS",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 9 - CH┃ SKY SPORT SERIE A 1 HD (IT)",
-   "server": "Server 9",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/622643.ts",
-   "source_group": "CH┃ SPORT",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 10 - CH┃ SKY SPORT SERIE A 2 HD (IT)",
-   "server": "Server 10",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/622642.ts",
-   "source_group": "CH┃ SPORT",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 11 - CH┃ SKY SPORT SERIE A 3 HD (IT)",
-   "server": "Server 11",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/622641.ts",
-   "source_group": "CH┃ SPORT",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 12 - CH┃ SKY SPORT SERIE A 4 HD (IT)",
-   "server": "Server 12",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/622640.ts",
-   "source_group": "CH┃ SPORT",
-   "verified": false,
-   "source": "ontv"
-  }
- ],
- "ontv-5001b35c32e4": [
-  {
-   "name": "[ONTV] Server 1 - AF | SuperSport (La Liga) [4074]",
-   "server": "Server 1",
-   "url": "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/4123361.ts",
-   "source_group": "Sports | Deportes",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 2 - D*ZN LA LIGA",
-   "server": "Server 2",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=827030&extension=ts",
-   "source_group": "VIP ✨ SPORTS EUROPA",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 3 - D*ZN LA LIGA",
-   "server": "Server 3",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=827030&extension=ts",
-   "source_group": "VIP ✨ SPORTS EUROPA",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 4 - DAZN LA LIGA",
-   "server": "Server 4",
-   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=672721&extension=ts",
-   "source_group": "VIP • SPORT EU/MIX",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 5 - DAZN LA LIGA 1",
-   "server": "Server 5",
-   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897890&extension=ts",
-   "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 6 - DAZN LA LIGA 1",
-   "server": "Server 6",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 7 - DAZN LA LIGA 1",
-   "server": "Server 7",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905924&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 8 - DAZN LA LIGA 2",
-   "server": "Server 8",
-   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897889&extension=ts",
-   "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 9 - DAZN LA LIGA 2",
-   "server": "Server 9",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905923&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 10 - DAZN LA LIGA 2",
-   "server": "Server 10",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=905923&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 11 - DAZN LA LIGA 3",
-   "server": "Server 11",
-   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897888&extension=ts",
-   "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 12 - DAZN LA LIGA 3",
-   "server": "Server 12",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905922&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": false,
-   "source": "ontv"
-  }
- ],
- "ontv-15149ba4166f": [
-  {
-   "name": "[ONTV] Server 1 - UK┃ LA LIGA - ATLETICO MADRID FHD",
-   "server": "Server 1",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314025.ts",
-   "source_group": "UK┃ LA LIGA TEAMS",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 2 - UK┃ LA LIGA - ATLETICO MADRID FHD",
-   "server": "Server 2",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1314025&extension=ts",
-   "source_group": "UK┃ LA LIGA TEAMS",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 3 - UK┃ LA LIGA - ATLETICO MADRID FHD",
-   "server": "Server 3",
-   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1314025&extension=ts",
-   "source_group": "UK┃ LA LIGA TEAMS",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 4 - UK┃ LA LIGA - REAL MADRID FHD",
-   "server": "Server 4",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1314038.ts",
-   "source_group": "UK┃ LA LIGA TEAMS",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 5 - UK┃ LA LIGA - REAL MADRID FHD",
-   "server": "Server 5",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1314038&extension=ts",
-   "source_group": "UK┃ LA LIGA TEAMS",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 6 - UK┃ LA LIGA - REAL MADRID FHD",
-   "server": "Server 6",
-   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1314038&extension=ts",
-   "source_group": "UK┃ LA LIGA TEAMS",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 7 - AF | SuperSport (La Liga) [4074]",
-   "server": "Server 7",
-   "url": "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/4123361.ts",
-   "source_group": "Sports | Deportes",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 8 - D*ZN LA LIGA",
-   "server": "Server 8",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=827030&extension=ts",
-   "source_group": "VIP ✨ SPORTS EUROPA",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 9 - D*ZN LA LIGA",
-   "server": "Server 9",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=827030&extension=ts",
-   "source_group": "VIP ✨ SPORTS EUROPA",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 10 - DAZN LA LIGA",
-   "server": "Server 10",
-   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=672721&extension=ts",
-   "source_group": "VIP • SPORT EU/MIX",
-   "verified": false,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 11 - DAZN LA LIGA 1",
-   "server": "Server 11",
-   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=897890&extension=ts",
-   "source_group": "ᴅᴇ • DAZN FUSSBALL LIGA",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 12 - DAZN LA LIGA 1",
-   "server": "Server 12",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=905924&extension=ts",
-   "source_group": "DE ✨ DAZN FUSSBALL LIGA",
-   "verified": false,
-   "source": "ontv"
-  }
- ],
- "xoilacz-35be3fdd7b4f": [
-  {
-   "name": "[XOILACZ] 06:00 - 21/12 - POTTERS TIGERS FC VS GARDEN STARS FC - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-65.flv?auth_key=3000001797812640-0-0-ea519ff0d56283c0b6daafe00bd67beb",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-65/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "verified": true,
-   "source": "xoilacz"
-  }
- ],
- "xoilacz-e93bc9749e6c": [
-  {
-   "name": "[XOILACZ] 06:00 - 21/12 - WATERHOUSE FC VS PORTMORE UNITED - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-36.flv?auth_key=3000001797812740-0-0-8b0950fb0c343693ff389d5caf2794a2",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-36/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "verified": true,
-   "source": "xoilacz"
-  }
- ],
- "xoilacz-68bdec75058a": [
-  {
-   "name": "[XOILACZ] Server 1 - 06:10 - 21/12 - BOCA VS AMIGOS DE TEVEZ - HD POLO",
-   "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-10.flv?auth_key=3000001797812425-0-0-58f1c61e30b2038c894e130814f25ccc",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football",
-   "verified": true,
-   "source": "xoilacz"
-  },
-  {
-   "name": "[XOILACZ] Server 2 - 06:10 - 21/12 - BOCA VS AMIGOS DE TEVEZ - POLO",
-   "server": "Server 2",
-   "url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football",
-   "verified": true,
-   "source": "xoilacz"
-  }
- ],
- "xoilacz-3ae4af8d6d3f": [
-  {
-   "name": "[XOILACZ] 07:00 - 21/12 - BUBALI SC VS SV RIVER PLATE - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-67.flv?auth_key=3000001797812433-0-0-3108e51a0565c07e12aaf68f5737cff0",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-67/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "verified": true,
-   "source": "xoilacz"
-  }
- ],
- "xoilacz-a433e3762b74": [
-  {
-   "name": "[XOILACZ] Server 1 - 07:00 - 21/12 - MUNICIPAL VS XELAJU MC - HD JEAN",
-   "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001797812588-0-0-fc5f3af7e1bea30029580794fd98f9b9",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football",
-   "verified": true,
-   "source": "xoilacz"
-  },
-  {
-   "name": "[XOILACZ] Server 2 - 07:00 - 21/12 - MUNICIPAL VS XELAJU MC - JEAN",
-   "server": "Server 2",
-   "url": "https://live1080.nyxelledgepipeline.com/live/channel7.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel7/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football",
-   "verified": true,
-   "source": "xoilacz"
-  }
- ],
- "ontv-1f844249790a": [
-  {
-   "name": "[ONTV] Server 1 - 07:00 - 21/12 - MUNICIPAL VS XELAJU MC - HD JEAN",
-   "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001797812588-0-0-fc5f3af7e1bea30029580794fd98f9b9",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football",
-   "verified": true,
-   "source": "ontv"
-  },
-  {
-   "name": "[ONTV] Server 2 - 07:00 - 21/12 - MUNICIPAL VS XELAJU MC - JEAN",
-   "server": "Server 2",
-   "url": "https://live1080.nyxelledgepipeline.com/live/channel7.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel7/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football",
-   "verified": true,
-   "source": "ontv"
-  }
- ],
  "xoilacz-1fde23b98f23": [
   {
    "name": "[XOILACZ] 13:00 - 21/12 - BISHOFTU KETEMA VS DEBRE BIRHAN KETEMA - HD 1",
    "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-35.flv?auth_key=3000001797812418-0-0-4bcf67906e1cd751f5d4e3bd7cc61176",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-35.flv?auth_key=3000001797834009-0-0-93c9df92d023706b93150d19f60d2ba8",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-35/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -525,22 +16,22 @@
   {
    "name": "[XOILACZ] 13:00 - 21/12 - NỮ KIRKOS FC VS NỮ ETHIOPIAN SPORTS ACADEMY - HD 1",
    "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-36.flv?auth_key=3000001797812612-0-0-e3eb3ef6a2565b53aeb9ab51de13d698",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-36.flv?auth_key=3000001797834218-0-0-a37b8788f2de6c23d16aa0d2f1c82123",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-36/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
-   "verified": true,
+   "verified": false,
    "source": "xoilacz"
   }
  ],
  "playlist-bd75d07fd79b": [
   {
-   "name": "[PLAYLIST] Server 1 - 15:00 - 21/12 - MACARTHUR FC VS CENTRAL COAST MARINERS - HD 1",
+   "name": "[PLAYLIST] Server 1 - 15:00 - 21/12 - MACARTHUR FC VS CENTRAL COAST MARINERS - ASTRA",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812552-0-0-dfea20c08b3c19c215f659440112717d",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel11.flv",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
@@ -548,8 +39,20 @@
    "source": "playlist"
   },
   {
-   "name": "[PLAYLIST] Server 2 - Macarthur FC vs Central Coast Mariners [4:00 AM ET]",
+   "name": "[PLAYLIST] Server 2 - 15:00 - 21/12 - MACARTHUR FC VS CENTRAL COAST MARINERS - HD ASTRA",
    "server": "Server 2",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001797834152-0-0-6b6cc5fccd48e8ca1e0e5fb37444ca71",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "playlist"
+  },
+  {
+   "name": "[PLAYLIST] Server 3 - Macarthur FC vs Central Coast Mariners [4:00 AM ET]",
+   "server": "Server 3",
    "url": "http://193.47.62.55/hls/55GGG.m3u8",
    "headers": {
     "Referer": "http://www.fawanews.sc/",
@@ -560,13 +63,104 @@
    "source": "playlist"
   }
  ],
+ "xoilacz-3a0adcda60f9": [
+  {
+   "name": "[XOILACZ] 15:00 - 21/12 - NỮ WOLAITA DICHA VS NỮ ADDIS KETEMA FC - HD 1",
+   "server": "Football",
+   "url": "https://live1.zelvarmediatransit.com/live/channel20.flv?wsSecret=1d2366b09393903bd64dacad415f3b97&wsABSTime=1797877439",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel20/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
  "xoilacz-d75e9a42b0e7": [
   {
-   "name": "[XOILACZ] 15:30 - 21/12 - ISENMULANG KALTENG VS PSM MAKASSAR - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812520-0-0-c53b6092bd235966ad0b9d2093e88e8c",
+   "name": "[XOILACZ] Server 1 - 15:30 - 21/12 - ISENMULANG KALTENG VS PSM MAKASSAR - HD RIO",
+   "server": "Server 1",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001797834124-0-0-b33736c48fcb04d0cab92100788b5f90",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 2 - 15:30 - 21/12 - ISENMULANG KALTENG VS PSM MAKASSAR - RIO",
+   "server": "Server 2",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel16.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel16/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-7883b7c799c1": [
+  {
+   "name": "[XOILACZ] 15:30 - 21/12 - PASURUAN UNITED VS PERSEDEN DENPASAR - HD 1",
+   "server": "Football",
+   "url": "https://live1.zelvarmediatransit.com/live/channel21.flv?wsSecret=74af12f532e4422bf965575abab33427&wsABSTime=1797877460",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel21/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-73d0c7037c5f": [
+  {
+   "name": "[XOILACZ] 15:30 - 21/12 - PERSIKOTA TANGERANG VS PERSEKAT TEGAL - HD 1",
+   "server": "Football",
+   "url": "https://live1.zelvarmediatransit.com/live/channel22.flv?wsSecret=2be64dbba89ebf2723b494f87c664f22&wsABSTime=1797877464",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel22/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-7d4c9c950456": [
+  {
+   "name": "[XOILACZ] 15:30 - 21/12 - PERSINAB NABIRE VS PSN NGADA - HD 1",
+   "server": "Football",
+   "url": "https://live1.zelvarmediatransit.com/live/channel23.flv?wsSecret=22bb27b9a9a763a91ff06c613e1b8b3c&wsABSTime=1797877467",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel23/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-e026f3e5cc82": [
+  {
+   "name": "[XOILACZ] 16:00 - 21/12 - NỮ SHAN UTD VS NỮ THITSAR ARMAN - HD 1",
+   "server": "Football",
+   "url": "https://live1.zelvarmediatransit.com/live/channel24.flv?wsSecret=13752ffa8714af48ffb1f0d3fe6ae4b4&wsABSTime=1797877430",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel24/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-0238df6ebe40": [
+  {
+   "name": "[XOILACZ] 16:00 - 21/12 - NỮ YADANARBON FC VS NỮ YANGON CITY - HD 1",
+   "server": "Football",
+   "url": "https://live1.zelvarmediatransit.com/live/channel25.flv?wsSecret=5cd3aa7237433fb47d64b3a982f932a0&wsABSTime=1797877444",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel25/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "verified": false,
@@ -575,13 +169,52 @@
  ],
  "xoilacz-b26a689b82fa": [
   {
-   "name": "[XOILACZ] 16:30 - 21/12 - CHINLAND FC VS SHAN UNITED - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812453-0-0-cd48a1e4a6787a0963980315c72bc10d",
+   "name": "[XOILACZ] Server 1 - 16:30 - 21/12 - CHINLAND FC VS SHAN UNITED - HD TONI",
+   "server": "Server 1",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-9.flv?auth_key=3000001797834042-0-0-396083bb8afdaf78b2daeda77a7f9eca",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 2 - 16:30 - 21/12 - CHINLAND FC VS SHAN UNITED - TONI",
+   "server": "Server 2",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel9.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-de2515e218a3": [
+  {
+   "name": "[XOILACZ] Server 1 - 17:00 - 21/12 - BENGALURU UTD VS CHANMARI FC - HD ZANE",
+   "server": "Server 1",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001797834009-0-0-1e1c39dbbbd83bb9c12951b085132dae",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 2 - 17:00 - 21/12 - BENGALURU UTD VS CHANMARI FC - ZANE",
+   "server": "Server 2",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel22.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
   }
@@ -590,7 +223,7 @@
   {
    "name": "[XOILACZ] 17:00 - 21/12 - LAZIO (R) VS VERONA YOUTH - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=55f3ba2d6f22700b2d76ef1eb4a34676&wsABSTime=1797855731",
+   "url": "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=1bd6297c2b1792d539384bb1fc808b97&wsABSTime=1797877329",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -601,52 +234,130 @@
  ],
  "xoilacz-7e199058ce8a": [
   {
-   "name": "[XOILACZ] 17:30 - 21/12 - İMIŞLI FK VS SABAH FK - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812517-0-0-8bf1a330bedd3882e316c63fb02e858d",
+   "name": "[XOILACZ] Server 1 - 17:30 - 21/12 - İMIŞLI FK VS SABAH FK - HD NEMO",
+   "server": "Server 1",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-17.flv?auth_key=3000001797834120-0-0-bbccf5281fd0ac659d0cb87f719957b0",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 2 - 17:30 - 21/12 - İMIŞLI FK VS SABAH FK - NEMO",
+   "server": "Server 2",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel17.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
   }
  ],
  "xoilacz-c024c50c52e4": [
   {
-   "name": "[XOILACZ] 18:00 - 21/12 - BẮC NINH VS ĐÔNG Á THANH HÓA - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812407-0-0-53411b28d24bbee7fa48ce039e50290c",
+   "name": "[XOILACZ] Server 1 - 18:00 - 21/12 - BẮC NINH VS ĐÔNG Á THANH HÓA - HD MAX",
+   "server": "Server 1",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001797833999-0-0-bdb456d62f7a8d6322096e8c9e8048ff",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 2 - 18:00 - 21/12 - BẮC NINH VS ĐÔNG Á THANH HÓA - MAX",
+   "server": "Server 2",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel6.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
   }
  ],
  "xoilacz-84adb033c241": [
   {
-   "name": "[XOILACZ] 18:00 - 21/12 - HẢI PHÒNG FC VS HỒ CHÍ MINH - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812498-0-0-8f2a9697e5a26a82c243f580428b4207",
+   "name": "[XOILACZ] Server 1 - 18:00 - 21/12 - HẢI PHÒNG FC VS HỒ CHÍ MINH - FABIO",
+   "server": "Server 1",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel2.flv",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 2 - 18:00 - 21/12 - HẢI PHÒNG FC VS HỒ CHÍ MINH - HD FABIO",
+   "server": "Server 2",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-2.flv?auth_key=3000001797834106-0-0-f23712df21c5ae9df6ef5ea3d6bf58f7",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
   }
  ],
  "xoilacz-52f1d6519ddb": [
   {
-   "name": "[XOILACZ] 18:00 - 21/12 - SHB ĐÀ NẴNG VS CÔNG AN HÀ NỘI - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812676-0-0-e009bf821852f53f8bddb6d980fec6ae",
+   "name": "[XOILACZ] Server 1 - 18:00 - 21/12 - SHB ĐÀ NẴNG VS CÔNG AN HÀ NỘI - BRADY",
+   "server": "Server 1",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel15.flv",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 2 - 18:00 - 21/12 - SHB ĐÀ NẴNG VS CÔNG AN HÀ NỘI - HD BRADY",
+   "server": "Server 2",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001797834314-0-0-0839c7de81d8111043e610a337ecfc44",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-bc3fa0cdc7df": [
+  {
+   "name": "[XOILACZ] Server 1 - 19:00 - 21/12 - AL JEEL VS AL BUKAYRIYAH - HD POLO",
+   "server": "Server 1",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-10.flv?auth_key=3000001797833972-0-0-29b2c1bf76b8df0e349efe1a4909e3bd",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 2 - 19:00 - 21/12 - AL JEEL VS AL BUKAYRIYAH - POLO",
+   "server": "Server 2",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
   }
@@ -655,7 +366,7 @@
   {
    "name": "[XOILACZ] 19:00 - 21/12 - MARA SUGAR FC VS MURANGA - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=baeede9ff6f748a37fde9d2aff6ae4d0&wsABSTime=1797855758",
+   "url": "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=6a8dd63279335b1f873cb22eeb906136&wsABSTime=1797877356",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -668,7 +379,7 @@
   {
    "name": "[XOILACZ] 19:00 - 21/12 - SASSUOLO U20 VS AS ROMA U20 - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=650163a29a0322e62b09d47f633a4ded&wsABSTime=1797855870",
+   "url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=48c5eaa28fefdcb314404a20fcd524fc&wsABSTime=1797877499",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -679,13 +390,26 @@
  ],
  "xoilacz-a2bea5826a64": [
   {
-   "name": "[XOILACZ] 19:25 - 21/12 - AL-OROBAH FC VS AL-WEHDA FC - HD 1",
-   "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=1170ccae492a3c5cbdf50814154630fd&wsABSTime=1797855585",
+   "name": "[XOILACZ] Server 1 - 19:25 - 21/12 - AL-OROBAH FC VS AL-WEHDA FC - HD LOGAN",
+   "server": "Server 1",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001797833981-0-0-49d06acff7c83ac6e995f90605197718",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 2 - 19:25 - 21/12 - AL-OROBAH FC VS AL-WEHDA FC - LOGAN",
+   "server": "Server 2",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel23.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
   }
@@ -694,7 +418,7 @@
   {
    "name": "[XOILACZ] 19:45 - 21/12 - IBRI SCC VS AL NAHDA SC - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=29fc094ac88f7f33bb447a3036778b92&wsABSTime=1797855714",
+   "url": "https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=813b8fa6e2a2da4dbce220ef97d07f8a&wsABSTime=1797877312",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -707,22 +431,9 @@
   {
    "name": "[XOILACZ] 19:50 - 21/12 - SOHAR SC VS AL-NASR(OMA) - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=6510cde8bccefb0fbfee2a6a397c8e3a&wsABSTime=1797855885",
+   "url": "https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=09d9ec4cde360a9de760775858e4b651&wsABSTime=1797877516",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "verified": false,
-   "source": "xoilacz"
-  }
- ],
- "xoilacz-de2515e218a3": [
-  {
-   "name": "[XOILACZ] 20:00 - 21/12 - BENGALURU UTD VS CHANMARI FC - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812413-0-0-c594eb0363ca949deecf46088804fe15",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "verified": false,
@@ -733,7 +444,7 @@
   {
    "name": "[XOILACZ] 20:00 - 21/12 - NEGELE ARSI VS WELWALO ADIGRAT - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=92690e70670031621170146091002efc&wsABSTime=1797855787",
+   "url": "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=a5b491192f40b2c3416359055c489c76&wsABSTime=1797877383",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -746,7 +457,7 @@
   {
    "name": "[XOILACZ] 20:00 - 21/12 - PYRGOS AFC VS PANTHRAKIKOS F.C - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=030dc0a422927de7f5c18dddf95b04e9&wsABSTime=1797855845",
+   "url": "https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=7dacae23247cc0c75bba1c1527d9653a&wsABSTime=1797877474",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -759,7 +470,7 @@
   {
    "name": "[XOILACZ] 20:00 - 21/12 - TUSKER VS 3K FC - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=40e40d60093df86502f7b536c501d1e5&wsABSTime=1797855912",
+   "url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=981c00781351aabf0527dafabf6d15e9&wsABSTime=1797877549",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -772,9 +483,22 @@
   {
    "name": "[XOILACZ] 20:00 - 21/12 - UMM SALAL VS AL-SHAMAL SPORTS CLUB - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=8490d89da865bbdcba54a2093f761143&wsABSTime=1797855914",
+   "url": "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=f42cc9648057b70693e4b3ba144bd835&wsABSTime=1797877553",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-5c4d87de895b": [
+  {
+   "name": "[XOILACZ] 20:30 - 21/12 - NỮ GARHWAL UTD VS NỮ NITA FA - HD 1",
+   "server": "Football",
+   "url": "https://live1.zelvarmediatransit.com/live/channel26.flv?wsSecret=66961efdcc4d5c4830d4bd2d5f291f09&wsABSTime=1797877417",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel26/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "verified": false,
@@ -785,7 +509,7 @@
   {
    "name": "[XOILACZ] 21:00 - 21/12 - ALBINOLEFFE YOUTH VS TORINO U20 - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=5e3e0f0e9acae0238417364104001b17&wsABSTime=1797855592",
+   "url": "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=c20d10dca30a075c92b9e37622215c08&wsABSTime=1797877183",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -796,13 +520,26 @@
  ],
  "xoilacz-e3dee53a3b48": [
   {
-   "name": "[XOILACZ] 21:00 - 21/12 - MARDIN 1969 SPOR VS PENDIKSPOR - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812561-0-0-e21bef63af4aa3c8b55123d2040622ca",
+   "name": "[XOILACZ] Server 1 - 21:00 - 21/12 - MARDIN 1969 SPOR VS PENDIKSPOR - HD OLER",
+   "server": "Server 1",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001797834164-0-0-a7ad601b9e00368e0b806ad18b67fa45",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 2 - 21:00 - 21/12 - MARDIN 1969 SPOR VS PENDIKSPOR - OLER",
+   "server": "Server 2",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel28.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
   }
@@ -889,19 +626,23 @@
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 11 - Star Sports Select 1",
+   "name": "[ESPN] Server 11 - 21:00 - 21/12 - MUMBAI CITY FC VS INTER KASHI - HD SILVA",
    "server": "Server 11",
-   "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8",
-   "source_group": "BDIX Multi-Sport",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001797834181-0-0-0c4894aa5d508b49227a3e4f9b4c498f",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 12 - 21:00 - 21/12 - MUMBAI CITY FC VS INTER KASHI - HD 1",
+   "name": "[ESPN] Server 12 - 21:00 - 21/12 - MUMBAI CITY FC VS INTER KASHI - SILVA",
    "server": "Server 12",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812580-0-0-05092ad98df85878b17a396e0762180f",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel20.flv",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
@@ -911,26 +652,26 @@
  ],
  "xoilacz-19a202702f83": [
   {
-   "name": "[XOILACZ] 21:00 - 21/12 - SAFA BAKU VS QARABAG - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812661-0-0-d0b7d413b73a09814eed7ae8130e27b1",
+   "name": "[XOILACZ] Server 1 - 21:00 - 21/12 - SAFA BAKU VS QARABAG - BEE",
+   "server": "Server 1",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel8.flv",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
+   "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
-  }
- ],
- "xoilacz-bc3fa0cdc7df": [
+  },
   {
-   "name": "[XOILACZ] 21:35 - 21/12 - AL JEEL VS AL BUKAYRIYAH - HD 1",
-   "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=783b34b12907dc3bb8cfac94e74b7abe&wsABSTime=1797855579",
+   "name": "[XOILACZ] Server 2 - 21:00 - 21/12 - SAFA BAKU VS QARABAG - HD BEE",
+   "server": "Server 2",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-8.flv?auth_key=3000001797834293-0-0-322e71c026ff89af7996e28c8a086ad4",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
+   "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
   }
@@ -939,9 +680,22 @@
   {
    "name": "[XOILACZ] 22:00 - 21/12 - AL BIDDA SC VS AL KHOR SC - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=cc5c536bf86ed1d88864d7b6e8fbff61&wsABSTime=1797855572",
+   "url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=d060c39272fbc8eb389e7653b2715248&wsABSTime=1797877159",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-fa8a27f439a8": [
+  {
+   "name": "[XOILACZ] 22:00 - 21/12 - NỮ AL-MUSTAQBAL VS NỮ AL NASER - HD 1",
+   "server": "Football",
+   "url": "https://live1.zelvarmediatransit.com/live/channel28.flv?wsSecret=beae4b89285c31bca8da408fd5377dee&wsABSTime=1797877405",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel28/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "verified": false,
@@ -952,7 +706,7 @@
   {
    "name": "[XOILACZ] 22:00 - 21/12 - RANCHERS BEES VS KUN KHALIFAT FC - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=a44e68d388eb46f4fff730e4b58081e5&wsABSTime=1797855847",
+   "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=c37da62ca2e70585f9f2bfaabfa4c1b2&wsABSTime=1797877476",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -963,13 +717,26 @@
  ],
  "xoilacz-ee9378632fd8": [
   {
-   "name": "[XOILACZ] 22:10 - 21/12 - AL-SHABAB SC (SEEB) VS SAHAM SC - HD 1",
-   "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=94a627b8d34f5f19131cb2a3c17c76be&wsABSTime=1797855592",
+   "name": "[XOILACZ] Server 1 - 22:10 - 21/12 - AL-SHABAB SC (SEEB) VS SAHAM SC - HD RAVEN",
+   "server": "Server 1",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001797833985-0-0-df9fba0f1250a8eef15fa210c102fc63",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 2 - 22:10 - 21/12 - AL-SHABAB SC (SEEB) VS SAHAM SC - RAVEN",
+   "server": "Server 2",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel21.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
   }
@@ -978,7 +745,7 @@
   {
    "name": "[XOILACZ] 22:10 - 21/12 - FANJA SC VS SUR SC - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=206fc3c1e58457515267e3862134315b&wsABSTime=1797855672",
+   "url": "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=3eaf7ed631bc501684cd38367d783b52&wsABSTime=1797877269",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -991,7 +758,7 @@
   {
    "name": "[XOILACZ] 22:30 - 21/12 - AL MESAIMEER CLUB VS AL-ARABI SPORTS CLUB - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel7.flv?wsSecret=4f467bd15fb4c826fa7c9f9a6550cec1&wsABSTime=1797855578",
+   "url": "https://live1.zelvarmediatransit.com/live/channel7.flv?wsSecret=25873f3bbe28ce4e90873deaa5975732&wsABSTime=1797877167",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1004,7 +771,7 @@
   {
    "name": "[XOILACZ] 22:30 - 21/12 - LUSAIL SPORTS CLUB VS AL-GHARAFA SPORTS CLUB - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=b529a348bcb63e075a28485ede62bf12&wsABSTime=1797855749",
+   "url": "https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=f7aa20fb0021057308fb01d38fe591b2&wsABSTime=1797877342",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1015,11 +782,11 @@
  ],
  "xoilacz-a6f4138ed38d": [
   {
-   "name": "[XOILACZ] 23:00 - 21/12 - AL-ITTIFAQ VS AL KHALDIYA - HD 1",
+   "name": "[XOILACZ] 23:00 - 21/12 - AL-ITTIFAQ VS AL KHALDIYA - HD LOGAN",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=8a5af113853dbc889b5a81f6da5de4a2&wsABSTime=1797855572",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001797833965-0-0-31253e0070b065faf29f53f13d0878f2",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "verified": false,
@@ -1028,11 +795,11 @@
  ],
  "xoilacz-d82fd05ed29d": [
   {
-   "name": "[XOILACZ] 23:00 - 21/12 - AL-MUHARRAQ VS AL-AHLI(MANAMA) - HD 1",
+   "name": "[XOILACZ] 23:00 - 21/12 - AL-MUHARRAQ VS AL-AHLI(MANAMA) - HD TONI",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=013889b3e46b98c9b53ae81220932b95&wsABSTime=1797855585",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-9.flv?auth_key=3000001797833977-0-0-87b5ba7e05f36643b70e27cccdad68e5",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "verified": false,
@@ -1041,13 +808,26 @@
  ],
  "xoilacz-9ddb9e95087b": [
   {
-   "name": "[XOILACZ] 00:00 - 22/12 - AL ITTIHAD(KSA) VS AL SHABAB - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812379-0-0-7c438fcc729b240155402d33ff4b116e",
+   "name": "[XOILACZ] Server 1 - 00:00 - 22/12 - AL ITTIHAD(KSA) VS AL SHABAB - HD KEN",
+   "server": "Server 1",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-18.flv?auth_key=3000001797833970-0-0-66916f0caf197d4987e97c1930bc9bf7",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 2 - 00:00 - 22/12 - AL ITTIHAD(KSA) VS AL SHABAB - KEN",
+   "server": "Server 2",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel18.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
   }
@@ -1118,27 +898,23 @@
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 9 - AR - SHAHID 6 HD",
+   "name": "[ESPN] Server 9 - 00:00 - 22/12 - AL ITTIHAD(KSA) VS AL SHABAB - HD KEN",
    "server": "Server 9",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334736.ts",
-   "source_group": "SHAHID SPORTS LIVE",
-   "verified": true,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 10 - AR - SHAHID 7 HD",
-   "server": "Server 10",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1334735.ts",
-   "source_group": "SHAHID SPORTS LIVE",
-   "verified": true,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 11 - 00:00 - 22/12 - AL ITTIHAD(KSA) VS AL SHABAB - HD 1",
-   "server": "Server 11",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812379-0-0-7c438fcc729b240155402d33ff4b116e",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-18.flv?auth_key=3000001797833970-0-0-66916f0caf197d4987e97c1930bc9bf7",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "[ESPN] Server 10 - 00:00 - 22/12 - AL ITTIHAD(KSA) VS AL SHABAB - KEN",
+   "server": "Server 10",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel18.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
@@ -1148,13 +924,26 @@
  ],
  "xoilacz-7f6c0ce34afe": [
   {
-   "name": "[XOILACZ] 00:00 - 22/12 - HAM-KAM VS KONGSVINGER - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812502-0-0-0abcf9a8130023dfd576df78444ecd9b",
+   "name": "[XOILACZ] Server 1 - 00:00 - 22/12 - HAM-KAM VS KONGSVINGER - HD XMEN",
+   "server": "Server 1",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-13.flv?auth_key=3000001797834108-0-0-7733dd12bca3dcc8fbf1c86af018fd12",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 2 - 00:00 - 22/12 - HAM-KAM VS KONGSVINGER - XMEN",
+   "server": "Server 2",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel13.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
   }
@@ -1163,7 +952,7 @@
   {
    "name": "[XOILACZ] 00:00 - 22/12 - HAPOEL KFAR SHALEM VS BNEI YEHUDA - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=1e231fa0a0885f0e18b511774449da05&wsABSTime=1797855705",
+   "url": "https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=903bfde0fcdf0d77e8f740b9184ee5d0&wsABSTime=1797877305",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1176,7 +965,7 @@
   {
    "name": "[UNKNOWN] 00:00 - 22/12 - HAPOEL KFAR SHALEM VS BNEI YEHUDA - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=1e231fa0a0885f0e18b511774449da05&wsABSTime=1797855705",
+   "url": "https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=903bfde0fcdf0d77e8f740b9184ee5d0&wsABSTime=1797877305",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1189,7 +978,7 @@
   {
    "name": "[XOILACZ] 00:00 - 22/12 - IRONI MODIIN VS HAPOEL KFAR SABA - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=66bd3081165e9496b653750783299b97&wsABSTime=1797855719",
+   "url": "https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=f1ea439cd4f4289b9e3848548c895266&wsABSTime=1797877317",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1202,7 +991,7 @@
   {
    "name": "[UNKNOWN] 00:00 - 22/12 - IRONI MODIIN VS HAPOEL KFAR SABA - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=66bd3081165e9496b653750783299b97&wsABSTime=1797855719",
+   "url": "https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=f1ea439cd4f4289b9e3848548c895266&wsABSTime=1797877317",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1215,7 +1004,7 @@
   {
    "name": "[XOILACZ] 00:00 - 22/12 - KRASAVA ENY YPSONAS FC VS OMONIA ARADIPPOU - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel16.flv?wsSecret=5c94d014f21571c7007b48f4238e8933&wsABSTime=1797855730",
+   "url": "https://live1.zelvarmediatransit.com/live/channel16.flv?wsSecret=50619cb0842330bc6aba94de0e1509d7&wsABSTime=1797877326",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel16/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1226,11 +1015,11 @@
  ],
  "xoilacz-7556336c4641": [
   {
-   "name": "[XOILACZ] 00:00 - 22/12 - MANISA FK VS SARIYER - HD 1",
+   "name": "[XOILACZ] 00:00 - 22/12 - MANISA FK VS SARIYER - HD ZANE",
    "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812558-0-0-7261289c12fae04dfdd41f02dd12e39a",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001797834160-0-0-d2a0cf3e92f1507914b5d5f76b3bdfe6",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "verified": false,
@@ -1241,7 +1030,7 @@
   {
    "name": "[XOILACZ] 00:00 - 22/12 - NỮ BRISTOL CITY VS NỮ NOTTINGHAM FOREST - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=c0e611b96e0457491020341831499bc5&wsABSTime=1797855809",
+   "url": "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=ad28ebae7fdf6669f5b75b35ebcaa6e0&wsABSTime=1797877411",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1254,7 +1043,7 @@
   {
    "name": "[XOILACZ] 00:00 - 22/12 - NỮ WOLFSBURG VS NỮ UNION BERLIN - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=98e9dbcfdd1b1694782903fd930de475&wsABSTime=1797855825",
+   "url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=da048f5dc262b03153e73272fe929f0e&wsABSTime=1797877441",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1267,7 +1056,7 @@
   {
    "name": "[XOILACZ] 00:00 - 22/12 - OLYMPIAKOS NICOSIA FC VS AEP PAPHOS - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=1a38b7c45f738c890a9c21f2bc8ca7eb&wsABSTime=1797855832",
+   "url": "https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=0688a2c16fecb0f69127d7a13dc92b4b&wsABSTime=1797877451",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1278,11 +1067,11 @@
  ],
  "xoilacz-7ab28644d55d": [
   {
-   "name": "[XOILACZ] Server 1 - 00:00 - 22/12 - TRABZONSPOR VS KOCAELISPOR - HD 1",
+   "name": "[XOILACZ] Server 1 - 00:00 - 22/12 - TRABZONSPOR VS KOCAELISPOR - FELIX",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812711-0-0-ae8d4e5600e3155fbd3c1022f7eb4782",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel24.flv",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
@@ -1290,9 +1079,21 @@
    "source": "xoilacz"
   },
   {
-   "name": "[XOILACZ] Server 2 - 19:00 - 21/12 - TRABZONSPOR U19 VS KOCAELISPOR U19 - HD 1",
+   "name": "[XOILACZ] Server 2 - 00:00 - 22/12 - TRABZONSPOR VS KOCAELISPOR - HD FELIX",
    "server": "Server 2",
-   "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=377cf1178fe4278fe005619dff94d4ae&wsABSTime=1797855908",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-24.flv?auth_key=3000001797834350-0-0-4492db059ee9ecff2f3452ece8eed3c8",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 3 - 19:00 - 21/12 - TRABZONSPOR U19 VS KOCAELISPOR U19 - HD 1",
+   "server": "Server 3",
+   "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=7b1623a3ef4140ef47aff8eeb51d6885&wsABSTime=1797877542",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1304,11 +1105,11 @@
  ],
  "xoilacz-4a6bf719843f": [
   {
-   "name": "[XOILACZ] Server 1 - 00:00 - 22/12 - TRABZONSPOR VS KOCAELISPOR - HD 1",
+   "name": "[XOILACZ] Server 1 - 00:00 - 22/12 - TRABZONSPOR VS KOCAELISPOR - FELIX",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812711-0-0-ae8d4e5600e3155fbd3c1022f7eb4782",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel24.flv",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
@@ -1316,9 +1117,21 @@
    "source": "xoilacz"
   },
   {
-   "name": "[XOILACZ] Server 2 - 19:00 - 21/12 - TRABZONSPOR U19 VS KOCAELISPOR U19 - HD 1",
+   "name": "[XOILACZ] Server 2 - 00:00 - 22/12 - TRABZONSPOR VS KOCAELISPOR - HD FELIX",
    "server": "Server 2",
-   "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=377cf1178fe4278fe005619dff94d4ae&wsABSTime=1797855908",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-24.flv?auth_key=3000001797834350-0-0-4492db059ee9ecff2f3452ece8eed3c8",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 3 - 19:00 - 21/12 - TRABZONSPOR U19 VS KOCAELISPOR U19 - HD 1",
+   "server": "Server 3",
+   "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=7b1623a3ef4140ef47aff8eeb51d6885&wsABSTime=1797877542",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1394,19 +1207,23 @@
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 9 - 8K - BEIN SPORTS 1 XTRA LQ",
+   "name": "[ESPN] Server 9 - 00:00 - 22/12 - TRABZONSPOR VS KOCAELISPOR - FELIX",
    "server": "Server 9",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1178407.ts",
-   "source_group": "BEIN SPORTS 8K",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel24.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 10 - 00:00 - 22/12 - TRABZONSPOR VS KOCAELISPOR - HD 1",
+   "name": "[ESPN] Server 10 - 00:00 - 22/12 - TRABZONSPOR VS KOCAELISPOR - HD FELIX",
    "server": "Server 10",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812711-0-0-ae8d4e5600e3155fbd3c1022f7eb4782",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-24.flv?auth_key=3000001797834350-0-0-4492db059ee9ecff2f3452ece8eed3c8",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
@@ -1416,7 +1233,7 @@
   {
    "name": "[ESPN] Server 11 - 19:00 - 21/12 - TRABZONSPOR U19 VS KOCAELISPOR U19 - HD 1",
    "server": "Server 11",
-   "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=377cf1178fe4278fe005619dff94d4ae&wsABSTime=1797855908",
+   "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=7b1623a3ef4140ef47aff8eeb51d6885&wsABSTime=1797877542",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1518,7 +1335,7 @@
   {
    "name": "[ONTV] Server 12 - 00:00 - 22/12 - NỮ WOLFSBURG VS NỮ UNION BERLIN - HD 1",
    "server": "Server 12",
-   "url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=98e9dbcfdd1b1694782903fd930de475&wsABSTime=1797855825",
+   "url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=da048f5dc262b03153e73272fe929f0e&wsABSTime=1797877441",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1530,13 +1347,26 @@
  ],
  "xoilacz-7d3aad0613a8": [
   {
-   "name": "[XOILACZ] 01:00 - 22/12 - UNIV. CRAIOVA VS OTELUL GALATI - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812719-0-0-d4b337a207d918cdfc3fc95d442deb9f",
+   "name": "[XOILACZ] Server 1 - 01:00 - 22/12 - UNIV. CRAIOVA VS OTELUL GALATI - HD HIRO",
+   "server": "Server 1",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001797834363-0-0-446871277408dd03e3cc98037e034b1d",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 2 - 01:00 - 22/12 - UNIV. CRAIOVA VS OTELUL GALATI - HIRO",
+   "server": "Server 2",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel14.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
   }
@@ -1545,7 +1375,7 @@
   {
    "name": "[XOILACZ] 01:30 - 22/12 - MACCABI HAIFA VS MACCABI TEL AVIV - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=95170fbef9b4457eec0dde633c9fb34c&wsABSTime=1797855755",
+   "url": "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=7ab0947a18dc8c5ea56cafff9b7871e4&wsABSTime=1797877349",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1630,7 +1460,7 @@
   {
    "name": "[UNKNOWN] Server 10 - 01:30 - 22/12 - MACCABI HAIFA VS MACCABI TEL AVIV - HD 1",
    "server": "Server 10",
-   "url": "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=95170fbef9b4457eec0dde633c9fb34c&wsABSTime=1797855755",
+   "url": "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=7ab0947a18dc8c5ea56cafff9b7871e4&wsABSTime=1797877349",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1642,13 +1472,26 @@
  ],
  "xoilacz-9943a63f540d": [
   {
-   "name": "[XOILACZ] 01:45 - 22/12 - RIO AVE VS BENFICA - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812653-0-0-871effcd3d0266581e4368006fb8a539",
+   "name": "[XOILACZ] Server 1 - 01:45 - 22/12 - RIO AVE VS BENFICA - HD JOHAN",
+   "server": "Server 1",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-12.flv?auth_key=3000001797834284-0-0-9fdf44916dfaffff729d1f17244c794e",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 2 - 01:45 - 22/12 - RIO AVE VS BENFICA - JOHAN",
+   "server": "Server 2",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel12.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
   }
@@ -1735,19 +1578,23 @@
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 11 - EXYU: SPORT TV 2",
+   "name": "[ESPN] Server 11 - 01:45 - 22/12 - RIO AVE VS BENFICA - HD JOHAN",
    "server": "Server 11",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144558.ts",
-   "source_group": "EXYU | SPORT VIP",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-12.flv?auth_key=3000001797834284-0-0-9fdf44916dfaffff729d1f17244c794e",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 12 - 01:45 - 22/12 - RIO AVE VS BENFICA - HD 1",
+   "name": "[ESPN] Server 12 - 01:45 - 22/12 - RIO AVE VS BENFICA - JOHAN",
    "server": "Server 12",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812653-0-0-871effcd3d0266581e4368006fb8a539",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel12.flv",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
@@ -1783,9 +1630,9 @@
   {
    "name": "[XOILACZ] Server 4 - 02:00 - 22/12 - LEICESTER CITY U21 VS CHELSEA U21 - HD 1",
    "server": "Server 4",
-   "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=aed12608b0f7645eea8dcc8da5de9a36&wsABSTime=1797855736",
+   "url": "https://live1.zelvarmediatransit.com/live/channel17.flv?wsSecret=096614385f0702ad43398524e7f83111&wsABSTime=1797877333",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel17/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
@@ -1797,7 +1644,7 @@
   {
    "name": "[XOILACZ] 02:00 - 22/12 - NEWCASTLE U21 VS BOURNEMOUTH U21 - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=125eba73924a97bed454716acfd2db20&wsABSTime=1797855798",
+   "url": "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=2104747301198684132735573cbf661d&wsABSTime=1797877390",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1810,7 +1657,7 @@
   {
    "name": "[XOILACZ] 02:00 - 22/12 - NOTTINGHAM FOREST U21 VS BORUSSIA DORTMUND II - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=88689913d82b83744b588f7c2cd686a6&wsABSTime=1797855804",
+   "url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=40a839fd2bd7924951cb4f5e2c1585ed&wsABSTime=1797877397",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1823,7 +1670,7 @@
   {
    "name": "[XOILACZ] 02:00 - 22/12 - TOTTENHAM U21 VS BRIGHTON U21 - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=66e1aa00e2e24165c917e2bb2115156c&wsABSTime=1797855906",
+   "url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=69cb4646ad53dc1196989d308370e623&wsABSTime=1797877540",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1858,11 +1705,11 @@
    "source": "xoilacz"
   },
   {
-   "name": "[XOILACZ] Server 4 - 02:30 - 22/12 - CELTA VIGO B VS ELDENSE - HD 1",
+   "name": "[XOILACZ] Server 4 - 02:30 - 22/12 - CELTA VIGO B VS ELDENSE - HD RAVEN",
    "server": "Server 4",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812440-0-0-dc335690d7aeea6590fc45b3abb459e7",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001797834027-0-0-204da5423b20108615a8048b6309ee01",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
@@ -1960,11 +1807,11 @@
    "source": "anant"
   },
   {
-   "name": "[ANANT] Server 12 - 02:30 - 22/12 - CELTA VIGO B VS ELDENSE - HD 1",
+   "name": "[ANANT] Server 12 - 02:30 - 22/12 - CELTA VIGO B VS ELDENSE - HD RAVEN",
    "server": "Server 12",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812440-0-0-dc335690d7aeea6590fc45b3abb459e7",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001797834027-0-0-204da5423b20108615a8048b6309ee01",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
@@ -2046,11 +1893,11 @@
    "source": "ontv"
   },
   {
-   "name": "[ONTV] Server 10 - 02:30 - 22/12 - CELTA VIGO B VS ELDENSE - HD 1",
+   "name": "[ONTV] Server 10 - 02:30 - 22/12 - CELTA VIGO B VS ELDENSE - HD RAVEN",
    "server": "Server 10",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812440-0-0-dc335690d7aeea6590fc45b3abb459e7",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001797834027-0-0-204da5423b20108615a8048b6309ee01",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
@@ -2148,11 +1995,11 @@
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 12 - 02:30 - 22/12 - CELTA VIGO B VS ELDENSE - HD 1",
+   "name": "[ESPN] Server 12 - 02:30 - 22/12 - CELTA VIGO B VS ELDENSE - HD RAVEN",
    "server": "Server 12",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812440-0-0-dc335690d7aeea6590fc45b3abb459e7",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001797834027-0-0-204da5423b20108615a8048b6309ee01",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
@@ -2162,13 +2009,38 @@
  ],
  "xoilacz-cb5c610808c8": [
   {
-   "name": "[XOILACZ] 03:00 - 22/12 - ATHLETIC BILBAO VS REAL BETIS - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812400-0-0-93caa73e0a503b4039a3e0d402448cfc",
+   "name": "[XOILACZ] Server 1 - 03:00 - 22/12 - ATHLETIC BILBAO VS REAL BETIS - FULL HD FABIO",
+   "server": "Server 1",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-2.flv?auth_key=3000001797833997-0-0-672a554bbb33697c872429a5acd6bc63",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 2 - 03:00 - 22/12 - ATHLETIC BILBAO VS REAL BETIS - TOM",
+   "server": "Server 2",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001797833996-0-0-192ff935eaac5f9a5a1d5cf50d74e735",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 3 - 03:00 - 22/12 - ATHLETIC BILBAO VS REAL BETIS - TOM",
+   "server": "Server 3",
+   "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=6906b3221eb0580406336a8b3a8abdc4&wsABSTime=1797877196",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
   }
@@ -2371,19 +2243,59 @@
  ],
  "xoilacz-21e42b8910b3": [
   {
-   "name": "[XOILACZ] Server 1 - UK┃ ASTON VILLA F.C (MATCH TIME)",
+   "name": "[XOILACZ] Server 1 - 03:00 - 22/12 - CHELSEA VS ASTON VILLA - BRADY",
    "server": "Server 1",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/794958.ts",
-   "source_group": "UK┃ EPL PREMIER LEAGUE TEAMS",
-   "verified": true,
+   "url": "https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=f56be33fa412937e7d19a8b6d3d95585&wsABSTime=1797877231",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
    "source": "xoilacz"
   },
   {
-   "name": "[XOILACZ] Server 2 - 03:00 - 22/12 - CHELSEA VS ASTON VILLA - HD 1",
+   "name": "[XOILACZ] Server 2 - 03:00 - 22/12 - CHELSEA VS ASTON VILLA - HD ASTRA",
    "server": "Server 2",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812450-0-0-d0161ea522f7a925567bc8a14926311d",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001797834038-0-0-b1e78c3ae5b5736b440bf7a7cbce477f",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 3 - 03:00 - 22/12 - CHELSEA VS ASTON VILLA - HD BRADY",
+   "server": "Server 3",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001797834037-0-0-01ddb22c86ddc60b7071382f5555bc60",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 4 - 03:00 - 22/12 - CHELSEA VS ASTON VILLA - HD RIO",
+   "server": "Server 4",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001797834040-0-0-78ec7c7f86654a9143841e7a4e42dd79",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 5 - 03:00 - 22/12 - CHELSEA VS ASTON VILLA - RIO",
+   "server": "Server 5",
+   "url": "https://live1.zelvarmediatransit.com/live/channel16.flv?wsSecret=5e338e078e93af75a9e1e591c38a26bd&wsABSTime=1797877239",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel16/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
@@ -2393,94 +2305,120 @@
  ],
  "espn-401879202": [
   {
-   "name": "[ESPN] Server 1 - ASTRO PREMIER LEAGUE 1",
+   "name": "[ESPN] Server 1 - 03:00 - 22/12 - CHELSEA VS ASTON VILLA - BRADY",
    "server": "Server 1",
-   "url": "http://tv.cloudcdn.me/live.ts?channelId=133122&uid=10223&deviceMac=00:1A:79:07:07:43",
+   "url": "https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=f56be33fa412937e7d19a8b6d3d95585&wsABSTime=1797877231",
    "headers": {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
-   "source_group": "CHANNEL | SPORTS",
-   "verified": true,
+   "source_group": "Football",
+   "verified": false,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 2 - ASTRO PREMIER LEAGUE 2",
+   "name": "[ESPN] Server 2 - 03:00 - 22/12 - CHELSEA VS ASTON VILLA - HD ASTRA",
    "server": "Server 2",
-   "url": "http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43",
-   "source_group": "WORLD SPORTS",
-   "verified": true,
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001797834038-0-0-b1e78c3ae5b5736b440bf7a7cbce477f",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 3 - [BD] EPL channel 1",
+   "name": "[ESPN] Server 3 - 03:00 - 22/12 - CHELSEA VS ASTON VILLA - HD BRADY",
    "server": "Server 3",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001797834037-0-0-01ddb22c86ddc60b7071382f5555bc60",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "[ESPN] Server 4 - 03:00 - 22/12 - CHELSEA VS ASTON VILLA - HD RIO",
+   "server": "Server 4",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001797834040-0-0-78ec7c7f86654a9143841e7a4e42dd79",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "[ESPN] Server 5 - 03:00 - 22/12 - CHELSEA VS ASTON VILLA - RIO",
+   "server": "Server 5",
+   "url": "https://live1.zelvarmediatransit.com/live/channel16.flv?wsSecret=5e338e078e93af75a9e1e591c38a26bd&wsABSTime=1797877239",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel16/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "[ESPN] Server 6 - [BD] EPL channel 1",
+   "server": "Server 6",
    "url": "https://mprod-cdn.toffeelive.com/live/match-1/index.m3u8",
    "source_group": "BDIX Football",
    "verified": false,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 4 - [BD] EPL channel 2",
-   "server": "Server 4",
+   "name": "[ESPN] Server 7 - [BD] EPL channel 2",
+   "server": "Server 7",
    "url": "https://mprod-cdn.toffeelive.com/live/match-2/index.m3u8",
    "source_group": "BDIX Football",
    "verified": false,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 5 - [BD] EPL channel 3",
-   "server": "Server 5",
+   "name": "[ESPN] Server 8 - [BD] EPL channel 3",
+   "server": "Server 8",
    "url": "https://mprod-cdn.toffeelive.com/live/match-3/index.m3u8",
    "source_group": "BDIX Football",
    "verified": false,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 6 - [BD] EPL Channel 4",
-   "server": "Server 6",
+   "name": "[ESPN] Server 9 - [BD] EPL Channel 4",
+   "server": "Server 9",
    "url": "https://mprod-cdn.toffeelive.com/live/match-4/index.m3u8",
    "source_group": "BDIX Football",
-   "verified": false,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 7 - CA: SPORTSNET ONTARIO HD (ENGLISH PREMIER LEAGUE)",
-   "server": "Server 7",
-   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=867702&extension=ts",
-   "source_group": "CA ✨ SPORT",
-   "verified": false,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 8 - CA: SPORTSNET ONTARIO HD (ENGLISH PREMIER LEAGUE)",
-   "server": "Server 8",
-   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=867702&extension=ts",
-   "source_group": "CA ✨ SPORT",
-   "verified": false,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 9 - 03:00 - 22/12 - CHELSEA VS ASTON VILLA - HD 1",
-   "server": "Server 9",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812450-0-0-d0161ea522f7a925567bc8a14926311d",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football",
    "verified": false,
    "source": "espn"
   }
  ],
  "xoilacz-29a95b380f0b": [
   {
-   "name": "[XOILACZ] 03:45 - 22/12 - FC FAMALICAO VS FC PORTO - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812472-0-0-8b6dee779ca1c6f2ab1ed62d661f937e",
+   "name": "[XOILACZ] Server 1 - 03:45 - 22/12 - FC FAMALICAO VS FC PORTO - HD MIKE",
+   "server": "Server 1",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-3.flv?auth_key=3000001797834076-0-0-d409099fd72616fe4ad894dc09e2c1bb",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-3/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "[XOILACZ] Server 2 - 03:45 - 22/12 - FC FAMALICAO VS FC PORTO - MIKE",
+   "server": "Server 2",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel3.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel3/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
   }
@@ -2551,19 +2489,23 @@
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 9 - EXYU: SPORT TV 1",
+   "name": "[ESPN] Server 9 - 03:45 - 22/12 - FC FAMALICAO VS FC PORTO - HD MIKE",
    "server": "Server 9",
-   "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts",
-   "source_group": "EXYU | SPORT VIP",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-3.flv?auth_key=3000001797834076-0-0-d409099fd72616fe4ad894dc09e2c1bb",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-3/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "espn"
   },
   {
-   "name": "[ESPN] Server 10 - 03:45 - 22/12 - FC FAMALICAO VS FC PORTO - HD 1",
+   "name": "[ESPN] Server 10 - 03:45 - 22/12 - FC FAMALICAO VS FC PORTO - MIKE",
    "server": "Server 10",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812472-0-0-8b6dee779ca1c6f2ab1ed62d661f937e",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel3.flv",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel3/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
@@ -2575,7 +2517,7 @@
   {
    "name": "[XOILACZ] 05:05 - 22/12 - CHAPELTON VS MONTEGO BAY UTD - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=d4ebd774e46ab6666530c10836a3776a&wsABSTime=1797855643",
+   "url": "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=e9d4c1157d125468a4b7291ae2cb724a&wsABSTime=1797877225",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -2588,7 +2530,7 @@
   {
    "name": "[XOILACZ] 06:00 - 22/12 - VILLA LIONS FC VS FREEMANS VILLAGE - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=02a2ed02bdd0a5b8b4115b8eee139599&wsABSTime=1797855931",
+   "url": "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=2571f425706e110d92214855bf3fb4ef&wsABSTime=1797877567",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -2601,7 +2543,7 @@
   {
    "name": "[XOILACZ] 07:30 - 22/12 - SV ESTRELLA VS RACING CLUB ARUBA - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=46c6beb4753686add48a84db27226686&wsABSTime=1797855890",
+   "url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=27ff2c26c845a7a7bd215cc19af7bc47&wsABSTime=1797877519",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -2612,11 +2554,11 @@
  ],
  "xoilacz-31ebc53f7ffe": [
   {
-   "name": "[XOILACZ] 08:00 - 22/12 - ARNETT GARDENS VS RACING UNITED - HD 1",
+   "name": "[XOILACZ] 08:00 - 22/12 - ARNETT GARDENS VS RACING UNITED - HD NEMO",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=324a24a3a8728dad32511fd234ab94f0&wsABSTime=1797855598",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-17.flv?auth_key=3000001797833992-0-0-a6d30bee3b750038dfcf56276e2b2a18",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "verified": false,
@@ -2627,7 +2569,7 @@
   {
    "name": "[XOILACZ] 15:30 - 22/12 - ABAHANI LIMITED VS RAHMATGONJ MFS - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=e5d4c576e800d5b0e67555053c3f9e95&wsABSTime=1797855572",
+   "url": "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=a72f0a1ab0b04103ccd6592ae57ba4d0&wsABSTime=1797877151",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -2640,7 +2582,7 @@
   {
    "name": "[XOILACZ] 15:30 - 22/12 - BROTHERS UNION VS FORTIS FC - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=deea32640439ed165bfa8ed17757cdf3&wsABSTime=1797855632",
+   "url": "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=b85b4d37f5a46760d17a720af64943ef&wsABSTime=1797877215",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -2651,11 +2593,11 @@
  ],
  "xoilacz-8733c0892034": [
   {
-   "name": "[XOILACZ] 15:30 - 22/12 - DEWA UNITED FC VS BALI UNITED - HD 1",
+   "name": "[XOILACZ] 15:30 - 22/12 - DEWA UNITED FC VS BALI UNITED - HD KEN",
    "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812469-0-0-4e7fbb8667da4d23b8876ea1d566c6e6",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-18.flv?auth_key=3000001797834067-0-0-d59f8f03fdb9ca19452de5419472419e",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "verified": false,
@@ -2666,7 +2608,7 @@
   {
    "name": "[XOILACZ] 15:30 - 22/12 - FUMC CLUB VS CHATTOGRAM CITY FC - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=2961fb6f7b5c1da875da03d2ddcbc9b7&wsABSTime=1797855684",
+   "url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=b1194ce492a1f2a8c8a38a83459cf3b3&wsABSTime=1797877280",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -2677,11 +2619,11 @@
  ],
  "xoilacz-9e882dd3b36e": [
   {
-   "name": "[XOILACZ] 15:30 - 22/12 - JAVA UNITED F.C. VS PSS SLEMAN - HD 1",
+   "name": "[XOILACZ] 15:30 - 22/12 - JAVA UNITED F.C. VS PSS SLEMAN - HD MAX",
    "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812523-0-0-2ac0d841702ab310306bb096726fb02b",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001797834127-0-0-b78f5a5fcdbf03ea01a20a82669a072c",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "verified": false,
@@ -2690,11 +2632,11 @@
  ],
  "xoilacz-72704e3c222c": [
   {
-   "name": "[XOILACZ] 15:30 - 22/12 - PSIM YOGYAKARTA VS GARUDAYAKSA FC - HD 1",
+   "name": "[XOILACZ] 15:30 - 22/12 - PSIM YOGYAKARTA VS GARUDAYAKSA FC - HD FILIP",
    "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812642-0-0-93bdb71a2e37cef3e586cd303d7c7c73",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001797834277-0-0-2d3cc9a401ba3c99f66c3873f1383280",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "verified": false,
@@ -2705,7 +2647,7 @@
   {
    "name": "[XOILACZ] 15:45 - 22/12 - NEGERI SEMBILAN IL VS MANJUNG CITY FC - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=ec4c0bda3211e921e00bcf2c2b7bb6ac&wsABSTime=1797855789",
+   "url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=07292c8a51fd82ab78ea6970ab7eaf24&wsABSTime=1797877383",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -2716,11 +2658,11 @@
  ],
  "xoilacz-25d79e87a0d9": [
   {
-   "name": "[XOILACZ] 17:00 - 22/12 - HOÀNG ANH GIA LAI VS HL HÀ TĨNH - HD 1",
+   "name": "[XOILACZ] 17:00 - 22/12 - HOÀNG ANH GIA LAI VS HL HÀ TĨNH - HD FABIO",
    "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812512-0-0-4ad0e81b6c4e91519f9ebe995ff4bb7c",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-2.flv?auth_key=3000001797834115-0-0-7339d259742b0336f8df70d767fc2f5c",
    "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "verified": false,
@@ -2731,7 +2673,7 @@
   {
    "name": "[XOILACZ] 17:30 - 22/12 - MES KERMAN VS PARS JONOUBI JAM - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=e86a0fb45a24174a32169cb254dad6ae&wsABSTime=1797855768",
+   "url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=ac10993ad416c290d1f1e872aefb10a4&wsABSTime=1797877362",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -2744,48 +2686,9 @@
   {
    "name": "[XOILACZ] 17:30 - 22/12 - SAIPA VS FC FARD - HD 1",
    "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=a9fc77266dd0ad9c973a3e4dee49355b&wsABSTime=1797855864",
+   "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=09656245bd3fa3004e8a68cc7bc33dba&wsABSTime=1797877489",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "verified": false,
-   "source": "xoilacz"
-  }
- ],
- "xoilacz-b4637bfe0452": [
-  {
-   "name": "[XOILACZ] 18:00 - 22/12 - BRAGA U23 VS ESTRELA FC U23 - HD 1",
-   "server": "Football",
-   "url": "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=5908298f493fb7bd97edb31136928646&wsABSTime=1797855625",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "verified": false,
-   "source": "xoilacz"
-  }
- ],
- "xoilacz-10a36a21ed5e": [
-  {
-   "name": "[XOILACZ] 18:00 - 22/12 - NINH BÌNH VS THỂ CÔNG VIETTEL - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812602-0-0-d6154c9e0bc1dc04b126d1ec26d237b1",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "verified": false,
-   "source": "xoilacz"
-  }
- ],
- "xoilacz-43f15c54ad9e": [
-  {
-   "name": "[XOILACZ] 18:00 - 22/12 - RAYONG FC VS SISAKET UNITED - HD 1",
-   "server": "Football",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797812649-0-0-6e35f3bc124f37794cd040c6252a82b3",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "verified": false,
@@ -2870,14 +2773,6 @@
    "server": "Server 10",
    "url": "http://103.175.73.12:8080/live/151/151_0.m3u8",
    "source_group": "Sports",
-   "verified": false,
-   "source": "espn"
-  },
-  {
-   "name": "[ESPN] Server 11 - Star Sports Select 1",
-   "server": "Server 11",
-   "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8",
-   "source_group": "BDIX Multi-Sport",
    "verified": false,
    "source": "espn"
   }
@@ -3066,6 +2961,14 @@
    "server": "Server 11",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144559.ts",
    "source_group": "EXYU | SPORT VIP",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "[ESPN] Server 12 - GEWHER SPORT TV",
+   "server": "Server 12",
+   "url": "https://iptv-link.short.gy/Gewher_Sport.m3u8",
+   "source_group": "Kurdish Channels",
    "verified": false,
    "source": "espn"
   }
@@ -3264,6 +3167,110 @@
    "source_group": "Kurdish Channels",
    "verified": false,
    "source": "anant"
+  }
+ ],
+ "ontv-bffd5a31ac6c": [
+  {
+   "name": "[ONTV] Server 1 - ViX Lo Mejor de Liga MX",
+   "server": "Server 1",
+   "url": "https://jmp2.uk/rok-35633f08c98857cb9e85c91eae17c0d5.m3u8",
+   "source_group": "Sports",
+   "verified": false,
+   "source": "ontv"
+  },
+  {
+   "name": "[ONTV] Server 2 - Azteca Deportes Network (720p)",
+   "server": "Server 2",
+   "url": "http://38.194.226.190:8000/play/a02r/index.m3u8",
+   "source_group": "Sports",
+   "verified": false,
+   "source": "ontv"
+  },
+  {
+   "name": "[ONTV] Server 3 - Azteca Deportes Network LITE 3",
+   "server": "Server 3",
+   "url": "https://jmp2.uk/rok-04be54c79d1f55d0909e684f64f9fb57.m3u8",
+   "source_group": "Sports",
+   "verified": false,
+   "source": "ontv"
+  },
+  {
+   "name": "[ONTV] Server 4 - Fox Sports 2",
+   "server": "Server 4",
+   "url": "http://177.53.153.207:8000/play/a006/index.m3u8",
+   "source_group": "Sports",
+   "verified": false,
+   "source": "ontv"
+  },
+  {
+   "name": "[ONTV] Server 13 - FOX Sports 2",
+   "server": "Server 13",
+   "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd",
+   "drm_scheme": "clearkey",
+   "drm_kid": "8836fb04d62dc64c9f8a39ef8640d5eb",
+   "drm_key": "d4f05ce56c5231b7cdf53455bea58621",
+   "source_group": "Sports",
+   "verified": true,
+   "source": "ontv"
+  },
+  {
+   "name": "[ONTV] Server 6 - Fox Sports 2",
+   "server": "Server 6",
+   "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3",
+   "source_group": "BDIX Multi-Sport",
+   "verified": false,
+   "source": "ontv"
+  },
+  {
+   "name": "[ONTV] Server 7 - Fox Sports 2 (1080p)",
+   "server": "Server 7",
+   "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8",
+   "source_group": "Sports",
+   "verified": false,
+   "source": "ontv"
+  },
+  {
+   "name": "[ONTV] Server 8 - FOX SPORTS 2 (FS2)",
+   "server": "Server 8",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665068&extension=ts",
+   "source_group": "VIP • SPORT EU/MIX",
+   "verified": false,
+   "source": "ontv"
+  },
+  {
+   "name": "[ONTV] Server 9 - FOX SPORTS 2 (FS2)",
+   "server": "Server 9",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=821923&extension=ts",
+   "source_group": "VIP ✨ SPORTS EUROPA",
+   "verified": false,
+   "source": "ontv"
+  },
+  {
+   "name": "[ONTV] Server 10 - FOX SPORTS 2 (FS2)",
+   "server": "Server 10",
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=821923&extension=ts",
+   "source_group": "VIP ✨ SPORTS EUROPA",
+   "verified": false,
+   "source": "ontv"
+  },
+  {
+   "name": "[ONTV] Server 14 - FOX Sports 3",
+   "server": "Server 14",
+   "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wybgz0orr8/out/v1/2f6d1612abd44f5883917f8a585b955f/cenc.mpd",
+   "drm_scheme": "clearkey",
+   "drm_kid": "11c8c1c2ef0385cf1e64d44bb9c3a395",
+   "drm_key": "5769730ffbdc4b2fd8945929d9ace063",
+   "source_group": "Sports",
+   "verified": true,
+   "source": "ontv"
+  },
+  {
+   "name": "[ONTV] Server 12 - Latino | Fox Sports 2 ARG (TCH+) [366]",
+   "server": "Server 12",
+   "url": "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/3575744.ts",
+   "source_group": "Sports | Deportes",
+   "verified": false,
+   "source": "ontv"
   }
  ],
  "playlist-19a4264c6887": [

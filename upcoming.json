@@ -2,1676 +2,6 @@
  "title": "Pertandingan Live",
  "matches": [
   {
-   "title": "Charlotte Hornets vs Philadelphia 76ers",
-   "idEvent": "xr3ed-e7cfb298e59c",
-   "team1": "Charlotte Hornets",
-   "team2": "Philadelphia 76ers",
-   "league": "Upcoming Event",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T07:00:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T07:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 07:00 [S1] Charlotte Hornets vs Philadelphia 76ers",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w7.xr3ed-cdn7.workers.dev/live/rbhg-_SYHuHL3QumnkZ5qK9Bo3_cqUhuFy2S2Kpg5jA5NoFh6TLyNIhn.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w7.xr3ed-cdn7.workers.dev/live/rbhg-_SYHuHL3QumnkZ5qK9Bo3_cqUhuFy2S2Kpg5jA5NoFh6TLyNIhn.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 07:00 [S2] Charlotte Hornets vs Philadelphia 76ers",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w9.xr3ed-cdn9.workers.dev/live/Joe_gkJYUg9eBeaBJdj2wqHWye2AyNM5h-zGyA5t2BJMki5wLmivRAIanHS5vv9fPbCW6mLn9w.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w9.xr3ed-cdn9.workers.dev/live/Joe_gkJYUg9eBeaBJdj2wqHWye2AyNM5h-zGyA5t2BJMki5wLmivRAIanHS5vv9fPbCW6mLn9w.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Charlotte Hornets vs Philadelphia 76ers",
-   "idEvent": "dopamine-d0689f110fe3",
-   "team1": "Charlotte Hornets",
-   "team2": "Philadelphia 76ers",
-   "league": "National Basketball Association",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T07:00:00",
-   "eventInfo": {
-    "league": "National Basketball Association",
-    "startTime": "2026-12-22T07:00:00",
-    "endTime": "2026-12-22T03:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "dopamine",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟦 Server 1",
-     "server": "Server 1",
-     "source": "dopamine",
-     "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2308693.m3u8?pt=06e914c2ee475c45acdb2fce&exp=1797908450"
-     ],
-     "stream_headers": {},
-     "verified": null
-    }
-   ],
-   "logo": "https://server.dopaminetv.my.id/logo/NBA.png"
-  },
-  {
-   "title": "Cleveland Cavaliers vs New York Knicks",
-   "idEvent": "xr3ed-4e823a0bf58f",
-   "team1": "Cleveland Cavaliers",
-   "team2": "New York Knicks",
-   "league": "Upcoming Event",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T07:00:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T07:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 07:00 [S1] Cleveland Cavaliers vs New York Knicks",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w1.xr3ed-edge.workers.dev/live/bWBHUHPi8odjxFcBo1IofCmrLdjuq0tuAagbqUSlJTuUIIPbALTOKC7-.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w1.xr3ed-edge.workers.dev/live/bWBHUHPi8odjxFcBo1IofCmrLdjuq0tuAagbqUSlJTuUIIPbALTOKC7-.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 07:00 [S2] Cleveland Cavaliers vs New York Knicks",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w2.xr3ed-cdn.workers.dev/live/aSSlyKJ4D8jujUzYxWGOXo1kXhcSupsnXoKuuOqjgHeHNSIpDCOnHYT0_jzFqz7xBB3bZMMV.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w2.xr3ed-cdn.workers.dev/live/aSSlyKJ4D8jujUzYxWGOXo1kXhcSupsnXoKuuOqjgHeHNSIpDCOnHYT0_jzFqz7xBB3bZMMV.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Cleveland Cavaliers vs New York Knicks",
-   "idEvent": "dopamine-782c49c0cfc4",
-   "team1": "Cleveland Cavaliers",
-   "team2": "New York Knicks",
-   "league": "National Basketball Association",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T07:00:00",
-   "eventInfo": {
-    "league": "National Basketball Association",
-    "startTime": "2026-12-22T07:00:00",
-    "endTime": "2026-12-22T03:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "dopamine",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟦 Server 1",
-     "server": "Server 1",
-     "source": "dopamine",
-     "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2308694.m3u8?pt=ae4dc22a480efc86f10cf7f3&exp=1797908450"
-     ],
-     "stream_headers": {},
-     "verified": null
-    }
-   ],
-   "logo": "https://server.dopaminetv.my.id/logo/NBA.png"
-  },
-  {
-   "title": "Duke Blue Devils vs Texas Tech Red Raiders",
-   "idEvent": "xr3ed-247e9c71e012",
-   "team1": "Duke Blue Devils",
-   "team2": "Texas Tech Red Raiders",
-   "league": "Upcoming Event",
-   "sport_name": "Ice Hockey",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T07:00:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T07:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 07:00 [S1] Duke Blue Devils vs Texas Tech Red Raiders",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w7.xr3ed-cdn7.workers.dev/live/1lNz2m8pP3rENmpipEycGusuoQd2ogSVwFw4DXk1bFPPXW1rFr77HH6n.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w7.xr3ed-cdn7.workers.dev/live/1lNz2m8pP3rENmpipEycGusuoQd2ogSVwFw4DXk1bFPPXW1rFr77HH6n.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 07:00 [S2] Duke Blue Devils vs Texas Tech Red Raiders",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w8.xr3ed-cdn8.workers.dev/live/B1KclD7zQFHInIHNvfidSuIk1xeoZhHh1nlh4k6eBmv9gS_keWxG1zka5v972ES5E80Ep3R2x4w.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w8.xr3ed-cdn8.workers.dev/live/B1KclD7zQFHInIHNvfidSuIk1xeoZhHh1nlh4k6eBmv9gS_keWxG1zka5v972ES5E80Ep3R2x4w.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Florida Gators vs Florida A&M Rattlers",
-   "idEvent": "xr3ed-0d6f90f79bed",
-   "team1": "Florida Gators",
-   "team2": "Florida A&M Rattlers",
-   "league": "Upcoming Event",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T07:00:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T07:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 07:00 [S1] Florida Gators vs Florida A&M Rattlers",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w9.xr3ed-cdn9.workers.dev/live/JDbaSgkeeLEl4qnz112zAPp7Wqkd88l1WgbUL4Ewh8hy7ndzpBfuRq2g.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w9.xr3ed-cdn9.workers.dev/live/JDbaSgkeeLEl4qnz112zAPp7Wqkd88l1WgbUL4Ewh8hy7ndzpBfuRq2g.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 07:00 [S2] Florida Gators vs Florida A&M Rattlers",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w10.xr3ed-cdn10.workers.dev/live/cYFeIThOp6tAQpTtgHKMDw87tQ6gzk1tSzqw8A0gOE86oCDTUMrymJui2YrC-uACiFNEWM552ZE.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w10.xr3ed-cdn10.workers.dev/live/cYFeIThOp6tAQpTtgHKMDw87tQ6gzk1tSzqw8A0gOE86oCDTUMrymJui2YrC-uACiFNEWM552ZE.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Florida Panthers vs St. Louis Blues",
-   "idEvent": "xr3ed-a8bd056b02f8",
-   "team1": "Florida Panthers",
-   "team2": "St. Louis Blues",
-   "league": "Upcoming Event",
-   "sport_name": "Ice Hockey",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T07:00:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T07:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 07:00 [S1] Florida Panthers vs St. Louis Blues",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w3.xr3ed-cdn3.workers.dev/live/0K6IxX_ngmpJmH28mW_mXh9Xh-EWTbx-WHOAJpFySPtLWk1ZxS8XJa-h.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w3.xr3ed-cdn3.workers.dev/live/0K6IxX_ngmpJmH28mW_mXh9Xh-EWTbx-WHOAJpFySPtLWk1ZxS8XJa-h.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 07:00 [S2] Florida Panthers vs St. Louis Blues",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w4.xr3ed-cdn4.workers.dev/live/-EUbj3P_BFXJ_G4-EUCAElKUGhG4VbENpJKqqSwSdBb-VZqWyrkvNAcoqSJIS2ROPtsXEHRcUQ.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w4.xr3ed-cdn4.workers.dev/live/-EUbj3P_BFXJ_G4-EUCAElKUGhG4VbENpJKqqSwSdBb-VZqWyrkvNAcoqSJIS2ROPtsXEHRcUQ.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Orlando Magic vs Sacramento Kings",
-   "idEvent": "xr3ed-5c1d5afa3d58",
-   "team1": "Orlando Magic",
-   "team2": "Sacramento Kings",
-   "league": "Upcoming Event",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T07:00:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T07:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 07:00 [S1] Orlando Magic vs Sacramento Kings",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w3.xr3ed-cdn3.workers.dev/live/Ist3tfuWd98_5sAKGZjlvSsNEXhiFGcx9kFRXaBXVDqxlDW7huD2UV9X.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w3.xr3ed-cdn3.workers.dev/live/Ist3tfuWd98_5sAKGZjlvSsNEXhiFGcx9kFRXaBXVDqxlDW7huD2UV9X.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 07:00 [S2] Orlando Magic vs Sacramento Kings",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w5.xr3ed-cdn5.workers.dev/live/OwPcDHsq_PvOJgPsqlEacCe3LpXmBpS9K7riTHWuDLdwTkPWp31hhWZM65PbOOtvFRIVLpuIyQ.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w5.xr3ed-cdn5.workers.dev/live/OwPcDHsq_PvOJgPsqlEacCe3LpXmBpS9K7riTHWuDLdwTkPWp31hhWZM65PbOOtvFRIVLpuIyQ.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Orlando Magic vs Sacramento Kings",
-   "idEvent": "dopamine-af7456c8dd42",
-   "team1": "Orlando Magic",
-   "team2": "Sacramento Kings",
-   "league": "National Basketball Association",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T07:00:00",
-   "eventInfo": {
-    "league": "National Basketball Association",
-    "startTime": "2026-12-22T07:00:00",
-    "endTime": "2026-12-22T03:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "dopamine",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟦 Server 1",
-     "server": "Server 1",
-     "source": "dopamine",
-     "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2308695.m3u8?pt=8e144d33bce1b1efc0777251&exp=1797908450"
-     ],
-     "stream_headers": {},
-     "verified": null
-    }
-   ],
-   "logo": "https://server.dopaminetv.my.id/logo/NBA.png"
-  },
-  {
-   "title": "Philadelphia Flyers vs Columbus Blue Jackets",
-   "idEvent": "xr3ed-0e79ba5b7b58",
-   "team1": "Philadelphia Flyers",
-   "team2": "Columbus Blue Jackets",
-   "league": "Upcoming Event",
-   "sport_name": "Ice Hockey",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T07:00:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T07:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 07:00 [S1] Philadelphia Flyers vs Columbus Blue Jackets",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w5.xr3ed-cdn5.workers.dev/live/RN8ZzgAFOPO57xr4-8qbEnd7oGLqGa6wWOeDh-WF-9gEBr8RSVY9Cc8L.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w5.xr3ed-cdn5.workers.dev/live/RN8ZzgAFOPO57xr4-8qbEnd7oGLqGa6wWOeDh-WF-9gEBr8RSVY9Cc8L.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 07:00 [S2] Philadelphia Flyers vs Columbus Blue Jackets",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w6.xr3ed-cdn6.workers.dev/live/wng1Mx7i-RNBdBjqvFyOAmlD7bZNnuIftXiULqAwJ1LPPSMaXIca8SdaxApl4hz8uVfxR8pZzw.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w6.xr3ed-cdn6.workers.dev/live/wng1Mx7i-RNBdBjqvFyOAmlD7bZNnuIftXiULqAwJ1LPPSMaXIca8SdaxApl4hz8uVfxR8pZzw.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "West Virginia Mountaineers vs South Carolina State Bulldogs",
-   "idEvent": "xr3ed-53a5a3ee556f",
-   "team1": "West Virginia Mountaineers",
-   "team2": "South Carolina State Bulldogs",
-   "league": "Upcoming Event",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T07:00:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T07:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 07:00 [S1] West Virginia Mountaineers vs South Carolina State Bulldogs",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w1.xr3ed-edge.workers.dev/live/r_9artudqMmgWATxi2wEXM5TtpRO_LX20ykHH326OtpHK2rlDk6jRJ_K.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w1.xr3ed-edge.workers.dev/live/r_9artudqMmgWATxi2wEXM5TtpRO_LX20ykHH326OtpHK2rlDk6jRJ_K.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 07:00 [S2] West Virginia Mountaineers vs South Carolina State Bulldogs",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w2.xr3ed-cdn.workers.dev/live/sa744adhwBLd_y52fyI12kQ1y0wpnuUt5EsaodLOTaYbeclIrLs5j5OTA2-UMzGJzWHob8QAfa8.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w2.xr3ed-cdn.workers.dev/live/sa744adhwBLd_y52fyI12kQ1y0wpnuUt5EsaodLOTaYbeclIrLs5j5OTA2-UMzGJzWHob8QAfa8.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Brooklyn Nets vs Portland Trail Blazers",
-   "idEvent": "xr3ed-af19bd5a1268",
-   "team1": "Brooklyn Nets",
-   "team2": "Portland Trail Blazers",
-   "league": "Upcoming Event",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T07:30:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T07:30:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 07:30 [S1] Brooklyn Nets vs Portland Trail Blazers",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w10.xr3ed-cdn10.workers.dev/live/sWBJkplTt7oRqYggnpWMgJxW8Sl1yVxbtoRTNHk68URNiZPjU7WG2GhQ.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w10.xr3ed-cdn10.workers.dev/live/sWBJkplTt7oRqYggnpWMgJxW8Sl1yVxbtoRTNHk68URNiZPjU7WG2GhQ.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 07:30 [S2] Brooklyn Nets vs Portland Trail Blazers",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w2.xr3ed-cdn.workers.dev/live/7bdSzmWATGAIT0I-Uvi6-tz3w1UCWzyhj0zXWTOWky97zVxk1ijoWwjt3iGE0tEWqpYtdPie-A.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w2.xr3ed-cdn.workers.dev/live/7bdSzmWATGAIT0I-Uvi6-tz3w1UCWzyhj0zXWTOWky97zVxk1ijoWwjt3iGE0tEWqpYtdPie-A.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Brooklyn Nets vs Portland Trail Blazers",
-   "idEvent": "dopamine-62ceeb01fc02",
-   "team1": "Brooklyn Nets",
-   "team2": "Portland Trail Blazers",
-   "league": "National Basketball Association",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T07:30:00",
-   "eventInfo": {
-    "league": "National Basketball Association",
-    "startTime": "2026-12-22T07:30:00",
-    "endTime": "2026-12-22T03:30:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "dopamine",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟦 Server 1",
-     "server": "Server 1",
-     "source": "dopamine",
-     "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2308710.m3u8?pt=4aebf45d12732f902b8f8240&exp=1797908450"
-     ],
-     "stream_headers": {},
-     "verified": null
-    }
-   ],
-   "logo": "https://server.dopaminetv.my.id/logo/NBA.png"
-  },
-  {
-   "title": "Memphis Hustle vs Capital City Go-Go",
-   "idEvent": "xr3ed-ca159a6f77aa",
-   "team1": "Memphis Hustle",
-   "team2": "Capital City Go-Go",
-   "league": "Upcoming Event",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T07:30:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T07:30:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 ⏳ 07:30 [S1] Memphis Hustle vs Capital City Go-Go",
-     "server": "⏳ Upcoming Event",
-     "stream_urls": [
-      "https://stream-cdn-box-w8.xr3ed-cdn8.workers.dev/live/l0wn9lo_FERybXNNgt2fT7-gnZ1JFuHrryQmd2K24nccgVqqCabIpg.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w8.xr3ed-cdn8.workers.dev/live/l0wn9lo_FERybXNNgt2fT7-gnZ1JFuHrryQmd2K24nccgVqqCabIpg.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Miami Heat vs Chicago Bulls",
-   "idEvent": "xr3ed-c2de622eb571",
-   "team1": "Miami Heat",
-   "team2": "Chicago Bulls",
-   "league": "Upcoming Event",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T07:30:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T07:30:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 07:30 [S1] Miami Heat vs Chicago Bulls",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w4.xr3ed-cdn4.workers.dev/live/m_s4LsFvALqH4KRS126kS5PVZJ2ixTxYE87hEmUOEgnQac2s70V6x5rI.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w4.xr3ed-cdn4.workers.dev/live/m_s4LsFvALqH4KRS126kS5PVZJ2ixTxYE87hEmUOEgnQac2s70V6x5rI.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 07:30 [S2] Miami Heat vs Chicago Bulls",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w6.xr3ed-cdn6.workers.dev/live/uMNdIMgiyAloP6m0SYC2ZsGvGRJLsFNBxUlXhI2a_qoV2vga7FCB0EEg2lwvEqGdDoV_aD29Kg.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w6.xr3ed-cdn6.workers.dev/live/uMNdIMgiyAloP6m0SYC2ZsGvGRJLsFNBxUlXhI2a_qoV2vga7FCB0EEg2lwvEqGdDoV_aD29Kg.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Miami Heat vs Chicago Bulls",
-   "idEvent": "dopamine-aac2b2f2dc22",
-   "team1": "Miami Heat",
-   "team2": "Chicago Bulls",
-   "league": "National Basketball Association",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T07:30:00",
-   "eventInfo": {
-    "league": "National Basketball Association",
-    "startTime": "2026-12-22T07:30:00",
-    "endTime": "2026-12-22T03:30:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "dopamine",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟦 Server 1",
-     "server": "Server 1",
-     "source": "dopamine",
-     "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2308711.m3u8?pt=d5c0095d12e223d425dc2aa6&exp=1797908450"
-     ],
-     "stream_headers": {},
-     "verified": null
-    }
-   ],
-   "logo": "https://server.dopaminetv.my.id/logo/NBA.png"
-  },
-  {
-   "title": "SV ESTRELLA vs RACING CLUB ARUBA",
-   "team1": "SV ESTRELLA",
-   "team2": "RACING CLUB ARUBA",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T07:30:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-22T07:30:00"
-   },
-   "idEvent": "xoilacz-477eb1a54e1f",
-   "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "🔵 07:30 - 22/12 - SV ESTRELLA VS RACING CLUB ARUBA - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=4100c42010553ef6e31c011cfad13204&wsABSTime=1797935076"
-     ],
-     "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=4100c42010553ef6e31c011cfad13204&wsABSTime=1797935076": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false,
-     "source": "xoilacz"
-    }
-   ]
-  },
-  {
-   "title": "ARNETT GARDENS vs RACING UNITED",
-   "team1": "ARNETT GARDENS",
-   "team2": "RACING UNITED",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T08:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-22T08:00:00"
-   },
-   "idEvent": "xoilacz-31ebc53f7ffe",
-   "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "🔵 Server 1 - 08:00 - 22/12 - ARNETT GARDENS VS RACING UNITED - HD NEMO",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-17.flv?auth_key=3000001797891577-0-0-0f253bcb103ae37c4f642012b113213a"
-     ],
-     "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-17.flv?auth_key=3000001797891577-0-0-0f253bcb103ae37c4f642012b113213a": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Football",
-     "source": "xoilacz"
-    },
-    {
-     "name": "🔵 Server 2 - 08:00 - 22/12 - ARNETT GARDENS VS RACING UNITED - NEMO",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live1080.nyxelledgepipeline.com/live/channel17.flv"
-     ],
-     "stream_headers": {
-      "https://live1080.nyxelledgepipeline.com/live/channel17.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Football",
-     "source": "xoilacz"
-    }
-   ]
-  },
-  {
-   "title": "Minnesota Timberwolves vs Phoenix Suns",
-   "idEvent": "xr3ed-6e31afdb3b1e",
-   "team1": "Minnesota Timberwolves",
-   "team2": "Phoenix Suns",
-   "league": "Upcoming Event",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T08:00:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T08:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 08:00 [S1] Minnesota Timberwolves vs Phoenix Suns",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w9.xr3ed-cdn9.workers.dev/live/wU_c4GsCQO5tm6ieANMvczrCusXFZXPg7dmt8GNIaCE4J7Z5hyHSEYDB.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w9.xr3ed-cdn9.workers.dev/live/wU_c4GsCQO5tm6ieANMvczrCusXFZXPg7dmt8GNIaCE4J7Z5hyHSEYDB.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 08:00 [S2] Minnesota Timberwolves vs Phoenix Suns",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w1.xr3ed-edge.workers.dev/live/-K7G97PbOed0xLjXCYeXzVK0XpuU0XM4PcdsFkVLSYJTV4OvUgEFtJM1sEYUkVQlAAi-MDtruA.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w1.xr3ed-edge.workers.dev/live/-K7G97PbOed0xLjXCYeXzVK0XpuU0XM4PcdsFkVLSYJTV4OvUgEFtJM1sEYUkVQlAAi-MDtruA.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Minnesota Timberwolves vs Phoenix Suns",
-   "idEvent": "dopamine-2e7182b83fbb",
-   "team1": "Minnesota Timberwolves",
-   "team2": "Phoenix Suns",
-   "league": "National Basketball Association",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T08:00:00",
-   "eventInfo": {
-    "league": "National Basketball Association",
-    "startTime": "2026-12-22T08:00:00",
-    "endTime": "2026-12-22T04:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "dopamine",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟦 Server 1",
-     "server": "Server 1",
-     "source": "dopamine",
-     "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2308717.m3u8?pt=d5d2f49f18dc15ae86b64dc2&exp=1797908450"
-     ],
-     "stream_headers": {},
-     "verified": null
-    }
-   ],
-   "logo": "https://server.dopaminetv.my.id/logo/NBA.png"
-  },
-  {
-   "title": "New Orleans Pelicans vs Memphis Grizzlies",
-   "idEvent": "xr3ed-10cf4dc3d37a",
-   "team1": "New Orleans Pelicans",
-   "team2": "Memphis Grizzlies",
-   "league": "Upcoming Event",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T08:00:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T08:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 08:00 [S1] New Orleans Pelicans vs Memphis Grizzlies",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w3.xr3ed-cdn3.workers.dev/live/33xjhAAM65cqWyoJcIa8xqo6UVBp3upjmp2c_Uxq1K0BChM4nLfSltrF.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w3.xr3ed-cdn3.workers.dev/live/33xjhAAM65cqWyoJcIa8xqo6UVBp3upjmp2c_Uxq1K0BChM4nLfSltrF.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 08:00 [S2] New Orleans Pelicans vs Memphis Grizzlies",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w5.xr3ed-cdn5.workers.dev/live/GQWQcJz03CjHCsKKjw3YJsHJKWY3glWorKyhWUKT1hgCtqWhuidlAFBa4LYu0KBETGCUvTeT.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w5.xr3ed-cdn5.workers.dev/live/GQWQcJz03CjHCsKKjw3YJsHJKWY3glWorKyhWUKT1hgCtqWhuidlAFBa4LYu0KBETGCUvTeT.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "New Orleans Pelicans vs Memphis Grizzlies",
-   "idEvent": "dopamine-87848658e068",
-   "team1": "New Orleans Pelicans",
-   "team2": "Memphis Grizzlies",
-   "league": "National Basketball Association",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T08:00:00",
-   "eventInfo": {
-    "league": "National Basketball Association",
-    "startTime": "2026-12-22T08:00:00",
-    "endTime": "2026-12-22T04:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "dopamine",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟦 Server 1",
-     "server": "Server 1",
-     "source": "dopamine",
-     "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2308718.m3u8?pt=78e4e094c78e848ee1ac48e6&exp=1797908450"
-     ],
-     "stream_headers": {},
-     "verified": null
-    }
-   ],
-   "logo": "https://server.dopaminetv.my.id/logo/NBA.png"
-  },
-  {
-   "title": "San Antonio Spurs vs Milwaukee Bucks",
-   "idEvent": "xr3ed-14b22eab9406",
-   "team1": "San Antonio Spurs",
-   "team2": "Milwaukee Bucks",
-   "league": "Upcoming Event",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T08:00:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T08:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 08:00 [S1] San Antonio Spurs vs Milwaukee Bucks",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w7.xr3ed-cdn7.workers.dev/live/I7BRgi6jrW-EO5ToXd7YGD8Kg5FSHcWapsC5nxzrFm5U6QLQKj3faVbk.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w7.xr3ed-cdn7.workers.dev/live/I7BRgi6jrW-EO5ToXd7YGD8Kg5FSHcWapsC5nxzrFm5U6QLQKj3faVbk.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 08:00 [S2] San Antonio Spurs vs Milwaukee Bucks",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w9.xr3ed-cdn9.workers.dev/live/nXkrUU7rYnvXRdm-mmijuUBS1Wd0Hzrvfu3Xn0C_-txsvKxs1gaoltwtvqA2BP5Jrxm_6Uch.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w9.xr3ed-cdn9.workers.dev/live/nXkrUU7rYnvXRdm-mmijuUBS1Wd0Hzrvfu3Xn0C_-txsvKxs1gaoltwtvqA2BP5Jrxm_6Uch.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "San Antonio Spurs vs Milwaukee Bucks",
-   "idEvent": "dopamine-f9fc84db80a1",
-   "team1": "San Antonio Spurs",
-   "team2": "Milwaukee Bucks",
-   "league": "National Basketball Association",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T08:00:00",
-   "eventInfo": {
-    "league": "National Basketball Association",
-    "startTime": "2026-12-22T08:00:00",
-    "endTime": "2026-12-22T04:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "dopamine",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟦 Server 1",
-     "server": "Server 1",
-     "source": "dopamine",
-     "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2308719.m3u8?pt=eaa57677223c6b3eb7737698&exp=1797908450"
-     ],
-     "stream_headers": {},
-     "verified": null
-    }
-   ],
-   "logo": "https://server.dopaminetv.my.id/logo/NBA.png"
-  },
-  {
-   "title": "Texas Longhorns vs Prairie View A&M Panthers",
-   "idEvent": "xr3ed-261217027150",
-   "team1": "Texas Longhorns",
-   "team2": "Prairie View A&M Panthers",
-   "league": "Upcoming Event",
-   "sport_name": "Ice Hockey",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T08:00:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T08:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 08:00 [S1] Texas Longhorns vs Prairie View A&M Panthers",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w1.xr3ed-edge.workers.dev/live/pw5Yo_h_J5b0_3OX0Fevy1HrsPKBXYKSvzbeiaf8yTvNwNcA1bPbU_1Z.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w1.xr3ed-edge.workers.dev/live/pw5Yo_h_J5b0_3OX0Fevy1HrsPKBXYKSvzbeiaf8yTvNwNcA1bPbU_1Z.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 08:00 [S2] Texas Longhorns vs Prairie View A&M Panthers",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w2.xr3ed-cdn.workers.dev/live/sc4OqQ6pb253Cm73-N1ozQNcG5CoR6pPjt2pt2kdKRqEdMaFciFosAFbCAifVNsYUXUNAuzF.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w2.xr3ed-cdn.workers.dev/live/sc4OqQ6pb253Cm73-N1ozQNcG5CoR6pPjt2pt2kdKRqEdMaFciFosAFbCAifVNsYUXUNAuzF.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Kansas City Chiefs vs New England Patriots",
-   "idEvent": "xr3ed-143681781b17",
-   "team1": "Kansas City Chiefs",
-   "team2": "New England Patriots",
-   "league": "Upcoming Event",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T08:15:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T08:15:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 08:15 [S1] Kansas City Chiefs vs New England Patriots",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w4.xr3ed-cdn4.workers.dev/live/0OMKhqZeIYnzT1iv27v7ak0gS38yAafxVOHGvQ78RK2kM_WBDWaQAAL2.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w4.xr3ed-cdn4.workers.dev/live/0OMKhqZeIYnzT1iv27v7ak0gS38yAafxVOHGvQ78RK2kM_WBDWaQAAL2.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 08:15 [S2] Kansas City Chiefs vs New England Patriots",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w5.xr3ed-cdn5.workers.dev/live/MPjcewKA5b6kulzgc8Cy4hduQSIoOJw5zOnr2MZ63hSC45OyPznU0lKzkKOSCE9TMFihMvs.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w5.xr3ed-cdn5.workers.dev/live/MPjcewKA5b6kulzgc8Cy4hduQSIoOJw5zOnr2MZ63hSC45OyPznU0lKzkKOSCE9TMFihMvs.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Arizona Wildcats vs Northern Illinois Huskies",
-   "idEvent": "xr3ed-1db6eec818d5",
-   "team1": "Arizona Wildcats",
-   "team2": "Northern Illinois Huskies",
-   "league": "Upcoming Event",
-   "sport_name": "Ice Hockey",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T09:00:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T09:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 09:00 [S1] Arizona Wildcats vs Northern Illinois Huskies",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w6.xr3ed-cdn6.workers.dev/live/1wPO7oGSDOpujAQPluy5k7jxIsZ5p_zsEC1utog1qgdnVZCcWuUVQbHw.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w6.xr3ed-cdn6.workers.dev/live/1wPO7oGSDOpujAQPluy5k7jxIsZ5p_zsEC1utog1qgdnVZCcWuUVQbHw.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 09:00 [S2] Arizona Wildcats vs Northern Illinois Huskies",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w7.xr3ed-cdn7.workers.dev/live/AtbIPnvcPFWakVKqd0BkaU_sutlI9U0weGEQPf6PYaoz5osu1t1vi15-0mn3q6Uxd-Tt6Ef0Bz0.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w7.xr3ed-cdn7.workers.dev/live/AtbIPnvcPFWakVKqd0BkaU_sutlI9U0weGEQPf6PYaoz5osu1t1vi15-0mn3q6Uxd-Tt6Ef0Bz0.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Vancouver Canucks vs Utah Mammoth",
-   "idEvent": "xr3ed-412f74049606",
-   "team1": "Vancouver Canucks",
-   "team2": "Utah Mammoth",
-   "league": "Upcoming Event",
-   "sport_name": "Ice Hockey",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T09:00:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T09:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 09:00 [S1] Vancouver Canucks vs Utah Mammoth",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w8.xr3ed-cdn8.workers.dev/live/Mv2RNchmyd6pIvDStUhAk1mIR-Fdk138b_Hxr3ilCglHktrmEridpVBj.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w8.xr3ed-cdn8.workers.dev/live/Mv2RNchmyd6pIvDStUhAk1mIR-Fdk138b_Hxr3ilCglHktrmEridpVBj.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 09:00 [S2] Vancouver Canucks vs Utah Mammoth",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w9.xr3ed-cdn9.workers.dev/live/C-kDLN9F0WeO2bLZIoyvvV2_zXCR-v3Z3NduVuusYEL3L7Ja8yxRZusJy9vtGlBIFw8layUZMA.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w9.xr3ed-cdn9.workers.dev/live/C-kDLN9F0WeO2bLZIoyvvV2_zXCR-v3Z3NduVuusYEL3L7Ja8yxRZusJy9vtGlBIFw8layUZMA.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Los Angeles Lakers vs Indiana Pacers",
-   "idEvent": "xr3ed-d1d60f58525b",
-   "team1": "Los Angeles Lakers",
-   "team2": "Indiana Pacers",
-   "league": "Upcoming Event",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T10:00:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T10:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 10:00 [S1] Los Angeles Lakers vs Indiana Pacers",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w10.xr3ed-cdn10.workers.dev/live/bTaI3rRMvlk-aYSJE97yq8yRrxEaebcY1MY3Nr5bOiEk63XrXZVw8d1c.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w10.xr3ed-cdn10.workers.dev/live/bTaI3rRMvlk-aYSJE97yq8yRrxEaebcY1MY3Nr5bOiEk63XrXZVw8d1c.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 10:00 [S2] Los Angeles Lakers vs Indiana Pacers",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w2.xr3ed-cdn.workers.dev/live/73-uVu0AFREMfZYnuP1y9nyXokxxIzNAmMDAZm4rcBqzOWHlnF4iWmmfF5xCy7xx__DTYwXvLQ.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w2.xr3ed-cdn.workers.dev/live/73-uVu0AFREMfZYnuP1y9nyXokxxIzNAmMDAZm4rcBqzOWHlnF4iWmmfF5xCy7xx__DTYwXvLQ.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Los Angeles Lakers vs Indiana Pacers",
-   "idEvent": "dopamine-89c089acf84c",
-   "team1": "Los Angeles Lakers",
-   "team2": "Indiana Pacers",
-   "league": "National Basketball Association",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T10:00:00",
-   "eventInfo": {
-    "league": "National Basketball Association",
-    "startTime": "2026-12-22T10:00:00",
-    "endTime": "2026-12-22T06:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "dopamine",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟦 Server 1",
-     "server": "Server 1",
-     "source": "dopamine",
-     "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2308730.m3u8?pt=fcb8979b4901ce313c5b404d&exp=1797908450"
-     ],
-     "stream_headers": {},
-     "verified": null
-    }
-   ],
-   "logo": "https://server.dopaminetv.my.id/logo/NBA.png"
-  },
-  {
-   "title": "Vegas Golden Knights vs Carolina Hurricanes",
-   "idEvent": "xr3ed-43171301db05",
-   "team1": "Vegas Golden Knights",
-   "team2": "Carolina Hurricanes",
-   "league": "Upcoming Event",
-   "sport_name": "Ice Hockey",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T10:00:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T10:00:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 10:00 [S1] Vegas Golden Knights vs Carolina Hurricanes",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w6.xr3ed-cdn6.workers.dev/live/CdZGAIDRokWdNeh-CPaUWGxwdJc4p5DkEoH9vuRLK8f81EhcE7dQAnZW.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w6.xr3ed-cdn6.workers.dev/live/CdZGAIDRokWdNeh-CPaUWGxwdJc4p5DkEoH9vuRLK8f81EhcE7dQAnZW.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 10:00 [S2] Vegas Golden Knights vs Carolina Hurricanes",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w7.xr3ed-cdn7.workers.dev/live/8Y9HLg9GBWyoAUt2IfZa6VlRfFiONSGrrIy6TunohhypjrK2izEgQfNO0ucbNCkkULLwKJqkbw.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w7.xr3ed-cdn7.workers.dev/live/8Y9HLg9GBWyoAUt2IfZa6VlRfFiONSGrrIy6TunohhypjrK2izEgQfNO0ucbNCkkULLwKJqkbw.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "LA Clippers vs Denver Nuggets",
-   "idEvent": "xr3ed-f295bb910213",
-   "team1": "LA Clippers",
-   "team2": "Denver Nuggets",
-   "league": "Upcoming Event",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T10:30:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-22T10:30:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 10:30 [S1] LA Clippers vs Denver Nuggets",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w8.xr3ed-cdn8.workers.dev/live/Kg0uvDOXkg4pI_mVVLuXcOflUQzzKwvg44Qzbt2cXn0c8Ycr0PC3YVdU.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w8.xr3ed-cdn8.workers.dev/live/Kg0uvDOXkg4pI_mVVLuXcOflUQzzKwvg44Qzbt2cXn0c8Ycr0PC3YVdU.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 10:30 [S2] LA Clippers vs Denver Nuggets",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w10.xr3ed-cdn10.workers.dev/live/DDkgOTEbjIj6-K8xExBPLk-SwK4sj8FHkwdyV6kNiSszbyGLFYzhGLhHJC62W9spyPwjg_GftA.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w10.xr3ed-cdn10.workers.dev/live/DDkgOTEbjIj6-K8xExBPLk-SwK4sj8FHkwdyV6kNiSszbyGLFYzhGLhHJC62W9spyPwjg_GftA.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Los Angeles Clippers vs Denver Nuggets",
-   "idEvent": "dopamine-cd9f842308a4",
-   "team1": "Los Angeles Clippers",
-   "team2": "Denver Nuggets",
-   "league": "National Basketball Association",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T10:30:00",
-   "eventInfo": {
-    "league": "National Basketball Association",
-    "startTime": "2026-12-22T10:30:00",
-    "endTime": "2026-12-22T06:30:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "dopamine",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟦 Server 1",
-     "server": "Server 1",
-     "source": "dopamine",
-     "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2308733.m3u8?pt=0bb724c7d53f3ed69f7bae3c&exp=1797908450"
-     ],
-     "stream_headers": {},
-     "verified": null
-    }
-   ],
-   "logo": "https://server.dopaminetv.my.id/logo/NBA.png"
-  },
-  {
-   "title": "RBI vs INDIA ON TRACK",
-   "team1": "RBI",
-   "team2": "INDIA ON TRACK",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T11:30:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-22T11:30:00"
-   },
-   "idEvent": "xoilacz-2826d96ba1b7",
-   "url": "",
-   "status": "ready",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "🔵 11:30 - 22/12 - RBI VS INDIA ON TRACK - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=5e3507945888df59d47c37f02ddb269d&wsABSTime=1797935034"
-     ],
-     "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=5e3507945888df59d47c37f02ddb269d&wsABSTime=1797935034": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false,
-     "source": "xoilacz"
-    }
-   ]
-  },
-  {
-   "title": "Boca Juniors vs Ferro Carril Oeste",
-   "idEvent": "xr3ed-f45e63ffe9a2",
-   "team1": "Boca Juniors",
-   "team2": "Ferro Carril Oeste",
-   "league": "Live Event",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T13:19:23",
-   "eventInfo": {
-    "league": "Live Event",
-    "startTime": "2026-12-22T13:19:23"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 🔴 [S1] Boca Juniors vs Ferro Carril Oeste",
-     "server": "🔴 Live Event",
-     "stream_urls": [
-      "https://live.vivo155.com/live/sd-2-3963435.m3u8?txSecret=ce61cc497cf8bd3a7227b8de9ec25d2d&txTime=6B29C24B"
-     ],
-     "stream_headers": {
-      "https://live.vivo155.com/live/sd-2-3963435.m3u8?txSecret=ce61cc497cf8bd3a7227b8de9ec25d2d&txTime=6B29C24B": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
-       "Referer": "https://player.online909.com/"
-      }
-     },
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Botafogo vs EC Pinheiros SP",
-   "idEvent": "xr3ed-54e1a0a677f0",
-   "team1": "Botafogo",
-   "team2": "EC Pinheiros SP",
-   "league": "Live Event",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T13:19:23",
-   "eventInfo": {
-    "league": "Live Event",
-    "startTime": "2026-12-22T13:19:23"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 🔴 [S1] Botafogo vs EC Pinheiros SP",
-     "server": "🔴 Live Event",
-     "stream_urls": [
-      "https://live.vivo155.com/live/sd-2-3939669.m3u8?txSecret=50e6f5d58b1df2205b30d72a3421b432&txTime=6B29C117"
-     ],
-     "stream_headers": {
-      "https://live.vivo155.com/live/sd-2-3939669.m3u8?txSecret=50e6f5d58b1df2205b30d72a3421b432&txTime=6B29C117": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
-       "Referer": "https://player.online909.com/"
-      }
-     },
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Brasilia Basquete vs Bauru Basket SP",
-   "idEvent": "xr3ed-39b6fd517ad6",
-   "team1": "Brasilia Basquete",
-   "team2": "Bauru Basket SP",
-   "league": "Live Event",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T13:19:23",
-   "eventInfo": {
-    "league": "Live Event",
-    "startTime": "2026-12-22T13:19:23"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 🔴 [S1] Brasilia Basquete vs Bauru Basket SP",
-     "server": "🔴 Live Event",
-     "stream_urls": [
-      "https://live.vivo155.com/live/sd-2-3939558.m3u8?txSecret=c6095b2e98ed91738b8cdb8ff44669bd&txTime=6B29C49C"
-     ],
-     "stream_headers": {
-      "https://live.vivo155.com/live/sd-2-3939558.m3u8?txSecret=c6095b2e98ed91738b8cdb8ff44669bd&txTime=6B29C49C": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
-       "Referer": "https://player.online909.com/"
-      }
-     },
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "CA Paulistano SP vs Minas Tenis Clube MG",
-   "idEvent": "xr3ed-72e89dbbecf2",
-   "team1": "CA Paulistano SP",
-   "team2": "Minas Tenis Clube MG",
-   "league": "Live Event",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T13:19:23",
-   "eventInfo": {
-    "league": "Live Event",
-    "startTime": "2026-12-22T13:19:23"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 🔴 [S1] CA Paulistano SP vs Minas Tenis Clube MG",
-     "server": "🔴 Live Event",
-     "stream_urls": [
-      "https://live.vivo155.com/live/sd-2-3939657.m3u8?txSecret=a3b385bafc7d97b06a17bfb321c8dc12&txTime=6B29BA13"
-     ],
-     "stream_headers": {
-      "https://live.vivo155.com/live/sd-2-3939657.m3u8?txSecret=a3b385bafc7d97b06a17bfb321c8dc12&txTime=6B29BA13": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
-       "Referer": "https://player.online909.com/"
-      }
-     },
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Caxias do Sul vs Mogi das Cruzes",
-   "idEvent": "xr3ed-80acc41038f9",
-   "team1": "Caxias do Sul",
-   "team2": "Mogi das Cruzes",
-   "league": "Live Event",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T13:19:23",
-   "eventInfo": {
-    "league": "Live Event",
-    "startTime": "2026-12-22T13:19:23"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 🔴 [S1] Caxias do Sul vs Mogi das Cruzes",
-     "server": "🔴 Live Event",
-     "stream_urls": [
-      "https://live.vivo155.com/live/sd-2-3939727.m3u8?txSecret=eb851996b5e74b6d4422ca6570794b8e&txTime=6B29BA13"
-     ],
-     "stream_headers": {
-      "https://live.vivo155.com/live/sd-2-3939727.m3u8?txSecret=eb851996b5e74b6d4422ca6570794b8e&txTime=6B29BA13": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
-       "Referer": "https://player.online909.com/"
-      }
-     },
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "Flamengo RJ vs Basquete Osasco",
-   "idEvent": "xr3ed-871038db126e",
-   "team1": "Flamengo RJ",
-   "team2": "Basquete Osasco",
-   "league": "Live Event",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T13:19:23",
-   "eventInfo": {
-    "league": "Live Event",
-    "startTime": "2026-12-22T13:19:23"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 🔴 [S1] Flamengo RJ vs Basquete Osasco",
-     "server": "🔴 Live Event",
-     "stream_urls": [
-      "https://live.vivo155.com/live/sd-2-3939645.m3u8?txSecret=5b25b64da74de5726641afe1e29de57a&txTime=6B29C117"
-     ],
-     "stream_headers": {
-      "https://live.vivo155.com/live/sd-2-3939645.m3u8?txSecret=5b25b64da74de5726641afe1e29de57a&txTime=6B29C117": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
-       "Referer": "https://player.online909.com/"
-      }
-     },
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "SC Corinthians Paulista vs Cruzeiro Basquete",
-   "idEvent": "xr3ed-95053989c974",
-   "team1": "SC Corinthians Paulista",
-   "team2": "Cruzeiro Basquete",
-   "league": "Live Event",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-22",
-   "startTime": "2026-12-22T13:19:23",
-   "eventInfo": {
-    "league": "Live Event",
-    "startTime": "2026-12-22T13:19:23"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 🔴 [S1] SC Corinthians Paulista vs Cruzeiro Basquete",
-     "server": "🔴 Live Event",
-     "stream_urls": [
-      "https://live.vivo155.com/live/sd-2-3939683.m3u8?txSecret=618a13df438bcea6bd6ded06001a23e9&txTime=6B29C117"
-     ],
-     "stream_headers": {
-      "https://live.vivo155.com/live/sd-2-3939683.m3u8?txSecret=618a13df438bcea6bd6ded06001a23e9&txTime=6B29C117": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
-       "Referer": "https://player.online909.com/"
-      }
-     },
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
    "title": "MUMBAI PORT TRUST vs RCF",
    "team1": "MUMBAI PORT TRUST",
    "team2": "RCF",
@@ -1692,16 +22,64 @@
      "name": "🔵 13:30 - 22/12 - MUMBAI PORT TRUST VS RCF - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=2b220b02b28261175f10baec2c57e785&wsABSTime=1797934952"
+      "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=58067fc6a491843ff61eabe51805cd23&wsABSTime=1797956568"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=2b220b02b28261175f10baec2c57e785&wsABSTime=1797934952": {
+      "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=58067fc6a491843ff61eabe51805cd23&wsABSTime=1797956568": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
      "verified": false,
      "source": "xoilacz"
+    }
+   ]
+  },
+  {
+   "title": "New Zealand Breakers vs Brisbane Bullets",
+   "idEvent": "xr3ed-29a8570331bd",
+   "team1": "New Zealand Breakers",
+   "team2": "Brisbane Bullets",
+   "league": "Upcoming Event",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-22",
+   "startTime": "2026-12-22T13:30:00",
+   "eventInfo": {
+    "league": "Upcoming Event",
+    "startTime": "2026-12-22T13:30:00"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟢 Server 1 - ⏳ 13:30 [S1] New Zealand Breakers vs Brisbane Bullets",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://stream-cdn-box-w9.xr3ed-cdn9.workers.dev/live/xOgxrF7Tw-If_QY4yJCUl47AHEC48WvzhK5UTbxV6Xq64_N3dHGA8jd2.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w9.xr3ed-cdn9.workers.dev/live/xOgxrF7Tw-If_QY4yJCUl47AHEC48WvzhK5UTbxV6Xq64_N3dHGA8jd2.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "⏳ Upcoming Event",
+     "source": "xr3ed"
+    },
+    {
+     "name": "🟢 Server 2 - ⏳ 13:30 [S2] New Zealand Breakers vs Brisbane Bullets",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://stream-cdn-box-w10.xr3ed-cdn10.workers.dev/live/Jh-nCWtmz7XRpo8p--6abrBD0oeu7GiERgGJR9uSE7PqoryV0pjNaPInBYVOFhtsm3DZlK8Icg.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w10.xr3ed-cdn10.workers.dev/live/Jh-nCWtmz7XRpo8p--6abrBD0oeu7GiERgGJR9uSE7PqoryV0pjNaPInBYVOFhtsm3DZlK8Icg.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "⏳ Upcoming Event",
+     "source": "xr3ed"
     }
    ]
   },
@@ -1726,10 +104,10 @@
      "name": "🔵 14:00 - 22/12 - NỮ GUANGDONG U18 VS NỮ ZHEJIANG U18 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=8e76b2b5347626535f77e9a5516057d0&wsABSTime=1797934986"
+      "https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=36bb729af252156254bfa703fe95878c&wsABSTime=1797956608"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=8e76b2b5347626535f77e9a5516057d0&wsABSTime=1797934986": {
+      "https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=36bb729af252156254bfa703fe95878c&wsABSTime=1797956608": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -1760,10 +138,10 @@
      "name": "🔵 14:00 - 22/12 - NỮ HUNAN U18 VS NỮ HENAN U18 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=3a0c14ca42b847a13732c537dc668cb9&wsABSTime=1797934987"
+      "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=c2d6b7099c880f6d89b993424d1f239c&wsABSTime=1797956609"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=3a0c14ca42b847a13732c537dc668cb9&wsABSTime=1797934987": {
+      "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=c2d6b7099c880f6d89b993424d1f239c&wsABSTime=1797956609": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -1794,10 +172,10 @@
      "name": "🔵 14:00 - 22/12 - NỮ SHAANXI U18 VS NỮ SHANGHAI U18 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=a8940c0ddff135b56701e2ee8c07aa82&wsABSTime=1797934996"
+      "https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=e557d790113c6e97a72f5320e8086c10&wsABSTime=1797956614"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=a8940c0ddff135b56701e2ee8c07aa82&wsABSTime=1797934996": {
+      "https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=e557d790113c6e97a72f5320e8086c10&wsABSTime=1797956614": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -1828,10 +206,10 @@
      "name": "🔵 14:00 - 22/12 - NỮ SICHUAN U18 VS NỮ FUJIAN U18 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=d3f36c694b33207a4276e1dc7b12d102&wsABSTime=1797934998"
+      "https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=77a49dba2978c343e40460e3ff18053a&wsABSTime=1797956616"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=d3f36c694b33207a4276e1dc7b12d102&wsABSTime=1797934998": {
+      "https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=77a49dba2978c343e40460e3ff18053a&wsABSTime=1797956616": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -1862,16 +240,49 @@
      "name": "🔵 15:00 - 22/12 - NỮ FASIL KENEMA VS NỮ ABABA KETEMA - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel16.flv?wsSecret=7fcf94bff539371e0050a38333295e81&wsABSTime=1797934983"
+      "https://live1.zelvarmediatransit.com/live/channel16.flv?wsSecret=6c6a4945dc6ca6f0162c56e1191a19f4&wsABSTime=1797956602"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel16.flv?wsSecret=7fcf94bff539371e0050a38333295e81&wsABSTime=1797934983": {
+      "https://live1.zelvarmediatransit.com/live/channel16.flv?wsSecret=6c6a4945dc6ca6f0162c56e1191a19f4&wsABSTime=1797956602": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel16/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
      "verified": false,
      "source": "xoilacz"
+    }
+   ]
+  },
+  {
+   "title": "Sydney Sixers vs Melbourne Renegades",
+   "idEvent": "xr3ed-4359d2867449",
+   "team1": "Sydney Sixers",
+   "team2": "Melbourne Renegades",
+   "league": "Upcoming Event",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-22",
+   "startTime": "2026-12-22T15:15:00",
+   "eventInfo": {
+    "league": "Upcoming Event",
+    "startTime": "2026-12-22T15:15:00"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟢 ⏳ 15:15 [S1] Sydney Sixers vs Melbourne Renegades",
+     "server": "⏳ Upcoming Event",
+     "stream_urls": [
+      "https://stream-cdn-box-w1.xr3ed-edge.workers.dev/live/LRkaqNAgV96tRcFxzGftdQKPOoDDpYnp07dimBJ4oI1VZubrQYypHA.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w1.xr3ed-edge.workers.dev/live/LRkaqNAgV96tRcFxzGftdQKPOoDDpYnp07dimBJ4oI1VZubrQYypHA.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source": "xr3ed"
     }
    ]
   },
@@ -1896,10 +307,10 @@
      "name": "🔵 15:30 - 22/12 - ABAHANI LIMITED VS RAHMATGONJ MFS - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=d34d878ad56130cbebf00b335026686b&wsABSTime=1797934758"
+      "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=223d466d0468acdebba4a47d149277fb&wsABSTime=1797956351"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=d34d878ad56130cbebf00b335026686b&wsABSTime=1797934758": {
+      "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=223d466d0468acdebba4a47d149277fb&wsABSTime=1797956351": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -1930,10 +341,10 @@
      "name": "🔵 15:30 - 22/12 - BROTHERS UNION VS FORTIS FC - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=9e1e39cead3d9f13be84caec421f66ef&wsABSTime=1797934814"
+      "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=d1ce73203f25fe9d4965ee1d71950557&wsABSTime=1797956418"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=9e1e39cead3d9f13be84caec421f66ef&wsABSTime=1797934814": {
+      "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=d1ce73203f25fe9d4965ee1d71950557&wsABSTime=1797956418": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -1967,7 +378,7 @@
      "server": "Server 1",
      "source": "dopamine",
      "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4474825.m3u8?pt=c035bb204b4e528f7cac47f3&exp=1797908450"
+      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4474825.m3u8?pt=58ad3b9ca8ae1d3004d58a1f&exp=1797926459"
      ],
      "stream_headers": {},
      "verified": null
@@ -1996,10 +407,10 @@
      "name": "🔵 15:30 - 22/12 - FUMC CLUB VS CHATTOGRAM CITY FC - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=5b731ee9a75c909cbfdd70090257a94f&wsABSTime=1797934870"
+      "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=656b37eb9e035f326498cfc1a252c4df&wsABSTime=1797956470"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=5b731ee9a75c909cbfdd70090257a94f&wsABSTime=1797934870": {
+      "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=656b37eb9e035f326498cfc1a252c4df&wsABSTime=1797956470": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -2033,7 +444,7 @@
      "server": "Server 1",
      "source": "dopamine",
      "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4474822.m3u8?pt=1af96baa344f00d03144479a&exp=1797908450"
+      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4474822.m3u8?pt=4235add0a9afce802d0f9d82&exp=1797926459"
      ],
      "stream_headers": {},
      "verified": null
@@ -2065,7 +476,7 @@
      "server": "Server 1",
      "source": "dopamine",
      "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4474830.m3u8?pt=ff69c321e5d5939a5d1e22e2&exp=1797908450"
+      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4474830.m3u8?pt=5e78a89245fdb882c039a5ee&exp=1797926459"
      ],
      "stream_headers": {},
      "verified": null
@@ -2094,10 +505,10 @@
      "name": "🔵 15:45 - 22/12 - NEGERI SEMBILAN IL VS MANJUNG CITY FC - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=4d2e57e84bda3ae3266a95fa125be6e4&wsABSTime=1797934958"
+      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=f8d2cd16224f97723bb863abef99b79f&wsABSTime=1797956577"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=4d2e57e84bda3ae3266a95fa125be6e4&wsABSTime=1797934958": {
+      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=f8d2cd16224f97723bb863abef99b79f&wsABSTime=1797956577": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -2106,6 +517,38 @@
      "source": "xoilacz"
     }
    ]
+  },
+  {
+   "title": "GS Caltex Women vs Expressway Co Women",
+   "idEvent": "dopamine-ac2493a021fa",
+   "team1": "GS Caltex Women",
+   "team2": "Expressway Co Women",
+   "league": "Volleyball League Women",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-22",
+   "startTime": "2026-12-22T17:00:00",
+   "eventInfo": {
+    "league": "Volleyball League Women",
+    "startTime": "2026-12-22T17:00:00",
+    "endTime": "2026-12-22T13:00:00"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "dopamine",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟦 Server 1",
+     "server": "Server 1",
+     "source": "dopamine",
+     "stream_urls": [
+      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2308836.m3u8?pt=987e00a73acaade811a0af10&exp=1797926459"
+     ],
+     "stream_headers": {},
+     "verified": null
+    }
+   ],
+   "logo": "https://logos1.tcrbg61levl.cfd/aelogo/volleyball/competition/4286a09b03f2374add7e6125d3f14ca5.png"
   },
   {
    "title": "HOÀNG ANH GIA LAI vs HL HÀ TĨNH",
@@ -2144,10 +587,10 @@
      "name": "🔵 Server 2 - 17:00 - 22/12 - HOÀNG ANH GIA LAI VS HL HÀ TĨNH - HD FABIO",
      "server": "Server 2",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-2.flv?auth_key=3000001797891701-0-0-0704cb2c7ca9e93c2033f29e4c9e7bb6"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-2.flv?auth_key=3000001797913300-0-0-522a21829a4a61b7a7ff6b254cf2ffb9"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-2.flv?auth_key=3000001797891701-0-0-0704cb2c7ca9e93c2033f29e4c9e7bb6": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-2.flv?auth_key=3000001797913300-0-0-522a21829a4a61b7a7ff6b254cf2ffb9": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -2179,10 +622,10 @@
      "name": "🔵 17:30 - 22/12 - MES KERMAN VS PARS JONOUBI JAM - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=b59e54366c01a79c51184de138dcea7f&wsABSTime=1797934937"
+      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=b0542513380ab972dbca60ccf309db87&wsABSTime=1797956554"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=b59e54366c01a79c51184de138dcea7f&wsABSTime=1797934937": {
+      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=b0542513380ab972dbca60ccf309db87&wsABSTime=1797956554": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -2213,10 +656,10 @@
      "name": "🔵 17:30 - 22/12 - SAIPA VS FC FARD - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=44de970340bcb1899c2ebda33cdf07af&wsABSTime=1797935040"
+      "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=c43023789836e6e86a3f70b3cb657980&wsABSTime=1797956659"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=44de970340bcb1899c2ebda33cdf07af&wsABSTime=1797935040": {
+      "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=c43023789836e6e86a3f70b3cb657980&wsABSTime=1797956659": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -2247,10 +690,10 @@
      "name": "🔵 18:00 - 22/12 - BRAGA U23 VS ESTRELA FC U23 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=7e9aadd8ad90ea22728d834c35135d2d&wsABSTime=1797934805"
+      "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=d9b93a6035930ce78b36c195f78d3766&wsABSTime=1797956411"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=7e9aadd8ad90ea22728d834c35135d2d&wsABSTime=1797934805": {
+      "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=d9b93a6035930ce78b36c195f78d3766&wsABSTime=1797956411": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -2281,10 +724,10 @@
      "name": "🔵 18:00 - 22/12 - FARENSE U23 VS PENAFIEL U23 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=3ae591a1c0f939352186a16130fcf598&wsABSTime=1797934853"
+      "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=c8514f869554fbaf1ea2b54ba33834fe&wsABSTime=1797956453"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=3ae591a1c0f939352186a16130fcf598&wsABSTime=1797934853": {
+      "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=c8514f869554fbaf1ea2b54ba33834fe&wsABSTime=1797956453": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -2315,10 +758,10 @@
      "name": "🔵 Server 1 - 18:00 - 22/12 - NINH BÌNH VS THỂ CÔNG VIETTEL - HD NICK",
      "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001797891776-0-0-e98305cf650b293e730428b3caf7610d"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001797913394-0-0-549e0b620d8e3594410c062bde7da835"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001797891776-0-0-e98305cf650b293e730428b3caf7610d": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001797913394-0-0-549e0b620d8e3594410c062bde7da835": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -2366,10 +809,10 @@
      "name": "🔵 18:00 - 22/12 - PORTIMONENSE U23 VS LEIXOES U23 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=a9042a81ced5dc46ae69d034aecf4565&wsABSTime=1797935024"
+      "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=dc34d471b3bd48dbcbfaecc113cdde1c&wsABSTime=1797956642"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=a9042a81ced5dc46ae69d034aecf4565&wsABSTime=1797935024": {
+      "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=dc34d471b3bd48dbcbfaecc113cdde1c&wsABSTime=1797956642": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -2400,10 +843,10 @@
      "name": "🔵 Server 1 - 18:00 - 22/12 - RAYONG FC VS SISAKET UNITED - HD RIO",
      "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001797891837-0-0-e8f6ba44b876c89048ad0dff847f5834"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001797913455-0-0-fd3e38c41c3d02b2b984fa1b80930956"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001797891837-0-0-e8f6ba44b876c89048ad0dff847f5834": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001797913455-0-0-fd3e38c41c3d02b2b984fa1b80930956": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -2451,10 +894,10 @@
      "name": "🔵 Server 1 - 18:30 - 22/12 - BENGALURU FC VS MINERVA PUNJAB - HD SILVA",
      "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001797891604-0-0-ea65f7d1d2a3fa4ef84e4bf021b092f7"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001797913207-0-0-10026231343ebd1c34782eed1bc90081"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001797891604-0-0-ea65f7d1d2a3fa4ef84e4bf021b092f7": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001797913207-0-0-10026231343ebd1c34782eed1bc90081": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -2499,13 +942,113 @@
    "source": "espn",
    "players": [
     {
-     "name": "🔴 Server 1 - 18:30 - 22/12 - BENGALURU FC VS MINERVA PUNJAB - HD SILVA",
+     "name": "🔴 Server 1 - Star Sports 1 HD",
      "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001797891604-0-0-ea65f7d1d2a3fa4ef84e4bf021b092f7"
+      "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/9397.ts"
+     ],
+     "verified": true,
+     "source_group": "BDIX Multi-Sport",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 2 - 155.Star Sports 1 Hindi",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://87.117.234.107:1935/live/StarSports1FHD/playlists.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 3 - 156.Star Sports Select 1",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://10.16.100.207:8082/sports/starsports_select1.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 4 - 156.Star Sports Select 1 HD",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://45.249.187.238:8081/hls/new2.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 5 - Star Sports",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://87.117.234.107:1935/live/StarSports1FHD/playlist.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 6 - Star Sports 1 Hindi",
+     "server": "Server 6",
+     "stream_urls": [
+      "https://starsportshindiii.pages.dev/index.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 7 - Star Sports 2",
+     "server": "Server 7",
+     "stream_urls": [
+      "http://tvsen5.aynascope.net/cXPB2LKkErN9/index.m3u8"
+     ],
+     "verified": false,
+     "source_group": "Sports",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 8 - Star Sports 2",
+     "server": "Server 8",
+     "stream_urls": [
+      "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 9 - Star Sports 2",
+     "server": "Server 9",
+     "stream_urls": [
+      "http://103.151.60.162:2122/play/a00v/index.m3u8?hls"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 10 - Star Sports 2",
+     "server": "Server 10",
+     "stream_urls": [
+      "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 11 - 18:30 - 22/12 - BENGALURU FC VS MINERVA PUNJAB - HD SILVA",
+     "server": "Server 11",
+     "stream_urls": [
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001797913207-0-0-10026231343ebd1c34782eed1bc90081"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001797891604-0-0-ea65f7d1d2a3fa4ef84e4bf021b092f7": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001797913207-0-0-10026231343ebd1c34782eed1bc90081": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -2515,8 +1058,8 @@
      "source": "espn"
     },
     {
-     "name": "🔴 Server 2 - 18:30 - 22/12 - BENGALURU FC VS MINERVA PUNJAB - SILVA",
-     "server": "Server 2",
+     "name": "🔴 Server 12 - 18:30 - 22/12 - BENGALURU FC VS MINERVA PUNJAB - SILVA",
+     "server": "Server 12",
      "stream_urls": [
       "https://live1080.nyxelledgepipeline.com/live/channel20.flv"
      ],
@@ -2529,157 +1072,259 @@
      "verified": false,
      "source_group": "Football",
      "source": "espn"
-    },
-    {
-     "name": "🔴 Server 3 - Star Sports 1 Hindi",
-     "server": "Server 3",
-     "stream_urls": [
-      "https://starsportshindiii.pages.dev/index.m3u8"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 4 - Star Sports 2",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://tvsen5.aynascope.net/cXPB2LKkErN9/index.m3u8"
-     ],
-     "verified": false,
-     "source_group": "Sports",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 5 - Star Sports 2",
-     "server": "Server 5",
-     "stream_urls": [
-      "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 6 - Star Sports 2",
-     "server": "Server 6",
-     "stream_urls": [
-      "http://103.151.60.162:2122/play/a00v/index.m3u8?hls"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 7 - Star Sports 2",
-     "server": "Server 7",
-     "stream_urls": [
-      "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 8 - Star Sports 2 Telugu",
-     "server": "Server 8",
-     "stream_urls": [
-      "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 9 - Star Sports 3",
-     "server": "Server 9",
-     "stream_urls": [
-      "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/9.m3u8"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 10 - Star Sports Khel (1080p)",
-     "server": "Server 10",
-     "stream_urls": [
-      "http://103.175.73.12:8080/live/151/151_0.m3u8"
-     ],
-     "verified": false,
-     "source_group": "Sports",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 11 - Star Sports Select 1",
-     "server": "Server 11",
-     "stream_urls": [
-      "http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 12 - Star Sports Select 1",
-     "server": "Server 12",
-     "stream_urls": [
-      "http://103.151.60.162:2122/play/a026/index.m3u8?hls"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport",
-     "source": "espn"
     }
    ]
   },
   {
-   "title": "KONYASPOR vs UMRANIYESPOR",
-   "team1": "KONYASPOR",
-   "team2": "UMRANIYESPOR",
-   "league": "",
+   "title": "Konyaspor vs Ümraniyespor",
+   "idEvent": "xr3ed-40a6851be3d5",
+   "team1": "Konyaspor",
+   "team2": "Ümraniyespor",
+   "league": "Upcoming Event",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-22",
    "startTime": "2026-12-22T18:30:00",
    "eventInfo": {
-    "league": "",
+    "league": "Upcoming Event",
     "startTime": "2026-12-22T18:30:00"
    },
-   "idEvent": "xoilacz-f8f7e1c329b9",
    "url": "",
    "status": "ready",
-   "source": "xoilacz",
+   "source": "xr3ed",
+   "stream_locked": true,
    "players": [
     {
-     "name": "🔵 Server 1 - 18:30 - 22/12 - KONYASPOR VS UMRANIYESPOR - HD HIRO",
+     "name": "🟢 ⏳ 18:30 [S1] Konyaspor vs Ümraniyespor",
+     "server": "⏳ Upcoming Event",
+     "stream_urls": [
+      "https://stream-cdn-box-w2.xr3ed-cdn.workers.dev/live/PtfwUEl49F1Zi8ViNRUb_bL6-LF0MxgqjtBIOIC25nrvASDwWf9vzA.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w2.xr3ed-cdn.workers.dev/live/PtfwUEl49F1Zi8ViNRUb_bL6-LF0MxgqjtBIOIC25nrvASDwWf9vzA.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source": "xr3ed"
+    }
+   ]
+  },
+  {
+   "title": "Arizona Wildcats vs Northern Illinois Huskies",
+   "idEvent": "xr3ed-1db6eec818d5",
+   "team1": "Arizona Wildcats",
+   "team2": "Northern Illinois Huskies",
+   "league": "Live Event",
+   "sport_name": "Ice Hockey",
+   "dateEvent": "2026-12-22",
+   "startTime": "2026-12-22T18:31:02",
+   "eventInfo": {
+    "league": "Live Event",
+    "startTime": "2026-12-22T18:31:02"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟢 Server 1 - 🔴 [S1] Arizona Wildcats vs Northern Illinois Huskies",
      "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001797891714-0-0-bbb0c3e585163e23863e9e2c80b7511b"
+      "https://stream-cdn-box-w4.xr3ed-cdn4.workers.dev/live/IU9qdLCHDZZg6YCrK-zp7cFe0yeOt3GlhhLOeDE2aDX4cCZR1Zan2tL1.m3u8"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001797891714-0-0-bbb0c3e585163e23863e9e2c80b7511b": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      "https://stream-cdn-box-w4.xr3ed-cdn4.workers.dev/live/IU9qdLCHDZZg6YCrK-zp7cFe0yeOt3GlhhLOeDE2aDX4cCZR1Zan2tL1.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
       }
      },
-     "verified": false,
-     "source_group": "Football",
-     "source": "xoilacz"
+     "source_group": "🔴 Live Event",
+     "source": "xr3ed"
     },
     {
-     "name": "🔵 Server 2 - 18:30 - 22/12 - KONYASPOR VS UMRANIYESPOR - HIRO",
+     "name": "🟢 Server 2 - 🔴 [S2] Arizona Wildcats vs Northern Illinois Huskies",
      "server": "Server 2",
      "stream_urls": [
-      "https://live1080.nyxelledgepipeline.com/live/channel14.flv"
+      "https://stream-cdn-box-w5.xr3ed-cdn5.workers.dev/live/1m-nJCFBY5-xgJFVv2rAgOtO5lkSMchkv0cpEYiMPHT49okADUggQBvyc9tKgL8HPywseEeG7uA.m3u8"
      ],
      "stream_headers": {
-      "https://live1080.nyxelledgepipeline.com/live/channel14.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      "https://stream-cdn-box-w5.xr3ed-cdn5.workers.dev/live/1m-nJCFBY5-xgJFVv2rAgOtO5lkSMchkv0cpEYiMPHT49okADUggQBvyc9tKgL8HPywseEeG7uA.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
       }
      },
-     "verified": false,
-     "source_group": "Football",
-     "source": "xoilacz"
+     "source_group": "🔴 Live Event",
+     "source": "xr3ed"
+    }
+   ]
+  },
+  {
+   "title": "Kansas City Chiefs vs New England Patriots",
+   "idEvent": "xr3ed-143681781b17",
+   "team1": "Kansas City Chiefs",
+   "team2": "New England Patriots",
+   "league": "Hot Event",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-22",
+   "startTime": "2026-12-22T18:31:02",
+   "eventInfo": {
+    "league": "Hot Event",
+    "startTime": "2026-12-22T18:31:02"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟢 Server 1 - 🔴 [S1] Kansas City Chiefs vs New England Patriots",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://stream-cdn-box-w4.xr3ed-cdn4.workers.dev/live/tuYSjAYwgwapCA0yXMNPFk--g8w8OFwhfkJWLi9zRxwhW15QWSCdEm8Z.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w4.xr3ed-cdn4.workers.dev/live/tuYSjAYwgwapCA0yXMNPFk--g8w8OFwhfkJWLi9zRxwhW15QWSCdEm8Z.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "🔥 Hot Event",
+     "source": "xr3ed"
+    },
+    {
+     "name": "🟢 Server 2 - 🔴 [S2] Kansas City Chiefs vs New England Patriots",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://stream-cdn-box-w3.xr3ed-cdn3.workers.dev/live/Om7bQDss_DiP1cpnZHfBYrFIuceVC6QUUaXAlNehT1qjmdVKKRUP1JcQMXevrkdIWZdMA3DGeslB9-FFFzBisDBp2T5rKwKR2io_6wM2Y60l.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w3.xr3ed-cdn3.workers.dev/live/Om7bQDss_DiP1cpnZHfBYrFIuceVC6QUUaXAlNehT1qjmdVKKRUP1JcQMXevrkdIWZdMA3DGeslB9-FFFzBisDBp2T5rKwKR2io_6wM2Y60l.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "🔥 Hot Event",
+     "source": "xr3ed"
+    },
+    {
+     "name": "🟢 Server 3 - 🔴 [S1] Kansas City Chiefs vs New England Patriots",
+     "server": "Server 3",
+     "stream_urls": [
+      "https://stream-cdn-box-w4.xr3ed-cdn4.workers.dev/live/tuYSjAYwgwapCA0yXMNPFk--g8w8OFwhfkJWLi9zRxwhW15QWSCdEm8Z.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w4.xr3ed-cdn4.workers.dev/live/tuYSjAYwgwapCA0yXMNPFk--g8w8OFwhfkJWLi9zRxwhW15QWSCdEm8Z.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "🔴 Live Event",
+     "source": "xr3ed"
+    },
+    {
+     "name": "🟢 Server 4 - 🔴 [S2] Kansas City Chiefs vs New England Patriots",
+     "server": "Server 4",
+     "stream_urls": [
+      "https://stream-cdn-box-w3.xr3ed-cdn3.workers.dev/live/Om7bQDss_DiP1cpnZHfBYrFIuceVC6QUUaXAlNehT1qjmdVKKRUP1JcQMXevrkdIWZdMA3DGeslB9-FFFzBisDBp2T5rKwKR2io_6wM2Y60l.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w3.xr3ed-cdn3.workers.dev/live/Om7bQDss_DiP1cpnZHfBYrFIuceVC6QUUaXAlNehT1qjmdVKKRUP1JcQMXevrkdIWZdMA3DGeslB9-FFFzBisDBp2T5rKwKR2io_6wM2Y60l.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "🔴 Live Event",
+     "source": "xr3ed"
+    }
+   ]
+  },
+  {
+   "title": "Vancouver Canucks vs Utah Mammoth",
+   "idEvent": "xr3ed-412f74049606",
+   "team1": "Vancouver Canucks",
+   "team2": "Utah Mammoth",
+   "league": "Live Event",
+   "sport_name": "Ice Hockey",
+   "dateEvent": "2026-12-22",
+   "startTime": "2026-12-22T18:31:02",
+   "eventInfo": {
+    "league": "Live Event",
+    "startTime": "2026-12-22T18:31:02"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟢 Server 1 - 🔴 [S1] Vancouver Canucks vs Utah Mammoth",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://stream-cdn-box-w6.xr3ed-cdn6.workers.dev/live/GanQBKqYyrsNy_8Idi445o2QdDtM3Bato0C8OD5GopOSljldk3fIzj33.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w6.xr3ed-cdn6.workers.dev/live/GanQBKqYyrsNy_8Idi445o2QdDtM3Bato0C8OD5GopOSljldk3fIzj33.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "🔴 Live Event",
+     "source": "xr3ed"
+    },
+    {
+     "name": "🟢 Server 2 - 🔴 [S2] Vancouver Canucks vs Utah Mammoth",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://stream-cdn-box-w7.xr3ed-cdn7.workers.dev/live/P3eRCRhF3flsWhcoE0OEzgWQO1JGVy5fraAdbZ9hhCSiOl72uj7Xb8hChKDXSPuYk4V_9jMCXA.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w7.xr3ed-cdn7.workers.dev/live/P3eRCRhF3flsWhcoE0OEzgWQO1JGVy5fraAdbZ9hhCSiOl72uj7Xb8hChKDXSPuYk4V_9jMCXA.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "🔴 Live Event",
+     "source": "xr3ed"
+    }
+   ]
+  },
+  {
+   "title": "Vegas Golden Knights vs Carolina Hurricanes",
+   "idEvent": "xr3ed-43171301db05",
+   "team1": "Vegas Golden Knights",
+   "team2": "Carolina Hurricanes",
+   "league": "Live Event",
+   "sport_name": "Ice Hockey",
+   "dateEvent": "2026-12-22",
+   "startTime": "2026-12-22T18:31:02",
+   "eventInfo": {
+    "league": "Live Event",
+    "startTime": "2026-12-22T18:31:02"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟢 Server 1 - 🔴 [S1] Vegas Golden Knights vs Carolina Hurricanes",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://stream-cdn-box-w4.xr3ed-cdn4.workers.dev/live/z9G1ZFzc5XSr3xCXaJbmu5Ks_5dgoW2WBpVb3rtEGElcDum6TR8ZCHY6.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w4.xr3ed-cdn4.workers.dev/live/z9G1ZFzc5XSr3xCXaJbmu5Ks_5dgoW2WBpVb3rtEGElcDum6TR8ZCHY6.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "🔴 Live Event",
+     "source": "xr3ed"
+    },
+    {
+     "name": "🟢 Server 2 - 🔴 [S2] Vegas Golden Knights vs Carolina Hurricanes",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://stream-cdn-box-w5.xr3ed-cdn5.workers.dev/live/0HZWL5a54cq69dg-iwQPZHM7LvcfbNqqa46gh0L6hfcxAp7yHmCHYBBhW8OxaM5lT2ys6gud3w.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w5.xr3ed-cdn5.workers.dev/live/0HZWL5a54cq69dg-iwQPZHM7LvcfbNqqa46gh0L6hfcxAp7yHmCHYBBhW8OxaM5lT2ys6gud3w.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source_group": "🔴 Live Event",
+     "source": "xr3ed"
     }
    ]
   },
@@ -2704,10 +1349,10 @@
      "name": "🔵 Server 1 - 19:00 - 22/12 - BANGKOK UNITED VS SINGHA CHIANGRAI UNITED - HD RAVEN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001797891590-0-0-f25e62d58607002a37a4915361a408aa"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001797913187-0-0-cfb0f7dbacf728333880be18cea5d440"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001797891590-0-0-f25e62d58607002a37a4915361a408aa": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001797913187-0-0-cfb0f7dbacf728333880be18cea5d440": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -2771,10 +1416,10 @@
      "name": "🔵 Server 2 - 19:00 - 22/12 - PERSEBAYA VS PERSIK KEDIRI - HD ASTRA",
      "server": "Server 2",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001797891823-0-0-2c411534d984e827298ea0ce26fd435e"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001797913438-0-0-e40b04192b3dfdae245ca3ff2b9eaf60"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001797891823-0-0-2c411534d984e827298ea0ce26fd435e": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001797913438-0-0-e40b04192b3dfdae245ca3ff2b9eaf60": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -2809,7 +1454,7 @@
      "server": "Server 1",
      "source": "dopamine",
      "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4474827.m3u8?pt=1af32e624a34a6d42bcf6281&exp=1797908450"
+      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4474827.m3u8?pt=dc31b71af1a964c11ee50b2d&exp=1797926459"
      ],
      "stream_headers": {},
      "verified": null
@@ -2841,7 +1486,7 @@
      "server": "Server 1",
      "source": "dopamine",
      "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4474824.m3u8?pt=04cdcc58cb34490be2d0a981&exp=1797908450"
+      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4474824.m3u8?pt=38f29cc71b7239dc09682921&exp=1797926459"
      ],
      "stream_headers": {},
      "verified": null
@@ -2867,14 +1512,14 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "🔵 Server 1 - 19:15 - 22/12 - AL ZULFI VS AL OKHDOOD - HD LOGAN",
+     "name": "🔵 Server 1 - 19:15 - 22/12 - AL ZULFI VS AL OKHDOOD - HD POLO",
      "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001797891577-0-0-94fc7d578f33a0b26d509160ed445b59"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-10.flv?auth_key=3000001797913172-0-0-3dbfa5d2c902e8c9aaf3e1c06ceb5ad7"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001797891577-0-0-94fc7d578f33a0b26d509160ed445b59": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-10.flv?auth_key=3000001797913172-0-0-3dbfa5d2c902e8c9aaf3e1c06ceb5ad7": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
@@ -2883,14 +1528,14 @@
      "source": "xoilacz"
     },
     {
-     "name": "🔵 Server 2 - 19:15 - 22/12 - AL ZULFI VS AL OKHDOOD - LOGAN",
+     "name": "🔵 Server 2 - 19:15 - 22/12 - AL ZULFI VS AL OKHDOOD - POLO",
      "server": "Server 2",
      "stream_urls": [
-      "https://live1080.nyxelledgepipeline.com/live/channel23.flv"
+      "https://live1080.nyxelledgepipeline.com/live/channel10.flv"
      ],
      "stream_headers": {
-      "https://live1080.nyxelledgepipeline.com/live/channel23.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false",
+      "https://live1080.nyxelledgepipeline.com/live/channel10.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
@@ -2921,10 +1566,10 @@
      "name": "🔵 Server 1 - 19:15 - 22/12 - AL-RAED SFC VS AL-JANDAL - HD OLER",
      "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001797891571-0-0-20893726da14989b0d8eb0be174dbf62"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001797913171-0-0-ed169d32cf2a16e368892c6a85bf3c71"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001797891571-0-0-20893726da14989b0d8eb0be174dbf62": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001797913171-0-0-ed169d32cf2a16e368892c6a85bf3c71": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -2972,10 +1617,10 @@
      "name": "🔵 19:45 - 22/12 - SAMAIL VS OMAN CLUB - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=e2a19845682be3731ec24448bd3dc3e9&wsABSTime=1797935043"
+      "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=13be6d98311ade890d62ab20e7810206&wsABSTime=1797956662"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=e2a19845682be3731ec24448bd3dc3e9&wsABSTime=1797935043": {
+      "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=13be6d98311ade890d62ab20e7810206&wsABSTime=1797956662": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3006,10 +1651,10 @@
      "name": "🔵 20:00 - 22/12 - BOLTON WANDERERS U21 VS WIGAN ATHLETIC U21 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=90b671e11d150a79aa92aa6511408ec0&wsABSTime=1797934801"
+      "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=a7b87c9892c2dd8c45930aeeb850c742&wsABSTime=1797956406"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=90b671e11d150a79aa92aa6511408ec0&wsABSTime=1797934801": {
+      "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=a7b87c9892c2dd8c45930aeeb850c742&wsABSTime=1797956406": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3040,10 +1685,10 @@
      "name": "🔵 20:00 - 22/12 - HULL CITY U21 VS HUDDERSFIELD TOWN U21 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=bb18e55ddd3371f301905325d7df43b3&wsABSTime=1797934896"
+      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=1229c829c3843f3f42ac4973f07ec5e1&wsABSTime=1797956499"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=bb18e55ddd3371f301905325d7df43b3&wsABSTime=1797934896": {
+      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=1229c829c3843f3f42ac4973f07ec5e1&wsABSTime=1797956499": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3074,10 +1719,10 @@
      "name": "🔵 20:00 - 22/12 - SHEFFIELD WED U21 VS PETERBOROUGH UNITED U21 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel7.flv?wsSecret=2c09553050198712746ac963013532bd&wsABSTime=1797935059"
+      "https://live1.zelvarmediatransit.com/live/channel7.flv?wsSecret=1b70ef6f7a9b1b8b756f80d0f629d0ee&wsABSTime=1797956676"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel7.flv?wsSecret=2c09553050198712746ac963013532bd&wsABSTime=1797935059": {
+      "https://live1.zelvarmediatransit.com/live/channel7.flv?wsSecret=1b70ef6f7a9b1b8b756f80d0f629d0ee&wsABSTime=1797956676": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3108,10 +1753,10 @@
      "name": "🔵 Server 1 - 20:10 - 22/12 - DHOFAR SCSC VS BAHLA SC - HD XMEN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-13.flv?auth_key=3000001797891649-0-0-8798086b019d5f80b15da6243141df98"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-13.flv?auth_key=3000001797913250-0-0-ff476f5f17c900f4a2bf4c4212295782"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-13.flv?auth_key=3000001797891649-0-0-8798086b019d5f80b15da6243141df98": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-13.flv?auth_key=3000001797913250-0-0-ff476f5f17c900f4a2bf4c4212295782": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3139,6 +1784,39 @@
    ]
   },
   {
+   "title": "India vs Sri Lanka",
+   "idEvent": "xr3ed-78c679d61d83",
+   "team1": "India",
+   "team2": "Sri Lanka",
+   "league": "Upcoming Event",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-22",
+   "startTime": "2026-12-22T20:30:00",
+   "eventInfo": {
+    "league": "Upcoming Event",
+    "startTime": "2026-12-22T20:30:00"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟢 ⏳ 20:30 [S1] India vs Sri Lanka",
+     "server": "⏳ Upcoming Event",
+     "stream_urls": [
+      "https://stream-cdn-box-w3.xr3ed-cdn3.workers.dev/live/ltscNFeFuF2lOlZxCL_s_uJzboZKJYyoAp0rEUhIsBemzRE3D2M0lg.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w3.xr3ed-cdn3.workers.dev/live/ltscNFeFuF2lOlZxCL_s_uJzboZKJYyoAp0rEUhIsBemzRE3D2M0lg.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source": "xr3ed"
+    }
+   ]
+  },
+  {
    "title": "KASIMPASA vs YENI MALATYASPOR",
    "team1": "KASIMPASA",
    "team2": "YENI MALATYASPOR",
@@ -3156,19 +1834,69 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "🔵 20:30 - 22/12 - KASIMPASA VS YENI MALATYASPOR - HD NEMO",
-     "server": "Football",
+     "name": "🔵 Server 1 - 20:30 - 22/12 - KASIMPASA VS YENI MALATYASPOR - HD NEMO",
+     "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-17.flv?auth_key=3000001797891714-0-0-4b39d71b0fd2259b640d113a0e36c6c7"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-17.flv?auth_key=3000001797913318-0-0-b0e53889c096c5517de69db4de89ee6f"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-17.flv?auth_key=3000001797891714-0-0-4b39d71b0fd2259b640d113a0e36c6c7": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-17.flv?auth_key=3000001797913318-0-0-b0e53889c096c5517de69db4de89ee6f": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
      "verified": false,
+     "source_group": "Football",
      "source": "xoilacz"
+    },
+    {
+     "name": "🔵 Server 2 - 20:30 - 22/12 - KASIMPASA VS YENI MALATYASPOR - NEMO",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live1080.nyxelledgepipeline.com/live/channel17.flv"
+     ],
+     "stream_headers": {
+      "https://live1080.nyxelledgepipeline.com/live/channel17.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football",
+     "source": "xoilacz"
+    }
+   ]
+  },
+  {
+   "title": "Kasımpaşa vs Malatya Yeşilyurtspor",
+   "idEvent": "xr3ed-9f570299f83d",
+   "team1": "Kasımpaşa",
+   "team2": "Malatya Yeşilyurtspor",
+   "league": "Upcoming Event",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-22",
+   "startTime": "2026-12-22T20:30:00",
+   "eventInfo": {
+    "league": "Upcoming Event",
+    "startTime": "2026-12-22T20:30:00"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟢 ⏳ 20:30 [S1] Kasımpaşa vs Malatya Yeşilyurtspor",
+     "server": "⏳ Upcoming Event",
+     "stream_urls": [
+      "https://stream-cdn-box-w4.xr3ed-cdn4.workers.dev/live/7VhVHp10u_xCoza2QSo5FBalvfDZgeq33cSbZHoIMKAgJ_MaYW-G8w.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w4.xr3ed-cdn4.workers.dev/live/7VhVHp10u_xCoza2QSo5FBalvfDZgeq33cSbZHoIMKAgJ_MaYW-G8w.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source": "xr3ed"
     }
    ]
   },
@@ -3193,10 +1921,10 @@
      "name": "🔵 Server 1 - 21:00 - 22/12 - FC GOA VS ATK MOHUN BAGAN - HD TONI",
      "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-9.flv?auth_key=3000001797891662-0-0-e1fd3c50403774f2c40e60972b438678"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-9.flv?auth_key=3000001797913262-0-0-874baf5fd452e07a71e201f474ce8b83"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-9.flv?auth_key=3000001797891662-0-0-e1fd3c50403774f2c40e60972b438678": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-9.flv?auth_key=3000001797913262-0-0-874baf5fd452e07a71e201f474ce8b83": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3241,13 +1969,113 @@
    "source": "espn",
    "players": [
     {
-     "name": "🔴 Server 1 - 21:00 - 22/12 - FC GOA VS ATK MOHUN BAGAN - HD TONI",
+     "name": "🔴 Server 1 - Star Sports 1 HD",
      "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-9.flv?auth_key=3000001797891662-0-0-e1fd3c50403774f2c40e60972b438678"
+      "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/9397.ts"
+     ],
+     "verified": true,
+     "source_group": "BDIX Multi-Sport",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 2 - 155.Star Sports 1 Hindi",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://87.117.234.107:1935/live/StarSports1FHD/playlists.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 3 - 156.Star Sports Select 1",
+     "server": "Server 3",
+     "stream_urls": [
+      "http://10.16.100.207:8082/sports/starsports_select1.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 4 - 156.Star Sports Select 1 HD",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://45.249.187.238:8081/hls/new2.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 5 - Star Sports",
+     "server": "Server 5",
+     "stream_urls": [
+      "http://87.117.234.107:1935/live/StarSports1FHD/playlist.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 6 - Star Sports 1 Hindi",
+     "server": "Server 6",
+     "stream_urls": [
+      "https://starsportshindiii.pages.dev/index.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 7 - Star Sports 2",
+     "server": "Server 7",
+     "stream_urls": [
+      "http://tvsen5.aynascope.net/cXPB2LKkErN9/index.m3u8"
+     ],
+     "verified": false,
+     "source_group": "Sports",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 8 - Star Sports 2",
+     "server": "Server 8",
+     "stream_urls": [
+      "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 9 - Star Sports 2",
+     "server": "Server 9",
+     "stream_urls": [
+      "http://103.151.60.162:2122/play/a00v/index.m3u8?hls"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 10 - Star Sports 2",
+     "server": "Server 10",
+     "stream_urls": [
+      "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 11 - 21:00 - 22/12 - FC GOA VS ATK MOHUN BAGAN - HD TONI",
+     "server": "Server 11",
+     "stream_urls": [
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-9.flv?auth_key=3000001797913262-0-0-874baf5fd452e07a71e201f474ce8b83"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-9.flv?auth_key=3000001797891662-0-0-e1fd3c50403774f2c40e60972b438678": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-9.flv?auth_key=3000001797913262-0-0-874baf5fd452e07a71e201f474ce8b83": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3257,8 +2085,8 @@
      "source": "espn"
     },
     {
-     "name": "🔴 Server 2 - 21:00 - 22/12 - FC GOA VS ATK MOHUN BAGAN - TONI",
-     "server": "Server 2",
+     "name": "🔴 Server 12 - 21:00 - 22/12 - FC GOA VS ATK MOHUN BAGAN - TONI",
+     "server": "Server 12",
      "stream_urls": [
       "https://live1080.nyxelledgepipeline.com/live/channel9.flv"
      ],
@@ -3270,106 +2098,6 @@
      },
      "verified": false,
      "source_group": "Football",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 3 - Star Sports 1 Hindi",
-     "server": "Server 3",
-     "stream_urls": [
-      "https://starsportshindiii.pages.dev/index.m3u8"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 4 - Star Sports 2",
-     "server": "Server 4",
-     "stream_urls": [
-      "http://tvsen5.aynascope.net/cXPB2LKkErN9/index.m3u8"
-     ],
-     "verified": false,
-     "source_group": "Sports",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 5 - Star Sports 2",
-     "server": "Server 5",
-     "stream_urls": [
-      "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 6 - Star Sports 2",
-     "server": "Server 6",
-     "stream_urls": [
-      "http://103.151.60.162:2122/play/a00v/index.m3u8?hls"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 7 - Star Sports 2",
-     "server": "Server 7",
-     "stream_urls": [
-      "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 8 - Star Sports 2 Telugu",
-     "server": "Server 8",
-     "stream_urls": [
-      "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 9 - Star Sports 3",
-     "server": "Server 9",
-     "stream_urls": [
-      "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/9.m3u8"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 10 - Star Sports Khel (1080p)",
-     "server": "Server 10",
-     "stream_urls": [
-      "http://103.175.73.12:8080/live/151/151_0.m3u8"
-     ],
-     "verified": false,
-     "source_group": "Sports",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 11 - Star Sports Select 1",
-     "server": "Server 11",
-     "stream_urls": [
-      "http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 12 - Star Sports Select 1",
-     "server": "Server 12",
-     "stream_urls": [
-      "http://103.151.60.162:2122/play/a026/index.m3u8?hls"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport",
      "source": "espn"
     }
    ]
@@ -3395,10 +2123,10 @@
      "name": "🔵 21:00 - 22/12 - MERREIKH AL THAGHER VS AL SHORTA CLUB AL QADARIF - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=2a7afc5e557e2ebef877d5b3f85030b8&wsABSTime=1797934935"
+      "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=968b7395301e15ea6aa88454b483608f&wsABSTime=1797956553"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=2a7afc5e557e2ebef877d5b3f85030b8&wsABSTime=1797934935": {
+      "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=968b7395301e15ea6aa88454b483608f&wsABSTime=1797956553": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3429,10 +2157,10 @@
      "name": "🔵 21:00 - 22/12 - SANTA CLARA U23 VS RIO AVE U23 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=1d20ad69675145a4e80240d92950ad09&wsABSTime=1797935053"
+      "https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=e153294c0d509f1a88defc4482247ac0&wsABSTime=1797956669"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=1d20ad69675145a4e80240d92950ad09&wsABSTime=1797935053": {
+      "https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=e153294c0d509f1a88defc4482247ac0&wsABSTime=1797956669": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3463,10 +2191,10 @@
      "name": "🔵 Server 1 - 22:00 - 22/12 - ABOU QIR FERTILIZERS SC VS WADI DEGLA SC - HD TOM",
      "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001797891563-0-0-fec3cc5e0dd20bbec6d0e2d4d6362acc"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001797913157-0-0-173cf31771adae730833c98da5d2dd22"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001797891563-0-0-fec3cc5e0dd20bbec6d0e2d4d6362acc": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001797913157-0-0-173cf31771adae730833c98da5d2dd22": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3514,10 +2242,10 @@
      "name": "🔵 Server 1 - 22:00 - 22/12 - ADANA 01 FK VS AMEDSPOR - HD JEAN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001797891570-0-0-3e0a5ad1856d44ae970bd9765f4e4a0f"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001797913163-0-0-efbb54a1862632236578cd37ba8bfdc8"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001797891570-0-0-3e0a5ad1856d44ae970bd9765f4e4a0f": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001797913163-0-0-efbb54a1862632236578cd37ba8bfdc8": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3545,53 +2273,68 @@
    ]
   },
   {
-   "title": "ASYUT PETROLEUM vs ENPPI",
-   "team1": "ASYUT PETROLEUM",
-   "team2": "ENPPI",
-   "league": "",
+   "title": "Adana 01 vs Amed",
+   "idEvent": "xr3ed-32c953fbe79e",
+   "team1": "Adana 01",
+   "team2": "Amed",
+   "league": "Upcoming Event",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-22",
    "startTime": "2026-12-22T22:00:00",
    "eventInfo": {
-    "league": "",
+    "league": "Upcoming Event",
     "startTime": "2026-12-22T22:00:00"
    },
-   "idEvent": "xoilacz-ab2145a48f4f",
    "url": "",
    "status": "ready",
-   "source": "xoilacz",
+   "source": "xr3ed",
+   "stream_locked": true,
    "players": [
     {
-     "name": "🔵 Server 1 - 22:00 - 22/12 - ASYUT PETROLEUM VS ENPPI - FELIX",
-     "server": "Server 1",
+     "name": "🟢 ⏳ 22:00 [S1] Adana 01 vs Amed",
+     "server": "⏳ Upcoming Event",
      "stream_urls": [
-      "https://live1080.nyxelledgepipeline.com/live/channel24.flv"
+      "https://stream-cdn-box-w6.xr3ed-cdn6.workers.dev/live/0urocj3i89ziVeQNSpY6k2cndSri7RsXXotKxuLJiW3Gj3hWGl99Gg.m3u8"
      ],
      "stream_headers": {
-      "https://live1080.nyxelledgepipeline.com/live/channel24.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      "https://stream-cdn-box-w6.xr3ed-cdn6.workers.dev/live/0urocj3i89ziVeQNSpY6k2cndSri7RsXXotKxuLJiW3Gj3hWGl99Gg.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
       }
      },
-     "verified": false,
-     "source_group": "Football",
-     "source": "xoilacz"
-    },
+     "source": "xr3ed"
+    }
+   ]
+  },
+  {
+   "title": "Asyut Petroleum vs ENPPI",
+   "idEvent": "xr3ed-08dd82a1c832",
+   "team1": "Asyut Petroleum",
+   "team2": "ENPPI",
+   "league": "Upcoming Event",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-22",
+   "startTime": "2026-12-22T22:00:00",
+   "eventInfo": {
+    "league": "Upcoming Event",
+    "startTime": "2026-12-22T22:00:00"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
     {
-     "name": "🔵 Server 2 - 22:00 - 22/12 - ASYUT PETROLEUM VS ENPPI - HD FELIX",
-     "server": "Server 2",
+     "name": "🟢 ⏳ 22:00 [S1] Asyut Petroleum vs ENPPI",
+     "server": "⏳ Upcoming Event",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-24.flv?auth_key=3000001797891579-0-0-48f6bf13d6510cac61cb89a6ef8ef045"
+      "https://stream-cdn-box-w5.xr3ed-cdn5.workers.dev/live/v0N7zeZbxny7wCbtGosuhXBAQm125YWQBGkkZN_8dRbl5Wu3c1CTUw.m3u8"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-24.flv?auth_key=3000001797891579-0-0-48f6bf13d6510cac61cb89a6ef8ef045": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      "https://stream-cdn-box-w5.xr3ed-cdn5.workers.dev/live/v0N7zeZbxny7wCbtGosuhXBAQm125YWQBGkkZN_8dRbl5Wu3c1CTUw.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
       }
      },
-     "verified": false,
-     "source_group": "Football",
-     "source": "xoilacz"
+     "source": "xr3ed"
     }
    ]
   },
@@ -3616,10 +2359,10 @@
      "name": "🔵 22:00 - 22/12 - ESTORIL U23 VS VIZELA U23 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=b76603f073f9ce76bb0859284be146e7&wsABSTime=1797934850"
+      "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=f1bc14a5defc7226be6e4dcf466ca5d3&wsABSTime=1797956450"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=b76603f073f9ce76bb0859284be146e7&wsABSTime=1797934850": {
+      "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=f1bc14a5defc7226be6e4dcf466ca5d3&wsABSTime=1797956450": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3650,10 +2393,10 @@
      "name": "🔵 22:00 - 22/12 - FAMALICAO U23 VS ACADEMICO VISEU U23 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=bf13d133a3813243519387e871df6759&wsABSTime=1797934850"
+      "https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=d42a9b2df2119c087798233e9a9754ef&wsABSTime=1797956452"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=bf13d133a3813243519387e871df6759&wsABSTime=1797934850": {
+      "https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=d42a9b2df2119c087798233e9a9754ef&wsABSTime=1797956452": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3684,10 +2427,10 @@
      "name": "🔵 22:00 - 22/12 - FELGUEIRAS U23 VS SPORTING CP U23 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=8fe10ad1445ed42883c28b01bfe5b29a&wsABSTime=1797934859"
+      "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=1984af0eee69b91b28c3a85ad7bd25bc&wsABSTime=1797956459"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=8fe10ad1445ed42883c28b01bfe5b29a&wsABSTime=1797934859": {
+      "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=1984af0eee69b91b28c3a85ad7bd25bc&wsABSTime=1797956459": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3718,10 +2461,10 @@
      "name": "🔵 22:00 - 22/12 - GIL VICENTE U23 VS BENFICA U23 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=04d695d75fe308e392ef0b89d8b409aa&wsABSTime=1797934879"
+      "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=33405494c86468f20cf3f88949756a40&wsABSTime=1797956481"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=04d695d75fe308e392ef0b89d8b409aa&wsABSTime=1797934879": {
+      "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=33405494c86468f20cf3f88949756a40&wsABSTime=1797956481": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3752,10 +2495,10 @@
      "name": "🔵 22:00 - 22/12 - MOREIRENSE U23 VS UNIAO LEIRIA U23 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=ffcc07630dfb9d048f18b0c4e35c9df0&wsABSTime=1797934949"
+      "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=439e796c5fa604081706f3a41a2eabf5&wsABSTime=1797956568"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=ffcc07630dfb9d048f18b0c4e35c9df0&wsABSTime=1797934949": {
+      "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=439e796c5fa604081706f3a41a2eabf5&wsABSTime=1797956568": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3802,10 +2545,10 @@
      "name": "🔵 Server 2 - 22:00 - 22/12 - SUMGAYIT FK VS FK KAPAZ GANCA - HD BEE",
      "server": "Server 2",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-8.flv?auth_key=3000001797891880-0-0-7709d126c52ea647754796b3ff70dc66"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-8.flv?auth_key=3000001797913500-0-0-04f5e81d992b8bfe4e153f88b1e15ee9"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-8.flv?auth_key=3000001797891880-0-0-7709d126c52ea647754796b3ff70dc66": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-8.flv?auth_key=3000001797913500-0-0-04f5e81d992b8bfe4e153f88b1e15ee9": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3837,10 +2580,10 @@
      "name": "🔵 22:00 - 22/12 - TORREENSE U23 VS MARITIMO U23 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=079d490ef99a2e81f656f11fe8df5ed4&wsABSTime=1797935084"
+      "https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=57418a5d4bd4e6cc55d0fb952e900aab&wsABSTime=1797956713"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=079d490ef99a2e81f656f11fe8df5ed4&wsABSTime=1797935084": {
+      "https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=57418a5d4bd4e6cc55d0fb952e900aab&wsABSTime=1797956713": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3868,14 +2611,14 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "🔵 Server 1 - 22:25 - 22/12 - JEDDAH SPORTS CLUB VS AL-ANWAR CLUB - HD POLO",
+     "name": "🔵 Server 1 - 22:25 - 22/12 - JEDDAH SPORTS CLUB VS AL-ANWAR CLUB - HD LOGAN",
      "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-10.flv?auth_key=3000001797891708-0-0-67c819cf0ed2486b92efc18fd37fd9fb"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001797913315-0-0-b4fbec4938a700c9652b8172bd004088"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-10.flv?auth_key=3000001797891708-0-0-67c819cf0ed2486b92efc18fd37fd9fb": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001797913315-0-0-b4fbec4938a700c9652b8172bd004088": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
@@ -3884,14 +2627,14 @@
      "source": "xoilacz"
     },
     {
-     "name": "🔵 Server 2 - 22:25 - 22/12 - JEDDAH SPORTS CLUB VS AL-ANWAR CLUB - POLO",
+     "name": "🔵 Server 2 - 22:25 - 22/12 - JEDDAH SPORTS CLUB VS AL-ANWAR CLUB - LOGAN",
      "server": "Server 2",
      "stream_urls": [
-      "https://live1080.nyxelledgepipeline.com/live/channel10.flv"
+      "https://live1080.nyxelledgepipeline.com/live/channel23.flv"
      ],
      "stream_headers": {
-      "https://live1080.nyxelledgepipeline.com/live/channel10.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
+      "https://live1080.nyxelledgepipeline.com/live/channel23.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
@@ -3922,10 +2665,10 @@
      "name": "🔵 22:30 - 22/12 - AL-MSNAA VS AL SEEB SC - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=5bd95de316be75748097614911d9409e&wsABSTime=1797934765"
+      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=cd2a19da5c3600491887a9a83ce80e6e&wsABSTime=1797956362"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=5bd95de316be75748097614911d9409e&wsABSTime=1797934765": {
+      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=cd2a19da5c3600491887a9a83ce80e6e&wsABSTime=1797956362": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -3956,16 +2699,214 @@
      "name": "🔵 22:30 - 22/12 - BASAKSEHIR FK VS BURSASPOR - HD KEN",
      "server": "Football",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-18.flv?auth_key=3000001797891597-0-0-e27f4f47deb0dd9c60b7e03a85da6b05"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-18.flv?auth_key=3000001797913195-0-0-77dc7664dfd806f9e122c94050505a56"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-18.flv?auth_key=3000001797891597-0-0-e27f4f47deb0dd9c60b7e03a85da6b05": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-18.flv?auth_key=3000001797913195-0-0-77dc7664dfd806f9e122c94050505a56": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
      "verified": false,
      "source": "xoilacz"
+    }
+   ]
+  },
+  {
+   "title": "İstanbul Başakşehir vs Bursaspor",
+   "idEvent": "xr3ed-56866d724895",
+   "team1": "İstanbul Başakşehir",
+   "team2": "Bursaspor",
+   "league": "Upcoming Event",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-22",
+   "startTime": "2026-12-22T22:30:00",
+   "eventInfo": {
+    "league": "Upcoming Event",
+    "startTime": "2026-12-22T22:30:00"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟢 ⏳ 22:30 [S1] İstanbul Başakşehir vs Bursaspor",
+     "server": "⏳ Upcoming Event",
+     "stream_urls": [
+      "https://stream-cdn-box-w7.xr3ed-cdn7.workers.dev/live/JDkQfb3CH0RDd2suuqyXQxFUdEpN1UgzgmBpYLTr9LSgCCZxd7CJoA.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w7.xr3ed-cdn7.workers.dev/live/JDkQfb3CH0RDd2suuqyXQxFUdEpN1UgzgmBpYLTr9LSgCCZxd7CJoA.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source": "xr3ed"
+    }
+   ]
+  },
+  {
+   "title": "Bahçeşehir Koleji SK vs KK Bosna Royal",
+   "idEvent": "xr3ed-e7be8cf52170",
+   "team1": "Bahçeşehir Koleji SK",
+   "team2": "KK Bosna Royal",
+   "league": "Upcoming Event",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-22",
+   "startTime": "2026-12-22T23:00:00",
+   "eventInfo": {
+    "league": "Upcoming Event",
+    "startTime": "2026-12-22T23:00:00"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟢 ⏳ 23:00 [S1] Bahçeşehir Koleji SK vs KK Bosna Royal",
+     "server": "⏳ Upcoming Event",
+     "stream_urls": [
+      "https://stream-cdn-box-w9.xr3ed-cdn9.workers.dev/live/5ha1WtFdLRQEdVdVXV5z9tOtKtWN0PMc3a4gM6O-KQqGI_5RPY9LKw.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w9.xr3ed-cdn9.workers.dev/live/5ha1WtFdLRQEdVdVXV5z9tOtKtWN0PMc3a4gM6O-KQqGI_5RPY9LKw.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source": "xr3ed"
+    }
+   ]
+  },
+  {
+   "title": "PBC CSKA Moscow vs BC Samara",
+   "idEvent": "xr3ed-5eef8e7886d4",
+   "team1": "PBC CSKA Moscow",
+   "team2": "BC Samara",
+   "league": "Upcoming Event",
+   "sport_name": "Basketball",
+   "dateEvent": "2026-12-22",
+   "startTime": "2026-12-22T23:00:00",
+   "eventInfo": {
+    "league": "Upcoming Event",
+    "startTime": "2026-12-22T23:00:00"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟢 ⏳ 23:00 [S1] PBC CSKA Moscow vs BC Samara",
+     "server": "⏳ Upcoming Event",
+     "stream_urls": [
+      "https://stream-cdn-box-w8.xr3ed-cdn8.workers.dev/live/Obdojqg9QpAeFDzCYZ8JujsdPeeG24JMuVE2O_RIHJpQQAsFTzcYLQ.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w8.xr3ed-cdn8.workers.dev/live/Obdojqg9QpAeFDzCYZ8JujsdPeeG24JMuVE2O_RIHJpQQAsFTzcYLQ.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source": "xr3ed"
+    }
+   ]
+  },
+  {
+   "title": "Wisconsin Herd vs Salt Lake City Stars",
+   "idEvent": "xr3ed-7b05e6223987",
+   "team1": "Wisconsin Herd",
+   "team2": "Salt Lake City Stars",
+   "league": "Upcoming Event",
+   "sport_name": "Ice Hockey",
+   "dateEvent": "2026-12-22",
+   "startTime": "2026-12-22T23:00:00",
+   "eventInfo": {
+    "league": "Upcoming Event",
+    "startTime": "2026-12-22T23:00:00"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟢 ⏳ 23:00 [S1] Wisconsin Herd vs Salt Lake City Stars",
+     "server": "⏳ Upcoming Event",
+     "stream_urls": [
+      "https://stream-cdn-box-w10.xr3ed-cdn10.workers.dev/live/iC-9r7AcsO1iwmJwiNFuJpqngQxMGteUx8wzzyuf-SWOBw9fruCYYQ.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w10.xr3ed-cdn10.workers.dev/live/iC-9r7AcsO1iwmJwiNFuJpqngQxMGteUx8wzzyuf-SWOBw9fruCYYQ.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source": "xr3ed"
+    }
+   ]
+  },
+  {
+   "title": "BC Zenit Saint Petersburg vs Dynamo Vladivostok",
+   "idEvent": "xr3ed-8848df8539f2",
+   "team1": "BC Zenit Saint Petersburg",
+   "team2": "Dynamo Vladivostok",
+   "league": "Upcoming Event",
+   "sport_name": "Basketball",
+   "dateEvent": "2026-12-22",
+   "startTime": "2026-12-22T23:30:00",
+   "eventInfo": {
+    "league": "Upcoming Event",
+    "startTime": "2026-12-22T23:30:00"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟢 ⏳ 23:30 [S1] BC Zenit Saint Petersburg vs Dynamo Vladivostok",
+     "server": "⏳ Upcoming Event",
+     "stream_urls": [
+      "https://stream-cdn-box-w2.xr3ed-cdn.workers.dev/live/GcOLCluNT60YS61PzDgWAbxPrQEC8Za2Mf5RS8qquoBQlOf4J2pvTQ.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w2.xr3ed-cdn.workers.dev/live/GcOLCluNT60YS61PzDgWAbxPrQEC8Za2Mf5RS8qquoBQlOf4J2pvTQ.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source": "xr3ed"
+    }
+   ]
+  },
+  {
+   "title": "Sluneta Ústí nad Labem vs BK Hradec Králové",
+   "idEvent": "xr3ed-0c8763a09283",
+   "team1": "Sluneta Ústí nad Labem",
+   "team2": "BK Hradec Králové",
+   "league": "Upcoming Event",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-22",
+   "startTime": "2026-12-22T23:30:00",
+   "eventInfo": {
+    "league": "Upcoming Event",
+    "startTime": "2026-12-22T23:30:00"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "xr3ed",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟢 ⏳ 23:30 [S1] Sluneta Ústí nad Labem vs BK Hradec Králové",
+     "server": "⏳ Upcoming Event",
+     "stream_urls": [
+      "https://stream-cdn-box-w1.xr3ed-edge.workers.dev/live/dSC2hllrnR09MeBck5bhUIo1iwf6m3KCLBTuh7-1m1k2l8_kOWnEvQ.m3u8"
+     ],
+     "stream_headers": {
+      "https://stream-cdn-box-w1.xr3ed-edge.workers.dev/live/dSC2hllrnR09MeBck5bhUIo1iwf6m3KCLBTuh7-1m1k2l8_kOWnEvQ.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+      }
+     },
+     "source": "xr3ed"
     }
    ]
   },
@@ -3990,10 +2931,10 @@
      "name": "🔵 00:30 - 23/12 - FENERBAHCE VS ERZINCANSPOR - HD FILIP",
      "server": "Football",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001797891669-0-0-f3f47c35eecfdea039e1c8527af0ca1c"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001797913266-0-0-750f98185c2818df13a0cdbe56e07cff"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001797891669-0-0-f3f47c35eecfdea039e1c8527af0ca1c": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001797913266-0-0-750f98185c2818df13a0cdbe56e07cff": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4024,10 +2965,10 @@
      "name": "🔵 00:30 - 23/12 - ORLANDO PIRATES VS POLOKWANE CITY FC - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=5dec603ff0aa3628f94cd70d85fa7558&wsABSTime=1797935011"
+      "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=085d666561e44d3b6982a6455d00d8f2&wsABSTime=1797956629"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=5dec603ff0aa3628f94cd70d85fa7558&wsABSTime=1797935011": {
+      "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=085d666561e44d3b6982a6455d00d8f2&wsABSTime=1797956629": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4055,18 +2996,35 @@
    "source": "xoilacz",
    "players": [
     {
-     "name": "🔵 01:00 - 23/12 - BANK EL AHLY VS OLYMPIC EL QANAL - HD MIKE",
-     "server": "Football",
+     "name": "🔵 Server 1 - 01:00 - 23/12 - BANK EL AHLY VS OLYMPIC EL QANAL - HD MIKE",
+     "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-3.flv?auth_key=3000001797891590-0-0-39fa55b907808dcc7322eef4e8f13b78"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-3.flv?auth_key=3000001797913189-0-0-1423769673182c88fee8fb4b331fa88f"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-3.flv?auth_key=3000001797891590-0-0-39fa55b907808dcc7322eef4e8f13b78": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-3.flv?auth_key=3000001797913189-0-0-1423769673182c88fee8fb4b331fa88f": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-3/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
      "verified": false,
+     "source_group": "Football",
+     "source": "xoilacz"
+    },
+    {
+     "name": "🔵 Server 2 - 01:00 - 23/12 - BANK EL AHLY VS OLYMPIC EL QANAL - MIKE",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://live1080.nyxelledgepipeline.com/live/channel3.flv"
+     ],
+     "stream_headers": {
+      "https://live1080.nyxelledgepipeline.com/live/channel3.flv": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel3/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source_group": "Football",
      "source": "xoilacz"
     }
    ]
@@ -4092,10 +3050,10 @@
      "name": "🔵 01:00 - 23/12 - GHAZL EL MAHALLAH VS ARAB CONTRACTORS - HD RIO",
      "server": "Football",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001797891682-0-0-81d90c4c4abd0b2e321e26d655cb6918"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001797913285-0-0-10713ed1a78719dcf463dd7a9e3aa435"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001797891682-0-0-81d90c4c4abd0b2e321e26d655cb6918": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001797913285-0-0-10713ed1a78719dcf463dd7a9e3aa435": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4126,10 +3084,10 @@
      "name": "🔵 01:00 - 23/12 - PORTO B VS SPORTING CP B - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=e6dad29b9d7381b16cc34b3b971f0ce2&wsABSTime=1797935026"
+      "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=da043a3d4aefc59c66f4cbb63429776d&wsABSTime=1797956643"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=e6dad29b9d7381b16cc34b3b971f0ce2&wsABSTime=1797935026": {
+      "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=da043a3d4aefc59c66f4cbb63429776d&wsABSTime=1797956643": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4160,10 +3118,10 @@
      "name": "⚫ 01:00 - 23/12 - PORTO B VS SPORTING CP B - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=e6dad29b9d7381b16cc34b3b971f0ce2&wsABSTime=1797935026"
+      "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=da043a3d4aefc59c66f4cbb63429776d&wsABSTime=1797956643"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=e6dad29b9d7381b16cc34b3b971f0ce2&wsABSTime=1797935026": {
+      "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=da043a3d4aefc59c66f4cbb63429776d&wsABSTime=1797956643": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4307,10 +3265,10 @@
      "name": "🔴 Server 10 - 01:45 - 23/12 - SPORTING BRAGA VS VISEU - HD BRADY",
      "server": "Server 10",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001797891873-0-0-5dfc403fa00b5d59d13f652b2e2bc62b"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001797913491-0-0-f7c7da7862bddf55f7047b7c0a4bc722"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001797891873-0-0-5dfc403fa00b5d59d13f652b2e2bc62b": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001797913491-0-0-f7c7da7862bddf55f7047b7c0a4bc722": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4358,10 +3316,10 @@
      "name": "🔵 Server 2 - 01:45 - 23/12 - SPORTING BRAGA VS VISEU - HD BRADY",
      "server": "Server 2",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001797891873-0-0-5dfc403fa00b5d59d13f652b2e2bc62b"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001797913491-0-0-f7c7da7862bddf55f7047b7c0a4bc722"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001797891873-0-0-5dfc403fa00b5d59d13f652b2e2bc62b": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001797913491-0-0-f7c7da7862bddf55f7047b7c0a4bc722": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4396,7 +3354,7 @@
      "server": "Server 1",
      "source": "dopamine",
      "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433832.m3u8?pt=4d600fc5b535676e95d984cc&exp=1797908450"
+      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433832.m3u8?pt=e5acf31e44f36d2bed418256&exp=1797926459"
      ],
      "stream_headers": {},
      "verified": null
@@ -4425,10 +3383,10 @@
      "name": "🔵 02:00 - 23/12 - BARNET VS LEICESTER CITY - HD HIRO",
      "server": "Football",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001797891593-0-0-e1d65a2687a4bd9028073f3c1bd53713"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001797913193-0-0-5b7cf7e6333c0e6ad9ce62808be2bfc9"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001797891593-0-0-e1d65a2687a4bd9028073f3c1bd53713": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001797913193-0-0-5b7cf7e6333c0e6ad9ce62808be2bfc9": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4459,10 +3417,10 @@
      "name": "🔵 02:00 - 23/12 - CHARLTON ATHLETIC U21 VS STOKE CITY U21 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel7.flv?wsSecret=41c8161b9f5e0853ae0e38b09fe794af&wsABSTime=1797934824"
+      "https://live1.zelvarmediatransit.com/live/channel7.flv?wsSecret=253f41d98501c51f27fe70fd815542f3&wsABSTime=1797956427"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel7.flv?wsSecret=41c8161b9f5e0853ae0e38b09fe794af&wsABSTime=1797934824": {
+      "https://live1.zelvarmediatransit.com/live/channel7.flv?wsSecret=253f41d98501c51f27fe70fd815542f3&wsABSTime=1797956427": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4523,10 +3481,10 @@
      "name": "🔵 Server 4 - 02:00 - 23/12 - LUTON TOWN VS CRYSTAL PALACE U21 - HD 1",
      "server": "Server 4",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=fb5ffac10f305c2911bf94d5f5558fa3&wsABSTime=1797934918"
+      "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=b3b58cb7de978c6f194a94c6d66087b5&wsABSTime=1797956534"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=fb5ffac10f305c2911bf94d5f5558fa3&wsABSTime=1797934918": {
+      "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=b3b58cb7de978c6f194a94c6d66087b5&wsABSTime=1797956534": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4558,10 +3516,10 @@
      "name": "🔵 02:00 - 23/12 - NOTTS COUNTY VS BLACKPOOL - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=b6819405d3e34c7471601e9f1066b204&wsABSTime=1797934973"
+      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=f44fcb80f085f362ed682e23ef35b672&wsABSTime=1797956595"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=b6819405d3e34c7471601e9f1066b204&wsABSTime=1797934973": {
+      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=f44fcb80f085f362ed682e23ef35b672&wsABSTime=1797956595": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4592,10 +3550,10 @@
      "name": "🔵 02:00 - 23/12 - WYCOMBE WANDERERS VS ARSENAL U21 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=6a9e082b8dc9758fa6703582251e53c5&wsABSTime=1797935108"
+      "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=ec237f02c02f7c682f01049c1fb1db08&wsABSTime=1797956737"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=6a9e082b8dc9758fa6703582251e53c5&wsABSTime=1797935108": {
+      "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=ec237f02c02f7c682f01049c1fb1db08&wsABSTime=1797956737": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4643,10 +3601,10 @@
      "name": "🔵 02:45 - 23/12 - MANSFIELD TOWN VS LEYTON ORIENT - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=3c93004d956f744feabf3b4be142efdf&wsABSTime=1797934929"
+      "https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=4f7abcdc90a55ff585ea27a9886466f9&wsABSTime=1797956546"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=3c93004d956f744feabf3b4be142efdf&wsABSTime=1797934929": {
+      "https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=4f7abcdc90a55ff585ea27a9886466f9&wsABSTime=1797956546": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4677,10 +3635,10 @@
      "name": "🔵 02:45 - 23/12 - TAUNTON TOWN VS FROME TOWN - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=6d74f0ede4d8a6109b9ba2ce2eae2616&wsABSTime=1797935078"
+      "https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=3b780fb76ff6461ca666ac29e8ce288a&wsABSTime=1797956706"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=6d74f0ede4d8a6109b9ba2ce2eae2616&wsABSTime=1797935078": {
+      "https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=3b780fb76ff6461ca666ac29e8ce288a&wsABSTime=1797956706": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4711,10 +3669,10 @@
      "name": "🔵 Server 1 - 03:00 - 23/12 - INTER MILAN VS LAZIO - FULL HD NICK",
      "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001797891704-0-0-5eacd1755c48795ef02e770e4f928b4e"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001797913307-0-0-cc5b3614b97f61161698d3bfecd608b1"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001797891704-0-0-5eacd1755c48795ef02e770e4f928b4e": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001797913307-0-0-cc5b3614b97f61161698d3bfecd608b1": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4727,10 +3685,10 @@
      "name": "🔵 Server 2 - 03:00 - 23/12 - INTER MILAN VS LAZIO - MAX",
      "server": "Server 2",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001797891703-0-0-12a0488735151975469d7513c9d0e54f"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001797913306-0-0-45ec0e99ed0fb246fcd2157ad2e6eede"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001797891703-0-0-12a0488735151975469d7513c9d0e54f": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001797913306-0-0-45ec0e99ed0fb246fcd2157ad2e6eede": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4743,10 +3701,10 @@
      "name": "🔵 Server 3 - 03:00 - 23/12 - INTER MILAN VS LAZIO - NICK",
      "server": "Server 3",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=49b08c3f651f5b38b0c91eb89235c0b3&wsABSTime=1797934898"
+      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=79196a3c006e759bb6b41c7cce4564e5&wsABSTime=1797956501"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=49b08c3f651f5b38b0c91eb89235c0b3&wsABSTime=1797934898": {
+      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=79196a3c006e759bb6b41c7cce4564e5&wsABSTime=1797956501": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4778,10 +3736,10 @@
      "name": "🟣 Server 1 - 03:00 - 23/12 - INTER MILAN VS LAZIO - FULL HD NICK",
      "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001797891704-0-0-5eacd1755c48795ef02e770e4f928b4e"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001797913307-0-0-cc5b3614b97f61161698d3bfecd608b1"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001797891704-0-0-5eacd1755c48795ef02e770e4f928b4e": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001797913307-0-0-cc5b3614b97f61161698d3bfecd608b1": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4794,10 +3752,10 @@
      "name": "🟣 Server 2 - 03:00 - 23/12 - INTER MILAN VS LAZIO - MAX",
      "server": "Server 2",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001797891703-0-0-12a0488735151975469d7513c9d0e54f"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001797913306-0-0-45ec0e99ed0fb246fcd2157ad2e6eede"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001797891703-0-0-12a0488735151975469d7513c9d0e54f": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001797913306-0-0-45ec0e99ed0fb246fcd2157ad2e6eede": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4810,10 +3768,10 @@
      "name": "🟣 Server 3 - 03:00 - 23/12 - INTER MILAN VS LAZIO - NICK",
      "server": "Server 3",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=49b08c3f651f5b38b0c91eb89235c0b3&wsABSTime=1797934898"
+      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=79196a3c006e759bb6b41c7cce4564e5&wsABSTime=1797956501"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=49b08c3f651f5b38b0c91eb89235c0b3&wsABSTime=1797934898": {
+      "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=79196a3c006e759bb6b41c7cce4564e5&wsABSTime=1797956501": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4845,10 +3803,10 @@
      "name": "🔵 Server 1 - 03:45 - 23/12 - SPORTING CP VS ESTORIL - HD ZANE",
      "server": "Server 1",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001797891875-0-0-44e77e19fe2580c2a8822b508021b3a1"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001797913493-0-0-4d5e9a935dc3d3cda1290713a09aa861"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001797891875-0-0-44e77e19fe2580c2a8822b508021b3a1": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001797913493-0-0-4d5e9a935dc3d3cda1290713a09aa861": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -4899,7 +3857,7 @@
      "server": "Server 1",
      "source": "dopamine",
      "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433824.m3u8?pt=0a5c9ba11fa9f8585495a611&exp=1797908450"
+      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433824.m3u8?pt=63606e7fc3b4da91deb18f91&exp=1797926459"
      ],
      "stream_headers": {},
      "verified": null
@@ -4955,18 +3913,8 @@
      "source": "anant"
     },
     {
-     "name": "🟠 Server 4 - EXYU: SPORT TV 1",
+     "name": "🟠 Server 4 - ACI Sport TV",
      "server": "Server 4",
-     "stream_urls": [
-      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts"
-     ],
-     "verified": true,
-     "source_group": "EXYU | SPORT VIP",
-     "source": "anant"
-    },
-    {
-     "name": "🟠 Server 5 - ACI Sport TV",
-     "server": "Server 5",
      "stream_urls": [
       "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8"
      ],
@@ -4975,8 +3923,8 @@
      "source": "anant"
     },
     {
-     "name": "🟠 Server 6 - ACI Sport TV",
-     "server": "Server 6",
+     "name": "🟠 Server 5 - ACI Sport TV",
+     "server": "Server 5",
      "stream_urls": [
       "https://astatv.karaa.web.id/api/s/7103.m3u8"
      ],
@@ -4985,8 +3933,8 @@
      "source": "anant"
     },
     {
-     "name": "🟠 Server 7 - AS3 Sport TV (1080p)",
-     "server": "Server 7",
+     "name": "🟠 Server 6 - AS3 Sport TV (1080p)",
+     "server": "Server 6",
      "stream_urls": [
       "https://streamtv.as3sport.online:3394/hybrid/play.m3u8"
      ],
@@ -4995,8 +3943,8 @@
      "source": "anant"
     },
     {
-     "name": "🟠 Server 8 - AVA SPORT TV",
-     "server": "Server 8",
+     "name": "🟠 Server 7 - AVA SPORT TV",
+     "server": "Server 7",
      "stream_urls": [
       "https://andam.uk/ytlive/dang/index.m3u8"
      ],
@@ -5005,8 +3953,8 @@
      "source": "anant"
     },
     {
-     "name": "🟠 Server 9 - DUHOK SPORT TV",
-     "server": "Server 9",
+     "name": "🟠 Server 8 - DUHOK SPORT TV",
+     "server": "Server 8",
      "stream_urls": [
       "http://line.trxdnscloud.ru:80/live/1naebx0n1p/en1cy28eqj/987920.ts"
      ],
@@ -5015,13 +3963,23 @@
      "source": "anant"
     },
     {
+     "name": "🟠 Server 9 - EXYU: SPORT TV 1",
+     "server": "Server 9",
+     "stream_urls": [
+      "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts"
+     ],
+     "verified": false,
+     "source_group": "EXYU | SPORT VIP",
+     "source": "anant"
+    },
+    {
      "name": "🟠 Server 10 - 03:45 - 23/12 - SPORTING CP VS ESTORIL - HD ZANE",
      "server": "Server 10",
      "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001797891875-0-0-44e77e19fe2580c2a8822b508021b3a1"
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001797913493-0-0-4d5e9a935dc3d3cda1290713a09aa861"
      ],
      "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001797891875-0-0-44e77e19fe2580c2a8822b508021b3a1": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001797913493-0-0-4d5e9a935dc3d3cda1290713a09aa861": {
        "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
@@ -5047,7 +4005,249 @@
      "source": "anant"
     }
    ]
+  },
+  {
+   "title": "Washington Wizards vs Toronto Raptors",
+   "idEvent": "dopamine-0e579dd2c2cc",
+   "team1": "Washington Wizards",
+   "team2": "Toronto Raptors",
+   "league": "National Basketball Association",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-23",
+   "startTime": "2026-12-23T07:00:00",
+   "eventInfo": {
+    "league": "National Basketball Association",
+    "startTime": "2026-12-23T07:00:00",
+    "endTime": "2026-12-23T03:00:00"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "dopamine",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟦 Server 1",
+     "server": "Server 1",
+     "source": "dopamine",
+     "stream_urls": [
+      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2309299.m3u8?pt=8d5e34582c43b1e33880992a&exp=1797926459"
+     ],
+     "stream_headers": {},
+     "verified": null
+    }
+   ],
+   "logo": "https://server.dopaminetv.my.id/logo/NBA.png"
+  },
+  {
+   "title": "Oklahoma City Thunder vs Detroit Pistons",
+   "idEvent": "dopamine-ebc92b00dfe3",
+   "team1": "Oklahoma City Thunder",
+   "team2": "Detroit Pistons",
+   "league": "National Basketball Association",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-23",
+   "startTime": "2026-12-23T08:00:00",
+   "eventInfo": {
+    "league": "National Basketball Association",
+    "startTime": "2026-12-23T08:00:00",
+    "endTime": "2026-12-23T04:00:00"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "dopamine",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟦 Server 1",
+     "server": "Server 1",
+     "source": "dopamine",
+     "stream_urls": [
+      "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2309323.m3u8?pt=1085a44efdfc8b55b32805b6&exp=1797926459"
+     ],
+     "stream_headers": {},
+     "verified": null
+    }
+   ],
+   "logo": "https://server.dopaminetv.my.id/logo/NBA.png"
+  },
+  {
+   "title": "América vs Monterrey",
+   "team1": "América",
+   "team2": "Monterrey",
+   "league": "Liga MX Femenil",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-23",
+   "startTime": "2026-12-23T09:00:00",
+   "eventInfo": {
+    "league": "Liga MX Femenil",
+    "startTime": "2026-12-23T09:00:00"
+   },
+   "idEvent": "ontv-bffd5a31ac6c",
+   "url": "",
+   "status": "ready",
+   "source": "ontv",
+   "players": [
+    {
+     "name": "🟣 Server 1 - ViX Lo Mejor de Liga MX",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://jmp2.uk/rok-35633f08c98857cb9e85c91eae17c0d5.m3u8"
+     ],
+     "verified": false,
+     "source_group": "Sports",
+     "source": "ontv"
+    },
+    {
+     "name": "🟣 Server 2 - Azteca Deportes Network (720p)",
+     "server": "Server 2",
+     "stream_urls": [
+      "http://38.194.226.190:8000/play/a02r/index.m3u8"
+     ],
+     "verified": false,
+     "source_group": "Sports",
+     "source": "ontv"
+    },
+    {
+     "name": "🟣 Server 3 - Azteca Deportes Network LITE 3",
+     "server": "Server 3",
+     "stream_urls": [
+      "https://jmp2.uk/rok-04be54c79d1f55d0909e684f64f9fb57.m3u8"
+     ],
+     "verified": false,
+     "source_group": "Sports",
+     "source": "ontv"
+    },
+    {
+     "name": "🟣 Server 4 - Fox Sports 2",
+     "server": "Server 4",
+     "stream_urls": [
+      "http://177.53.153.207:8000/play/a006/index.m3u8"
+     ],
+     "verified": false,
+     "source_group": "Sports",
+     "source": "ontv"
+    },
+    {
+     "name": "🟣 Server 5 - FOX Sports 2",
+     "server": "Server 5",
+     "stream_urls": [
+      "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd"
+     ],
+     "drm_scheme": "clearkey",
+     "kid": "8836fb04d62dc64c9f8a39ef8640d5eb",
+     "key": "d4f05ce56c5231b7cdf53455bea58621",
+     "verified": true,
+     "source_group": "Sports",
+     "source": "ontv"
+    },
+    {
+     "name": "🟣 Server 6 - Fox Sports 2",
+     "server": "Server 6",
+     "stream_urls": [
+      "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport",
+     "source": "ontv"
+    },
+    {
+     "name": "🟣 Server 7 - Fox Sports 2",
+     "server": "Server 7",
+     "stream_urls": [
+      "http://160.119.77.116:8081/iptv/sd-foxsports2.stream/playlist.m3u8?@ShamimHossainOfficial"
+     ],
+     "verified": false,
+     "source_group": "BDIX Multi-Sport",
+     "source": "ontv"
+    },
+    {
+     "name": "🟣 Server 8 - Fox Sports 2 (1080p)",
+     "server": "Server 8",
+     "stream_urls": [
+      "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+     ],
+     "verified": false,
+     "source_group": "Sports",
+     "source": "ontv"
+    },
+    {
+     "name": "🟣 Server 9 - FOX SPORTS 2 (FS2)",
+     "server": "Server 9",
+     "stream_urls": [
+      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665068&extension=ts"
+     ],
+     "verified": true,
+     "source_group": "VIP • SPORT EU/MIX",
+     "source": "ontv"
+    },
+    {
+     "name": "🟣 Server 10 - FOX SPORTS 2 (FS2)",
+     "server": "Server 10",
+     "stream_urls": [
+      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=821923&extension=ts"
+     ],
+     "verified": false,
+     "source_group": "VIP ✨ SPORTS EUROPA",
+     "source": "ontv"
+    },
+    {
+     "name": "🟣 Server 11 - FOX SPORTS 2 (FS2)",
+     "server": "Server 11",
+     "stream_urls": [
+      "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=821923&extension=ts"
+     ],
+     "verified": false,
+     "source_group": "VIP ✨ SPORTS EUROPA",
+     "source": "ontv"
+    }
+   ],
+   "streams": [
+    {
+     "channel_name": "Server 12 - FOX Sports 2",
+     "name": "Server 12 - FOX Sports 2",
+     "server": "Server 12",
+     "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd",
+     "kid": "8836fb04d62dc64c9f8a39ef8640d5eb",
+     "key": "d4f05ce56c5231b7cdf53455bea58621",
+     "verified": true,
+     "source_group": "Sports"
+    }
+   ]
+  },
+  {
+   "title": "NỮ CLUB AMERICA vs NỮ MONTERREY",
+   "team1": "NỮ CLUB AMERICA",
+   "team2": "NỮ MONTERREY",
+   "league": "",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-23",
+   "startTime": "2026-12-23T09:00:00",
+   "eventInfo": {
+    "league": "",
+    "startTime": "2026-12-23T09:00:00"
+   },
+   "idEvent": "xoilacz-e8cd4259eefe",
+   "url": "",
+   "status": "ready",
+   "source": "xoilacz",
+   "players": [
+    {
+     "name": "🔵 09:00 - 23/12 - NỮ CLUB AMERICA VS NỮ MONTERREY - HD XMEN",
+     "server": "Football",
+     "stream_urls": [
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-13.flv?auth_key=3000001797913408-0-0-1765d24cde0220626ba7d3e7a6e9763c"
+     ],
+     "stream_headers": {
+      "https://live2.vortexstreamnodecdn.com/livecdn/channel-13.flv?auth_key=3000001797913408-0-0-1765d24cde0220626ba7d3e7a6e9763c": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
+       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+      }
+     },
+     "verified": false,
+     "source": "xoilacz"
+    }
+   ]
   }
  ],
- "generated_at": "2026-12-21T23:35:18Z"
+ "generated_at": "2026-12-22T04:45:52Z"
 }

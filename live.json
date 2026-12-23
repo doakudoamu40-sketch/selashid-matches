@@ -2,189 +2,17 @@
  "title": "Pertandingan Live",
  "matches": [
   {
-   "title": "Cleveland Charge vs Mexico City Capitanes",
-   "idEvent": "bone-f596920527c2",
-   "team1": "Cleveland Charge",
-   "team2": "Mexico City Capitanes",
-   "league": "National Basketball Association G League",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "National Basketball Association G League",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 Zhubo",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_6192710_1.m3u8?auth_key=1798080614-0-0-b5833eb9c9005236a9b81a168b473cfb"
-     ],
-     "stream_headers": {
-      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_6192710_1.m3u8?auth_key=1798080614-0-0-b5833eb9c9005236a9b81a168b473cfb": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-       "Referer": "https://yalla-shoot.xin/"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Dallas Stars vs Calgary Flames",
-   "idEvent": "bone-603660e0be3a",
-   "team1": "Dallas Stars",
-   "team2": "Calgary Flames",
-   "league": "NHL",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "NHL",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 Server 1 - SG",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://edge.candyshop.st/live3/tv401892990/index.m3u8?st=KwOXLvf97mE0cEABHzELcA&e=1798004452"
-     ],
-     "stream_headers": {
-      "https://edge.candyshop.st/live3/tv401892990/index.m3u8?st=KwOXLvf97mE0cEABHzELcA&e=1798004452": {
-       "Origin": "https://xstream.st",
-       "Referer": "https://xstream.st/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 2 - App",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://thetvapp.pk/live/eyJJRCI6IlFsY1ZpQ2REQUp2Sjg1NURRYnRjUUEiLCJTdHJlYW0iOiIzNDEyMSIsIk1vZGUiOiJwbGFpbiIsIkV4cCI6MTc5ODAxMjEwNn0.NWoKLRmB-k499gEHZHMzXb6EcJv4SHE2A9xPJdKbabE/index.m3u8"
-     ],
-     "stream_headers": {},
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 3 - 90S",
-     "server": "Server 3",
-     "stream_urls": [
-      "https://iframe.rumsport8.live/partner-stream.m3u8?url=https%3A%2F%2Flivecdn-bp-dara-iptv.maypn.stream%2Flive_abr%2F52447_abr.m3u8&client_id=dara&uid=kveere5x&is_vip=true&verify=1797991200-hvvBSpZ9CekmXmV%2FpaGwIFu7fjDHpFxR33uZzjbxiP8%3D|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36&Referer=https://90-sport.com/"
-     ],
-     "stream_headers": {
-      "https://iframe.rumsport8.live/partner-stream.m3u8?url=https%3A%2F%2Flivecdn-bp-dara-iptv.maypn.stream%2Flive_abr%2F52447_abr.m3u8&client_id=dara&uid=kveere5x&is_vip=true&verify=1797991200-hvvBSpZ9CekmXmV%2FpaGwIFu7fjDHpFxR33uZzjbxiP8%3D|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36&Referer=https://90-sport.com/": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
-       "Referer": "https://90-sport.com/"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 4 - S1 FHD",
-     "server": "Server 4",
-     "stream_urls": [
-      "https://sportsbite.decoaveiro.workers.dev/play/34121.m3u8?server=1"
-     ],
-     "stream_headers": {
-      "https://sportsbite.decoaveiro.workers.dev/play/34121.m3u8?server=1": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 5 - S2 HD",
-     "server": "Server 5",
-     "stream_urls": [
-      "https://sportsbite.decoaveiro.workers.dev/play/34121.m3u8?server=2"
-     ],
-     "stream_headers": {
-      "https://sportsbite.decoaveiro.workers.dev/play/34121.m3u8?server=2": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 6 - CT",
-     "server": "Server 6",
-     "stream_urls": [
-      "https://cool.aji169687.workers.dev/play/%EB%8C%88%EB%9F%AC%EC%8A%A4%20%EC%8A%A4%ED%83%80%EC%A6%88%20vs%20%EC%BA%98%EA%B1%B0%EB%A6%AC%20%ED%94%8C%EB%A0%88%EC%9E%84%EC%A6%88.m3u8"
-     ],
-     "stream_headers": {
-      "https://cool.aji169687.workers.dev/play/%EB%8C%88%EB%9F%AC%EC%8A%A4%20%EC%8A%A4%ED%83%80%EC%A6%88%20vs%20%EC%BA%98%EA%B1%B0%EB%A6%AC%20%ED%94%8C%EB%A0%88%EC%9E%84%EC%A6%88.m3u8": {
-       "Referer": "https://cooltv.goststream.com/cooltv/index.php"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Dallas Stars vs Calgary Flames - SERVER+ HD",
-   "idEvent": "bone-7c2b4adddfdc",
-   "team1": "Dallas Stars",
-   "team2": "Calgary Flames - SERVER+ HD",
-   "league": "NHL",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "NHL",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://chatgpt.hereisman.net/playlist/63309/load-playlist-multi?&.m3u8"
-     ],
-     "stream_headers": {
-      "https://chatgpt.hereisman.net/playlist/63309/load-playlist-multi?&.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-       "Referer": "https://gooz.aapmains.net",
-       "Origin": "https://gooz.aapmains.net"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "DePaul Blue Demons vs Canisius",
-   "idEvent": "bone-2481d5f88f7c",
-   "team1": "DePaul Blue Demons",
-   "team2": "Canisius",
+   "title": "Cal State Northridge vs North Dakota State",
+   "idEvent": "bone-8849a5f7311b",
+   "team1": "Cal State Northridge",
+   "team2": "North Dakota State",
    "league": "Asosiasi Atletik Kolese Nasional",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
+   "startTime": "2026-12-23T10:00:00",
    "eventInfo": {
     "league": "Asosiasi Atletik Kolese Nasional",
-    "startTime": "2026-12-23T08:00:00"
+    "startTime": "2026-12-23T10:00:00"
    },
    "url": "",
    "status": "live",
@@ -192,147 +20,31 @@
    "stream_locked": true,
    "players": [
     {
-     "name": "🟧 Zhubo",
-     "server": "BoneTV",
+     "name": "🟧 Server 1 - Zhubo",
+     "server": "Server 1",
      "stream_urls": [
-      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963745_1.m3u8?auth_key=1798080614-0-0-0383fd72d3c327ac2716fa73184f4692"
+      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963817_1.m3u8?auth_key=1798087634-0-0-2782d72cc39bba5efe7ee80e08e4f0d7"
      ],
      "stream_headers": {
-      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963745_1.m3u8?auth_key=1798080614-0-0-0383fd72d3c327ac2716fa73184f4692": {
+      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963817_1.m3u8?auth_key=1798087634-0-0-2782d72cc39bba5efe7ee80e08e4f0d7": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
        "Referer": "https://yalla-shoot.xin/"
       }
      },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Minnesota Wild vs LA Kings",
-   "idEvent": "bone-05494f8e40ba",
-   "team1": "Minnesota Wild",
-   "team2": "LA Kings",
-   "league": "NHL",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "NHL",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 Server 1 - CT",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://cool.aji169687.workers.dev/play/%EB%AF%B8%EB%84%A4%EC%86%8C%ED%83%80%20%EC%99%80%EC%9D%BC%EB%93%9C%20vs%20LA%20%ED%82%B9%EC%8A%A4.m3u8"
-     ],
-     "stream_headers": {
-      "https://cool.aji169687.workers.dev/play/%EB%AF%B8%EB%84%A4%EC%86%8C%ED%83%80%20%EC%99%80%EC%9D%BC%EB%93%9C%20vs%20LA%20%ED%82%B9%EC%8A%A4.m3u8": {
-       "Referer": "https://cooltv.goststream.com/cooltv/index.php"
-      }
-     },
      "source_group": "BoneTV",
      "source": "bone"
     },
     {
-     "name": "🟧 Server 2 - MS",
+     "name": "🟧 Server 2 - RBTV ESPN+ US",
      "server": "Server 2",
      "stream_urls": [
-      "https://gltv88.suryaadarma20011.workers.dev/play/dad0bca18c877be9311d1446e610d9b8.m3u8"
-     ],
-     "stream_headers": {},
-     "source_group": "BoneTV",
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Minnesota Wild vs Los Angeles Kings",
-   "idEvent": "bone-1cdc43625f2d",
-   "team1": "Minnesota Wild",
-   "team2": "Los Angeles Kings",
-   "league": "NHL",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "NHL",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 Server 1 - SG",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://edge2.candyshop.st/live3/tv401892991/index.m3u8?st=zSKOl9PsQhH4vvnquvKJiA&e=1798004452"
+      "https://play.bonetv1.biz.id/play.m3u8?u=aHR0cHM6Ly9maGxzcG9ydDU1MC50YmF1MTY0cm9sLnh5ei9jZmFsbC9zMjAwMS92M2IvNXM3MXFuc3NuVUUwcFFiaVkzT2ZMS3hoWkdPNHAzRWdadjUwbzNOJTNEL2hlZHkvc3hfMTA0NTc2MC9pbmRleC5tM3U4"
      ],
      "stream_headers": {
-      "https://edge2.candyshop.st/live3/tv401892991/index.m3u8?st=zSKOl9PsQhH4vvnquvKJiA&e=1798004452": {
-       "Origin": "https://xstream.st",
-       "Referer": "https://xstream.st/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 2 - App",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://thetvapp.pk/live/eyJJRCI6Il9sV1NMMGh6TDItMnZrUEtERTNBNnciLCJTdHJlYW0iOiIzNDEyMiIsIk1vZGUiOiJwbGFpbiIsIkV4cCI6MTc5ODAxMjEwNn0.KjHZ67tmssT1jwbG3pHc-Waj9fIpx_M2Nl-tthExFg0/index.m3u8"
-     ],
-     "stream_headers": {},
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 3 - 90S",
-     "server": "Server 3",
-     "stream_urls": [
-      "https://iframe.rumsport8.live/partner-stream.m3u8?url=https%3A%2F%2Flivecdn-bp-dara-iptv.maypn.stream%2Flive_abr%2F52448_abr.m3u8&client_id=dara&uid=l31ozk9w&is_vip=true&verify=1797991200-Xh6BCrBoVhuGXbluWMqu1ZKsXjIuCWLYmzUNCcUNneE%3D|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36&Referer=https://90-sport.com/"
-     ],
-     "stream_headers": {
-      "https://iframe.rumsport8.live/partner-stream.m3u8?url=https%3A%2F%2Flivecdn-bp-dara-iptv.maypn.stream%2Flive_abr%2F52448_abr.m3u8&client_id=dara&uid=l31ozk9w&is_vip=true&verify=1797991200-Xh6BCrBoVhuGXbluWMqu1ZKsXjIuCWLYmzUNCcUNneE%3D|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36&Referer=https://90-sport.com/": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
-       "Referer": "https://90-sport.com/"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 4 - S1 FHD",
-     "server": "Server 4",
-     "stream_urls": [
-      "https://sportsbite.decoaveiro.workers.dev/play/34122.m3u8?server=1"
-     ],
-     "stream_headers": {
-      "https://sportsbite.decoaveiro.workers.dev/play/34122.m3u8?server=1": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 5 - S2 HD",
-     "server": "Server 5",
-     "stream_urls": [
-      "https://sportsbite.decoaveiro.workers.dev/play/34122.m3u8?server=2"
-     ],
-     "stream_headers": {
-      "https://sportsbite.decoaveiro.workers.dev/play/34122.m3u8?server=2": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+      "https://play.bonetv1.biz.id/play.m3u8?u=aHR0cHM6Ly9maGxzcG9ydDU1MC50YmF1MTY0cm9sLnh5ei9jZmFsbC9zMjAwMS92M2IvNXM3MXFuc3NuVUUwcFFiaVkzT2ZMS3hoWkdPNHAzRWdadjUwbzNOJTNEL2hlZHkvc3hfMTA0NTc2MC9pbmRleC5tM3U4": {
+       "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 14; 2210132G Build/UP1A.231005.007)",
+       "Referer": "https://teagan01bp.mvksstick9uq6cprotection.cfd/",
+       "Origin": "https://teagan01bp.mvksstick9uq6cprotection.cfd"
       }
      },
      "source_group": "BoneTV",
@@ -341,257 +53,17 @@
    ]
   },
   {
-   "title": "Minnesota Wild vs Los Angeles Kings - HD QUALITY",
-   "idEvent": "bone-5f9e70fe5e24",
-   "team1": "Minnesota Wild",
-   "team2": "Los Angeles Kings - HD QUALITY",
-   "league": "NHL",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "NHL",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://chatgpt.hereisman.net/playlist/63311/load-playlist-multi?&.m3u8"
-     ],
-     "stream_headers": {
-      "https://chatgpt.hereisman.net/playlist/63311/load-playlist-multi?&.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-       "Referer": "https://gooz.aapmains.net",
-       "Origin": "https://gooz.aapmains.net"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Nashville Predators vs Winnipeg Jets",
-   "idEvent": "bone-9effd0bc08d5",
-   "team1": "Nashville Predators",
-   "team2": "Winnipeg Jets",
-   "league": "NHL",
-   "sport_name": "Ice Hockey",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "NHL",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 Server 1 - SG",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://edge2.candyshop.st/live3/tv401892989/index.m3u8?st=EIgkpapQAnQwqBuKKu01dA&e=1798004452"
-     ],
-     "stream_headers": {
-      "https://edge2.candyshop.st/live3/tv401892989/index.m3u8?st=EIgkpapQAnQwqBuKKu01dA&e=1798004452": {
-       "Origin": "https://xstream.st",
-       "Referer": "https://xstream.st/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 2 - 90S",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://iframe.rumsport8.live/partner-stream.m3u8?url=https%3A%2F%2Flivecdn-bp-dara-iptv.maypn.stream%2Flive_abr%2F52446_abr.m3u8&client_id=dara&uid=ixgvep7e&is_vip=true&verify=1797991200-4RoNOyVrWPDCNzrnDczUxHC%2BtFqf23NnU8FEDQf5H8k%3D|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36&Referer=https://90-sport.com/"
-     ],
-     "stream_headers": {
-      "https://iframe.rumsport8.live/partner-stream.m3u8?url=https%3A%2F%2Flivecdn-bp-dara-iptv.maypn.stream%2Flive_abr%2F52446_abr.m3u8&client_id=dara&uid=ixgvep7e&is_vip=true&verify=1797991200-4RoNOyVrWPDCNzrnDczUxHC%2BtFqf23NnU8FEDQf5H8k%3D|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36&Referer=https://90-sport.com/": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
-       "Referer": "https://90-sport.com/"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 3 - App",
-     "server": "Server 3",
-     "stream_urls": [
-      "https://thetvapp.pk/live/eyJJRCI6ImtRbG1PdVV5RXNHZlo0UmUzTVdSa0EiLCJTdHJlYW0iOiIzNDEyMCIsIk1vZGUiOiJwbGFpbiIsIkV4cCI6MTc5ODAxMjEwNn0.L3TICNyD4sMniJjv8Oj6c9uRoeaAWcz6lSF1PBZY4DY/index.m3u8"
-     ],
-     "stream_headers": {},
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 4 - S1 FHD",
-     "server": "Server 4",
-     "stream_urls": [
-      "https://sportsbite.decoaveiro.workers.dev/play/34120.m3u8?server=1"
-     ],
-     "stream_headers": {
-      "https://sportsbite.decoaveiro.workers.dev/play/34120.m3u8?server=1": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 5 - S2 HD",
-     "server": "Server 5",
-     "stream_urls": [
-      "https://sportsbite.decoaveiro.workers.dev/play/34120.m3u8?server=2"
-     ],
-     "stream_headers": {
-      "https://sportsbite.decoaveiro.workers.dev/play/34120.m3u8?server=2": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 6 - CT",
-     "server": "Server 6",
-     "stream_urls": [
-      "https://cool.aji169687.workers.dev/play/%EB%82%B4%EC%8A%88%EB%B9%8C%20%ED%94%84%EB%A0%88%EB%8D%B0%ED%84%B0%EC%A6%88%20vs%20%EC%9C%84%EB%8B%88%ED%8E%99%20%EC%A0%9C%EC%B8%A0.m3u8"
-     ],
-     "stream_headers": {
-      "https://cool.aji169687.workers.dev/play/%EB%82%B4%EC%8A%88%EB%B9%8C%20%ED%94%84%EB%A0%88%EB%8D%B0%ED%84%B0%EC%A6%88%20vs%20%EC%9C%84%EB%8B%88%ED%8E%99%20%EC%A0%9C%EC%B8%A0.m3u8": {
-       "Referer": "https://cooltv.goststream.com/cooltv/index.php"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Nashville Predators vs Winnipeg Jets - HD QUALITY",
-   "idEvent": "bone-6f406bcb794f",
-   "team1": "Nashville Predators",
-   "team2": "Winnipeg Jets - HD QUALITY",
-   "league": "NHL",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "NHL",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://chatgpt.hereisman.net/playlist/63314/load-playlist-multi?&.m3u8"
-     ],
-     "stream_headers": {
-      "https://chatgpt.hereisman.net/playlist/63314/load-playlist-multi?&.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-       "Referer": "https://gooz.aapmains.net",
-       "Origin": "https://gooz.aapmains.net"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Nashville Predators vs Winnipeg Jets - TSN3 SPORTS FHD",
-   "idEvent": "bone-a6278c5a7a83",
-   "team1": "Nashville Predators",
-   "team2": "Winnipeg Jets - TSN3 SPORTS FHD",
-   "league": "NHL",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "NHL",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd"
-     ],
-     "stream_headers": {
-      "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "NỮ ALAJUELENSE vs NỮ SPORTING FC",
-   "team1": "NỮ ALAJUELENSE",
-   "team2": "NỮ SPORTING FC",
-   "league": "",
+   "title": "Sacramento State vs Pacific",
+   "idEvent": "bone-8e344f7160e7",
+   "team1": "Sacramento State",
+   "team2": "Pacific",
+   "league": "Asosiasi Atletik Kolese Nasional",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
+   "startTime": "2026-12-23T10:00:00",
    "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "idEvent": "xoilacz-b6acd3c615ba",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "🔵 08:00 - 23/12 - NỮ ALAJUELENSE VS NỮ SPORTING FC - HD 1",
-     "server": "Football",
-     "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel20.flv?wsSecret=06c525a6d1e21f4d4bf432a4e75a5b24&wsABSTime=1798035805"
-     ],
-     "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel20.flv?wsSecret=06c525a6d1e21f4d4bf432a4e75a5b24&wsABSTime=1798035805": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel20/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false,
-     "source": "xoilacz"
-    }
-   ]
-  },
-  {
-   "title": "OFFLINE - [🔴 LIVE] 08:00 WIB 23/12 - RENA TANAKA vs ICHINO HORIKAWA",
-   "idEvent": "bone-c02ef39472a3",
-   "team1": "OFFLINE - [🔴 LIVE] 08:00 WIB 23/12 - RENA TANAKA",
-   "team2": "ICHINO HORIKAWA",
-   "league": "LIVE EVENT | TENNIS 🎾",
-   "sport_name": "Tennis",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "LIVE EVENT | TENNIS 🎾",
-    "startTime": "2026-12-23T08:00:00"
+    "league": "Asosiasi Atletik Kolese Nasional",
+    "startTime": "2026-12-23T10:00:00"
    },
    "url": "",
    "status": "live",
@@ -599,10 +71,112 @@
    "stream_locked": true,
    "players": [
     {
-     "name": "🟧 UTR",
+     "name": "🟧 Server 1 - Zhubo",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963819_1.m3u8?auth_key=1798085554-0-0-c185cf162f565b5463d26e814633a53f"
+     ],
+     "stream_headers": {
+      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963819_1.m3u8?auth_key=1798085554-0-0-c185cf162f565b5463d26e814633a53f": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+       "Referer": "https://yalla-shoot.xin/"
+      }
+     },
+     "source_group": "BoneTV",
+     "source": "bone"
+    },
+    {
+     "name": "🟧 Server 2 - RBTV ESPN+ US",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://play.bonetv1.biz.id/play.m3u8?u=aHR0cHM6Ly9maGxzcG9ydDU1MC50YmF1MTY0cm9sLnh5ei9jZmFsbC9zMjAwMS92M2Ivc29vcm40c25uVUUwcFFiaVkzT2ZMS3hoWkdPNHAzRWdadjUwbzNOJTNEL2hlZHkvc3hfMTA0NTc1OS9pbmRleC5tM3U4"
+     ],
+     "stream_headers": {
+      "https://play.bonetv1.biz.id/play.m3u8?u=aHR0cHM6Ly9maGxzcG9ydDU1MC50YmF1MTY0cm9sLnh5ei9jZmFsbC9zMjAwMS92M2Ivc29vcm40c25uVUUwcFFiaVkzT2ZMS3hoWkdPNHAzRWdadjUwbzNOJTNEL2hlZHkvc3hfMTA0NTc1OS9pbmRleC5tM3U4": {
+       "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 14; 2210132G Build/UP1A.231005.007)",
+       "Referer": "https://teagan01bp.mvksstick9uq6cprotection.cfd/",
+       "Origin": "https://teagan01bp.mvksstick9uq6cprotection.cfd"
+      }
+     },
+     "source_group": "BoneTV",
+     "source": "bone"
+    }
+   ]
+  },
+  {
+   "title": "Seattle vs UC Davis",
+   "idEvent": "bone-eb8af9c25fb0",
+   "team1": "Seattle",
+   "team2": "UC Davis",
+   "league": "Asosiasi Atletik Kolese Nasional",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-23",
+   "startTime": "2026-12-23T10:00:00",
+   "eventInfo": {
+    "league": "Asosiasi Atletik Kolese Nasional",
+    "startTime": "2026-12-23T10:00:00"
+   },
+   "url": "",
+   "status": "live",
+   "source": "bone",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟧 Server 1 - Zhubo",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963818_1.m3u8?auth_key=1798087634-0-0-3147c392a77d4acc9ff39f169a635033"
+     ],
+     "stream_headers": {
+      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963818_1.m3u8?auth_key=1798087634-0-0-3147c392a77d4acc9ff39f169a635033": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+       "Referer": "https://yalla-shoot.xin/"
+      }
+     },
+     "source_group": "BoneTV",
+     "source": "bone"
+    },
+    {
+     "name": "🟧 Server 2 - RBTV ESPN+ US",
+     "server": "Server 2",
+     "stream_urls": [
+      "https://play.bonetv1.biz.id/play.m3u8?u=aHR0cHM6Ly9maGxzcG9ydDU1MC50YmF1MTY0cm9sLnh5ei9jZmFsbC9zMjAwMS92M2IvNjg3NXA5MDluVUUwcFFiaVkzT2ZMS3hoWkdPNHAzRWdadjUwbzNOJTNEL2hlZHkvc3hfMTA0NTc2MS9pbmRleC5tM3U4"
+     ],
+     "stream_headers": {
+      "https://play.bonetv1.biz.id/play.m3u8?u=aHR0cHM6Ly9maGxzcG9ydDU1MC50YmF1MTY0cm9sLnh5ei9jZmFsbC9zMjAwMS92M2IvNjg3NXA5MDluVUUwcFFiaVkzT2ZMS3hoWkdPNHAzRWdadjUwbzNOJTNEL2hlZHkvc3hfMTA0NTc2MS9pbmRleC5tM3U4": {
+       "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 14; 2210132G Build/UP1A.231005.007)",
+       "Referer": "https://teagan01bp.mvksstick9uq6cprotection.cfd/",
+       "Origin": "https://teagan01bp.mvksstick9uq6cprotection.cfd"
+      }
+     },
+     "source_group": "BoneTV",
+     "source": "bone"
+    }
+   ]
+  },
+  {
+   "title": "Western Michigan Broncos vs USC Trojans",
+   "idEvent": "bone-ae73bab727fd",
+   "team1": "Western Michigan Broncos",
+   "team2": "USC Trojans",
+   "league": "Basketball",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-23",
+   "startTime": "2026-12-23T10:00:00",
+   "eventInfo": {
+    "league": "Basketball",
+    "startTime": "2026-12-23T10:00:00"
+   },
+   "url": "",
+   "status": "live",
+   "source": "bone",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟧 App",
      "server": "BoneTV",
      "stream_urls": [
-      "https://raw.githubusercontent.com/iwanfalstv/Nyetlu/refs/heads/main/njing/output.m3u8"
+      "https://thetvapp.pk/live/eyJJRCI6IjQ5MGx0elpzWmxteHRzblJ0MU12U0EiLCJTdHJlYW0iOiIzNDA5MyIsIk1vZGUiOiJwbGFpbiIsIkV4cCI6MTc5ODAxOTI2NH0.a9nUsHcZHQy2d6H2zrBnCoVmCx77J5zpTdsoG5oi3kQ/index.m3u8"
      ],
      "stream_headers": {},
      "source": "bone"
@@ -610,17 +184,50 @@
    ]
   },
   {
-   "title": "Oklahoma City Thunder vs Detroit Pistons",
-   "idEvent": "bone-b48206d18169",
-   "team1": "Oklahoma City Thunder",
-   "team2": "Detroit Pistons",
+   "title": "⏰10:00 WIB Sacramento State vs Pacific",
+   "idEvent": "bone-1c810a33f6ef",
+   "team1": "⏰10:00 WIB Sacramento State",
+   "team2": "Pacific",
+   "league": "🔵LIVE EVENT JALA🔵",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-23",
+   "startTime": "2026-12-23T10:00:00",
+   "eventInfo": {
+    "league": "🔵LIVE EVENT JALA🔵",
+    "startTime": "2026-12-23T10:00:00"
+   },
+   "url": "",
+   "status": "live",
+   "source": "bone",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "BoneTV",
+     "server": "BoneTV",
+     "stream_urls": [
+      "https://bf.shandongjncz.com/live/sd-2-3953619_hd01.m3u8?txSecret=5ad444b87d5f3ea50b2e45210ca92ee4&txTime=6b2b4a30"
+     ],
+     "stream_headers": {
+      "https://bf.shandongjncz.com/live/sd-2-3953619_hd01.m3u8?txSecret=5ad444b87d5f3ea50b2e45210ca92ee4&txTime=6b2b4a30": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36"
+      }
+     },
+     "source": "bone"
+    }
+   ]
+  },
+  {
+   "title": "Golden State Warriors vs Dallas Mavericks",
+   "idEvent": "bone-29df0105ce06",
+   "team1": "Golden State Warriors",
+   "team2": "Dallas Mavericks",
    "league": "NBA",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
+   "startTime": "2026-12-23T10:30:00",
    "eventInfo": {
     "league": "NBA",
-    "startTime": "2026-12-23T08:00:00"
+    "startTime": "2026-12-23T10:30:00"
    },
    "url": "",
    "status": "live",
@@ -631,10 +238,10 @@
      "name": "🟧 Server 1 - Zhubo CH1",
      "server": "Server 1",
      "stream_urls": [
-      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5803962_2.m3u8?auth_key=1798080494-0-0-50687e0b086115a2280d1ad77f0b8a69"
+      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5803965_2.m3u8?auth_key=1798087574-0-0-a890c5278ebb70857e72b88f4f5e42d8"
      ],
      "stream_headers": {
-      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5803962_2.m3u8?auth_key=1798080494-0-0-50687e0b086115a2280d1ad77f0b8a69": {
+      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5803965_2.m3u8?auth_key=1798087574-0-0-a890c5278ebb70857e72b88f4f5e42d8": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
        "Referer": "https://yalla-shoot.xin/"
       }
@@ -646,10 +253,10 @@
      "name": "🟧 Server 2 - Zhubo CH2",
      "server": "Server 2",
      "stream_urls": [
-      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5803962_1.m3u8?auth_key=1798080494-0-0-2841beb9c748a94ce7b74bb72785206c"
+      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5803965_1.m3u8?auth_key=1798087574-0-0-500692f2449a51d98d00ae6c170ad464"
      ],
      "stream_headers": {
-      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5803962_1.m3u8?auth_key=1798080494-0-0-2841beb9c748a94ce7b74bb72785206c": {
+      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5803965_1.m3u8?auth_key=1798087574-0-0-500692f2449a51d98d00ae6c170ad464": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
        "Referer": "https://yalla-shoot.xin/"
       }
@@ -677,10 +284,10 @@
      "name": "🟧 Server 4 - SG",
      "server": "Server 4",
      "stream_urls": [
-      "https://edge3.candyshop.st/live3/tv401910170/index.m3u8?st=0ykcWadvhja7wKXO4_1ZBw&e=1798004450"
+      "https://edge1.candyshop.st/live3/tv401910171/index.m3u8?st=VEpSrS78_j6BDxzYfuuUWw&e=1798011060"
      ],
      "stream_headers": {
-      "https://edge3.candyshop.st/live3/tv401910170/index.m3u8?st=0ykcWadvhja7wKXO4_1ZBw&e=1798004450": {
+      "https://edge1.candyshop.st/live3/tv401910171/index.m3u8?st=VEpSrS78_j6BDxzYfuuUWw&e=1798011060": {
        "Origin": "https://xstream.st",
        "Referer": "https://xstream.st/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -693,9 +300,13 @@
      "name": "🟧 Server 5 - App",
      "server": "Server 5",
      "stream_urls": [
-      "https://thetvapp.pk/live/eyJJRCI6Im91aWFWUnA0RERGN2ZSTDljZEx5dVEiLCJTdHJlYW0iOiIzNDA3NCIsIk1vZGUiOiJwbGFpbiIsIkV4cCI6MTc5ODAxMjEwNn0.LFIzyqpXX_r4ICA_TmuOTYfrLpTIjpb8wbsi9eLKLJQ/index.m3u8"
+      "https://thetvapp.pk/live/eyJJRCI6IlhhbVhNbl9vVU1xQ0JfQkNyd1Y2Z3ciLCJTdHJlYW0iOiIzNDA3OCIsIk1vZGUiOiJwbGFpbiIsIkV4cCI6MTc5ODAxOTI2NH0.BelCiE1xMEAbXu6E7FaAYMqPGxnmi6eujDufi-Bro2s/index.m3u8"
      ],
-     "stream_headers": {},
+     "stream_headers": {
+      "https://thetvapp.pk/live/eyJJRCI6IlhhbVhNbl9vVU1xQ0JfQkNyd1Y2Z3ciLCJTdHJlYW0iOiIzNDA3OCIsIk1vZGUiOiJwbGFpbiIsIkV4cCI6MTc5ODAxOTI2NH0.BelCiE1xMEAbXu6E7FaAYMqPGxnmi6eujDufi-Bro2s/index.m3u8": {
+       "Referer": "https://tvapp1.pk/"
+      }
+     },
      "source_group": "BoneTV",
      "source": "bone"
     },
@@ -703,10 +314,10 @@
      "name": "🟧 Server 6 - S1 FHD",
      "server": "Server 6",
      "stream_urls": [
-      "https://sportsbite.decoaveiro.workers.dev/play/34074.m3u8?server=1"
+      "https://sportsbite.decoaveiro.workers.dev/play/34078.m3u8?server=1"
      ],
      "stream_headers": {
-      "https://sportsbite.decoaveiro.workers.dev/play/34074.m3u8?server=1": {
+      "https://sportsbite.decoaveiro.workers.dev/play/34078.m3u8?server=1": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
       }
      },
@@ -718,10 +329,10 @@
      "server": "Server 7",
      "source": "dopamine",
      "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream/2309323.m3u8?sid=1045313&site=2001&st=2&pt=f2112c4087fa8d5c4752d05e&exp=1798005649"
+      "https://server.dopaminetv.my.id/api/v1/events/stream/2309348.m3u8?sid=1045267&site=2001&st=2&pt=15b3aab8cf82bb45febea7d6&exp=1798012847"
      ],
      "stream_headers": {
-      "https://server.dopaminetv.my.id/api/v1/events/stream/2309323.m3u8?sid=1045313&site=2001&st=2&pt=f2112c4087fa8d5c4752d05e&exp=1798005649": {
+      "https://server.dopaminetv.my.id/api/v1/events/stream/2309348.m3u8?sid=1045267&site=2001&st=2&pt=15b3aab8cf82bb45febea7d6&exp=1798012847": {
        "Referer": "https://morgan01cf.8l3duspoken587uclock.cfd/",
        "Origin": "https://morgan01cf.8l3duspoken587uclock.cfd",
        "User-Agent": "rbapp/tv-snd-3.2.3"
@@ -735,10 +346,10 @@
      "server": "Server 8",
      "source": "dopamine",
      "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream/2309323.m3u8?sid=1044953&site=2001&st=2&pt=f2112c4087fa8d5c4752d05e&exp=1798005649"
+      "https://server.dopaminetv.my.id/api/v1/events/stream/2309348.m3u8?sid=1044922&site=2001&st=2&pt=15b3aab8cf82bb45febea7d6&exp=1798012847"
      ],
      "stream_headers": {
-      "https://server.dopaminetv.my.id/api/v1/events/stream/2309323.m3u8?sid=1044953&site=2001&st=2&pt=f2112c4087fa8d5c4752d05e&exp=1798005649": {
+      "https://server.dopaminetv.my.id/api/v1/events/stream/2309348.m3u8?sid=1044922&site=2001&st=2&pt=15b3aab8cf82bb45febea7d6&exp=1798012847": {
        "Referer": "https://morgan01cf.8l3duspoken587uclock.cfd/",
        "Origin": "https://morgan01cf.8l3duspoken587uclock.cfd",
        "User-Agent": "rbapp/tv-snd-3.2.3"
@@ -752,10 +363,10 @@
      "server": "Server 9",
      "source": "dopamine",
      "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream/2309323.m3u8?sid=1046088&site=2001&st=2&pt=f2112c4087fa8d5c4752d05e&exp=1798005649"
+      "https://server.dopaminetv.my.id/api/v1/events/stream/2309348.m3u8?sid=1046087&site=2001&st=2&pt=15b3aab8cf82bb45febea7d6&exp=1798012847"
      ],
      "stream_headers": {
-      "https://server.dopaminetv.my.id/api/v1/events/stream/2309323.m3u8?sid=1046088&site=2001&st=2&pt=f2112c4087fa8d5c4752d05e&exp=1798005649": {
+      "https://server.dopaminetv.my.id/api/v1/events/stream/2309348.m3u8?sid=1046087&site=2001&st=2&pt=15b3aab8cf82bb45febea7d6&exp=1798012847": {
        "Referer": "https://morgan01cf.8l3duspoken587uclock.cfd/",
        "Origin": "https://morgan01cf.8l3duspoken587uclock.cfd",
        "User-Agent": "rbapp/tv-snd-3.2.3"
@@ -769,10 +380,10 @@
      "server": "Server 10",
      "source": "dopamine",
      "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream/2309323.m3u8?sid=1044244&site=2001&st=2&pt=f2112c4087fa8d5c4752d05e&exp=1798005649"
+      "https://server.dopaminetv.my.id/api/v1/events/stream/2309348.m3u8?sid=1045383&site=2001&st=2&pt=15b3aab8cf82bb45febea7d6&exp=1798012847"
      ],
      "stream_headers": {
-      "https://server.dopaminetv.my.id/api/v1/events/stream/2309323.m3u8?sid=1044244&site=2001&st=2&pt=f2112c4087fa8d5c4752d05e&exp=1798005649": {
+      "https://server.dopaminetv.my.id/api/v1/events/stream/2309348.m3u8?sid=1045383&site=2001&st=2&pt=15b3aab8cf82bb45febea7d6&exp=1798012847": {
        "Referer": "https://morgan01cf.8l3duspoken587uclock.cfd/",
        "Origin": "https://morgan01cf.8l3duspoken587uclock.cfd",
        "User-Agent": "rbapp/tv-snd-3.2.3"
@@ -786,10 +397,10 @@
      "server": "Server 11",
      "source": "dopamine",
      "stream_urls": [
-      "https://server.dopaminetv.my.id/api/v1/events/stream/2309323.m3u8?sid=1044720&site=2001&st=2&pt=f2112c4087fa8d5c4752d05e&exp=1798005649"
+      "https://server.dopaminetv.my.id/api/v1/events/stream/2309348.m3u8?sid=1044354&site=2001&st=2&pt=15b3aab8cf82bb45febea7d6&exp=1798012847"
      ],
      "stream_headers": {
-      "https://server.dopaminetv.my.id/api/v1/events/stream/2309323.m3u8?sid=1044720&site=2001&st=2&pt=f2112c4087fa8d5c4752d05e&exp=1798005649": {
+      "https://server.dopaminetv.my.id/api/v1/events/stream/2309348.m3u8?sid=1044354&site=2001&st=2&pt=15b3aab8cf82bb45febea7d6&exp=1798012847": {
        "Referer": "https://morgan01cf.8l3duspoken587uclock.cfd/",
        "Origin": "https://morgan01cf.8l3duspoken587uclock.cfd",
        "User-Agent": "rbapp/tv-snd-3.2.3"
@@ -799,13 +410,30 @@
      "source_group": "Server 5"
     },
     {
-     "name": "🟧 Server 12 - 🔴 [S1] Oklahoma City Thunder vs Detroit Pistons",
+     "name": "🟧 Server 12 - Server 6",
      "server": "Server 12",
+     "source": "dopamine",
      "stream_urls": [
-      "https://lpnba.akamaized.net/live-pz/p/hls-wvpr/g0022600421det1001457okc/index.m3u8?start=2026-12-22T15%3A44%3A00.000Z&end=END&addUserInfo=1&State=GP&PostalCode=&Zip=&LatLongRadius=&ISO3166=&ads=mr&csid=nba.com_live_nba-tv_web&afid=&prof=%3Anba_web_video&pcaid=nba-tv_live_default_asset&mcaid=&bo=no&_fw_vcid2=&_fw_gdpr=1&_fw_gdpr_consent=&_fw_us_privacy=1---&_fw_is_lat=0&_is_lat=0&_fw_ae=&_fw_h_user_agent=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F106.0.0.0%2520Safari%252F537.36&dai-debug=false&sessionId=eb5b6915-8ea7-4cb5-89be-60fe8172c9d1"
+      "https://server.dopaminetv.my.id/api/v1/events/stream/2309348.m3u8?sid=1044721&site=2001&st=2&pt=15b3aab8cf82bb45febea7d6&exp=1798012847"
      ],
      "stream_headers": {
-      "https://lpnba.akamaized.net/live-pz/p/hls-wvpr/g0022600421det1001457okc/index.m3u8?start=2026-12-22T15%3A44%3A00.000Z&end=END&addUserInfo=1&State=GP&PostalCode=&Zip=&LatLongRadius=&ISO3166=&ads=mr&csid=nba.com_live_nba-tv_web&afid=&prof=%3Anba_web_video&pcaid=nba-tv_live_default_asset&mcaid=&bo=no&_fw_vcid2=&_fw_gdpr=1&_fw_gdpr_consent=&_fw_us_privacy=1---&_fw_is_lat=0&_is_lat=0&_fw_ae=&_fw_h_user_agent=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F106.0.0.0%2520Safari%252F537.36&dai-debug=false&sessionId=eb5b6915-8ea7-4cb5-89be-60fe8172c9d1": {
+      "https://server.dopaminetv.my.id/api/v1/events/stream/2309348.m3u8?sid=1044721&site=2001&st=2&pt=15b3aab8cf82bb45febea7d6&exp=1798012847": {
+       "Referer": "https://morgan01cf.8l3duspoken587uclock.cfd/",
+       "Origin": "https://morgan01cf.8l3duspoken587uclock.cfd",
+       "User-Agent": "rbapp/tv-snd-3.2.3"
+      }
+     },
+     "verified": null,
+     "source_group": "Server 6"
+    },
+    {
+     "name": "🟧 Server 13 - 🔴 [S1] Golden State Warriors vs Dallas Mavericks",
+     "server": "Server 13",
+     "stream_urls": [
+      "https://lpnba.akamaized.net/live-pz/p/hls-wvpr/g0022600422dal1001457gsw/index.m3u8?start=2026-12-22T15%3A44%3A00.000Z&end=END&addUserInfo=1&State=GP&PostalCode=&Zip=&LatLongRadius=&ISO3166=&ads=mr&csid=nba.com_live_nba-tv_web&afid=&prof=%3Anba_web_video&pcaid=nba-tv_live_default_asset&mcaid=&bo=no&_fw_vcid2=&_fw_gdpr=1&_fw_gdpr_consent=&_fw_us_privacy=1---&_fw_is_lat=0&_is_lat=0&_fw_ae=&_fw_h_user_agent=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F106.0.0.0%2520Safari%252F537.36&dai-debug=false&sessionId=c27464e4-096f-4a5c-9714-09858d040023"
+     ],
+     "stream_headers": {
+      "https://lpnba.akamaized.net/live-pz/p/hls-wvpr/g0022600422dal1001457gsw/index.m3u8?start=2026-12-22T15%3A44%3A00.000Z&end=END&addUserInfo=1&State=GP&PostalCode=&Zip=&LatLongRadius=&ISO3166=&ads=mr&csid=nba.com_live_nba-tv_web&afid=&prof=%3Anba_web_video&pcaid=nba-tv_live_default_asset&mcaid=&bo=no&_fw_vcid2=&_fw_gdpr=1&_fw_gdpr_consent=&_fw_us_privacy=1---&_fw_is_lat=0&_is_lat=0&_fw_ae=&_fw_h_user_agent=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F106.0.0.0%2520Safari%252F537.36&dai-debug=false&sessionId=c27464e4-096f-4a5c-9714-09858d040023": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
        "Referer": "https://kltrath.pages.dev/"
       }
@@ -816,17 +444,17 @@
    ]
   },
   {
-   "title": "Oklahoma City Thunder vs Detroit Pistons - HD QUALITY",
-   "idEvent": "bone-5882ac043235",
-   "team1": "Oklahoma City Thunder",
-   "team2": "Detroit Pistons - HD QUALITY",
+   "title": "Golden State Warriors vs Dallas Mavericks - PLAYFy NBA",
+   "idEvent": "bone-9d4017ee7ffc",
+   "team1": "Golden State Warriors",
+   "team2": "Dallas Mavericks - PLAYFy NBA",
    "league": "NBA",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
+   "startTime": "2026-12-23T10:30:00",
    "eventInfo": {
     "league": "NBA",
-    "startTime": "2026-12-23T08:00:00"
+    "startTime": "2026-12-23T10:30:00"
    },
    "url": "",
    "status": "live",
@@ -837,43 +465,10 @@
      "name": "BoneTV",
      "server": "BoneTV",
      "stream_urls": [
-      "https://chatgpt.hereisman.net/playlist/63324/load-playlist?&.m3u8"
+      "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b69312b8-0604-41ea-a481-edf9f1324deb/master.m3u8"
      ],
      "stream_headers": {
-      "https://chatgpt.hereisman.net/playlist/63324/load-playlist?&.m3u8": {
-       "Referer": "https://gooz.aapmains.net"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Oklahoma City Thunder vs Detroit Pistons - PLAYFy NBA",
-   "idEvent": "bone-e3d033903cc8",
-   "team1": "Oklahoma City Thunder",
-   "team2": "Detroit Pistons - PLAYFy NBA",
-   "league": "NBA",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "NBA",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1b8ce06d-7456-41fd-b539-0f967ef4c6ae/master.m3u8"
-     ],
-     "stream_headers": {
-      "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1b8ce06d-7456-41fd-b539-0f967ef4c6ae/master.m3u8": {
+      "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b69312b8-0604-41ea-a481-edf9f1324deb/master.m3u8": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
        "Referer": "http://www.fawanews.sc/",
        "Origin": "http://www.fawanews.sc"
@@ -884,50 +479,17 @@
    ]
   },
   {
-   "title": "Oklahoma City Thunder vs Detroit Pistons - PLAYFy TV+ HD",
-   "idEvent": "bone-81ed5f88500f",
-   "team1": "Oklahoma City Thunder",
-   "team2": "Detroit Pistons - PLAYFy TV+ HD",
+   "title": "Golden State Warriors vs Dallas Mavericks - SKY TOP EVENT FHD",
+   "idEvent": "bone-96d91f27b4f4",
+   "team1": "Golden State Warriors",
+   "team2": "Dallas Mavericks - SKY TOP EVENT FHD",
    "league": "NBA",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
+   "startTime": "2026-12-23T10:30:00",
    "eventInfo": {
     "league": "NBA",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://chatgpt.hereisman.net/playlist/63317/load-playlist?&.m3u8"
-     ],
-     "stream_headers": {
-      "https://chatgpt.hereisman.net/playlist/63317/load-playlist?&.m3u8": {
-       "Referer": "https://gooz.aapmains.net"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Oklahoma City Thunder vs Detroit Pistons - SKY TOP EVENT FHD",
-   "idEvent": "bone-588593bc8e52",
-   "team1": "Oklahoma City Thunder",
-   "team2": "Detroit Pistons - SKY TOP EVENT FHD",
-   "league": "NBA",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "NBA",
-    "startTime": "2026-12-23T08:00:00"
+    "startTime": "2026-12-23T10:30:00"
    },
    "url": "",
    "status": "live",
@@ -950,17 +512,17 @@
    ]
   },
   {
-   "title": "Oklahoma City Thunder vs Detroit Pistons - TSN SPORTS FHD",
-   "idEvent": "bone-73e58adb1a35",
-   "team1": "Oklahoma City Thunder",
-   "team2": "Detroit Pistons - TSN SPORTS FHD",
+   "title": "Golden State Warriors vs Dallas Mavericks - TSN SPORTS FHD",
+   "idEvent": "bone-531f1526a8ef",
+   "team1": "Golden State Warriors",
+   "team2": "Dallas Mavericks - TSN SPORTS FHD",
    "league": "NBA",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
+   "startTime": "2026-12-23T10:30:00",
    "eventInfo": {
     "league": "NBA",
-    "startTime": "2026-12-23T08:00:00"
+    "startTime": "2026-12-23T10:30:00"
    },
    "url": "",
    "status": "live",
@@ -983,17 +545,17 @@
    ]
   },
   {
-   "title": "Texas Christian University vs Houston Christian University",
-   "idEvent": "bone-ae893d1a606a",
-   "team1": "Texas Christian University",
-   "team2": "Houston Christian University",
-   "league": "Asosiasi Atletik Kolese Nasional",
-   "sport_name": "Soccer",
+   "title": "Golden State Warriors vs Dallas Mavericks [RBTV] AI TH",
+   "idEvent": "bone-e63dbf973b9c",
+   "team1": "Golden State Warriors",
+   "team2": "Dallas Mavericks [RBTV] AI TH",
+   "league": "National Basketball Association",
+   "sport_name": "Basketball",
    "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
+   "startTime": "2026-12-23T10:30:00",
    "eventInfo": {
-    "league": "Asosiasi Atletik Kolese Nasional",
-    "startTime": "2026-12-23T08:00:00"
+    "league": "National Basketball Association",
+    "startTime": "2026-12-23T10:30:00"
    },
    "url": "",
    "status": "live",
@@ -1001,15 +563,15 @@
    "stream_locked": true,
    "players": [
     {
-     "name": "🟧 Zhubo",
+     "name": "BoneTV",
      "server": "BoneTV",
      "stream_urls": [
-      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963746_1.m3u8?auth_key=1798080614-0-0-470ef9057c330a2407bb83666e1c356e"
+      "https://rbtvsuper.lutfimuhammad200917.workers.dev/server/eyJ1cmwiOiJodHRwczovL3ppZ2d5NzEucTJsMGNvbXBsZXRlbHl1ZWExcGllY2UuY2ZkL2Jhc2tldGJhbGwvZ29sZGVuLXN0YXRlLXdhcnJpb3JzLXZzLWRhbGxhcy1tYXZlcmlja3MtMjMwOTM0OC9nb2xkZW4tc3RhdGUtd2FycmlvcnMtdnMtZGFsbGFzLW1hdmVyaWNrcy5odG1sIiwibWF0Y2hJZCI6MjMwOTM0OCwic3BvcnQiOiJiYXNrZXRiYWxsIiwic3RhcnRNcyI6MTc5Nzk5NjYwMDAwMH0/AI%20TH.m3u8"
      ],
      "stream_headers": {
-      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963746_1.m3u8?auth_key=1798080614-0-0-470ef9057c330a2407bb83666e1c356e": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-       "Referer": "https://yalla-shoot.xin/"
+      "https://rbtvsuper.lutfimuhammad200917.workers.dev/server/eyJ1cmwiOiJodHRwczovL3ppZ2d5NzEucTJsMGNvbXBsZXRlbHl1ZWExcGllY2UuY2ZkL2Jhc2tldGJhbGwvZ29sZGVuLXN0YXRlLXdhcnJpb3JzLXZzLWRhbGxhcy1tYXZlcmlja3MtMjMwOTM0OC9nb2xkZW4tc3RhdGUtd2FycmlvcnMtdnMtZGFsbGFzLW1hdmVyaWNrcy5odG1sIiwibWF0Y2hJZCI6MjMwOTM0OCwic3BvcnQiOiJiYXNrZXRiYWxsIiwic3RhcnRNcyI6MTc5Nzk5NjYwMDAwMH0/AI%20TH.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36",
+       "Referer": "https://chika42.se431ubr4d6wknk6t7lr.cfd/"
       }
      },
      "source": "bone"
@@ -1017,17 +579,221 @@
    ]
   },
   {
-   "title": "Thunder vs Piston - NBA HD",
-   "idEvent": "bone-89a5fd789142",
-   "team1": "Thunder",
-   "team2": "Piston - NBA HD",
+   "title": "Golden State Warriors vs Dallas Mavericks [RBTV] Cal FR",
+   "idEvent": "bone-05c0286b1e35",
+   "team1": "Golden State Warriors",
+   "team2": "Dallas Mavericks [RBTV] Cal FR",
+   "league": "National Basketball Association",
+   "sport_name": "Basketball",
+   "dateEvent": "2026-12-23",
+   "startTime": "2026-12-23T10:30:00",
+   "eventInfo": {
+    "league": "National Basketball Association",
+    "startTime": "2026-12-23T10:30:00"
+   },
+   "url": "",
+   "status": "live",
+   "source": "bone",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "BoneTV",
+     "server": "BoneTV",
+     "stream_urls": [
+      "https://rbtvsuper.lutfimuhammad200917.workers.dev/server/eyJ1cmwiOiJodHRwczovL3ppZ2d5NzEucTJsMGNvbXBsZXRlbHl1ZWExcGllY2UuY2ZkL2Jhc2tldGJhbGwvZ29sZGVuLXN0YXRlLXdhcnJpb3JzLXZzLWRhbGxhcy1tYXZlcmlja3MtMjMwOTM0OC9nb2xkZW4tc3RhdGUtd2FycmlvcnMtdnMtZGFsbGFzLW1hdmVyaWNrcy5odG1sIiwibWF0Y2hJZCI6MjMwOTM0OCwic3BvcnQiOiJiYXNrZXRiYWxsIiwic3RhcnRNcyI6MTc5Nzk5NjYwMDAwMH0/Cal%20FR.m3u8"
+     ],
+     "stream_headers": {
+      "https://rbtvsuper.lutfimuhammad200917.workers.dev/server/eyJ1cmwiOiJodHRwczovL3ppZ2d5NzEucTJsMGNvbXBsZXRlbHl1ZWExcGllY2UuY2ZkL2Jhc2tldGJhbGwvZ29sZGVuLXN0YXRlLXdhcnJpb3JzLXZzLWRhbGxhcy1tYXZlcmlja3MtMjMwOTM0OC9nb2xkZW4tc3RhdGUtd2FycmlvcnMtdnMtZGFsbGFzLW1hdmVyaWNrcy5odG1sIiwibWF0Y2hJZCI6MjMwOTM0OCwic3BvcnQiOiJiYXNrZXRiYWxsIiwic3RhcnRNcyI6MTc5Nzk5NjYwMDAwMH0/Cal%20FR.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36",
+       "Referer": "https://chika42.se431ubr4d6wknk6t7lr.cfd/"
+      }
+     },
+     "source": "bone"
+    }
+   ]
+  },
+  {
+   "title": "Golden State Warriors vs Dallas Mavericks [RBTV] Fubo US",
+   "idEvent": "bone-760ac819c934",
+   "team1": "Golden State Warriors",
+   "team2": "Dallas Mavericks [RBTV] Fubo US",
+   "league": "National Basketball Association",
+   "sport_name": "Basketball",
+   "dateEvent": "2026-12-23",
+   "startTime": "2026-12-23T10:30:00",
+   "eventInfo": {
+    "league": "National Basketball Association",
+    "startTime": "2026-12-23T10:30:00"
+   },
+   "url": "",
+   "status": "live",
+   "source": "bone",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "BoneTV",
+     "server": "BoneTV",
+     "stream_urls": [
+      "https://rbtvsuper.lutfimuhammad200917.workers.dev/server/eyJ1cmwiOiJodHRwczovL3ppZ2d5NzEucTJsMGNvbXBsZXRlbHl1ZWExcGllY2UuY2ZkL2Jhc2tldGJhbGwvZ29sZGVuLXN0YXRlLXdhcnJpb3JzLXZzLWRhbGxhcy1tYXZlcmlja3MtMjMwOTM0OC9nb2xkZW4tc3RhdGUtd2FycmlvcnMtdnMtZGFsbGFzLW1hdmVyaWNrcy5odG1sIiwibWF0Y2hJZCI6MjMwOTM0OCwic3BvcnQiOiJiYXNrZXRiYWxsIiwic3RhcnRNcyI6MTc5Nzk5NjYwMDAwMH0/Fubo%20US.m3u8"
+     ],
+     "stream_headers": {
+      "https://rbtvsuper.lutfimuhammad200917.workers.dev/server/eyJ1cmwiOiJodHRwczovL3ppZ2d5NzEucTJsMGNvbXBsZXRlbHl1ZWExcGllY2UuY2ZkL2Jhc2tldGJhbGwvZ29sZGVuLXN0YXRlLXdhcnJpb3JzLXZzLWRhbGxhcy1tYXZlcmlja3MtMjMwOTM0OC9nb2xkZW4tc3RhdGUtd2FycmlvcnMtdnMtZGFsbGFzLW1hdmVyaWNrcy5odG1sIiwibWF0Y2hJZCI6MjMwOTM0OCwic3BvcnQiOiJiYXNrZXRiYWxsIiwic3RhcnRNcyI6MTc5Nzk5NjYwMDAwMH0/Fubo%20US.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36",
+       "Referer": "https://chika42.se431ubr4d6wknk6t7lr.cfd/"
+      }
+     },
+     "source": "bone"
+    }
+   ]
+  },
+  {
+   "title": "Golden State Warriors vs Dallas Mavericks [RBTV] Movistar2",
+   "idEvent": "bone-2c31b31203b3",
+   "team1": "Golden State Warriors",
+   "team2": "Dallas Mavericks [RBTV] Movistar2",
+   "league": "National Basketball Association",
+   "sport_name": "Basketball",
+   "dateEvent": "2026-12-23",
+   "startTime": "2026-12-23T10:30:00",
+   "eventInfo": {
+    "league": "National Basketball Association",
+    "startTime": "2026-12-23T10:30:00"
+   },
+   "url": "",
+   "status": "live",
+   "source": "bone",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "BoneTV",
+     "server": "BoneTV",
+     "stream_urls": [
+      "https://rbtvsuper.lutfimuhammad200917.workers.dev/server/eyJ1cmwiOiJodHRwczovL3ppZ2d5NzEucTJsMGNvbXBsZXRlbHl1ZWExcGllY2UuY2ZkL2Jhc2tldGJhbGwvZ29sZGVuLXN0YXRlLXdhcnJpb3JzLXZzLWRhbGxhcy1tYXZlcmlja3MtMjMwOTM0OC9nb2xkZW4tc3RhdGUtd2FycmlvcnMtdnMtZGFsbGFzLW1hdmVyaWNrcy5odG1sIiwibWF0Y2hJZCI6MjMwOTM0OCwic3BvcnQiOiJiYXNrZXRiYWxsIiwic3RhcnRNcyI6MTc5Nzk5NjYwMDAwMH0/Movistar2.m3u8"
+     ],
+     "stream_headers": {
+      "https://rbtvsuper.lutfimuhammad200917.workers.dev/server/eyJ1cmwiOiJodHRwczovL3ppZ2d5NzEucTJsMGNvbXBsZXRlbHl1ZWExcGllY2UuY2ZkL2Jhc2tldGJhbGwvZ29sZGVuLXN0YXRlLXdhcnJpb3JzLXZzLWRhbGxhcy1tYXZlcmlja3MtMjMwOTM0OC9nb2xkZW4tc3RhdGUtd2FycmlvcnMtdnMtZGFsbGFzLW1hdmVyaWNrcy5odG1sIiwibWF0Y2hJZCI6MjMwOTM0OCwic3BvcnQiOiJiYXNrZXRiYWxsIiwic3RhcnRNcyI6MTc5Nzk5NjYwMDAwMH0/Movistar2.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36",
+       "Referer": "https://chika42.se431ubr4d6wknk6t7lr.cfd/"
+      }
+     },
+     "source": "bone"
+    }
+   ]
+  },
+  {
+   "title": "Golden State Warriors vs Dallas Mavericks [RBTV] NBA BR",
+   "idEvent": "bone-a82c463ce672",
+   "team1": "Golden State Warriors",
+   "team2": "Dallas Mavericks [RBTV] NBA BR",
+   "league": "National Basketball Association",
+   "sport_name": "Basketball",
+   "dateEvent": "2026-12-23",
+   "startTime": "2026-12-23T10:30:00",
+   "eventInfo": {
+    "league": "National Basketball Association",
+    "startTime": "2026-12-23T10:30:00"
+   },
+   "url": "",
+   "status": "live",
+   "source": "bone",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "BoneTV",
+     "server": "BoneTV",
+     "stream_urls": [
+      "https://rbtvsuper.lutfimuhammad200917.workers.dev/server/eyJ1cmwiOiJodHRwczovL3ppZ2d5NzEucTJsMGNvbXBsZXRlbHl1ZWExcGllY2UuY2ZkL2Jhc2tldGJhbGwvZ29sZGVuLXN0YXRlLXdhcnJpb3JzLXZzLWRhbGxhcy1tYXZlcmlja3MtMjMwOTM0OC9nb2xkZW4tc3RhdGUtd2FycmlvcnMtdnMtZGFsbGFzLW1hdmVyaWNrcy5odG1sIiwibWF0Y2hJZCI6MjMwOTM0OCwic3BvcnQiOiJiYXNrZXRiYWxsIiwic3RhcnRNcyI6MTc5Nzk5NjYwMDAwMH0/NBA%20BR.m3u8"
+     ],
+     "stream_headers": {
+      "https://rbtvsuper.lutfimuhammad200917.workers.dev/server/eyJ1cmwiOiJodHRwczovL3ppZ2d5NzEucTJsMGNvbXBsZXRlbHl1ZWExcGllY2UuY2ZkL2Jhc2tldGJhbGwvZ29sZGVuLXN0YXRlLXdhcnJpb3JzLXZzLWRhbGxhcy1tYXZlcmlja3MtMjMwOTM0OC9nb2xkZW4tc3RhdGUtd2FycmlvcnMtdnMtZGFsbGFzLW1hdmVyaWNrcy5odG1sIiwibWF0Y2hJZCI6MjMwOTM0OCwic3BvcnQiOiJiYXNrZXRiYWxsIiwic3RhcnRNcyI6MTc5Nzk5NjYwMDAwMH0/NBA%20BR.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36",
+       "Referer": "https://chika42.se431ubr4d6wknk6t7lr.cfd/"
+      }
+     },
+     "source": "bone"
+    }
+   ]
+  },
+  {
+   "title": "Golden State Warriors vs Dallas Mavericks [RBTV] TD EN",
+   "idEvent": "bone-47ef80f6c567",
+   "team1": "Golden State Warriors",
+   "team2": "Dallas Mavericks [RBTV] TD EN",
+   "league": "National Basketball Association",
+   "sport_name": "Basketball",
+   "dateEvent": "2026-12-23",
+   "startTime": "2026-12-23T10:30:00",
+   "eventInfo": {
+    "league": "National Basketball Association",
+    "startTime": "2026-12-23T10:30:00"
+   },
+   "url": "",
+   "status": "live",
+   "source": "bone",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "BoneTV",
+     "server": "BoneTV",
+     "stream_urls": [
+      "https://rbtvsuper.lutfimuhammad200917.workers.dev/server/eyJ1cmwiOiJodHRwczovL3ppZ2d5NzEucTJsMGNvbXBsZXRlbHl1ZWExcGllY2UuY2ZkL2Jhc2tldGJhbGwvZ29sZGVuLXN0YXRlLXdhcnJpb3JzLXZzLWRhbGxhcy1tYXZlcmlja3MtMjMwOTM0OC9nb2xkZW4tc3RhdGUtd2FycmlvcnMtdnMtZGFsbGFzLW1hdmVyaWNrcy5odG1sIiwibWF0Y2hJZCI6MjMwOTM0OCwic3BvcnQiOiJiYXNrZXRiYWxsIiwic3RhcnRNcyI6MTc5Nzk5NjYwMDAwMH0/TD%20EN.m3u8"
+     ],
+     "stream_headers": {
+      "https://rbtvsuper.lutfimuhammad200917.workers.dev/server/eyJ1cmwiOiJodHRwczovL3ppZ2d5NzEucTJsMGNvbXBsZXRlbHl1ZWExcGllY2UuY2ZkL2Jhc2tldGJhbGwvZ29sZGVuLXN0YXRlLXdhcnJpb3JzLXZzLWRhbGxhcy1tYXZlcmlja3MtMjMwOTM0OC9nb2xkZW4tc3RhdGUtd2FycmlvcnMtdnMtZGFsbGFzLW1hdmVyaWNrcy5odG1sIiwibWF0Y2hJZCI6MjMwOTM0OCwic3BvcnQiOiJiYXNrZXRiYWxsIiwic3RhcnRNcyI6MTc5Nzk5NjYwMDAwMH0/TD%20EN.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36",
+       "Referer": "https://chika42.se431ubr4d6wknk6t7lr.cfd/"
+      }
+     },
+     "source": "bone"
+    }
+   ]
+  },
+  {
+   "title": "Golden State Warriors vs Dallas Mavericks [RBTV] TyR",
+   "idEvent": "bone-b0c66c4b2e61",
+   "team1": "Golden State Warriors",
+   "team2": "Dallas Mavericks [RBTV] TyR",
+   "league": "National Basketball Association",
+   "sport_name": "Basketball",
+   "dateEvent": "2026-12-23",
+   "startTime": "2026-12-23T10:30:00",
+   "eventInfo": {
+    "league": "National Basketball Association",
+    "startTime": "2026-12-23T10:30:00"
+   },
+   "url": "",
+   "status": "live",
+   "source": "bone",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "BoneTV",
+     "server": "BoneTV",
+     "stream_urls": [
+      "https://rbtvsuper.lutfimuhammad200917.workers.dev/server/eyJ1cmwiOiJodHRwczovL3ppZ2d5NzEucTJsMGNvbXBsZXRlbHl1ZWExcGllY2UuY2ZkL2Jhc2tldGJhbGwvZ29sZGVuLXN0YXRlLXdhcnJpb3JzLXZzLWRhbGxhcy1tYXZlcmlja3MtMjMwOTM0OC9nb2xkZW4tc3RhdGUtd2FycmlvcnMtdnMtZGFsbGFzLW1hdmVyaWNrcy5odG1sIiwibWF0Y2hJZCI6MjMwOTM0OCwic3BvcnQiOiJiYXNrZXRiYWxsIiwic3RhcnRNcyI6MTc5Nzk5NjYwMDAwMH0/TyR.m3u8"
+     ],
+     "stream_headers": {
+      "https://rbtvsuper.lutfimuhammad200917.workers.dev/server/eyJ1cmwiOiJodHRwczovL3ppZ2d5NzEucTJsMGNvbXBsZXRlbHl1ZWExcGllY2UuY2ZkL2Jhc2tldGJhbGwvZ29sZGVuLXN0YXRlLXdhcnJpb3JzLXZzLWRhbGxhcy1tYXZlcmlja3MtMjMwOTM0OC9nb2xkZW4tc3RhdGUtd2FycmlvcnMtdnMtZGFsbGFzLW1hdmVyaWNrcy5odG1sIiwibWF0Y2hJZCI6MjMwOTM0OCwic3BvcnQiOiJiYXNrZXRiYWxsIiwic3RhcnRNcyI6MTc5Nzk5NjYwMDAwMH0/TyR.m3u8": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36",
+       "Referer": "https://chika42.se431ubr4d6wknk6t7lr.cfd/"
+      }
+     },
+     "source": "bone"
+    }
+   ]
+  },
+  {
+   "title": "Warriors vs Maverick - SPORT1 CZ FHD",
+   "idEvent": "bone-0851bc49b47c",
+   "team1": "Warriors",
+   "team2": "Maverick - SPORT1 CZ FHD",
    "league": "NBA",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
+   "startTime": "2026-12-23T10:30:00",
    "eventInfo": {
     "league": "NBA",
-    "startTime": "2026-12-23T08:00:00"
+    "startTime": "2026-12-23T10:30:00"
    },
    "url": "",
    "status": "live",
@@ -1038,13 +804,11 @@
      "name": "BoneTV",
      "server": "BoneTV",
      "stream_urls": [
-      "https://chatgpt.hereisman.net/playlist/63317/load-playlist"
+      "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd"
      ],
      "stream_headers": {
-      "https://chatgpt.hereisman.net/playlist/63317/load-playlist": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-       "Referer": "https://gooz.aapmains.net",
-       "Origin": "https://gooz.aapmains.net"
+      "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd": {
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
       }
      },
      "source": "bone"
@@ -1052,185 +816,17 @@
    ]
   },
   {
-   "title": "University of Memphis vs Arkansas Little Rock",
-   "idEvent": "bone-37c97e095fac",
-   "team1": "University of Memphis",
-   "team2": "Arkansas Little Rock",
-   "league": "Asosiasi Atletik Kolese Nasional",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "Asosiasi Atletik Kolese Nasional",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 Zhubo",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963810_1.m3u8?auth_key=1798080614-0-0-bea62190f864a3365289dfca67edf6f7"
-     ],
-     "stream_headers": {
-      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963810_1.m3u8?auth_key=1798080614-0-0-bea62190f864a3365289dfca67edf6f7": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-       "Referer": "https://yalla-shoot.xin/"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "WWE NXT (WWE NXT)",
-   "idEvent": "bone-23cf66b2849d",
-   "team1": "WWE NXT (WWE NXT)",
-   "team2": "",
-   "league": "wwe",
-   "sport_name": "WWE / UFC",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "wwe",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 RBTV ESPN+ US",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://play.bonetv1.biz.id/play.m3u8?u=aHR0cHM6Ly9maGxzcG9ydDU1MC50YmF1MTY0cm9sLnh5ei9jZmFsbC9zMjAwMS92M2IvNjhxNG85MTZuVUUwcFFiaVkzT2ZMS3hoWkdPNHAzRWdadjUwbzNOJTNEL2hlZHkvc3hfMTA0NTcyOS9pbmRleC5tM3U4"
-     ],
-     "stream_headers": {
-      "https://play.bonetv1.biz.id/play.m3u8?u=aHR0cHM6Ly9maGxzcG9ydDU1MC50YmF1MTY0cm9sLnh5ei9jZmFsbC9zMjAwMS92M2IvNjhxNG85MTZuVUUwcFFiaVkzT2ZMS3hoWkdPNHAzRWdadjUwbzNOJTNEL2hlZHkvc3hfMTA0NTcyOS9pbmRleC5tM3U4": {
-       "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 14; 2210132G Build/UP1A.231005.007)",
-       "Referer": "https://teagan01bp.mvksstick9uq6cprotection.cfd/",
-       "Origin": "https://teagan01bp.mvksstick9uq6cprotection.cfd"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "⏰08:00 WIB Cleveland Charge vs Mexico City Capitanes",
-   "idEvent": "bone-a4316bcc9ff3",
-   "team1": "⏰08:00 WIB Cleveland Charge",
-   "team2": "Mexico City Capitanes",
-   "league": "🔵LIVE EVENT JALA🔵",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "🔵LIVE EVENT JALA🔵",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://bf.shandongjncz.com/live/sd-2-3964959_hd01.m3u8?txSecret=a2d339850f06b53714e09e76d3ed960d&txTime=6b2b36c9"
-     ],
-     "stream_headers": {
-      "https://bf.shandongjncz.com/live/sd-2-3964959_hd01.m3u8?txSecret=a2d339850f06b53714e09e76d3ed960d&txTime=6b2b36c9": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "⏰08:00 WIB DePaul Blue Demons vs Canisius",
-   "idEvent": "bone-e7068a52df88",
-   "team1": "⏰08:00 WIB DePaul Blue Demons",
-   "team2": "Canisius",
-   "league": "🔵LIVE EVENT JALA🔵",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "🔵LIVE EVENT JALA🔵",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://bf.shandongjncz.com/live/sd-2-3951782_hd01.m3u8?txSecret=716f3506cda4d876766bff5cf939790d&txTime=6b2b2c34"
-     ],
-     "stream_headers": {
-      "https://bf.shandongjncz.com/live/sd-2-3951782_hd01.m3u8?txSecret=716f3506cda4d876766bff5cf939790d&txTime=6b2b2c34": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "⏰08:00 WIB Missouri vs Chicago State",
-   "idEvent": "bone-ff009aa2bcdb",
-   "team1": "⏰08:00 WIB Missouri",
-   "team2": "Chicago State",
-   "league": "🔵LIVE EVENT JALA🔵",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "🔵LIVE EVENT JALA🔵",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://bf.shandongjncz.com/live/sd-2-3951829_hd01.m3u8?txSecret=0e6fc46861027044dec8f3d3f67faa5a&txTime=6b2b298a"
-     ],
-     "stream_headers": {
-      "https://bf.shandongjncz.com/live/sd-2-3951829_hd01.m3u8?txSecret=0e6fc46861027044dec8f3d3f67faa5a&txTime=6b2b298a": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "⏰08:00 WIB Oklahoma City Thunder vs Detroit Pistons",
-   "idEvent": "bone-c13dd3f6acf1",
-   "team1": "⏰08:00 WIB Oklahoma City Thunder",
-   "team2": "Detroit Pistons",
+   "title": "⏰10:30 WIB Golden State Warriors vs Dallas Mavericks",
+   "idEvent": "bone-39cf4b96995e",
+   "team1": "⏰10:30 WIB Golden State Warriors",
+   "team2": "Dallas Mavericks",
    "league": "🔵LIVE EVENT JALA🔵",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
+   "startTime": "2026-12-23T10:30:00",
    "eventInfo": {
     "league": "🔵LIVE EVENT JALA🔵",
-    "startTime": "2026-12-23T08:00:00"
+    "startTime": "2026-12-23T10:30:00"
    },
    "url": "",
    "status": "live",
@@ -1241,10 +837,10 @@
      "name": "BoneTV",
      "server": "BoneTV",
      "stream_urls": [
-      "https://bf.shandongjncz.com/live/sd-2-3931863_hd01.m3u8?txSecret=07f9d05d9c5804b5c30e551efc72cbc3&txTime=6b2b36a4"
+      "https://bf.shandongjncz.com/live/sd-2-3931864_hd01.m3u8?txSecret=71c2e090331e55fdcf6aa52f1e2e35f1&txTime=6b2b4bc4"
      ],
      "stream_headers": {
-      "https://bf.shandongjncz.com/live/sd-2-3931863_hd01.m3u8?txSecret=07f9d05d9c5804b5c30e551efc72cbc3&txTime=6b2b36a4": {
+      "https://bf.shandongjncz.com/live/sd-2-3931864_hd01.m3u8?txSecret=71c2e090331e55fdcf6aa52f1e2e35f1&txTime=6b2b4bc4": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36"
       }
      },
@@ -1253,152 +849,17 @@
    ]
   },
   {
-   "title": "⏰08:00 WIB Texas Christian University vs Houston Christian University",
-   "idEvent": "bone-1d49979f636a",
-   "team1": "⏰08:00 WIB Texas Christian University",
-   "team2": "Houston Christian University",
-   "league": "🔵LIVE EVENT JALA🔵",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "🔵LIVE EVENT JALA🔵",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://bf.shandongjncz.com/live/sd-2-3951823_hd01.m3u8?txSecret=5f2d33e3a41fb21142923329436929e6&txTime=6b2b2c0e"
-     ],
-     "stream_headers": {
-      "https://bf.shandongjncz.com/live/sd-2-3951823_hd01.m3u8?txSecret=5f2d33e3a41fb21142923329436929e6&txTime=6b2b2c0e": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "⏰08:00 WIB University of Memphis vs Arkansas Little Rock",
-   "idEvent": "bone-1d1a3977178d",
-   "team1": "⏰08:00 WIB University of Memphis",
-   "team2": "Arkansas Little Rock",
-   "league": "🔵LIVE EVENT JALA🔵",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:00:00",
-   "eventInfo": {
-    "league": "🔵LIVE EVENT JALA🔵",
-    "startTime": "2026-12-23T08:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://bf.shandongjncz.com/live/sd-2-3953175_hd01.m3u8?txSecret=69df6dcd3467bd467740abb2beeb01f8&txTime=6b2b2d5c"
-     ],
-     "stream_headers": {
-      "https://bf.shandongjncz.com/live/sd-2-3953175_hd01.m3u8?txSecret=69df6dcd3467bd467740abb2beeb01f8&txTime=6b2b2d5c": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Atletico Lanus vs San Lorenzo Casla",
-   "idEvent": "bone-867e0dd4f4fe",
-   "team1": "Atletico Lanus",
-   "team2": "San Lorenzo Casla",
-   "league": "Argentinian Liga Nacional de Bosquetbol",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:05:00",
-   "eventInfo": {
-    "league": "Argentinian Liga Nacional de Bosquetbol",
-    "startTime": "2026-12-23T08:05:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 RBTV Fubo US",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://play.bonetv1.biz.id/play.m3u8?u=aHR0cHM6Ly9maGxzcG9ydDU1MC50YmF1MTY0cm9sLnh5ei9jZmFsbC9zMjAwMS92M2IvODlwcjdycTFuVUUwcFFiaVkzT2ZMS3hoWkdPNHAzRWdadjUwbzNOJTNEL2hlZHkvc3hfMTA0NDI0Mi9pbmRleC5tM3U4"
-     ],
-     "stream_headers": {
-      "https://play.bonetv1.biz.id/play.m3u8?u=aHR0cHM6Ly9maGxzcG9ydDU1MC50YmF1MTY0cm9sLnh5ei9jZmFsbC9zMjAwMS92M2IvODlwcjdycTFuVUUwcFFiaVkzT2ZMS3hoWkdPNHAzRWdadjUwbzNOJTNEL2hlZHkvc3hfMTA0NDI0Mi9pbmRleC5tM3U4": {
-       "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 14; 2210132G Build/UP1A.231005.007)",
-       "Referer": "https://teagan01bp.mvksstick9uq6cprotection.cfd/",
-       "Origin": "https://teagan01bp.mvksstick9uq6cprotection.cfd"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Lanus vs San Lorenzo Casla",
-   "idEvent": "bone-c416792cb9c3",
-   "team1": "Lanus",
-   "team2": "San Lorenzo Casla",
-   "league": "Argentina LNB",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:05:00",
-   "eventInfo": {
-    "league": "Argentina LNB",
-    "startTime": "2026-12-23T08:05:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 Zhubo",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_6142576_1.m3u8?auth_key=1798080614-0-0-a221b5bd2e5c6b07dba9a48c738594ec"
-     ],
-     "stream_headers": {
-      "https://yallavoide.yalla-shoot-zhubo.com/sport/201_6142576_1.m3u8?auth_key=1798080614-0-0-a221b5bd2e5c6b07dba9a48c738594ec": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-       "Referer": "https://yalla-shoot.xin/"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "ch1 오클라호마시티 vs Detroit",
-   "idEvent": "bone-36af813fa2f8",
-   "team1": "ch1 오클라호마시티",
-   "team2": "Detroit",
+   "title": "ch1 골든스테이트 vs 댈러스",
+   "idEvent": "bone-a9a1b6cbda39",
+   "team1": "ch1 골든스테이트",
+   "team2": "댈러스",
    "league": "NBA",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:05:00",
+   "startTime": "2026-12-23T10:35:00",
    "eventInfo": {
     "league": "NBA",
-    "startTime": "2026-12-23T08:05:00"
+    "startTime": "2026-12-23T10:35:00"
    },
    "url": "",
    "status": "live",
@@ -1409,7 +870,7 @@
      "name": "🟧 MS",
      "server": "BoneTV",
      "stream_urls": [
-      "https://gltv88.suryaadarma20011.workers.dev/play/febe1d7273f31d5da186f2efd516aad5.m3u8"
+      "https://gltv88.suryaadarma20011.workers.dev/play/4145d4854233600bdfde52a458fc6bd7.m3u8"
      ],
      "stream_headers": {},
      "source": "bone"
@@ -1417,17 +878,17 @@
    ]
   },
   {
-   "title": "ch2 오클라호마시티 vs Detroit",
-   "idEvent": "bone-115d78c694bc",
-   "team1": "ch2 오클라호마시티",
-   "team2": "Detroit",
+   "title": "ch2 골든스테이트 vs 댈러스",
+   "idEvent": "bone-2b137431fb18",
+   "team1": "ch2 골든스테이트",
+   "team2": "댈러스",
    "league": "NBA",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:05:00",
+   "startTime": "2026-12-23T10:35:00",
    "eventInfo": {
     "league": "NBA",
-    "startTime": "2026-12-23T08:05:00"
+    "startTime": "2026-12-23T10:35:00"
    },
    "url": "",
    "status": "live",
@@ -1438,7 +899,7 @@
      "name": "🟧 MS",
      "server": "BoneTV",
      "stream_urls": [
-      "https://gltv88.suryaadarma20011.workers.dev/play/139fde76a4622391a9a5400d07c87729.m3u8"
+      "https://gltv88.suryaadarma20011.workers.dev/play/8c019eb6bd01356681dc370c6af5c8e9.m3u8"
      ],
      "stream_headers": {},
      "source": "bone"
@@ -1446,134 +907,31 @@
    ]
   },
   {
-   "title": "⏰08:05 WIB Atletico Lanus vs San Lorenzo Casla",
-   "idEvent": "bone-f4de9aa21190",
-   "team1": "⏰08:05 WIB Atletico Lanus",
-   "team2": "San Lorenzo Casla",
-   "league": "🔵LIVE EVENT JALA🔵",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:05:00",
-   "eventInfo": {
-    "league": "🔵LIVE EVENT JALA🔵",
-    "startTime": "2026-12-23T08:05:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://bf.shandongjncz.com/live/sd-2-3963442_hd01.m3u8?txSecret=f88113ee72bf74cc30fd06e26474b110&txTime=6b2b2b31"
-     ],
-     "stream_headers": {
-      "https://bf.shandongjncz.com/live/sd-2-3963442_hd01.m3u8?txSecret=f88113ee72bf74cc30fd06e26474b110&txTime=6b2b2b31": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Arkansas State vs Crowley's Ridge College",
-   "idEvent": "bone-2ec0df17698a",
-   "team1": "Arkansas State",
-   "team2": "Crowley's Ridge College",
-   "league": "NCAA",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:30:00",
-   "eventInfo": {
-    "league": "NCAA",
-    "startTime": "2026-12-23T08:30:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 RBTV ESPN+ US",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://play.bonetv1.biz.id/play.m3u8?u=aHR0cHM6Ly9maGxzcG9ydDU1MC50YmF1MTY0cm9sLnh5ei9jZmFsbC9zMjAwMS92M2IvcDcyMzc5NnFuVUUwcFFiaVkzT2ZMS3hoWkdPNHAzRWdadjUwbzNOJTNEL2hlZHkvc3hfMTA0NTgxNi9pbmRleC5tM3U4"
-     ],
-     "stream_headers": {
-      "https://play.bonetv1.biz.id/play.m3u8?u=aHR0cHM6Ly9maGxzcG9ydDU1MC50YmF1MTY0cm9sLnh5ei9jZmFsbC9zMjAwMS92M2IvcDcyMzc5NnFuVUUwcFFiaVkzT2ZMS3hoWkdPNHAzRWdadjUwbzNOJTNEL2hlZHkvc3hfMTA0NTgxNi9pbmRleC5tM3U4": {
-       "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 14; 2210132G Build/UP1A.231005.007)",
-       "Referer": "https://teagan01bp.mvksstick9uq6cprotection.cfd/",
-       "Origin": "https://teagan01bp.mvksstick9uq6cprotection.cfd"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Auburn Tigers vs Lehigh University",
-   "idEvent": "bone-9e84f80753f5",
-   "team1": "Auburn Tigers",
-   "team2": "Lehigh University",
-   "league": "NCAA",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:30:00",
-   "eventInfo": {
-    "league": "NCAA",
-    "startTime": "2026-12-23T08:30:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 RBTV ESPN+ US",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://play.bonetv1.biz.id/play.m3u8?u=aHR0cHM6Ly9maGxzcG9ydDU1MC50YmF1MTY0cm9sLnh5ei9jZmFsbC9zMjAwMS92M2IvcDA3c3Nvb3FuVUUwcFFiaVkzT2ZMS3hoWkdPNHAzRWdadjUwbzNOJTNEL2hlZHkvc3hfMTA0NTc2Ny9pbmRleC5tM3U4"
-     ],
-     "stream_headers": {
-      "https://play.bonetv1.biz.id/play.m3u8?u=aHR0cHM6Ly9maGxzcG9ydDU1MC50YmF1MTY0cm9sLnh5ei9jZmFsbC9zMjAwMS92M2IvcDA3c3Nvb3FuVUUwcFFiaVkzT2ZMS3hoWkdPNHAzRWdadjUwbzNOJTNEL2hlZHkvc3hfMTA0NTc2Ny9pbmRleC5tM3U4": {
-       "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 14; 2210132G Build/UP1A.231005.007)",
-       "Referer": "https://teagan01bp.mvksstick9uq6cprotection.cfd/",
-       "Origin": "https://teagan01bp.mvksstick9uq6cprotection.cfd"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "RANGDAJIED UNITED U21 vs SUDEVA DELHI U21",
-   "team1": "RANGDAJIED UNITED U21",
-   "team2": "SUDEVA DELHI U21",
+   "title": "SOUTH UNITED U21 vs PFC KERALA U21",
+   "team1": "SOUTH UNITED U21",
+   "team2": "PFC KERALA U21",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:30:00",
+   "startTime": "2026-12-23T11:30:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-23T08:30:00"
+    "startTime": "2026-12-23T11:30:00"
    },
-   "idEvent": "xoilacz-bd41e64050f5",
+   "idEvent": "xoilacz-32440d5c62ef",
    "url": "",
    "status": "live",
    "source": "xoilacz",
    "players": [
     {
-     "name": "🔵 08:30 - 23/12 - RANGDAJIED UNITED U21 VS SUDEVA DELHI U21 - HD 1",
+     "name": "🔵 11:30 - 23/12 - SOUTH UNITED U21 VS PFC KERALA U21 - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel21.flv?wsSecret=7d3163ba0f6d6e0f15d0bc4fd4e69c9f&wsABSTime=1798035869"
+      "https://live1.zelvarmediatransit.com/live/channel31.flv?wsSecret=14100867a1e634536f844f9af004098f&wsABSTime=1798043068"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel21.flv?wsSecret=7d3163ba0f6d6e0f15d0bc4fd4e69c9f&wsABSTime=1798035869": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel21/off-tvc?is_off_add=false",
+      "https://live1.zelvarmediatransit.com/live/channel31.flv?wsSecret=14100867a1e634536f844f9af004098f&wsABSTime=1798043068": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel31/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
@@ -1583,1415 +941,39 @@
    ]
   },
   {
-   "title": "Washington Huskies vs Arizona State",
-   "idEvent": "bone-5c1365da74e6",
-   "team1": "Washington Huskies",
-   "team2": "Arizona State",
-   "league": "NCAA American Football",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:30:00",
-   "eventInfo": {
-    "league": "NCAA American Football",
-    "startTime": "2026-12-23T08:30:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 FAWA",
-     "server": "BoneTV",
-     "stream_urls": [
-      "http://193.47.62.41/hls/sssssa.m3u8"
-     ],
-     "stream_headers": {
-      "http://193.47.62.41/hls/sssssa.m3u8": {
-       "Referer": "http://www.fawanews.sc/",
-       "Origin": "http://www.fawanews.sc/",
-       "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Washington Huskies vs Arizona State Sun Devils",
-   "idEvent": "bone-f4a0a98041d0",
-   "team1": "Washington Huskies",
-   "team2": "Arizona State Sun Devils",
-   "league": "CFB",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:30:00",
-   "eventInfo": {
-    "league": "CFB",
-    "startTime": "2026-12-23T08:30:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 Server 1 - SG",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://candyshop.st/live3/tv401874411/index.m3u8?st=jGzb4q9G7jatC3Bryn5y8A&e=1798004452"
-     ],
-     "stream_headers": {
-      "https://candyshop.st/live3/tv401874411/index.m3u8?st=jGzb4q9G7jatC3Bryn5y8A&e=1798004452": {
-       "Origin": "https://xstream.st",
-       "Referer": "https://xstream.st/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 2 - App",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://thetvapp.pk/live/eyJJRCI6IndhRXMzTUQ2S1JpbTk3YkZmTXctUEEiLCJTdHJlYW0iOiIzMzc2NCIsIk1vZGUiOiJwbGFpbiIsIkV4cCI6MTc5ODAxMjEwNn0.alXMfTeJgjNCar5NAva6Ou_zCqX90wszvoxMspgvPSk/index.m3u8"
-     ],
-     "stream_headers": {},
-     "source_group": "BoneTV",
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Washington Huskies vs Arizona State Sun Devils - TSN1 SPORTS FHD",
-   "idEvent": "bone-7e707e110d28",
-   "team1": "Washington Huskies",
-   "team2": "Arizona State Sun Devils - TSN1 SPORTS FHD",
-   "league": "NCAA Division FBS",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:30:00",
-   "eventInfo": {
-    "league": "NCAA Division FBS",
-    "startTime": "2026-12-23T08:30:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd"
-     ],
-     "stream_headers": {
-      "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Washington Huskies vs Arizona State Sun Devils - TSN5 SPORTS FHD",
-   "idEvent": "bone-3b2e5dd86e4e",
-   "team1": "Washington Huskies",
-   "team2": "Arizona State Sun Devils - TSN5 SPORTS FHD",
-   "league": "NCAA Division FBS",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:30:00",
-   "eventInfo": {
-    "league": "NCAA Division FBS",
-    "startTime": "2026-12-23T08:30:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd"
-     ],
-     "stream_headers": {
-      "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "⏰08:30 WIB Auburn Tigers vs Lehigh University",
-   "idEvent": "bone-332dd09049a0",
-   "team1": "⏰08:30 WIB Auburn Tigers",
-   "team2": "Lehigh University",
-   "league": "🔵LIVE EVENT JALA🔵",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:30:00",
-   "eventInfo": {
-    "league": "🔵LIVE EVENT JALA🔵",
-    "startTime": "2026-12-23T08:30:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://bf.shandongjncz.com/live/sd-2-3953179_hd01.m3u8?txSecret=e9031bd95d43b8271a1a67b91349af97&txTime=6b2b2bc3"
-     ],
-     "stream_headers": {
-      "https://bf.shandongjncz.com/live/sd-2-3953179_hd01.m3u8?txSecret=e9031bd95d43b8271a1a67b91349af97&txTime=6b2b2bc3": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "⏰08:30 WIB Southern Methodist vs Oklahoma",
-   "idEvent": "bone-a567fba47bd8",
-   "team1": "⏰08:30 WIB Southern Methodist",
-   "team2": "Oklahoma",
-   "league": "🔵LIVE EVENT JALA🔵",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T08:30:00",
-   "eventInfo": {
-    "league": "🔵LIVE EVENT JALA🔵",
-    "startTime": "2026-12-23T08:30:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://bf.shandongjncz.com/live/sd-2-3951933_hd01.m3u8?txSecret=c302e65c1bf4db4e9f2734867951d089&txTime=6b2b2972"
-     ],
-     "stream_headers": {
-      "https://bf.shandongjncz.com/live/sd-2-3951933_hd01.m3u8?txSecret=c302e65c1bf4db4e9f2734867951d089&txTime=6b2b2972": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "América vs Monterrey",
-   "team1": "América",
-   "team2": "Monterrey",
-   "league": "Liga MX Femenil",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T09:00:00",
-   "eventInfo": {
-    "league": "Liga MX Femenil",
-    "startTime": "2026-12-23T09:00:00"
-   },
-   "idEvent": "ontv-bffd5a31ac6c",
-   "url": "",
-   "status": "live",
-   "source": "ontv",
-   "players": [
-    {
-     "name": "🟣 Server 1 - ViX Lo Mejor de Liga MX",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://jmp2.uk/rok-35633f08c98857cb9e85c91eae17c0d5.m3u8"
-     ],
-     "verified": false,
-     "source_group": "Sports",
-     "source": "ontv"
-    },
-    {
-     "name": "🟣 Server 2 - Azteca Deportes Network",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-49188a788980/playlist.m3u8"
-     ],
-     "verified": false,
-     "source_group": "Sports Channels",
-     "source": "ontv"
-    },
-    {
-     "name": "🟣 Server 3 - Azteca Deportes Network (720p)",
-     "server": "Server 3",
-     "stream_urls": [
-      "http://38.194.226.190:8000/play/a02r/index.m3u8"
-     ],
-     "verified": false,
-     "source_group": "Sports",
-     "source": "ontv"
-    },
-    {
-     "name": "🟣 Server 4 - Azteca Deportes Network LITE 3",
-     "server": "Server 4",
-     "stream_urls": [
-      "https://jmp2.uk/rok-04be54c79d1f55d0909e684f64f9fb57.m3u8"
-     ],
-     "verified": false,
-     "source_group": "Sports",
-     "source": "ontv"
-    },
-    {
-     "name": "🟣 Server 5 - Fox Sports 2",
-     "server": "Server 5",
-     "stream_urls": [
-      "http://177.53.153.207:8000/play/a006/index.m3u8"
-     ],
-     "verified": false,
-     "source_group": "Sports",
-     "source": "ontv"
-    },
-    {
-     "name": "🟣 Server 6 - FOX Sports 2",
-     "server": "Server 6",
-     "stream_urls": [
-      "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd"
-     ],
-     "drm_scheme": "clearkey",
-     "kid": "8836fb04d62dc64c9f8a39ef8640d5eb",
-     "key": "d4f05ce56c5231b7cdf53455bea58621",
-     "verified": true,
-     "source_group": "Sports",
-     "source": "ontv"
-    },
-    {
-     "name": "🟣 Server 7 - Fox Sports 2",
-     "server": "Server 7",
-     "stream_urls": [
-      "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
-     ],
-     "verified": false,
-     "source_group": "BDIX Multi-Sport",
-     "source": "ontv"
-    },
-    {
-     "name": "🟣 Server 8 - Fox Sports 2 (1080p)",
-     "server": "Server 8",
-     "stream_urls": [
-      "http://23.237.104.27:8080/USA_FS1/index.m3u8"
-     ],
-     "verified": false,
-     "source_group": "Sports",
-     "source": "ontv"
-    },
-    {
-     "name": "🟣 Server 9 - FOX SPORTS 2 (FS2)",
-     "server": "Server 9",
-     "stream_urls": [
-      "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665068&extension=ts"
-     ],
-     "verified": true,
-     "source_group": "VIP • SPORT EU/MIX",
-     "source": "ontv"
-    },
-    {
-     "name": "🟣 Server 10 - FOX SPORTS 2 (FS2)",
-     "server": "Server 10",
-     "stream_urls": [
-      "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=821923&extension=ts"
-     ],
-     "verified": false,
-     "source_group": "VIP ✨ SPORTS EUROPA",
-     "source": "ontv"
-    }
-   ],
-   "streams": [
-    {
-     "channel_name": "Server 11 - FOX Sports 2",
-     "name": "Server 11 - FOX Sports 2",
-     "server": "Server 11",
-     "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd",
-     "kid": "8836fb04d62dc64c9f8a39ef8640d5eb",
-     "key": "d4f05ce56c5231b7cdf53455bea58621",
-     "verified": true,
-     "source_group": "Sports"
-    }
-   ]
-  },
-  {
-   "title": "BENGALURU U21 vs FC MADRAS U21",
-   "team1": "BENGALURU U21",
-   "team2": "FC MADRAS U21",
+   "title": "NỮ MEIJI (R) vs NỮ SHŪNAN UNIVERSITY",
+   "team1": "NỮ MEIJI (R)",
+   "team2": "NỮ SHŪNAN UNIVERSITY",
    "league": "",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T09:00:00",
+   "startTime": "2026-12-23T12:00:00",
    "eventInfo": {
     "league": "",
-    "startTime": "2026-12-23T09:00:00"
+    "startTime": "2026-12-23T12:00:00"
    },
-   "idEvent": "xoilacz-22f40a83250f",
+   "idEvent": "xoilacz-9d06f135fb3f",
    "url": "",
    "status": "live",
    "source": "xoilacz",
    "players": [
     {
-     "name": "🔵 09:00 - 23/12 - BENGALURU U21 VS FC MADRAS U21 - HD 1",
+     "name": "🔵 12:00 - 23/12 - NỮ MEIJI (R) VS NỮ SHŪNAN UNIVERSITY - HD 1",
      "server": "Football",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel22.flv?wsSecret=ad9e29abf15cd79d2c2f935727df1947&wsABSTime=1798035621"
+      "https://live1.zelvarmediatransit.com/live/channel20.flv?wsSecret=ef3500060bdbb8c987908251bb541f12&wsABSTime=1798042985"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel22.flv?wsSecret=ad9e29abf15cd79d2c2f935727df1947&wsABSTime=1798035621": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel22/off-tvc?is_off_add=false",
+      "https://live1.zelvarmediatransit.com/live/channel20.flv?wsSecret=ef3500060bdbb8c987908251bb541f12&wsABSTime=1798042985": {
+       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel20/off-tvc?is_off_add=false",
        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       }
      },
      "verified": false,
      "source": "xoilacz"
-    }
-   ]
-  },
-  {
-   "title": "CF America (W) vs CF Monterrey (W)",
-   "idEvent": "xr3ed-b0df23da50ff",
-   "team1": "CF America (W)",
-   "team2": "CF Monterrey (W)",
-   "league": "Live Event",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T09:00:00",
-   "eventInfo": {
-    "league": "Live Event",
-    "startTime": "2026-12-23T09:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 🔴 [S1] CF America (W) vs CF Monterrey (W)",
-     "server": "🔴 Live Event",
-     "stream_urls": [
-      "https://live.vivo155.com/live/sd-1-4680174.m3u8?txSecret=aad4870c5449335253d863205e85572b&txTime=6B2B3CCA"
-     ],
-     "stream_headers": {
-      "https://live.vivo155.com/live/sd-1-4680174.m3u8?txSecret=aad4870c5449335253d863205e85572b&txTime=6B2B3CCA": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
-       "Referer": "https://player.online909.com/"
-      }
-     },
-     "source": "xr3ed"
-    }
-   ]
-  },
-  {
-   "title": "CF América W vs Monterrey W - CANAL5 MX+ FHD",
-   "idEvent": "bone-be8fd11913ab",
-   "team1": "CF América W",
-   "team2": "Monterrey W - CANAL5 MX+ FHD",
-   "league": "Liga MX, Apertura Women's",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T09:00:00",
-   "eventInfo": {
-    "league": "Liga MX, Apertura Women's",
-    "startTime": "2026-12-23T09:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd"
-     ],
-     "stream_headers": {
-      "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "CF América W vs Monterrey W - TUDN MEXICO FHD",
-   "idEvent": "bone-c28a835980d9",
-   "team1": "CF América W",
-   "team2": "Monterrey W - TUDN MEXICO FHD",
-   "league": "Liga MX, Apertura Women's",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T09:00:00",
-   "eventInfo": {
-    "league": "Liga MX, Apertura Women's",
-    "startTime": "2026-12-23T09:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd"
-     ],
-     "stream_headers": {
-      "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Club America Women vs Monterrey Women",
-   "idEvent": "bone-b233204e1302",
-   "team1": "Club America Women",
-   "team2": "Monterrey Women",
-   "league": "Mexico Liga MX Femenil",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T09:00:00",
-   "eventInfo": {
-    "league": "Mexico Liga MX Femenil",
-    "startTime": "2026-12-23T09:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 Server 1 - Zhubo",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://yallavoide.yalla-shoot-zhubo.com/sport/202_6172605_1.m3u8?auth_key=1798080614-0-0-0570ec9ce2b731c6e89a8bfc9cebc277"
-     ],
-     "stream_headers": {
-      "https://yallavoide.yalla-shoot-zhubo.com/sport/202_6172605_1.m3u8?auth_key=1798080614-0-0-0570ec9ce2b731c6e89a8bfc9cebc277": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-       "Referer": "https://yalla-shoot.xin/"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 2 - Cola",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live.hztx2020.com/live/14830490_dcb0c8cc8fd2dc5e48e471597b145682_autoChange.m3u8?auth_key=1798008705-0-0-055c7733f678fb745eae3dd6852a20ef"
-     ],
-     "stream_headers": {
-      "https://live.hztx2020.com/live/14830490_dcb0c8cc8fd2dc5e48e471597b145682_autoChange.m3u8?auth_key=1798008705-0-0-055c7733f678fb745eae3dd6852a20ef": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 3 - Full HD",
-     "server": "Server 3",
-     "stream_urls": [
-      "https://beacon-lark-glow.b-cdn.net/hd-en-6MxgagYSWkPxb4A9jB.m3u8"
-     ],
-     "stream_headers": {
-      "https://beacon-lark-glow.b-cdn.net/hd-en-6MxgagYSWkPxb4A9jB.m3u8": {
-       "Referer": "https://cloud866.livenobar.cc/",
-       "Origin": "https://cloud866.livenobar.cc",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 4 - HD",
-     "server": "Server 4",
-     "stream_urls": [
-      "https://beacon-lark-glow.b-cdn.net/sd-6MxgagYSWkPxb4A9jB.m3u8"
-     ],
-     "stream_headers": {
-      "https://beacon-lark-glow.b-cdn.net/sd-6MxgagYSWkPxb4A9jB.m3u8": {
-       "Referer": "https://cloud866.livenobar.cc/",
-       "Origin": "https://cloud866.livenobar.cc",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "LIVE | 09:00 WIB | Club America (W) vs Monterrey (W) | Meksiko: Liga MX Wanita",
-   "idEvent": "bone-b5712ec8b411",
-   "team1": "LIVE | 09:00 WIB | Club America (W)",
-   "team2": "Monterrey (W) | Meksiko: Liga MX Wanita",
-   "league": "🟢LIVE EVENT 808 & SB🔵",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T09:00:00",
-   "eventInfo": {
-    "league": "🟢LIVE EVENT 808 & SB🔵",
-    "startTime": "2026-12-23T09:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 808",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://ddy1-cf.sbbol1011play.sbs/auth%3Dafd427f8f05650fa100b8d6f8f119d33280d69c67b14475c96159238f62083c1cc139d7373324dd3cac63f715671e6229853d5f62589578ad5fd875239d24c9a0e5bd5808bdf388a2aca28a9c572e537296b647f63422425b363e7673a4ce5c214a712523f982cc4a431be0b733e306398665e9194c25fe9bbbb6f7c0e1196cb942c379eba66c0e613513caf82a1b50eb6391a6d85576e1fff7058cd852ac5f36f68bcd0209aed7bcdf3965f3ee6461e67d2608104c49a494b7e9bb386e59b01%26cid%3D8IUQGb0FzlMjXET5Jd2m5261223%26_v%3D2%26_r%3DGtudeQ%26_vis%3Defec61a51b233e2453243691fd06e679d9cf3edc6fa613ac2a3ca2b9240cc9da%26_vvs%3D81f1c579bd044a1ff917ebe6543b7d5cd77accd0043347b1e49bcb5b57730daf%26_vas%3D321463c043bc539b3588797a8d224e0f6a6d97a5ab42d51ae029597b93389788/app/c106.m3u8"
-     ],
-     "stream_headers": {
-      "https://ddy1-cf.sbbol1011play.sbs/auth%3Dafd427f8f05650fa100b8d6f8f119d33280d69c67b14475c96159238f62083c1cc139d7373324dd3cac63f715671e6229853d5f62589578ad5fd875239d24c9a0e5bd5808bdf388a2aca28a9c572e537296b647f63422425b363e7673a4ce5c214a712523f982cc4a431be0b733e306398665e9194c25fe9bbbb6f7c0e1196cb942c379eba66c0e613513caf82a1b50eb6391a6d85576e1fff7058cd852ac5f36f68bcd0209aed7bcdf3965f3ee6461e67d2608104c49a494b7e9bb386e59b01%26cid%3D8IUQGb0FzlMjXET5Jd2m5261223%26_v%3D2%26_r%3DGtudeQ%26_vis%3Defec61a51b233e2453243691fd06e679d9cf3edc6fa613ac2a3ca2b9240cc9da%26_vvs%3D81f1c579bd044a1ff917ebe6543b7d5cd77accd0043347b1e49bcb5b57730daf%26_vas%3D321463c043bc539b3588797a8d224e0f6a6d97a5ab42d51ae029597b93389788/app/c106.m3u8": {
-       "Referer": "https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMTIzNzY3Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4",
-       "Origin": "https://ppdd20.playaindg12.xyz",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "La Salle Explorers vs BYU Cougars",
-   "idEvent": "bone-a456088ffafe",
-   "team1": "La Salle Explorers",
-   "team2": "BYU Cougars",
-   "league": "Basketball",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T09:00:00",
-   "eventInfo": {
-    "league": "Basketball",
-    "startTime": "2026-12-23T09:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 App",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://thetvapp.pk/live/eyJJRCI6ImZYaGFjXzFKcUtIRmNkMmt1a0tNQkEiLCJTdHJlYW0iOiIzNDA5MiIsIk1vZGUiOiJwbGFpbiIsIkV4cCI6MTc5ODAxMjEwNn0.bw8yfHCDFpQ7sD32L1PemQJ6gx5lCrTY9r_EA1InkU4/index.m3u8"
-     ],
-     "stream_headers": {},
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "NỮ CLUB AMERICA vs NỮ MONTERREY",
-   "team1": "NỮ CLUB AMERICA",
-   "team2": "NỮ MONTERREY",
-   "league": "",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T09:00:00",
-   "eventInfo": {
-    "league": "",
-    "startTime": "2026-12-23T09:00:00"
-   },
-   "idEvent": "xoilacz-e8cd4259eefe",
-   "url": "",
-   "status": "live",
-   "source": "xoilacz",
-   "players": [
-    {
-     "name": "🔵 Server 1 - 09:00 - 23/12 - NỮ CLUB AMERICA VS NỮ MONTERREY - HD XMEN",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-13.flv?auth_key=3000001797992615-0-0-d3b0b34a3512f39b86f740ce915ace3f"
-     ],
-     "stream_headers": {
-      "https://live2.vortexstreamnodecdn.com/livecdn/channel-13.flv?auth_key=3000001797992615-0-0-d3b0b34a3512f39b86f740ce915ace3f": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": false,
-     "source_group": "Football",
-     "source": "xoilacz"
-    },
-    {
-     "name": "🔵 Server 2 - 09:00 - 23/12 - NỮ CLUB AMERICA VS NỮ MONTERREY - XMEN",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://live1080.nyxelledgepipeline.com/live/channel13.flv"
-     ],
-     "stream_headers": {
-      "https://live1080.nyxelledgepipeline.com/live/channel13.flv": {
-       "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
-       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "verified": true,
-     "source_group": "Football",
-     "source": "xoilacz"
-    }
-   ]
-  },
-  {
-   "title": "Valparaiso vs Evansville",
-   "idEvent": "bone-b74804fefe62",
-   "team1": "Valparaiso",
-   "team2": "Evansville",
-   "league": "NCAA",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T09:00:00",
-   "eventInfo": {
-    "league": "NCAA",
-    "startTime": "2026-12-23T09:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 RBTV ESPN+ US",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://play.bonetv1.biz.id/play.m3u8?u=aHR0cHM6Ly9maGxzcG9ydDU1MC50YmF1MTY0cm9sLnh5ei9jZmFsbC9zMjAwMS92M2IvcDgwNXI2bzFuVUUwcFFiaVkzT2ZMS3hoWkdPNHAzRWdadjUwbzNOJTNEL2hlZHkvc3hfMTA0NTc2My9pbmRleC5tM3U4"
-     ],
-     "stream_headers": {
-      "https://play.bonetv1.biz.id/play.m3u8?u=aHR0cHM6Ly9maGxzcG9ydDU1MC50YmF1MTY0cm9sLnh5ei9jZmFsbC9zMjAwMS92M2IvcDgwNXI2bzFuVUUwcFFiaVkzT2ZMS3hoWkdPNHAzRWdadjUwbzNOJTNEL2hlZHkvc3hfMTA0NTc2My9pbmRleC5tM3U4": {
-       "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 14; 2210132G Build/UP1A.231005.007)",
-       "Referer": "https://teagan01bp.mvksstick9uq6cprotection.cfd/",
-       "Origin": "https://teagan01bp.mvksstick9uq6cprotection.cfd"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "⏰09:00 WIB Club America Women vs Monterrey Women",
-   "idEvent": "bone-be85eb3bcb9f",
-   "team1": "⏰09:00 WIB Club America Women",
-   "team2": "Monterrey Women",
-   "league": "🔵LIVE EVENT JALA🔵",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T09:00:00",
-   "eventInfo": {
-    "league": "🔵LIVE EVENT JALA🔵",
-    "startTime": "2026-12-23T09:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://bf.shandongjncz.com/live/sd-1-4680174_hd01.m3u8?txSecret=e27df29374f5dd98a49642809b2c3453&txTime=6b2b292e"
-     ],
-     "stream_headers": {
-      "https://bf.shandongjncz.com/live/sd-1-4680174_hd01.m3u8?txSecret=e27df29374f5dd98a49642809b2c3453&txTime=6b2b292e": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Anaheim Ducks vs Vegas Golden Knights",
-   "idEvent": "bone-3230e8471085",
-   "team1": "Anaheim Ducks",
-   "team2": "Vegas Golden Knights",
-   "league": "NHL",
-   "sport_name": "Ice Hockey",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T09:30:00",
-   "eventInfo": {
-    "league": "NHL",
-    "startTime": "2026-12-23T09:30:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 Server 1 - SG",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://edge3.candyshop.st/live3/tv401892993/index.m3u8?st=eoYdfrOSjqoo52UIA0GRDg&e=1798004109"
-     ],
-     "stream_headers": {
-      "https://edge3.candyshop.st/live3/tv401892993/index.m3u8?st=eoYdfrOSjqoo52UIA0GRDg&e=1798004109": {
-       "Origin": "https://xstream.st",
-       "Referer": "https://xstream.st/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 2 - 90S",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://iframe.rumsport8.live/partner-stream.m3u8?url=https%3A%2F%2Flivecdn-bp-dara-iptv.maypn.stream%2Flive_abr%2F52449_abr.m3u8&client_id=dara&uid=yp3lu2gi&is_vip=true&verify=1797991200-cYzjykGRiPFbFa9%2BwzhzAvUsF5bNuHq%2BMawdxv9oVlo%3D|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36&Referer=https://90-sport.com/"
-     ],
-     "stream_headers": {
-      "https://iframe.rumsport8.live/partner-stream.m3u8?url=https%3A%2F%2Flivecdn-bp-dara-iptv.maypn.stream%2Flive_abr%2F52449_abr.m3u8&client_id=dara&uid=yp3lu2gi&is_vip=true&verify=1797991200-cYzjykGRiPFbFa9%2BwzhzAvUsF5bNuHq%2BMawdxv9oVlo%3D|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36&Referer=https://90-sport.com/": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
-       "Referer": "https://90-sport.com/"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 3 - App",
-     "server": "Server 3",
-     "stream_urls": [
-      "https://thetvapp.pk/live/eyJJRCI6IldzTkd4ZXRBdkYzdHNOcTJBdE8wMkEiLCJTdHJlYW0iOiIzNDEyMyIsIk1vZGUiOiJwbGFpbiIsIkV4cCI6MTc5ODAxMjEwNn0.YB8fr3ftV0fncTutFJZ6K1ebA7tanJypzkjcEJZpfI0/index.m3u8"
-     ],
-     "stream_headers": {},
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 4 - S1 FHD",
-     "server": "Server 4",
-     "stream_urls": [
-      "https://sportsbite.decoaveiro.workers.dev/play/34123.m3u8?server=1"
-     ],
-     "stream_headers": {
-      "https://sportsbite.decoaveiro.workers.dev/play/34123.m3u8?server=1": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 5 - S2 FHD",
-     "server": "Server 5",
-     "stream_urls": [
-      "https://sportsbite.decoaveiro.workers.dev/play/34123.m3u8?server=2"
-     ],
-     "stream_headers": {
-      "https://sportsbite.decoaveiro.workers.dev/play/34123.m3u8?server=2": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 6 - CT",
-     "server": "Server 6",
-     "stream_urls": [
-      "https://cool.aji169687.workers.dev/play/%EC%95%A0%EB%84%88%ED%95%98%EC%9E%84%20%EB%8D%95%EC%8A%A4%20vs%20%EB%B2%A0%EA%B0%80%EC%8A%A4%20%EA%B3%A8%EB%93%A0%EB%82%98%EC%9D%B4%EC%B8%A0.m3u8"
-     ],
-     "stream_headers": {
-      "https://cool.aji169687.workers.dev/play/%EC%95%A0%EB%84%88%ED%95%98%EC%9E%84%20%EB%8D%95%EC%8A%A4%20vs%20%EB%B2%A0%EA%B0%80%EC%8A%A4%20%EA%B3%A8%EB%93%A0%EB%82%98%EC%9D%B4%EC%B8%A0.m3u8": {
-       "Referer": "https://cooltv.goststream.com/cooltv/index.php"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 7 - ⏳ 09:30 [S1] Anaheim Ducks vs Vegas Golden Knights",
-     "server": "Server 7",
-     "stream_urls": [
-      "https://stream-cdn-box-w1.xr3ed-edge.workers.dev/live/LwBVCs7l5VbV7vcEucJ_fUAcYW5H_3FpT9yTizkh_LBy9exvUSDZmmBD.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w1.xr3ed-edge.workers.dev/live/LwBVCs7l5VbV7vcEucJ_fUAcYW5H_3FpT9yTizkh_LBy9exvUSDZmmBD.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 8 - ⏳ 09:30 [S2] Anaheim Ducks vs Vegas Golden Knights",
-     "server": "Server 8",
-     "stream_urls": [
-      "https://stream-cdn-box-w2.xr3ed-cdn.workers.dev/live/BMjZEYuERhJjOp2DVM1pNR0Skk5z_zXkr8s9mkzPtfBb9j89t1EriQuJFa9q_Kjlii6t6SFwWw.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w2.xr3ed-cdn.workers.dev/live/BMjZEYuERhJjOp2DVM1pNR0Skk5z_zXkr8s9mkzPtfBb9j89t1EriQuJFa9q_Kjlii6t6SFwWw.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Anaheim Ducks vs Vegas Golden Knights - PREMIER1 SPORTS FHD",
-   "idEvent": "bone-45e283f53729",
-   "team1": "Anaheim Ducks",
-   "team2": "Vegas Golden Knights - PREMIER1 SPORTS FHD",
-   "league": "NHL",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T09:30:00",
-   "eventInfo": {
-    "league": "NHL",
-    "startTime": "2026-12-23T09:30:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd"
-     ],
-     "stream_headers": {
-      "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Anaheim Ducks vs Vegas Golden Knights - SERVER+ HD",
-   "idEvent": "bone-cdb79052c659",
-   "team1": "Anaheim Ducks",
-   "team2": "Vegas Golden Knights - SERVER+ HD",
-   "league": "NHL",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T09:30:00",
-   "eventInfo": {
-    "league": "NHL",
-    "startTime": "2026-12-23T09:30:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://chatgpt.hereisman.net/playlist/63329/load-playlist-multi?&.m3u8"
-     ],
-     "stream_headers": {
-      "https://chatgpt.hereisman.net/playlist/63329/load-playlist-multi?&.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-       "Referer": "https://gooz.aapmains.net",
-       "Origin": "https://gooz.aapmains.net"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Seattle Kraken vs San Jose Sharks",
-   "idEvent": "bone-0da9eb94eb38",
-   "team1": "Seattle Kraken",
-   "team2": "San Jose Sharks",
-   "league": "NHL",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T09:40:00",
-   "eventInfo": {
-    "league": "NHL",
-    "startTime": "2026-12-23T09:40:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 Server 1 - SG",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://candyshop.st/live3/tv401892992/index.m3u8?st=DbzYcvau6Jq_ovUY86V5aA&e=1798004453"
-     ],
-     "stream_headers": {
-      "https://candyshop.st/live3/tv401892992/index.m3u8?st=DbzYcvau6Jq_ovUY86V5aA&e=1798004453": {
-       "Origin": "https://xstream.st",
-       "Referer": "https://xstream.st/",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 2 - App",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://thetvapp.pk/live/eyJJRCI6InZqbUdUNjBlVXQwMmtkSTFtc0JzQ3ciLCJTdHJlYW0iOiIzNDEyNCIsIk1vZGUiOiJwbGFpbiIsIkV4cCI6MTc5ODAxMjEwNn0.nMb6NL8HVvenLhmd-f9aGkau8aBGUH-Jd6KYchlBRWk/index.m3u8"
-     ],
-     "stream_headers": {
-      "https://thetvapp.pk/live/eyJJRCI6InZqbUdUNjBlVXQwMmtkSTFtc0JzQ3ciLCJTdHJlYW0iOiIzNDEyNCIsIk1vZGUiOiJwbGFpbiIsIkV4cCI6MTc5ODAxMjEwNn0.nMb6NL8HVvenLhmd-f9aGkau8aBGUH-Jd6KYchlBRWk/index.m3u8": {
-       "Referer": "https://tvapp1.pk/"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 3 - 90S",
-     "server": "Server 3",
-     "stream_urls": [
-      "https://iframe.rumsport8.live/partner-stream.m3u8?url=https%3A%2F%2Flivecdn-bp-dara-iptv.maypn.stream%2Flive_abr%2F52450_abr.m3u8&client_id=dara&uid=ujnl1lb5&is_vip=true&verify=1797991200-ppVHVTTZ24dmSuNMrfny7DBXJPGK6M6l5EXZJ3XsWHY%3D|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36&Referer=https://90-sport.com/"
-     ],
-     "stream_headers": {
-      "https://iframe.rumsport8.live/partner-stream.m3u8?url=https%3A%2F%2Flivecdn-bp-dara-iptv.maypn.stream%2Flive_abr%2F52450_abr.m3u8&client_id=dara&uid=ujnl1lb5&is_vip=true&verify=1797991200-ppVHVTTZ24dmSuNMrfny7DBXJPGK6M6l5EXZJ3XsWHY%3D|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36&Referer=https://90-sport.com/": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
-       "Referer": "https://90-sport.com/"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 4 - S1 FHD",
-     "server": "Server 4",
-     "stream_urls": [
-      "https://sportsbite.decoaveiro.workers.dev/play/34124.m3u8?server=1"
-     ],
-     "stream_headers": {
-      "https://sportsbite.decoaveiro.workers.dev/play/34124.m3u8?server=1": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 5 - S2 HD",
-     "server": "Server 5",
-     "stream_urls": [
-      "https://sportsbite.decoaveiro.workers.dev/play/34124.m3u8?server=2"
-     ],
-     "stream_headers": {
-      "https://sportsbite.decoaveiro.workers.dev/play/34124.m3u8?server=2": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 6 - CT",
-     "server": "Server 6",
-     "stream_urls": [
-      "https://cool.aji169687.workers.dev/play/%EC%8B%9C%EC%95%A0%ED%8B%80%20%ED%81%AC%EB%9D%BC%EC%BC%84%20vs%20%EC%82%B0%ED%98%B8%EC%84%B8%20%EC%83%A4%ED%81%AC%EC%8A%A4.m3u8"
-     ],
-     "stream_headers": {
-      "https://cool.aji169687.workers.dev/play/%EC%8B%9C%EC%95%A0%ED%8B%80%20%ED%81%AC%EB%9D%BC%EC%BC%84%20vs%20%EC%82%B0%ED%98%B8%EC%84%B8%20%EC%83%A4%ED%81%AC%EC%8A%A4.m3u8": {
-       "Referer": "https://cooltv.goststream.com/cooltv/index.php"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 7 - ⏳ 09:40 [S1] Seattle Kraken vs San Jose Sharks",
-     "server": "Server 7",
-     "stream_urls": [
-      "https://stream-cdn-box-w3.xr3ed-cdn3.workers.dev/live/6-Qo3w02dcKacSBnZZTFARoYdIEuddkhPoT80HFa2G5AueKg_I2YCkUk.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w3.xr3ed-cdn3.workers.dev/live/6-Qo3w02dcKacSBnZZTFARoYdIEuddkhPoT80HFa2G5AueKg_I2YCkUk.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 8 - ⏳ 09:40 [S2] Seattle Kraken vs San Jose Sharks",
-     "server": "Server 8",
-     "stream_urls": [
-      "https://stream-cdn-box-w4.xr3ed-cdn4.workers.dev/live/D0bZikxkc29uyuN-H-MQd_gcs0qRa4uXRFnMvqMvhpaRjut5PqOcrAJ9pWdfziawHezDO_ZY.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w4.xr3ed-cdn4.workers.dev/live/D0bZikxkc29uyuN-H-MQd_gcs0qRa4uXRFnMvqMvhpaRjut5PqOcrAJ9pWdfziawHezDO_ZY.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Seattle Kraken vs San Jose Sharks - NOVA2 SPORTS FHD",
-   "idEvent": "bone-1165c00dfd85",
-   "team1": "Seattle Kraken",
-   "team2": "San Jose Sharks - NOVA2 SPORTS FHD",
-   "league": "NHL",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T09:40:00",
-   "eventInfo": {
-    "league": "NHL",
-    "startTime": "2026-12-23T09:40:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "BoneTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd"
-     ],
-     "stream_headers": {
-      "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Cal State Northridge vs North Dakota State",
-   "idEvent": "bone-8849a5f7311b",
-   "team1": "Cal State Northridge",
-   "team2": "North Dakota State",
-   "league": "NCAA",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T10:00:00",
-   "eventInfo": {
-    "league": "NCAA",
-    "startTime": "2026-12-23T10:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 RBTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://rbtvbacot.bonetv1.biz.id/upcoming.m3u8?m=2309343&s=2"
-     ],
-     "stream_headers": {
-      "https://rbtvbacot.bonetv1.biz.id/upcoming.m3u8?m=2309343&s=2": {
-       "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 14; 2210132G Build/UP1A.231005.007)",
-       "Referer": "https://teagan01bp.mvksstick9uq6cprotection.cfd/",
-       "Origin": "https://teagan01bp.mvksstick9uq6cprotection.cfd"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Dallas Mavericks vs Sacramento Kings",
-   "idEvent": "bone-3181a7a56665",
-   "team1": "Dallas Mavericks",
-   "team2": "Sacramento Kings",
-   "league": "NBA",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T10:00:00",
-   "eventInfo": {
-    "league": "NBA",
-    "startTime": "2026-12-23T10:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 Server 1 - App",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://theapp.adenrahim97.workers.dev/stream/34150.m3u8"
-     ],
-     "stream_headers": {},
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 2 - SB",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://sportsbite.decoaveiro.workers.dev/play/34150.m3u8?server=1"
-     ],
-     "stream_headers": {
-      "https://sportsbite.decoaveiro.workers.dev/play/34150.m3u8?server=1": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 3 - CT",
-     "server": "Server 3",
-     "stream_urls": [
-      "https://cool.aji169687.workers.dev/play/%EC%83%88%ED%81%AC%EB%9D%BC%EB%A9%98%ED%86%A0%20%ED%82%B9%EC%8A%A4%20vs%20%EB%8C%88%EB%9F%AC%EC%8A%A4%20%EB%A7%A4%EB%B2%84%EB%A6%AD%EC%8A%A4.m3u8"
-     ],
-     "stream_headers": {
-      "https://cool.aji169687.workers.dev/play/%EC%83%88%ED%81%AC%EB%9D%BC%EB%A9%98%ED%86%A0%20%ED%82%B9%EC%8A%A4%20vs%20%EB%8C%88%EB%9F%AC%EC%8A%A4%20%EB%A7%A4%EB%B2%84%EB%A6%AD%EC%8A%A4.m3u8": {
-       "Referer": "https://cooltv.goststream.com/cooltv/index.php"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Denver Nuggets vs Los Angeles Lakers",
-   "idEvent": "bone-7d5591485848",
-   "team1": "Denver Nuggets",
-   "team2": "Los Angeles Lakers",
-   "league": "NBA",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T10:00:00",
-   "eventInfo": {
-    "league": "NBA",
-    "startTime": "2026-12-23T10:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 Server 1 - App",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://theapp.adenrahim97.workers.dev/stream/34148.m3u8"
-     ],
-     "stream_headers": {},
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 2 - SB",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://sportsbite.decoaveiro.workers.dev/play/34148.m3u8?server=1"
-     ],
-     "stream_headers": {
-      "https://sportsbite.decoaveiro.workers.dev/play/34148.m3u8?server=1": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "LA Lakers vs Denver Nuggets",
-   "idEvent": "bone-b605e1e7d2ed",
-   "team1": "LA Lakers",
-   "team2": "Denver Nuggets",
-   "league": "NBA",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T10:00:00",
-   "eventInfo": {
-    "league": "NBA",
-    "startTime": "2026-12-23T10:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 CT",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://cool.aji169687.workers.dev/play/LA%20%EB%A0%88%EC%9D%B4%EC%BB%A4%EC%8A%A4%20vs%20%EB%8D%B4%EB%B2%84%20%EB%84%88%EA%B2%9F%EC%B8%A0.m3u8"
-     ],
-     "stream_headers": {
-      "https://cool.aji169687.workers.dev/play/LA%20%EB%A0%88%EC%9D%B4%EC%BB%A4%EC%8A%A4%20vs%20%EB%8D%B4%EB%B2%84%20%EB%84%88%EA%B2%9F%EC%B8%A0.m3u8": {
-       "Referer": "https://cooltv.goststream.com/cooltv/index.php"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Sacramento State vs Pacific",
-   "idEvent": "bone-8e344f7160e7",
-   "team1": "Sacramento State",
-   "team2": "Pacific",
-   "league": "NCAA",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T10:00:00",
-   "eventInfo": {
-    "league": "NCAA",
-    "startTime": "2026-12-23T10:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 RBTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://rbtvbacot.bonetv1.biz.id/upcoming.m3u8?m=2309346&s=2"
-     ],
-     "stream_headers": {
-      "https://rbtvbacot.bonetv1.biz.id/upcoming.m3u8?m=2309346&s=2": {
-       "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 14; 2210132G Build/UP1A.231005.007)",
-       "Referer": "https://teagan01bp.mvksstick9uq6cprotection.cfd/",
-       "Origin": "https://teagan01bp.mvksstick9uq6cprotection.cfd"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "Seattle vs UC Davis",
-   "idEvent": "bone-eb8af9c25fb0",
-   "team1": "Seattle",
-   "team2": "UC Davis",
-   "league": "NCAA",
-   "sport_name": "Basketball",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T10:00:00",
-   "eventInfo": {
-    "league": "NCAA",
-    "startTime": "2026-12-23T10:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 RBTV",
-     "server": "BoneTV",
-     "stream_urls": [
-      "https://rbtvbacot.bonetv1.biz.id/upcoming.m3u8?m=2309344&s=2"
-     ],
-     "stream_headers": {
-      "https://rbtvbacot.bonetv1.biz.id/upcoming.m3u8?m=2309344&s=2": {
-       "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 14; 2210132G Build/UP1A.231005.007)",
-       "Referer": "https://teagan01bp.mvksstick9uq6cprotection.cfd/",
-       "Origin": "https://teagan01bp.mvksstick9uq6cprotection.cfd"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "USC Trojans vs Western Michigan Broncos",
-   "idEvent": "xr3ed-9f3d3c878187",
-   "team1": "USC Trojans",
-   "team2": "Western Michigan Broncos",
-   "league": "Upcoming Event",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-23",
-   "startTime": "2026-12-23T10:00:00",
-   "eventInfo": {
-    "league": "Upcoming Event",
-    "startTime": "2026-12-23T10:00:00"
-   },
-   "url": "",
-   "status": "live",
-   "source": "xr3ed",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟢 Server 1 - ⏳ 10:00 [S1] USC Trojans vs Western Michigan Broncos",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://stream-cdn-box-w5.xr3ed-cdn5.workers.dev/live/3tUadaxFLv9jl79wkzmYXvIklJmXsB4Yx0u5J6Wzq7PPq-tQtxpQMYcn.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w5.xr3ed-cdn5.workers.dev/live/3tUadaxFLv9jl79wkzmYXvIklJmXsB4Yx0u5J6Wzq7PPq-tQtxpQMYcn.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 2 - ⏳ 10:00 [S2] USC Trojans vs Western Michigan Broncos",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://stream-cdn-box-w6.xr3ed-cdn6.workers.dev/live/_J00Sb1Xr8tKCuTaD7LPIWFTh_eqY4TW5iVPJOiFe202Ed9tN0FoLK8ThwWtcVyx8arNWBZ7Lg.m3u8"
-     ],
-     "stream_headers": {
-      "https://stream-cdn-box-w6.xr3ed-cdn6.workers.dev/live/_J00Sb1Xr8tKCuTaD7LPIWFTh_eqY4TW5iVPJOiFe202Ed9tN0FoLK8ThwWtcVyx8arNWBZ7Lg.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-      }
-     },
-     "source_group": "⏳ Upcoming Event",
-     "source": "xr3ed"
-    },
-    {
-     "name": "🟢 Server 3 - App",
-     "server": "Server 3",
-     "stream_urls": [
-      "https://theapp.adenrahim97.workers.dev/stream/34093.m3u8"
-     ],
-     "stream_headers": {},
-     "source_group": "BoneTV",
-     "source": "xr3ed"
     }
    ]
   }
  ],
- "generated_at": "2026-12-23T03:01:29Z"
+ "generated_at": "2026-12-23T05:08:05Z"
 }

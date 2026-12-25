@@ -37,7 +37,7 @@
    "server": "Server 5",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/941500.ts",
    "source_group": "FR┃ DAZN LIGUE 1",
-   "verified": true,
+   "verified": false,
    "source": "unknown"
   },
   {
@@ -53,7 +53,7 @@
    "server": "Server 7",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/941501.ts",
    "source_group": "FR┃ DAZN LIGUE 1",
-   "verified": true,
+   "verified": false,
    "source": "unknown"
   },
   {
@@ -69,7 +69,7 @@
    "server": "Server 9",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/941502.ts",
    "source_group": "FR┃ DAZN LIGUE 1",
-   "verified": true,
+   "verified": false,
    "source": "unknown"
   },
   {
@@ -85,7 +85,7 @@
    "server": "Server 11",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/941503.ts",
    "source_group": "FR┃ DAZN LIGUE 1",
-   "verified": true,
+   "verified": false,
    "source": "unknown"
   },
   {
@@ -97,302 +97,109 @@
    "source": "unknown"
   }
  ],
- "xoilacz-9c09a155f5ac": [
-  {
-   "name": "🔵 Server 1",
-   "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001798219488-0-0-28f66e211e98acaf3c366e8efd05bf39",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football",
-   "verified": false,
-   "source": "xoilacz"
-  },
-  {
-   "name": "🔵 Server 2",
-   "server": "Server 2",
-   "url": "https://live1080.nyxelledgepipeline.com/live/channel20.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football",
-   "verified": false,
-   "source": "xoilacz"
-  },
-  {
-   "name": "🔵 Server 3",
-   "server": "Server 3",
-   "url": "http://193.47.62.41/hls/JUJUJUA.m3u8",
-   "headers": {
-    "Referer": "http://www.fawanews.sc/",
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-   },
-   "source_group": "UAE League",
-   "verified": false,
-   "source": "xoilacz"
-  }
- ],
  "anant-435dce5f268d": [
   {
    "name": "🟠 Server 1",
    "server": "Server 1",
    "url": "http://myserveriptv.com:2082/live/Karo7/Karo9/323749.ts",
    "source_group": "Arab Sports ⚽ رياضة عربية",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   },
   {
    "name": "🟠 Server 2",
    "server": "Server 2",
-   "url": "http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2666?Billybob.rulez!",
-   "source_group": "Arabic TV",
-   "verified": true,
-   "source": "anant"
-  },
-  {
-   "name": "🟠 Server 3",
-   "server": "Server 3",
-   "url": "http://myserveriptv.com:2082/live/Karo7/Karo9/30740.ts",
-   "source_group": "Arab Sports ⚽ رياضة عربية",
-   "verified": true,
-   "source": "anant"
-  },
-  {
-   "name": "🟠 Server 4",
-   "server": "Server 4",
-   "url": "http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2667?Billybob.rulez!",
-   "source_group": "Arabic TV",
-   "verified": true,
-   "source": "anant"
-  },
-  {
-   "name": "🟠 Server 5",
-   "server": "Server 5",
-   "url": "http://193.47.62.41/hls/JUJUJUA.m3u8",
-   "headers": {
-    "Referer": "http://www.fawanews.sc/",
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-   },
-   "source_group": "UAE League",
-   "verified": false,
-   "source": "anant"
-  },
-  {
-   "name": "🟠 Server 6",
-   "server": "Server 6",
    "url": "https://dmitnthvll.cdn.mangomolo.com/dubaisports/smil:dubaisports.smil/index.m3u8",
    "source_group": "BDIX Multi-Sport",
    "verified": false,
    "source": "anant"
   },
   {
-   "name": "🟠 Server 7",
-   "server": "Server 7",
+   "name": "🟠 Server 3",
+   "server": "Server 3",
+   "url": "http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2666?Billybob.rulez!",
+   "source_group": "Arabic TV",
+   "verified": true,
+   "source": "anant"
+  },
+  {
+   "name": "🟠 Server 4",
+   "server": "Server 4",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1092337&extension=ts",
    "source_group": "AR • SPORTS",
    "verified": false,
    "source": "anant"
   },
   {
-   "name": "🟠 Server 8",
-   "server": "Server 8",
+   "name": "🟠 Server 5",
+   "server": "Server 5",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=918573&extension=ts",
    "source_group": "AR ✨ SPORTS",
    "verified": false,
    "source": "anant"
   },
   {
-   "name": "🟠 Server 9",
-   "server": "Server 9",
+   "name": "🟠 Server 6",
+   "server": "Server 6",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=918573&extension=ts",
    "source_group": "AR ✨ SPORTS",
    "verified": false,
    "source": "anant"
   },
   {
-   "name": "🟠 Server 10",
-   "server": "Server 10",
+   "name": "🟠 Server 7",
+   "server": "Server 7",
    "url": "http://dmitwlvvll.cdn.mangomolo.com/dubaisportshd/dubaisportshd/chunklist.m3u8",
    "source_group": "BDIX Multi-Sport",
    "verified": false,
    "source": "anant"
   },
   {
+   "name": "🟠 Server 8",
+   "server": "Server 8",
+   "url": "http://myserveriptv.com:2082/live/Karo7/Karo9/30740.ts",
+   "source_group": "Arab Sports ⚽ رياضة عربية",
+   "verified": false,
+   "source": "anant"
+  },
+  {
+   "name": "🟠 Server 9",
+   "server": "Server 9",
+   "url": "http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2667?Billybob.rulez!",
+   "source_group": "Arabic TV",
+   "verified": true,
+   "source": "anant"
+  },
+  {
+   "name": "🟠 Server 10",
+   "server": "Server 10",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1092336&extension=ts",
+   "source_group": "AR • SPORTS",
+   "verified": true,
+   "source": "anant"
+  },
+  {
    "name": "🟠 Server 11",
    "server": "Server 11",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001798219488-0-0-28f66e211e98acaf3c366e8efd05bf39",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football",
-   "verified": false,
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=918572&extension=ts",
+   "source_group": "AR ✨ SPORTS",
+   "verified": true,
    "source": "anant"
   },
   {
    "name": "🟠 Server 12",
    "server": "Server 12",
-   "url": "https://live1080.nyxelledgepipeline.com/live/channel20.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football",
-   "verified": false,
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=918572&extension=ts",
+   "source_group": "AR ✨ SPORTS",
+   "verified": true,
    "source": "anant"
-  }
- ],
- "xoilacz-30ac514d21ae": [
-  {
-   "name": "🔵 Server 1",
-   "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=3ce0646ed13ff7737fbd821eef0acb40&wsABSTime=1798262583",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "verified": false,
-   "source": "xoilacz"
-  }
- ],
- "xoilacz-f1fd1890e26e": [
-  {
-   "name": "🔵 Server 1",
-   "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001798219156-0-0-b8149330541580fdf31aefb69e7cc84c",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football",
-   "verified": true,
-   "source": "xoilacz"
-  },
-  {
-   "name": "🔵 Server 2",
-   "server": "Server 2",
-   "url": "https://live1080.nyxelledgepipeline.com/live/channel28.flv",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football",
-   "verified": true,
-   "source": "xoilacz"
-  }
- ],
- "xoilacz-bda71a1a10a7": [
-  {
-   "name": "🔵 Server 1",
-   "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=ddf73db10a3307ece11f1e8aa2a482df&wsABSTime=1798262350",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "verified": false,
-   "source": "xoilacz"
-  }
- ],
- "xoilacz-32003d73688f": [
-  {
-   "name": "🔵 Server 1",
-   "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel21.flv?wsSecret=9117abd685803dcd32dd6a4179aebfd0&wsABSTime=1798262462",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel21/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "verified": false,
-   "source": "xoilacz"
-  }
- ],
- "xoilacz-3183f7bc29a8": [
-  {
-   "name": "🔵 Server 1",
-   "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel17.flv?wsSecret=44b5b290c7281765e9892f36fafe760e&wsABSTime=1798262620",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel17/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "verified": false,
-   "source": "xoilacz"
-  }
- ],
- "xoilacz-dc058b7eb7ff": [
-  {
-   "name": "🔵 Server 1",
-   "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel16.flv?wsSecret=2da57fc763011d77874bec2d847d7dc3&wsABSTime=1798262630",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel16/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "verified": false,
-   "source": "xoilacz"
-  }
- ],
- "xoilacz-191c700aa1b0": [
-  {
-   "name": "🔵 Server 1",
-   "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel18.flv?wsSecret=421ccb54d1eddb810fb116618a638f72&wsABSTime=1798262384",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel18/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "verified": false,
-   "source": "xoilacz"
-  }
- ],
- "xoilacz-955f672a2f69": [
-  {
-   "name": "🔵 Server 1",
-   "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel20.flv?wsSecret=d65f27d99adf3e3f235467e867858b75&wsABSTime=1798262357",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel20/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "verified": false,
-   "source": "xoilacz"
-  }
- ],
- "xoilacz-3728c560a270": [
-  {
-   "name": "🔵 Server 1",
-   "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=75f8a288898eef8dcbe3429f215b58ba&wsABSTime=1798262371",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "verified": false,
-   "source": "xoilacz"
-  }
- ],
- "xoilacz-1e8204972b32": [
-  {
-   "name": "🔵 Server 1",
-   "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel19.flv?wsSecret=5722ff0ea9922f7db0b3862e04592959&wsABSTime=1798262604",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel19/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "verified": false,
-   "source": "xoilacz"
   }
  ],
  "xoilacz-f32e7d06ce71": [
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=7fe2dcfc71d1744f13ab0913ae95f6cb&wsABSTime=1798262374",
+   "url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=abd680283803abedb572f01b279fdf56&wsABSTime=1798273167",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -405,7 +212,7 @@
   {
    "name": "🟠 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=7fe2dcfc71d1744f13ab0913ae95f6cb&wsABSTime=1798262374",
+   "url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=abd680283803abedb572f01b279fdf56&wsABSTime=1798273167",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -414,11 +221,37 @@
    "source": "anant"
   }
  ],
+ "xoilacz-9243461e6198": [
+  {
+   "name": "🔵 Server 1",
+   "server": "Server 1",
+   "url": "https://live1.zelvarmediatransit.com/live/channel21.flv?wsSecret=6e9ea39d992c9e5ece22c244e8540166&wsABSTime=1798273399",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel21/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-c85d7ff1890d": [
+  {
+   "name": "🔵 Server 1",
+   "server": "Server 1",
+   "url": "https://live1.zelvarmediatransit.com/live/channel20.flv?wsSecret=8ad3d2057e053dbdb8c8efc3ceed485e&wsABSTime=1798273406",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel20/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
  "xoilacz-c51045164edd": [
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001798219432-0-0-9c8a431d2a5002b3697bce8d05a05702",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001798230243-0-0-533b19479019054491544175d8a20b75",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -444,7 +277,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=ef62769916b8dd2c3f68bf34b9c44651&wsABSTime=1798262761",
+   "url": "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=ed70248da62e95366d871ec967e736c2&wsABSTime=1798273587",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -538,7 +371,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=66240953bf6f4794dd2c12b249eb8273&wsABSTime=1798262540",
+   "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=29137b82867af9c403c9ddd71e7b4e5e&wsABSTime=1798273334",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -551,7 +384,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=a5609e39dafe1fd9effbfa5f18eab626&wsABSTime=1798262589",
+   "url": "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=1c7aeea5b7da6ca22dc6a7460ea1754f&wsABSTime=1798273388",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -564,7 +397,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001798219416-0-0-56a54a81336139df79cf611cc666104f",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001798230219-0-0-2572d19a7e50d50eac18369093c0858c",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -590,12 +423,25 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001798219428-0-0-cfca97b05dbb86371f1da637fc183668",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001798230235-0-0-5da89f48c44d8452380d4dd06975e6e9",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
-   "verified": true,
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "🔵 Server 2",
+   "server": "Server 2",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel28.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
    "source": "xoilacz"
   }
  ],
@@ -603,7 +449,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=01c7c5d198b7de17289069f1cc469aec&wsABSTime=1798262756",
+   "url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=c8fbdc601442f76c1919cbbe1bd97bc5&wsABSTime=1798273582",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -697,7 +543,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001798219414-0-0-0c8c91000ce1b51922c02953490d3df5",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001798230213-0-0-5f8e538040366355696ab4ba595df6b8",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -710,7 +556,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=11232cbb12d765000472a35846fa982a&wsABSTime=1798262753",
+   "url": "https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=4a19c9824d71457bba24094afb704cc4&wsABSTime=1798273578",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -735,7 +581,7 @@
   {
    "name": "🔵 Server 2",
    "server": "Server 2",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798219191-0-0-c942cc5cb448b7b8f47f84840abee00c",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798229981-0-0-96d28ee777f5fe70dee547643e96ec85",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -749,7 +595,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=ca99ccab51f5ab6d1712af0dc7ea1cb3&wsABSTime=1798262473",
+   "url": "https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=51a7f38858a188ebde692cbdf651bd36&wsABSTime=1798273266",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -762,7 +608,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=924689c95ef6dabdb272e6f6fb9613c2&wsABSTime=1798262529",
+   "url": "https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=57e96e86562284140ebe5fb18f6f4b40&wsABSTime=1798273319",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -787,7 +633,7 @@
   {
    "name": "🔵 Server 2",
    "server": "Server 2",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-8.flv?auth_key=3000001798219381-0-0-f899d6b05fd30b45831d2a775069a405",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-8.flv?auth_key=3000001798230182-0-0-a6a82f298117eb247fa4119064699f9f",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -801,7 +647,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=4b2b302c8e47f4793bd756a5465df56b&wsABSTime=1798262599",
+   "url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=ee887ee9f9ffc912f9b97653832aa749&wsABSTime=1798273394",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -813,13 +659,25 @@
   {
    "name": "🔵 Server 2",
    "server": "Server 2",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-9.flv?auth_key=3000001798219225-0-0-a9518279328c53a6ba9c49f470a57d0e",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-9.flv?auth_key=3000001798230019-0-0-1522547a7d53027b627505f20bc4f70d",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
-   "verified": true,
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "🔵 Server 3",
+   "server": "Server 3",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel9.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
    "source": "xoilacz"
   }
  ],
@@ -827,7 +685,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=1bd48fa5d7d3e8693231959e05350500&wsABSTime=1798262668",
+   "url": "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=73597c38f9f1746d872f64b79a56b5f1&wsABSTime=1798273480",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -840,19 +698,31 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-9.flv?auth_key=3000001798219225-0-0-a9518279328c53a6ba9c49f470a57d0e",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-9.flv?auth_key=3000001798230019-0-0-1522547a7d53027b627505f20bc4f70d",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
-   "verified": true,
+   "verified": false,
    "source": "xoilacz"
   },
   {
    "name": "🔵 Server 2",
    "server": "Server 2",
-   "url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=4b2b302c8e47f4793bd756a5465df56b&wsABSTime=1798262599",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel9.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "🔵 Server 3",
+   "server": "Server 3",
+   "url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=ee887ee9f9ffc912f9b97653832aa749&wsABSTime=1798273394",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -866,7 +736,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=8f2bf3ef656282dd949553851ddf9620&wsABSTime=1798262512",
+   "url": "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=6a5c1120bc72ae2c2d46738c3ba7d540&wsABSTime=1798273305",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -879,7 +749,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=572c51aa06092d052660369cccaf0f98&wsABSTime=1798262644",
+   "url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=2e4ea691deb3dd2f28bb8f075e6a5c7d&wsABSTime=1798273455",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -892,7 +762,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001798219526-0-0-072c5a6f8e5c812530460bc7a1ebacae",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001798230355-0-0-cce6412682671d48507c17c174ab2433",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -918,7 +788,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=93b15d868fb24c9622f7057810620288&wsABSTime=1798262455",
+   "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=9ded6da0d3975c1476c41f69f521c09a&wsABSTime=1798273252",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -931,7 +801,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-18.flv?auth_key=3000001798219464-0-0-54786d3ce9948fa386d60149d6974d8b",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-18.flv?auth_key=3000001798230274-0-0-8a07880b27e8b9c47084cfc8df40bc03",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -957,7 +827,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=526226232656518ca85e68902659bd49&wsABSTime=1798262391",
+   "url": "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=332abe8948a22f013ad3aada6095219a&wsABSTime=1798273183",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -970,7 +840,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=db40240e997fd82e9efd988896e95ca2&wsABSTime=1798262580",
+   "url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=d201c72f206979aef91d9ad735d985a8&wsABSTime=1798273381",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -995,7 +865,7 @@
   {
    "name": "🔵 Server 2",
    "server": "Server 2",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-24.flv?auth_key=3000001798219454-0-0-d9208b53dd355c939255e6f2327272e9",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-24.flv?auth_key=3000001798230265-0-0-e59fb6f5678494f4c2700dcf8fac7952",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1021,7 +891,7 @@
   {
    "name": "🔵 Server 2",
    "server": "Server 2",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001798219302-0-0-b32c3a582d0950de9b50324417a66859",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001798230094-0-0-0fb7cc9ccff33a840be8a0c11c9ba8b0",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1035,7 +905,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=f658fdccb8683b1d665c9f878a21e19c&wsABSTime=1798262359",
+   "url": "https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=b33c28ff1de4363396a5f49ae3dbc31b&wsABSTime=1798273159",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1048,7 +918,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-17.flv?auth_key=3000001798219242-0-0-8013c46f8ff812c33e119c96258d7ff3",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-17.flv?auth_key=3000001798230040-0-0-bd030f9c79bea2af5b08c6b66b67dc98",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1074,7 +944,7 @@
   {
    "name": "🔴 Server 1",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-17.flv?auth_key=3000001798219242-0-0-8013c46f8ff812c33e119c96258d7ff3",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-17.flv?auth_key=3000001798230040-0-0-bd030f9c79bea2af5b08c6b66b67dc98",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1140,7 +1010,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=5284c27dff80887695be60bb515a45bd&wsABSTime=1798262460",
+   "url": "https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=baddd011f1cd48ab28d297fc0c8e369e&wsABSTime=1798273257",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1153,7 +1023,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel7.flv?wsSecret=c389f3abef2b8181a7fb7c27e6c78ad8&wsABSTime=1798262579",
+   "url": "https://live1.zelvarmediatransit.com/live/channel7.flv?wsSecret=6eebd4a09ff7737f7fab7bdf7983374e&wsABSTime=1798273379",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1166,7 +1036,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001798219505-0-0-5eb0ec2711f3ebc138cc4dd934f5f48e",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001798230325-0-0-26746d21deb38199132a180c358c342e",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1194,7 +1064,7 @@
    "server": "Server 1",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1313094.ts",
    "source_group": "UK┃ LIVE FOOTBALL",
-   "verified": true,
+   "verified": false,
    "source": "playlist"
   },
   {
@@ -1218,7 +1088,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=504de2c230ba46613ab6dda8c9ea12a8&wsABSTime=1798262632",
+   "url": "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=57ce2ccbbfd91d92cef7d4c261df83a8&wsABSTime=1798273437",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1231,7 +1101,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=f7be84eac2ceacc880e475b89f81042b&wsABSTime=1798262350",
+   "url": "https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=7074f1f9ccb19577c42738026c07c2a0&wsABSTime=1798273152",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1244,7 +1114,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=4c1fcc358efd575832d7732b57bafe6b&wsABSTime=1798262358",
+   "url": "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=9ec04958a18ba9b7488d7f9f6b64b635&wsABSTime=1798273159",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1257,7 +1127,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=e5bf49d81990a3af61f1e992b12cd758&wsABSTime=1798262492",
+   "url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=4bded3cc88ef6f45ccfa8769553a470a&wsABSTime=1798273285",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1270,7 +1140,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001798219466-0-0-88b104f534343bf6912dd51f3d68b219",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001798230280-0-0-0a77db6358247c9d49dfbbfe3cc62198",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1298,7 +1168,7 @@
    "server": "Server 1",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1313096.ts",
    "source_group": "UK┃ LIVE FOOTBALL",
-   "verified": true,
+   "verified": false,
    "source": "playlist"
   },
   {
@@ -1322,11 +1192,24 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001798219391-0-0-d14a3eab49b1ac3130e669ed5a9080a6",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001798230189-0-0-7a8ca36604452f59ed4695a113334f95",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "🔵 Server 2",
+   "server": "Server 2",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel20.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
   }
@@ -1335,7 +1218,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel17.flv?wsSecret=cfbbde2c683a40ec487f9c6d08b4ed23&wsABSTime=1798262496",
+   "url": "https://live1.zelvarmediatransit.com/live/channel17.flv?wsSecret=c1aa056d5e7a1f58434b513bdac2551b&wsABSTime=1798273288",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel17/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1348,7 +1231,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel16.flv?wsSecret=ed9cf388236e6eb95228ead0a181ea8c&wsABSTime=1798262499",
+   "url": "https://live1.zelvarmediatransit.com/live/channel16.flv?wsSecret=69fc41ed5dc79699c7b36b800a08c199&wsABSTime=1798273291",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel16/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1361,9 +1244,22 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel18.flv?wsSecret=046456591c28e88f9049f8a025985213&wsABSTime=1798262544",
+   "url": "https://live1.zelvarmediatransit.com/live/channel18.flv?wsSecret=98f8b5269995418481feee8f160b8219&wsABSTime=1798273341",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel18/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-9455d6e17621": [
+  {
+   "name": "🔵 Server 1",
+   "server": "Server 1",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001798230026-0-0-e3683fa61f21627f00a9b661a6983323",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "verified": false,
@@ -1392,7 +1288,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel19.flv?wsSecret=3f2f2b45a00287ee19c81486604a3e85&wsABSTime=1798262439",
+   "url": "https://live1.zelvarmediatransit.com/live/channel19.flv?wsSecret=9a54bf109bd44cdd114cfb830414c1f7&wsABSTime=1798273237",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel19/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1405,48 +1301,48 @@
   {
    "name": "🔴 Server 1",
    "server": "Server 1",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/601840.ts",
-   "source_group": "IT SPORT",
-   "verified": false,
-   "source": "espn"
-  },
-  {
-   "name": "🔴 Server 2",
-   "server": "Server 2",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665083&extension=ts",
    "source_group": "VIP • SPORT EU/MIX",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "🔴 Server 3",
-   "server": "Server 3",
-   "url": "http://160.119.77.116:8081/iptv/uk-skysports-football.stream/playlist.m3u8",
-   "source_group": "BDIX Football",
-   "verified": false,
-   "source": "espn"
-  },
-  {
-   "name": "🔴 Server 4",
-   "server": "Server 4",
+   "name": "🔴 Server 2",
+   "server": "Server 2",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=928837&extension=ts",
    "source_group": "UK ✨ SKY SPORT",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "🔴 Server 5",
-   "server": "Server 5",
+   "name": "🔴 Server 3",
+   "server": "Server 3",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=928837&extension=ts",
    "source_group": "UK ✨ SKY SPORT",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "🔴 Server 6",
-   "server": "Server 6",
+   "name": "🔴 Server 4",
+   "server": "Server 4",
    "url": "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/3238141.ts",
    "source_group": "Sports | Deportes",
+   "verified": true,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 5",
+   "server": "Server 5",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/601840.ts",
+   "source_group": "IT SPORT",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 6",
+   "server": "Server 6",
+   "url": "http://160.119.77.116:8081/iptv/uk-skysports-football.stream/playlist.m3u8",
+   "source_group": "BDIX Football",
    "verified": false,
    "source": "espn"
   },
@@ -1455,15 +1351,19 @@
    "server": "Server 7",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts",
    "source_group": "UK┃ SKY SPORTS RAW DOLBY",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
    "name": "🔴 Server 8",
    "server": "Server 8",
-   "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1311997&extension=ts",
-   "source_group": "UK┃ SKY SPORTS RAW DOLBY",
-   "verified": true,
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001798230026-0-0-e3683fa61f21627f00a9b661a6983323",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
    "source": "espn"
   }
  ],
@@ -1531,7 +1431,7 @@
    "server": "Server 6",
    "url": "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/3238141.ts",
    "source_group": "Sports | Deportes",
-   "verified": false,
+   "verified": true,
    "source": "espn"
   },
   {
@@ -1539,7 +1439,7 @@
    "server": "Server 7",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts",
    "source_group": "UK┃ SKY SPORTS RAW DOLBY",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -1563,7 +1463,7 @@
    "server": "Server 10",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/394555.ts",
    "source_group": "UK┃ SKY SPORTS FHD",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -1587,7 +1487,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=0875c9b93c8a7690ede35daafbfaae94&wsABSTime=1798262469",
+   "url": "https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=56b095cfcf13c9fccd8b4e7fb87d81fd&wsABSTime=1798273263",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1599,7 +1499,7 @@
   {
    "name": "🔵 Server 2",
    "server": "Server 2",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798219275-0-0-8fe6cf5122ac370698ac4870f2aa8093",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798230069-0-0-cd5a575d9a042f6c2ae47f8b450da8b4",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1611,7 +1511,7 @@
   {
    "name": "🔵 Server 3",
    "server": "Server 3",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001798219276-0-0-fe90ab11da9e2ac21823c716ae85ab47",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001798230070-0-0-d62a1b0b6de13cb14ffc33152d6d5d8d",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1667,7 +1567,7 @@
    "server": "Server 6",
    "url": "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/3238141.ts",
    "source_group": "Sports | Deportes",
-   "verified": false,
+   "verified": true,
    "source": "espn"
   },
   {
@@ -1675,7 +1575,7 @@
    "server": "Server 7",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts",
    "source_group": "UK┃ SKY SPORTS RAW DOLBY",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -1699,7 +1599,7 @@
    "server": "Server 10",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/394555.ts",
    "source_group": "UK┃ SKY SPORTS FHD",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -1774,7 +1674,7 @@
   {
    "name": "🟠 Server 7",
    "server": "Server 7",
-   "url": "https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=0875c9b93c8a7690ede35daafbfaae94&wsABSTime=1798262469",
+   "url": "https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=56b095cfcf13c9fccd8b4e7fb87d81fd&wsABSTime=1798273263",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1786,7 +1686,7 @@
   {
    "name": "🟠 Server 8",
    "server": "Server 8",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798219275-0-0-8fe6cf5122ac370698ac4870f2aa8093",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798230069-0-0-cd5a575d9a042f6c2ae47f8b450da8b4",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1798,7 +1698,7 @@
   {
    "name": "🟠 Server 9",
    "server": "Server 9",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001798219276-0-0-fe90ab11da9e2ac21823c716ae85ab47",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001798230070-0-0-d62a1b0b6de13cb14ffc33152d6d5d8d",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1830,7 +1730,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel21.flv?wsSecret=efb18fac92a4a3b2927be96b0f22c1ca&wsABSTime=1798262482",
+   "url": "https://live1.zelvarmediatransit.com/live/channel21.flv?wsSecret=ca927bb5e4654d8bb87ba51303b0e124&wsABSTime=1798273275",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel21/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1861,7 +1761,7 @@
   {
    "name": "🔴 Server 1",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-13.flv?auth_key=3000001798219338-0-0-e905c82b9a94476e36626242727afb27",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-13.flv?auth_key=3000001798230132-0-0-27462c00bc1a0ddbd6ce7e273077936c",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1927,9 +1827,22 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel20.flv?wsSecret=a683725f4fe0ea8539f518ab71008d17&wsABSTime=1798262537",
+   "url": "https://live1.zelvarmediatransit.com/live/channel20.flv?wsSecret=7d892fffe12b884a308de10a0c0df1a5&wsABSTime=1798273332",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel20/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-04c6a5e1926e": [
+  {
+   "name": "🔵 Server 1",
+   "server": "Server 1",
+   "url": "https://live1.zelvarmediatransit.com/live/channel23.flv?wsSecret=4148dd0b26c649bd500d39d5b115236f&wsABSTime=1798273336",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel23/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "verified": false,
@@ -1940,7 +1853,7 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-8.flv?auth_key=3000001798219347-0-0-bd103e4e15cd25b15a25b23b0dd8783a",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-8.flv?auth_key=3000001798230144-0-0-fcb907cabc23406b93aebc1f686deea7",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1952,7 +1865,7 @@
   {
    "name": "🔵 Server 2",
    "server": "Server 2",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001798219544-0-0-b885dd86c8733519e5ddb4abbc345a7c",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001798230369-0-0-4d0d23c96322667b4863a073e9804b90",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1966,9 +1879,35 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live1.zelvarmediatransit.com/live/channel22.flv?wsSecret=c94180d54150c8da8927a8baabbd2da1&wsABSTime=1798262557",
+   "url": "https://live1.zelvarmediatransit.com/live/channel22.flv?wsSecret=4a13eab0711a4fe7e87f135fafa5147c&wsABSTime=1798273354",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel22/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-bdc1aa08e0cb": [
+  {
+   "name": "🔵 Server 1",
+   "server": "Server 1",
+   "url": "https://live1.zelvarmediatransit.com/live/channel25.flv?wsSecret=cbf5e66b38210eaee4d495a57a15945e&wsABSTime=1798273444",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel25/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-c1633668812c": [
+  {
+   "name": "🔵 Server 1",
+   "server": "Server 1",
+   "url": "https://live1.zelvarmediatransit.com/live/channel26.flv?wsSecret=492643e22413bdaf2d557baa9daa9665&wsABSTime=1798273452",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel26/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "verified": false,
@@ -1995,23 +1934,62 @@
   {
    "name": "🔵 Server 3",
    "server": "Server 3",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001798219459-0-0-6bb478d84dfa866a1623241e0769a7fc",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001798230271-0-0-fae9e09e344cdbf6343cfba08c0e5e0b",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "source_group": "Football",
-   "verified": true,
+   "verified": false,
    "source": "xoilacz"
+  }
+ ],
+ "anant-e0ac85b5ac46": [
+  {
+   "name": "🟠 Server 1",
+   "server": "Server 1",
+   "url": "https://live1.zelvarmediatransit.com/live/channel26.flv?wsSecret=492643e22413bdaf2d557baa9daa9665&wsABSTime=1798273452",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel26/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "anant"
   }
  ],
  "xoilacz-cd247a288edc": [
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001798219469-0-0-bd33b12a0f6cf642fb4400053585bf3a",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001798230282-0-0-21368d97d8103ef9efeb438fa1939f6f",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-35778564406f": [
+  {
+   "name": "🔵 Server 1",
+   "server": "Server 1",
+   "url": "https://live1.zelvarmediatransit.com/live/channel28.flv?wsSecret=2fb6ddcc29a01a02df42855096796b8c&wsABSTime=1798273527",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel28/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-3285abc3b9ab": [
+  {
+   "name": "🔵 Server 1",
+   "server": "Server 1",
+   "url": "https://live1.zelvarmediatransit.com/live/channel24.flv?wsSecret=01f48f94f981d2752c3b1d290f1999ac&wsABSTime=1798273526",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel24/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
    "verified": false,
@@ -2024,7 +2002,7 @@
    "server": "Server 1",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1313097.ts",
    "source_group": "UK┃ LIVE FOOTBALL",
-   "verified": true,
+   "verified": false,
    "source": "playlist"
   },
   {
@@ -2048,105 +2026,122 @@
   {
    "name": "🔴 Server 1",
    "server": "Server 1",
-   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/601840.ts",
-   "source_group": "IT SPORT",
-   "verified": false,
-   "source": "espn"
-  },
-  {
-   "name": "🔴 Server 2",
-   "server": "Server 2",
    "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=665083&extension=ts",
    "source_group": "VIP • SPORT EU/MIX",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "🔴 Server 3",
-   "server": "Server 3",
-   "url": "http://160.119.77.116:8081/iptv/uk-skysports-football.stream/playlist.m3u8",
-   "source_group": "BDIX Football",
-   "verified": false,
-   "source": "espn"
-  },
-  {
-   "name": "🔴 Server 4",
-   "server": "Server 4",
+   "name": "🔴 Server 2",
+   "server": "Server 2",
    "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=928837&extension=ts",
    "source_group": "UK ✨ SKY SPORT",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "🔴 Server 5",
-   "server": "Server 5",
+   "name": "🔴 Server 3",
+   "server": "Server 3",
    "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=928837&extension=ts",
    "source_group": "UK ✨ SKY SPORT",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "🔴 Server 6",
-   "server": "Server 6",
+   "name": "🔴 Server 4",
+   "server": "Server 4",
    "url": "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/3238141.ts",
    "source_group": "Sports | Deportes",
-   "verified": false,
-   "source": "espn"
-  },
-  {
-   "name": "🔴 Server 7",
-   "server": "Server 7",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts",
-   "source_group": "UK┃ SKY SPORTS RAW DOLBY",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "🔴 Server 8",
-   "server": "Server 8",
+   "name": "🔴 Server 5",
+   "server": "Server 5",
    "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1311997&extension=ts",
    "source_group": "UK┃ SKY SPORTS RAW DOLBY",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "🔴 Server 9",
-   "server": "Server 9",
+   "name": "🔴 Server 6",
+   "server": "Server 6",
    "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1311997&extension=ts",
    "source_group": "UK┃ SKY SPORTS RAW DOLBY",
    "verified": true,
    "source": "espn"
   },
   {
-   "name": "🔴 Server 10",
-   "server": "Server 10",
-   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/394555.ts",
-   "source_group": "UK┃ SKY SPORTS FHD",
-   "verified": true,
-   "source": "espn"
-  },
-  {
-   "name": "🔴 Server 11",
-   "server": "Server 11",
+   "name": "🔴 Server 7",
+   "server": "Server 7",
    "url": "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=394555&extension=ts",
    "source_group": "UK┃ SKY SPORTS FHD",
    "verified": true,
    "source": "espn"
   },
   {
+   "name": "🔴 Server 8",
+   "server": "Server 8",
+   "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/601840.ts",
+   "source_group": "IT SPORT",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 9",
+   "server": "Server 9",
+   "url": "http://160.119.77.116:8081/iptv/uk-skysports-football.stream/playlist.m3u8",
+   "source_group": "BDIX Football",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 10",
+   "server": "Server 10",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts",
+   "source_group": "UK┃ SKY SPORTS RAW DOLBY",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 11",
+   "server": "Server 11",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/394555.ts",
+   "source_group": "UK┃ SKY SPORTS FHD",
+   "verified": false,
+   "source": "espn"
+  },
+  {
    "name": "🔴 Server 12",
    "server": "Server 12",
-   "url": "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=394555&extension=ts",
-   "source_group": "UK┃ SKY SPORTS FHD",
-   "verified": true,
+   "url": "https://live1.zelvarmediatransit.com/live/channel28.flv?wsSecret=2fb6ddcc29a01a02df42855096796b8c&wsABSTime=1798273527",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel28/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
    "source": "espn"
+  }
+ ],
+ "anant-967db811c4e8": [
+  {
+   "name": "🟠 Server 1",
+   "server": "Server 1",
+   "url": "https://live1.zelvarmediatransit.com/live/channel24.flv?wsSecret=01f48f94f981d2752c3b1d290f1999ac&wsABSTime=1798273526",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel24/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "anant"
   }
  ],
  "xoilacz-d9269a5614cf": [
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001798219533-0-0-03ad1374b628dbb13e737bafe4457804",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001798230358-0-0-9c2d5802afa19fa79f7b0be83c57c492",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -2158,19 +2153,7 @@
   {
    "name": "🔵 Server 2",
    "server": "Server 2",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001798219532-0-0-e00d509db68b806f92ee17926dac10f3",
-   "headers": {
-    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false",
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-   },
-   "source_group": "Football",
-   "verified": false,
-   "source": "xoilacz"
-  },
-  {
-   "name": "🔵 Server 3",
-   "server": "Server 3",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001798219535-0-0-aa2b64a91d54898632437e93d66ef515",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001798230359-0-0-75450ae02c2e5cb53a6a6f8d3b1f2e07",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -2180,9 +2163,9 @@
    "source": "xoilacz"
   },
   {
-   "name": "🔵 Server 4",
-   "server": "Server 4",
-   "url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=77ea9e8f4892033dff1c85b94f79c0bb&wsABSTime=1798262726",
+   "name": "🔵 Server 3",
+   "server": "Server 3",
+   "url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=01a4cacf4378674ef78db5ec5afef6c9&wsABSTime=1798273552",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -2192,9 +2175,9 @@
    "source": "xoilacz"
   },
   {
-   "name": "🔵 Server 5",
-   "server": "Server 5",
-   "url": "https://live1.zelvarmediatransit.com/live/channel16.flv?wsSecret=3aab76751069531416fe4e09b0f5759a&wsABSTime=1798262734",
+   "name": "🔵 Server 4",
+   "server": "Server 4",
+   "url": "https://live1.zelvarmediatransit.com/live/channel16.flv?wsSecret=2092d43aa12b6d6af4024355e969f2ee&wsABSTime=1798273558",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel16/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -2208,11 +2191,89 @@
   {
    "name": "🔵 Server 1",
    "server": "Server 1",
-   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-3.flv?auth_key=3000001798219551-0-0-9b051ab44933746aec689e7a78286c87",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-3.flv?auth_key=3000001798230374-0-0-acb218030fcee8684cde8cce974d3a4a",
    "headers": {
     "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-3/off-tvc?is_off_add=false",
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
    },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-49603de8ac34": [
+  {
+   "name": "🔵 Server 1",
+   "server": "Server 1",
+   "url": "https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=db1eefb4c8c130f7b37b799e470d4e3f&wsABSTime=1798273151",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-cd613d9bfcd7": [
+  {
+   "name": "🔵 Server 1",
+   "server": "Server 1",
+   "url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=fba660125a36b74f13553d6fa506f774&wsABSTime=1798273359",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-c70b0887c084": [
+  {
+   "name": "🔵 Server 1",
+   "server": "Server 1",
+   "url": "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=e8433260e4c88f57dd20628eace9851a&wsABSTime=1798273392",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-26070aaa2e53": [
+  {
+   "name": "🔵 Server 1",
+   "server": "Server 1",
+   "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=eff90f75e18d5a755f0180367ff4674f&wsABSTime=1798273521",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "verified": false,
+   "source": "xoilacz"
+  }
+ ],
+ "xoilacz-52e0bf5804a9": [
+  {
+   "name": "🔵 Server 1",
+   "server": "Server 1",
+   "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-10.flv?auth_key=3000001798230362-0-0-0cc9d983966a38b557249a1087564407",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
+   "verified": false,
+   "source": "xoilacz"
+  },
+  {
+   "name": "🔵 Server 2",
+   "server": "Server 2",
+   "url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
+   "headers": {
+    "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+   },
+   "source_group": "Football",
    "verified": false,
    "source": "xoilacz"
   }
@@ -2249,7 +2310,7 @@
    "server": "Server 1",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1313098.ts",
    "source_group": "UK┃ LIVE FOOTBALL",
-   "verified": true,
+   "verified": false,
    "source": "playlist"
   },
   {
@@ -2315,7 +2376,7 @@
    "server": "Server 6",
    "url": "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/3238141.ts",
    "source_group": "Sports | Deportes",
-   "verified": false,
+   "verified": true,
    "source": "espn"
   },
   {
@@ -2323,7 +2384,7 @@
    "server": "Server 7",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts",
    "source_group": "UK┃ SKY SPORTS RAW DOLBY",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -2347,7 +2408,7 @@
    "server": "Server 10",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/394555.ts",
    "source_group": "UK┃ SKY SPORTS FHD",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -2405,7 +2466,7 @@
    "server": "Server 6",
    "url": "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/3238141.ts",
    "source_group": "Sports | Deportes",
-   "verified": false,
+   "verified": true,
    "source": "ontv"
   },
   {
@@ -2413,7 +2474,7 @@
    "server": "Server 7",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts",
    "source_group": "UK┃ SKY SPORTS RAW DOLBY",
-   "verified": true,
+   "verified": false,
    "source": "ontv"
   },
   {
@@ -2437,7 +2498,7 @@
    "server": "Server 10",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/394555.ts",
    "source_group": "UK┃ SKY SPORTS FHD",
-   "verified": true,
+   "verified": false,
    "source": "ontv"
   },
   {
@@ -2455,7 +2516,7 @@
    "server": "Server 1",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1313090.ts",
    "source_group": "UK┃ LIVE FOOTBALL",
-   "verified": true,
+   "verified": false,
    "source": "playlist"
   },
   {
@@ -2481,7 +2542,7 @@
    "server": "Server 1",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1313089.ts",
    "source_group": "UK┃ LIVE FOOTBALL",
-   "verified": true,
+   "verified": false,
    "source": "playlist"
   },
   {
@@ -2507,7 +2568,7 @@
    "server": "Server 1",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1313087.ts",
    "source_group": "UK┃ LIVE FOOTBALL",
-   "verified": true,
+   "verified": false,
    "source": "playlist"
   },
   {
@@ -2631,7 +2692,7 @@
    "server": "Server 1",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1313092.ts",
    "source_group": "UK┃ LIVE FOOTBALL",
-   "verified": true,
+   "verified": false,
    "source": "playlist"
   },
   {
@@ -2657,7 +2718,7 @@
    "server": "Server 1",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1313093.ts",
    "source_group": "UK┃ LIVE FOOTBALL",
-   "verified": true,
+   "verified": false,
    "source": "playlist"
   },
   {
@@ -2683,7 +2744,7 @@
    "server": "Server 1",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1313085.ts",
    "source_group": "UK┃ LIVE FOOTBALL",
-   "verified": true,
+   "verified": false,
    "source": "playlist"
   },
   {
@@ -3027,7 +3088,7 @@
    "server": "Server 6",
    "url": "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/3238141.ts",
    "source_group": "Sports | Deportes",
-   "verified": false,
+   "verified": true,
    "source": "espn"
   },
   {
@@ -3035,7 +3096,7 @@
    "server": "Server 7",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts",
    "source_group": "UK┃ SKY SPORTS RAW DOLBY",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   }
  ],
@@ -3085,7 +3146,7 @@
    "server": "Server 6",
    "url": "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/3238141.ts",
    "source_group": "Sports | Deportes",
-   "verified": false,
+   "verified": true,
    "source": "ontv"
   },
   {
@@ -3093,7 +3154,7 @@
    "server": "Server 7",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts",
    "source_group": "UK┃ SKY SPORTS RAW DOLBY",
-   "verified": true,
+   "verified": false,
    "source": "ontv"
   },
   {
@@ -3117,7 +3178,7 @@
    "server": "Server 10",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/394555.ts",
    "source_group": "UK┃ SKY SPORTS FHD",
-   "verified": true,
+   "verified": false,
    "source": "ontv"
   },
   {
@@ -3286,7 +3347,7 @@
    "server": "Server 8",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/135439.ts",
    "source_group": "DE | MIX SPORT",
-   "verified": false,
+   "verified": true,
    "source": "unknown"
   },
   {
@@ -3294,7 +3355,7 @@
    "server": "Server 9",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1149432.ts",
    "source_group": "DE┃ SKY SPORT FHD",
-   "verified": true,
+   "verified": false,
    "source": "unknown"
   },
   {
@@ -3460,7 +3521,7 @@
    "server": "Server 2",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/924584.ts",
    "source_group": "SPORT FULL SD",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -3468,7 +3529,7 @@
    "server": "Server 3",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/584469.ts",
    "source_group": "AR SPORT",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   },
   {
@@ -3524,7 +3585,7 @@
    "server": "Server 10",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144559.ts",
    "source_group": "EXYU | SPORT VIP",
-   "verified": false,
+   "verified": true,
    "source": "espn"
   },
   {
@@ -3540,7 +3601,7 @@
    "server": "Server 12",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/601799.ts",
    "source_group": "IT SPORT",
-   "verified": true,
+   "verified": false,
    "source": "espn"
   }
  ],
@@ -3558,7 +3619,7 @@
    "server": "Server 2",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/924584.ts",
    "source_group": "SPORT FULL SD",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   },
   {
@@ -3566,7 +3627,7 @@
    "server": "Server 3",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/584469.ts",
    "source_group": "AR SPORT",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   },
   {
@@ -3622,7 +3683,7 @@
    "server": "Server 10",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144559.ts",
    "source_group": "EXYU | SPORT VIP",
-   "verified": false,
+   "verified": true,
    "source": "anant"
   },
   {
@@ -3638,7 +3699,7 @@
    "server": "Server 12",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/601799.ts",
    "source_group": "IT SPORT",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   }
  ],
@@ -3672,7 +3733,7 @@
    "server": "Server 4",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196427.ts",
    "source_group": "M+ LIGA DE CAMPEONES",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   },
   {
@@ -3680,7 +3741,7 @@
    "server": "Server 5",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196414.ts",
    "source_group": "M+ LIGA DE CAMPEONES",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   },
   {
@@ -3688,7 +3749,7 @@
    "server": "Server 6",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196413.ts",
    "source_group": "M+ LIGA DE CAMPEONES",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   },
   {
@@ -3696,7 +3757,7 @@
    "server": "Server 7",
    "url": "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/1196412.ts",
    "source_group": "M+ LIGA DE CAMPEONES",
-   "verified": true,
+   "verified": false,
    "source": "anant"
   },
   {
@@ -3805,7 +3866,7 @@
    "server": "Server 8",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/135439.ts",
    "source_group": "DE | MIX SPORT",
-   "verified": false,
+   "verified": true,
    "source": "unknown"
   },
   {
@@ -3813,7 +3874,7 @@
    "server": "Server 9",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1149432.ts",
    "source_group": "DE┃ SKY SPORT FHD",
-   "verified": true,
+   "verified": false,
    "source": "unknown"
   },
   {
@@ -3989,6 +4050,138 @@
    "source": "espn"
   }
  ],
+ "espn-401878900": [
+  {
+   "name": "🔴 Server 1",
+   "server": "Server 1",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=435448&extension=ts",
+   "source_group": "BE ✨ SPORT",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 2",
+   "server": "Server 2",
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=435448&extension=ts",
+   "source_group": "BE ✨ SPORT",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 3",
+   "server": "Server 3",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=435447&extension=ts",
+   "source_group": "BE ✨ SPORT",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 4",
+   "server": "Server 4",
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=435447&extension=ts",
+   "source_group": "BE ✨ SPORT",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 5",
+   "server": "Server 5",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=435446&extension=ts",
+   "source_group": "BE ✨ SPORT",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 6",
+   "server": "Server 6",
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=435446&extension=ts",
+   "source_group": "BE ✨ SPORT",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 7",
+   "server": "Server 7",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=435445&extension=ts",
+   "source_group": "BE ✨ SPORT",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 8",
+   "server": "Server 8",
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=435445&extension=ts",
+   "source_group": "BE ✨ SPORT",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 9",
+   "server": "Server 9",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=435444&extension=ts",
+   "source_group": "BE ✨ SPORT",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 10",
+   "server": "Server 10",
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=435444&extension=ts",
+   "source_group": "BE ✨ SPORT",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 11",
+   "server": "Server 11",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=435443&extension=ts",
+   "source_group": "BE ✨ SPORT",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 12",
+   "server": "Server 12",
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=435443&extension=ts",
+   "source_group": "BE ✨ SPORT",
+   "verified": false,
+   "source": "espn"
+  }
+ ],
+ "espn-401899472": [
+  {
+   "name": "🔴 Server 1",
+   "server": "Server 1",
+   "url": "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=1102356&extension=ts",
+   "source_group": "IT • DAZN",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 2",
+   "server": "Server 2",
+   "url": "http://enomaxtv.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A10%3ADE%3AF8&stream=925575&extension=ts",
+   "source_group": "IT ✨ DAZN",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 3",
+   "server": "Server 3",
+   "url": "http://trabzonvip.xyz:8080/play/live.php?mac=00%3A1A%3A79%3A3c%3A39%3Afe&stream=925575&extension=ts",
+   "source_group": "IT ✨ DAZN",
+   "verified": false,
+   "source": "espn"
+  },
+  {
+   "name": "🔴 Server 4",
+   "server": "Server 4",
+   "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1158703.ts",
+   "source_group": "IT┃ SERIE A TEAMS",
+   "verified": true,
+   "source": "espn"
+  }
+ ],
  "2494165": [
   {
    "name": "⚫ Server 1",
@@ -4054,7 +4247,7 @@
    "server": "Server 8",
    "url": "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/135439.ts",
    "source_group": "DE | MIX SPORT",
-   "verified": false,
+   "verified": true,
    "source": "unknown"
   },
   {
@@ -4062,7 +4255,7 @@
    "server": "Server 9",
    "url": "http://line.hey-ott.net/live/17FYL8/HJCVES/1149432.ts",
    "source_group": "DE┃ SKY SPORT FHD",
-   "verified": true,
+   "verified": false,
    "source": "unknown"
   }
  ]

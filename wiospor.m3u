@@ -1,9 +1,25 @@
 #EXTM3U
-# WioSpor auto-update — dibuat 2026-12-25 20:46 UTC oleh selashid-pipeline
-# Channel hidup: 37 | Live event hari ini: 1
+# WioSpor auto-update — dibuat 2026-12-25 21:43 UTC oleh selashid-pipeline
+# Channel hidup: 37 | Live event hari ini: 3
 # Sumber: AtomSpor (teletv15) + HUHU/WioCanliTV (huhu.bz)
 # DataReality tidak dimasukkan ke M3U: stream kena Cloudflare 403.
 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.atomsportv522.top/
+#EXTINF:-1 group-title="WioSpor Event • Basketbol",[19:00 TRT] Bahçeşehir Klj vs Trabzonspor (Basketbol Süper Ligi) [AtomSpor]
+https://arda.kfsdgksdgstr1.help/b5/tracks-v1a1/mono.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://huhu.bz/
+#EXTINF:-1 group-title="WioSpor Event • Basketbol",[19:00 TRT] Bahçeşehir Klj vs Trabzonspor (Basketbol Süper Ligi) [HUHU]
+http://109.205.187.150:8008/sunshine/GInpuW7VWvGPvQ02m6zYHwwJtClCg-INYe6NZeM0Mk57G54Mbz2xtRff2CSdzKgt1RMUj7IrH-68M_HA55xlrH4jl4CnyAwtgdKuGTgu8zlLHKUlGirR7y-bMNCVQSplslx3V4ETEJ_LhTeFaiHcangdqLXe_HHYjPGPo5_LNjmCdGIT8S-zW1UMBum6NJ5oBLMqCaDX-a47SaxeDXE1uZ6I35qN8gb5avczShV23WyPqQQgJp70mQ9dBJSuFIgC/hls/index.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.atomsportv522.top/
+#EXTINF:-1 group-title="WioSpor Event • Basketbol",[20:00 TRT] New York Knicks vs SA Spurs (NBA) [AtomSpor]
+https://arda.kfsdgksdgstr1.help/ss/tracks-v1a1/mono.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://huhu.bz/
+#EXTINF:-1 group-title="WioSpor Event • Basketbol",[20:00 TRT] New York Knicks vs SA Spurs (NBA) [HUHU]
+http://31.43.191.140:8008/sunshine/luna90K2CBxh7K3vqLV8-0bHpII_VYYLUc1kUbMIx4-sLTcYkhs-_iR1ftTSeYdXFpVdQ8l8_1MOF_i6Us8Ty9Bavs3uYRzB2xAH70adrzYEYgMib73Wucf8RvtcCXcXLkM0seXHbPMlHPTbqyHWOJcmMapOXcqf-vafsfI38Dxais4PqtTNk0l9LTXS0jJu1cdkgSgxpAf0GT0WF7Zh_CxqaHjteiee4hJFwvqU5fSlnETq20j8FXD9vOn1eS6p/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.atomsportv522.top/
 #EXTINF:-1 group-title="WioSpor Event • Basketbol",[22:30 TRT] Boston Celtics vs Miami Heat (NBA) [AtomSpor]
@@ -11,7 +27,7 @@ https://arda.kfsdgksdgstr1.help/ss/tracks-v1a1/mono.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 group-title="WioSpor Event • Basketbol",[22:30 TRT] Boston Celtics vs Miami Heat (NBA) [HUHU]
-http://31.43.191.202:8008/sunshine/UAepJ4X9B6zg-bSdBRaFnbxXOUAd7wn86O8opFGISRi0JjQaf-ikwJhgkJi-AJAWp7J0FAsUghs2ZmzL4A9_AsaRTQMWzj-0x8EA5gl-HDjOrIGFBOnxkYz7k24-Mn-cT3eb0pbGVdLlKVFvvZ9CKEdlfP3q4ztBTo_Po_BggeGNWcIfQ8HafnjH7DX_4opdiqUvlzVMRqPMxGdvd4shQr3zSrCWR1uJV6iuiVcPXUraCluNwNzqDdAnVhhZA9dv/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/luna90K2CBxh7K3vqLV8-0bHpII_VYYLUc1kUbMIx4-sLTcYkhs-_iR1ftTSeYdXFpVdQ8l8_1MOF_i6Us8Ty9Bavs3uYRzB2xAH70adrzYEYgMib73Wucf8RvtcCXcXLkM0seXHbPMlHPTbqyHWOJcmMapOXcqf-vafsfI38Dxais4PqtTNk0l9LTXS0jJu1cdkgSgxpAf0GT0WF7Zh_CxqaHjteiee4hJFwvqU5fSlnETq20j8FXD9vOn1eS6p/hls/index.m3u8
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.atomsportv522.top/
@@ -64,100 +80,100 @@ https://arda.kfsdgksdgstr1.help/aspor/tracks-v1a1/mono.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="beIN Sports 1" group-title="WioSpor • HUHU",beIN Sports 1 [HUHU]
-http://138.226.249.33:8008/sunshine/YllAGg2fReAqNz7lZMw_7FZ-8MgTf8wzz5sY7epyHqxvnz2koxHQaymJaC2RW3gtjvnWQIzutS36E4p51fDd0y2SiP24EHKJxS-fzlEeI7iQ0B_kQCeIRnJ09cEpyghGkICN-6uy6_dV0npmVC5dVGOv7SBYQAZX0u-t9afpMOHc0rbt9x5OykXN0pctnWwda5asalV_3y12dZdRjss3KsYh2-tXCmqkP5v7QNPMWsy2ATiWcMJsHGLiXu61coig/hls/index.m3u8
+http://138.226.249.33:8008/sunshine/6xPyCmv_0fzyOT_swEC1oHM-w6kwj2eQQ_mj1To1HVPEzY69wss92qFw0ZrpYtYxiwbh3l3xtHAHyo2-P_r9V7TkCsGwgY5_0PLJq0TrLEQ9x1l-cUPpW4Q8-Lyt9g9wVRzIxjLp41GgdInALrceMO8OQh7b2evQfALBhSTkt2g41prYVV5nkIygw1Pn9NOWGRNBKqG9EQOgU-3UBIUB2w41okVIIF5Sd6vHxusDYYk5i6V2K29sCgoxlGRKiGrJ/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="beIN Sports 2" group-title="WioSpor • HUHU",beIN Sports 2 [HUHU]
-http://31.43.191.140:8008/sunshine/DrO4C8yOA-PeOEh0-V4r7Lj495xQ8aKw5KeUQ4Ue1oOEQHUGjcMvNs31LUyCE1xx0OQL6yL9cNrSYtaqzGE0Gb3X3HKM1sgUBsuFnlYmqKghHVNQOpRHZvMk1vFpsOkMOYDQMr33y8gIUAW6XzjJPNhwWGvRq1-c4Wy9Fx9etwTIkRnzRji10bx_5l89efYF2z9gCwjJlhv8ia4Kto2vosEbx3OL70aBa1SWjTEzbjR0w18M13UyOftNcsco2EfQ/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/uHJU9JgszmfJJ8TDwSyP7zOJRdi55erzmTk9iLLlA-Gni-mNES56SaGMHe_cEbI2s1ZnCTR920pMKfUnksj7sqoOTP_UNqU3h3jZWa_WulazK_Cijo3BLygzzwJifT0ChlwY63QtDRCpoHdhuAommF-cfz2kMqfxkRTRftwGkh4G8n1gD6LRq_81eJjWM-3MNz0ME-40KXavAIDgoJvYOr-AOurChm4fFAU9TbaDaunx-vDz4J-tdrWT5kX10tuC/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="beIN Sports 3" group-title="WioSpor • HUHU",beIN Sports 3 [HUHU]
-http://31.43.191.140:8008/sunshine/K2d3XeDHX6y01zs18r_nM05N3fq_sIGw6dIuDS5_U_bWVHU8XBjdGj6c7JV6SgyJWYh_jLrjtIkvmhUVE5FfeSZ0JJ7W4OmeFZXjVXXUVgrojm7e0en4sxHoEwKfWok601t7Q3lJB8Y3FJxaM4QfyWgfhF-638N08rktKLyfcu2EeZI5emG2QyPAy0phGNfKLgNAypDqhHjaUfm6gNVtJ2umylHGinBtRrG2qcKlYcm4RuaR6YAka11YlaYc7OKq/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/0aaL4ViuVE5ElSCiz76lWsolq7JplUjT4IMojoagUUhCEaa2d1K3dKdKPISJy3i_bi0lIYexrgu6LR0KDb_73tIRMBNj3CyEYy-ZL9B6ai6j8XZu4QlH9bGvfQeXgjKiLnGY9ICcOmoTJj0fjh57kV-Fd2p8d6PYE3rm0IMnpZq2DIoM-Zh0VopTcWjzum_8Skk_t7PHpcYTSR_q7Bv5C5nb1f_qttYegyVDKB3eBUzOWvktkcBwQ6zDTPJ9XRnI/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="beIN Sports 4" group-title="WioSpor • HUHU",beIN Sports 4 [HUHU]
-http://185.244.37.56:8008/sunshine/ZYqYZBudBvzUgAt3rzpiW9Gj8KJZ1Lhn1jfRlH2-zdPQ7J7oTKR6Xwp-VIeMfNYUBPdizhaMgU2wQVfj3ITKpYQ7u3aVXwgsVJ5idRDU77q2vbVxbWx-G-dv9XbcCGzovbR4YKQhOfnix0kfe1AOeeSvYto7AXEqVJR_REfa6kAj6D-dpNprUIE1A0fQ72b-XVhWcOtZCph6NsSkI9XoYYHhphmo7uiUhrRA-29UWWYswwYh_7fWyLtwlUKGaMpA/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/uUJZ9tRI3xsB_QsH_KNcLBvH_I-lBlLbJA621ejCQ_fr5mNpeKx4EGHjFbrK93wvXD4dGPFpV1ge9RmEpLNhFAESi8d0F7iH6dUxxo6VDx4DorQqEdtgpejq83G9ssgl__8_OBrpjHRa42M7Uw_OhwBt5iyHPVcwNSNWidB-49CF0NoMY_3VrNQJbrNrDqXXaiGu8_uihQdh969Pd6TrUUxTgjkn2rh1ONQIxaTUHmkuWazl1iE7IOAFrW7sZght/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="beIN Sports 5" group-title="WioSpor • HUHU",beIN Sports 5 [HUHU]
-http://109.205.187.150:8008/sunshine/Am1ywnUnP8AYHuqNJ0VabR88zl8y_LpUJ-C3vXutz7URz1GR7Q_Y1ksiVUO5XUkQCvMf2t_9pusChQ13iW2MjC544NeyZuFr3ABgO5Tr3U5yatt31RtYiThmuln2KkGeecEjs31ooo-42FNVWb8Qwmt42g5q1f34ib72c7bR8eX2M-qxrETmBlRAkwG8DwxdoaFVQ2pAGd8hudiVcM53HvWd2zR7TtRZnBGdheJKai-BsPtSD4ClgoqGXYqC6E8E/hls/index.m3u8
+http://109.205.187.150:8008/sunshine/GInpuW7VWvGPvQ02m6zYHwwJtClCg-INYe6NZeM0Mk57G54Mbz2xtRff2CSdzKgt1RMUj7IrH-68M_HA55xlrH4jl4CnyAwtgdKuGTgu8zlLHKUlGirR7y-bMNCVQSplslx3V4ETEJ_LhTeFaiHcangdqLXe_HHYjPGPo5_LNjmCdGIT8S-zW1UMBum6NJ5oBLMqCaDX-a47SaxeDXE1uZ6I35qN8gb5avczShV23WyPqQQgJp70mQ9dBJSuFIgC/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="beIN Sports Max 1" group-title="WioSpor • HUHU",beIN Sports Max 1 [HUHU]
-http://185.244.37.56:8008/sunshine/S96hcT_822N0f4dtO7Tjzi4wERtTiLWi8wCKxh062zbPeBPGtSR-Ql9DC0Sk9CZQsaeNQGDpKAiKkq_0Ef_nC37_L0KTpzW_iOuarHZ3ZBI6M_FB1Pkfj4qO-1xNgzPJczgnJeuGkdcVlbUVVj_lT0jgxRvGZqv4-R245dAigZeSD-EDKu6FVzPcHpMgHW2vrHnLQEk980tOLwLGM1l9RA0z_5XsPJdzyYFwFf_ruMYPMWfQPuEwlNv6ehjaW4Nl/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/3g5fLZAfhNJ_Xof-qgNiDT6kETUK8-Da41ylX9jgstiOhVH0dZT0ChIa9TGoyTtSUilPc_3gCQE_cbmvb7MnuMni2TkPOG3HmkxizT2GnZ3bRxtNeRlBhs-msbJClecoANcf3mSCNmxbaTMey2yBZ9x7og1T4kFjzxjk2KPF50r1rcdSEQ5hlKMycyBK574Di_GQYM9AS9apl3iEI5klV-o1rJvCTzXVRr-yK8HbWOI-37A85ap_Zaoix7qYhHdn/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="beIN Sports Max 2" group-title="WioSpor • HUHU",beIN Sports Max 2 [HUHU]
-http://185.244.37.56:8008/sunshine/TzhU5vabqVv4wj6pnptypNrI7yK8vkhOEYK_3eBUJQzGSlxFr09sZQbCfO1yZQCELtY-imeBYlWkUpSC9WVAw2shMAW__pUPK0PC_X6Bmy37VDE80SttuvEOqcGDWWILcsLHLhA2Mt_RGRV1ECQifg2NkqhR93ZYbOJ0Wj_AcLqbv00ce-W3m5Yo2x2n4ciraMZ7dnDgKNCHzTxAzaHhGN-X08Ax5lhnOQfxJxG0BPH_RbM-KXAxnNKlk9zllt5I/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/SGbv2YPs_YoQoUMQc2ZJSLHWlz-YItIJMPk_pEc6hQlmq-w4pKbGHtCAnJSPEOj5XdB--aYdhle4rRQHxqOnakevjtdgVy9seKvIUncWghe1a3hIv0bC2vHRpxB20zVqRgcWlHvXmCo_7kXcRZrYk-bHAxR5kJ6DIcNr0WvGTuKKk3woQfjVioQU-iRwB9kJgtD_3QTsUk-PEg7-jV9ZoShSZIz6cWsqPCpYNlWx92stP7tstasw-dt7ReSGtnTl/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="S Sport" group-title="WioSpor • HUHU",S Sport [HUHU]
-http://31.43.191.202:8008/sunshine/UAepJ4X9B6zg-bSdBRaFnbxXOUAd7wn86O8opFGISRi0JjQaf-ikwJhgkJi-AJAWp7J0FAsUghs2ZmzL4A9_AsaRTQMWzj-0x8EA5gl-HDjOrIGFBOnxkYz7k24-Mn-cT3eb0pbGVdLlKVFvvZ9CKEdlfP3q4ztBTo_Po_BggeGNWcIfQ8HafnjH7DX_4opdiqUvlzVMRqPMxGdvd4shQr3zSrCWR1uJV6iuiVcPXUraCluNwNzqDdAnVhhZA9dv/hls/index.m3u8
+http://31.43.191.140:8008/sunshine/luna90K2CBxh7K3vqLV8-0bHpII_VYYLUc1kUbMIx4-sLTcYkhs-_iR1ftTSeYdXFpVdQ8l8_1MOF_i6Us8Ty9Bavs3uYRzB2xAH70adrzYEYgMib73Wucf8RvtcCXcXLkM0seXHbPMlHPTbqyHWOJcmMapOXcqf-vafsfI38Dxais4PqtTNk0l9LTXS0jJu1cdkgSgxpAf0GT0WF7Zh_CxqaHjteiee4hJFwvqU5fSlnETq20j8FXD9vOn1eS6p/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="S Sport 2" group-title="WioSpor • HUHU",S Sport 2 [HUHU]
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/pSF9mcvLO8msDnXH7EOVV8kLl-MvSZmyp-WHTnWyFsZ_rjrHOVmgQcjBAbVnoxNIVHP-zKNwfT978do0p3kw06RFv7FpRfl2i1a8v9q2sNYSz8m2r5HPQ9OxAOCeBskDbTO1bhvc7qkfpHCEtRRous-hEgoM36dsoOf8TQCO5SmJK0zZL8pu6z5A-XGVTGvzUcze5ISAmeeFXyKg0ldndrHw9mgaAzKtlR-j5DjsWCJf3jFniuzMN35kVcdkGBU5/hls/index.m3u8
+https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/11aJhp2pRLM8U5sawE7MUoVugCUaWpi6fYMxfMctMiTaFE5zGdUVDTtrxAJQAIMDokNC-fUds3MkZlKpSJmslMz4hLnWyy66fNde1ND1Fg3zKsrF69aDU9WVWFNS0pgumU2mH5plp7isBbYoaD2nio5yL4H9h-XEWHnj63y6vXC-Db-EnK7gHKrHC5jyQKycAquQifovAc727VkcIc2bBcwWjFpNF-uO9mTSS7yKrDskgkwFOs3m-RaQn2Y4xjOz/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="Tivibu Spor 1" group-title="WioSpor • HUHU",Tivibu Spor 1 [HUHU]
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/KqMWjMawuxsjwHFJVPn7cQVhJLqfG1BYDdjap7-YVElIWlrrI7V5XMBJw6NxBQpvc-yoICx3FeK_-jACwpGBvbMtV524kE7kIxU3Jrz_c9QYRMgq2UvCCcBuyD-haSCNAxNsthuaANU8QAoT-iSYRjj-7PoAhv06TqSzfCCNjZ7CgEXehak6tQIotYXNtk4c-mnJl6yWIwAe-zDkSaiL42NlAsqXwyWpX8YEwT1__OeAZiWOzvW6eyxNB344Wrgl/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/jQlhB4Kr5HrLc-rxOsxDyCoGkTkQ2vfYghLxHmDtlJreADwQ57foDydfgNuvdKvYNQIzB-6qauoK7VLzkcsjhWitCdJQKtieJ_LNs0Dxz5oj620jyfrA6weVSBRqwFmCYWtt1PNIFAWBgZI-JAwxu_bCQ6n1J-ko9mXtouj2kv8j_hainQnKfJujlJX8D9Q91RR2RH6ljotckCLd2BR51ql0HEFa2SB5Te7wyznkdHbVpFkL1R5Mv8U0YMPxu9ZN/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="Tivibu Spor 3" group-title="WioSpor • HUHU",Tivibu Spor 3 [HUHU]
-http://138.226.249.33:8008/sunshine/p0hWnI7GwGc-edZcs-NOLFhbJ78dZz9wMwAskohgTYxm2edzqKM-gUf01ZWiGqUNohp2u_5RUSZKSAPP_sr6fYbsBlsZ-LbyIaOKgf3TozHGt0eaCmv8I8aceQql1k7dbWNFoI_T4vyIcnaDj400_J8SGKEqNWncgtZvq7J9rxA8yKe9Y_ke73NBd-6HcZVBvbcU9fMP8hnHRKPLwbVRfJHxdTtrZFAlNypg2TUKl35d0OupxN8T4llFICMTQztr/hls/index.m3u8
+http://138.226.249.33:8008/sunshine/_qiX9DDfs9RtnvqZMa6gVf9sMWB8COq6rJCjP7jBcnmprfUXPnN1clMIlAkjGuFLXOdr4imZVvvXhj54xRBtZoNbEjT8MTdkamnQwoAmjwJ9v47Gqp-bFThNPV0x-iihpmFKi9vHlWFZA_Gi_x0wR1zEmQe6Pvo8ye00nmpveWosdWu4Ytz5ykw8REmGmTTYFzI_114GqaVm9eMNHJdmp4LMFfMTexSE3wdBUIfUC3wLGjUIMMAghiupkVs6oRvP/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="Tabii Spor" group-title="WioSpor • HUHU",Tabii Spor [HUHU]
-http://31.43.191.202:8008/sunshine/VX8aRCai2ZfNbgakXGVuq1NIRPyRVVcUGZ0qrdtsKPJyVK07sttKF5g5DBqb_wWr3bGJLmIOlzYYX0r34FHb-oO_-7mrvaGlGOVcNfYULZKTuacKpZ8BpHhJdNOSxYc95bBkkS5mTlWNvhbXssAVKUyNjADfX7OlNOYs-sCxxxd-y8cxwGerLAja_i-HAuMJhDVr-ZStKt0sA-JQgzoh4vRWzvgLuh2I2OCtUqMtRCu_uQq7USOYETmsLgJSE9QO/hls/index.m3u8
+http://31.43.191.202:8008/sunshine/qG3oQr4q9qyeJhsGLBINP1_g_Idj6bTqmPuljg3RiYzgV9JoUngoUJGZMM0FfVR0fqPEPXuCVWiVULuUauPu2PwfSyy8PINVzFAjbvb4B32uzNF0R9Yfm-oLAvPmQC3epG0aHG46tiYwvv3wD2yjkyGCy_ms16e0yFDfs3ULnlVMJjkaRY9u3M0ZWwetud6Mva8vvtKdxAJRl3TYNg_fqUuCm_NGu-to3yWXm8dkHSIDfVj4GfIGDSh8pML9VWmH/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="Tabii Spor 1" group-title="WioSpor • HUHU",Tabii Spor 1 [HUHU]
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/P64TdGFHpUQKtR2Td5117vGr3JNBX8JoCjDSZ98BXbFBbRfCGDnd_4XDZZ29KsoR_Ow6d9gVEmZorhUqYR8MC0795v5-jNY6KXmx8H_cwxQT8sNP6RdpfzoxwxsyrOKjnbM8r7wwY60cCqJZt4c-yJZEuH6Bgs7hO5z4ApO5lsWPgEy1sxbvtgqX2-tbQbCs0CMwyvUtB0r2YNZJiJ_52rGzjxTNwqfh-o6dmda7ljSOrq129XkhUejtCXbTbAyk/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/xn4DO_F5c5L82BdfOXFU1tDNVzkTvlo_3spCaXIVgSC9eYYWANMUPZr3sM2Z-lrPmKBCRtQg_iCAklm-KISLIhisOsFT0Nn2sT62SmOUBYJ0gK9i25dRvbX8VY77dQe949dfFCfoMi7RDuBKr5-Sg4A2w7ENmQ8kkixtAbBc1Z_Z_WY7Ui4Ucz2nQcm1PM9HXXHNUmsAogJ9LSt6L1Ge4wiCXIsrn72pWHeHLhHLI2_6Hkmaoq5a9XvECEmp-hmO/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="Tabii Spor 4" group-title="WioSpor • HUHU",Tabii Spor 4 [HUHU]
-http://31.43.191.154:8008/sunshine/dU0E8EM1gLYwI1-oxfL5BSDPQA8GqnR6P2LUh8zuwiyjoFm3uygPyOvk_ymFIUTFg1GsOg-pjVtMuI28bgoMTgJSgERMG8XU28bIy0rPWxsBVu_yg2A-cUjOyPg9ia63pUmVV9WvOT7_HN66I8JnYOUS5Olq0GvyRCx5mLvevdCzbyd6IlIFsSUzynIGcoQT9IIo5x8DzYWCF2vTC-j2Ar50VUz2G7G29LApus7qFkVybh4f-Gvjnyq3cXx64EVf/hls/index.m3u8
+http://31.43.191.154:8008/sunshine/UZ6iBc6dWDxbw14LfUVWnQlU2I0ad8jKK9cZkGSzG18Hk8_ZRe9Pp4tbzV4RkQcuCSvuaAP_PLvas6EpeIFRqC262AQ5acLBmT5etKqJPuZ44CLwMrtBXdfAZu1Dkg-EtYXeH1lShE_eBwswAoFUhnGYApQwWp7EhYKfmXxWhrEuncA3bzOsrglk0UyyyP-CHZTvC9kBaLWmYJZH4OaHQP7mpSy7KulE7wI3Bqje4_rJ0TiqOKMLsjoSfffyBx_m/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="Tabii Spor 5" group-title="WioSpor • HUHU",Tabii Spor 5 [HUHU]
-http://185.244.37.56:8008/sunshine/KaINKypRp1iC8GunOYPF1N0mw8eWwwhLdT_h2AlvVD5YZeQOefXjSz7afYTJTdqLLA0mB7RnMv4wM5_waNoHcoF1w106BqSVsjz0d3fcUnmaEcxydId_YPE7S28ExjLqBmDPXPMWiz4EdEoPEN3S7OeMPWDbQuo9SRcvHcednocTsnwTT0zPi7pSu1WcG0VuG2nqjIkJWR6WxPis7vAOVLYGFfT7lACIugKqShcD6b1_wgvdxFMNYat7YX1qDjuB/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/lg9ywpHGtMmHAvPoK9Uz93lWQG34Znp8Fds0mlnpec_MRhwR6oVNCksrZ8JFP7AbPjAuLuPgYSRYkRzDQSSAXIRED1TK1SOiyM9fidyRUJGgHa47RdkIRgEEh4D2cqzFA3LAMM-H3f5DuWDv1_8zq6hDvR9QRNKy-nPDvj9anf94gDMNfUX6nkjL0lUf9UZuGsMn04QMk-THCW41KuDvcLvG_QBBkaYse69IfeRs1AaOf5yj15RvRere9kYlikBR/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="Tabii Spor 6" group-title="WioSpor • HUHU",Tabii Spor 6 [HUHU]
-http://109.205.187.150:8008/sunshine/vTpC2TBdbYuS454c7yqHoIGFZN687J3b1B4LQk1wVAMA4BAEvTQbEGKICjubkAtjhevMKf7486c_nLHa4R28pS53zR_kntribPoZh4LoFB-PnJEkWJfM9p20Lv909Kim_xVsVGYrNvvedmKRMUMY5CaIlhRlmoFUFufCtzRFf_IE0tk7r_iqIcfZzcZWlw7ba52WuKbX_u6T3T8CwffwbfYFyYb5dQTKq-nJQchPduxlS24I5-iroykTjO5KYc3074ypecpXZjzkkI_c23_ORDFLQJTEStep7UvyibO_YuAVy18-P7l6fT6_77fXWJJV/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/BQHN6YeeAno2ObsesC9uGX7AG9oFhYY3eWSTExPZXquRhZ2f7Xmqnsm9trxU5ZtJIPGUEV1FFiAUcyfqe9tnK-0cOuLPW8gwmHGkRJnDfnV0jqz2hbPx2vQ_Bfk1H7acA-F-wDm1E4Wh9vk5eNP3jDcDpJK1yGuWHqID4m92DSBHyOKuir2hjCUPTHlsV4A027ns2CGuIF5xR6gmKN53IB-CYwD4iQnQEUsnedGwf4whHSL5MV9hhFYQC5PI4Xvt/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="TRT Spor" group-title="WioSpor • HUHU",TRT Spor [HUHU]
-http://31.43.191.202:8008/sunshine/evPrwF5MvzdanzXbAYiMSe2aVji6PAlFFjMylFAiy2WHaQFw6Rs96lZ4Ij-X075LZHgoBQ2PWeST7hWoc5eug0pUDceQySBsWPxvkE-B_GqIWWbxukkX4S_-9YLzYsvHnKAlmr_wLJoL76FOG9ScJ3PhMPfZ0W5bf6Ivtwq7eU87fyHORsKrrYAUOR2BEhQGqq7Poz4gn5VjCUSERVINOCqqJjB9HClKr1AOljtUaOGjQJoNjmNrE4ddGkR0FMkv/hls/index.m3u8
+http://31.43.191.202:8008/sunshine/O0k42zWV6WGZIBPsP-C7symiD9eNaMih3cKSIcM42qcKBhZZMYjWE-3otJU8VR5sSALtpRw9BmmUqP7zoj3Dsc5DrjRNMDtVr5teojX-f8dSKm_txykZqTf60W1KMSlGklfhR0GwBKosE6y-RMHNrFnbbPyyoUU9S3Th2qAgZUj2xyucU0PxcDag4q_MJ1JHnqD-7TlC0Gxpl0ui0yvV3NuocxXma9i_4RaSr5lbflNaGRW0AcCg7guRbsisRAQi/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="TRT Spor Yıldız" group-title="WioSpor • HUHU",TRT Spor Yıldız [HUHU]
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Gc177SJtCCOmi9kJQTz839kJfx8SHV57GY6Pxc-zu1gLnHyTzjYDQwum1xH7aO5FRNrpahom7uDZiqRp8JltwliZkNJyXbQBh4Kv3Y7zFl7tBfGe0wpDScCkA4ruL7mHWkRseq8M_BrOFIKbsXGsY3Boj5suLohocprj6MA_keUaAJnMcDMkKgdjzhPKe7HhHdzYz_j2GKIeM_PvPWUm1NrXwKB3H_xL3w8oTltvI3o9689RGFkHkbwf5DUUJ_Es/hls/index.m3u8
+https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/HBq4NAt_fXUd-AwExozPdKcVHAqFH0zGRUj175N_PmVuQTWSHd0XFDDhQbxFJgdFOfPvWv4FkHRvuEV6MtALs35u9LfG6mJ30kvdj1fd-KHToEu732s9u_b0E5GLIpq4Nhdpmp7mTWPOGqCa-k3SRb7AxuFc79sg3U5kHrw0Wu_MX9XeT6SBkv6Ta6wrF2KdKuRbo82X8aj1hIEkroeILG1FurEIn4mCi8Vda4jXHvi9VsilSkbJtONN22uYyfRD/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="A Spor" group-title="WioSpor • HUHU",A Spor [HUHU]
-http://138.226.249.33:8008/sunshine/WhTLurB-JstcuOoWbS0eqJVwjhCUqehrM7u06t1-jD_gvIXh33n9ijKdzcDlzB_trpS-AEoYNi8wz0RsAr5ffi5tO9S431wrJd2bU0YnXcFQyFebyYAteja5fNclr5t9ZbRBu6Q1VIxraLznWiaIycuy0-han4hZJd2NSfs9zd4M7IHmbeplZlsvKJhV2wiZJVDouSgl81-DWslv8ULwslWlZFhGcjZLqw2uoY4FVwmTb92ibfRu5tRAZBAQ6QFk7p1xmBKDUfgEV1jfyLETcUoWbt8wGLF1pa2ln7VFqliAot_EJQbI_5UQPXDFFWs_/hls/index.m3u8
+http://138.226.249.33:8008/sunshine/48vTrZkPLFUeOijdke_cJKg8d_WUda8yynpYZeZEhTisaJVnCrkZIJmtLKXjMGIfDbYSEL0ca1rRDBeWn0JvGy2vdXG-Kx1ln78M4PQl8rCyMlFyKn0OGWpcno0lJermsc4_ISIP8oLHPuzN0pv1Dw2WOXTLuTiumZ36bMuspf7UnpsK0lVSCqQFB86_7p-AxvW7o1bUuDiL0ogNAJTcKEK6JeqM8yw8vZ1O5tF5mtCL1YswJcUxApu-MbHRhXgE/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="Eurosport 1" group-title="WioSpor • HUHU",Eurosport 1 [HUHU]
-http://31.43.191.202:8008/sunshine/nT9JiKVZ0U2d5o5AtiXna-e0cQb9vNh3I_l7Bt1LYa-lT3Qu7Qxqu6draIN1bhBdqHLvS97LJEtPuqLpXKw0u8WTaaN9Zi5mHLR5tKz_p5gg9h10KCv6OJmewFrvgwkTOLxQPqeHgAvvOaFpS4XU79WsE2u_mBuPPRxH1I534uK-BWwsFF7EwFnNrtjXXs7jGGJUZbu6d72qa_fK4TMvE9eeCXTkimmf4vkYi5cQ_FtVdOEtJsT9_YG3X0SHPh0OGhuvqHRvUeC0ykpnUb8vJuBVviaiQYwEONFYS4KqVYs546VWQSfCrLvRcnBOTrXH/hls/index.m3u8
+http://31.43.191.202:8008/sunshine/sM_AdQd5zp4YrKz8hw3hBZVbWncx81I7J-cwFOTfh0-5uquZBokKPSqtmcuKjQHYCrRBhY6ZXerOh-XIPe2nPHDw1ymFK8Kld9yLGHLJL2euSzrkjgo8rWAVHx8DbHtr-8n2pHQ7LpkA0dPYOVisbBLGxL5TpOdxGCsRmxZmHkghy1bWK1ap2r7uAMzPS23Dz_2HOBlgw5hWm7IaDdc5cOwXtraGzy-aU4JbnOZvO_XUbMUVkwP5dSxbOs0WpHgO/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="Eurosport 2" group-title="WioSpor • HUHU",Eurosport 2 [HUHU]
-http://31.43.191.202:8008/sunshine/DZQ1iaSkRwGJ-JzIkQcLt7xsY81AAFH1qYTpofThUnnVDibzogLYOQHaCWvZFh5jXmgRFEKuHw_yDSNgiQdj9ciAyupKK0USpqm0Do1YYthkmi6OjemMn6qlVgvcBcIYGa7KRwjpKgar9RjLq6NOAGc0xZUfMm_ASGckpLxgBPD_3fa40FB885gBSySUSM_1IAQrzETEpGJ7YgVGVobGbmo3ZTVNUbBNtoNDR6IPpB_QqDSUiUdg1Lj-ccmRZzMEt92ok3VoQUbWruoGwOiafd-_DcTBQZU7H1meNm7wGQjRxICNMG2pO5iKTaWafMLb/hls/index.m3u8
+http://31.43.191.202:8008/sunshine/8sOWjcACUkGcLwDmBki5zoZ-WwN81bwH_EeFeLCkwsrsnBK13vyWUGXLuPpRgMnUETkjTc3mkmLhG2hHs4vbtobEnZvZwQK3lw8C-Da0z9ryuveK3nHfTFcQMzga38dln40c2QMthkGCuPsmqD3J4RlTEDD4Y2mQGrag1d4jGWps8D0h16xwaRUaTH_PfRQWzz0m3IKIejECTqQ11nzsAmJerI4MVG4bL-VgbBeuS2BM5vbvZA-HgTMUiuFbaEKr/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="ATV" group-title="WioSpor • HUHU",ATV [HUHU]
-http://31.43.191.202:8008/sunshine/uNGMc7v-vQBED0IHWhrZixw394MOmmrx56Il5RfT6H53BpgkGzhwVmxPhZx89bjLpv3A8c_MNWvsSEXmUfAoJ4g8doiBjxHMmnfkGF3sdGltAD-MJuh-3mCbe34_hA24mnSyjNGrEBvq7GkKzINL_yb_JABuKklQPzp_D34HkU2KRbgSAcYjt-oPg8_aj-9HdYgaJR0R-pSjt5EXeaFNIqg1kXNdSqpHhg5pe60xHkGTyDFeIukdH24ZRAhhBPz3rjEhKYzbTbkGbIe5ig7gXIcKdLXe9l4GX3E1O6vld_bAXO2iP0mAWW6T99PlBwho/hls/index.m3u8
+http://31.43.191.202:8008/sunshine/5XLd5q15oQxRcwum7HKq5cjsuXSqlQw-vXI25EdBEhEWZvI6o9swEZNmiRhxvrDEGTUyo4JS5PKyJk9whubW4TJsSbVfwSLA_Dc2270IZiJ7WDMbuM0i82vnxprhtSDqvTmNHd84KQNjZgqZwdwVsc4KIjgdHUA8GwIRdiiuW2H6WLuSD5YYUwKyXAhJnxqA677BRWNCiP1JDoY-qgEeQ2pZIi5j2HYZAko7QjCIoYMKp40OxBf-YVMug3B87n7azlt-7cLp_T8EGqqREeFW5PNq5GZg3CUADfApFLa7CAhEuo8xjtouxwcFvdPnkEe8/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="TRT 1" group-title="WioSpor • HUHU",TRT 1 [HUHU]
-http://185.244.37.56:8008/sunshine/HfQnf-DIMzcpuYnAYMWoHmJ-2nAsqA5ItadVoQGrOTWNVcaWNPuQ04Iog4Zt9a9_L5fucrDqtCdNrAOZtwEXQhHdBth2tJjTXfRX2-GHTdtlkZRzeDZZHAuGfFaMWZGv3nO8d7MwhrN5jy1pdGMfjk3HWRz6rqqX_p_9ilJPcjNYuBc2PqW16IMr6WlL1xUoRTf6gY2E_OTmr_BA0ubkmldgRWotzNJoFng8MCZjGC2r0wZgWegT3dtWEPyJdhnRmBFnQY53zsQjeZBf6R4arOqXkwUwfmwlQEpFlUyypFmhbeN9f3L5Yim4uKGCLU42/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/pE2fzb-jeQcsRT0JMG2ARMDaRoHUh7QcEehhrTDg7yTciMTZz4rAzz-oN-u_C9Gwc_NfA1GEtOGPaHyqHRLSORuGTjV--MducthGtGIAuDJ-vv-KkbfEcHeLg9puGoTcJii5l2pI7owlNsUV5ZoNz8bERycLU8YqXagJnUJ-XmfAeC8xrGoNCBoideIDk-3-juwg9_2gQsV_sh8JGM4fc0IvRA-nCDB1J-cPpai3uLXeHHHx4JtsEgsvkAYPh81rmLDt4LeNRIpGwfJWXmFmocsmYly5s3HXxfeIEH6F2No0cg0LauWrcueGnQOJJPjp/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="TV8" group-title="WioSpor • HUHU",TV8 [HUHU]
-http://31.43.191.202:8008/sunshine/L2KZ6hpLTK9jszy-_ZbOtJgasnJ0KTCt4qHwAGF0Hoyf_fUssJY1dFu_iQqH_FezZVjm-dYcnsBKg-H6UHT33K_HIaVqLsM4XVVrkLfwDhlEaXJQzzC2CDmmQ9TaK5C5J_g67orKg-PHekx3ibjWVnFGFT4LAmpfqq6pz38WjTYPW62At4OvbcLwrhwT2HRVp6R_R3Ig2PmRbi9pdxPRpo98oPHm0RCN_pAje_Ye9i_qBb_VVkxbYMkdzbE6WXQ46s8g6sXMMCKyS1C4Q4ed-Yo3T-68A7HnLCbc93Qb4yj8AEOs1zsJ1waqqZ4UctzM/hls/index.m3u8
+http://31.43.191.202:8008/sunshine/TKwifU3OqfqKJBo6F8-UycAYwWapB6ds4EP-sTbqo5zc_MnaQWFcX5YqCFJEog9jhqUnKFZsNypQyNGg71X9XLpZjAd5GP5TzU-iPbXzTR20IBwKVOYWbZTv6PWC6mxabXUxBW2EZWHgd0KDfwx3sF2wFnt5wTQS0LWvnlmeWj0Uxbrax19nGNQQsmv6m8EXCPfaeECday4WGSDd7x5V6Qlgm73xVTD1lLI5ka5EHWMh7Z7GMduqeGcUSzM2ps60wp0zAsK2_kIiW9QLUioF5d5KBdfe4jqwggLvf1MYsNMSku2VZi50zESvLDFet3Hu/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://huhu.bz/
 #EXTINF:-1 tvg-name="TV8.5" group-title="WioSpor • HUHU",TV8.5 [HUHU]
-http://185.244.37.56:8008/sunshine/x0yLSENhQTv8DCMelwzFIT88DFOXlJNwEuap65RsLmM2cGN7eJcRfGGKYt87-VMhhh7b5P_lmbIGjbYMTlsMH6Zie-m6eyrtDB4i-4Yf10-pkKZfYZWh8s35sbNt7Y82KNaWpQ3Un4wxPC_pzLSleLc61qSSLi53fgn_Mfdn4gZXx24Not8xzo69U3Q-_WCj59_PLjkixVny1ggLw5DTNZHc4RTilbi4mhLuTFt28Dieg_m1bHMx-KQrac9UKNSBjbeVTy2M5CCQhVcGf4IV1nNcsZuQyVgLtirbHqD_jwP02EGdpC8Ntx6X1FreQKw2/hls/index.m3u8
+http://185.244.37.56:8008/sunshine/HuOC7HDpjlRIALPiOXt-VZtoT2RONhKUqFgXNpipMeg9vJbfsnStd3Fg_06sr8_sQ276TZtZlrkG5eRnY7IMHVDOQqojoKTxph86NWKDbKYXoQvzS_CAL_PegpISyqaNd2_qHnJ_E523-3FTLlpxe_n7qZqzyBSjnsE6uyiagQE1ptX4G35MRsodQXH_mihUXwjkQlmPi3LzzGt4GEzFNIdzMGK0oKa3NR74iOmeJky3jUuhzGg752e_ahlBjU40x1DY12b4YTvH9ASs7IQmU1B-Oa0pZtj-pr7L0DqWgt09F41XLercGAsCwdAkT3Rx/hls/index.m3u8

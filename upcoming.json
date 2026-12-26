@@ -483,10 +483,10 @@
      "name": "🟧 Server 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel81.flv?wsSecret=acf0be49fa7a97d9b2b0f77b4b6e2626&wsABSTime=1798291671"
+      "https://live1.zelvarmediatransit.com/live/channel81.flv?wsSecret=0a69ae27f46de711367b905f9d96adf0&wsABSTime=1798292571"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel81.flv?wsSecret=acf0be49fa7a97d9b2b0f77b4b6e2626&wsABSTime=1798291671": {
+      "https://live1.zelvarmediatransit.com/live/channel81.flv?wsSecret=0a69ae27f46de711367b905f9d96adf0&wsABSTime=1798292571": {
        "Origin": "https://xlz.domainkqt.cc",
        "Referer": "https://xlz.domainkqt.cc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
@@ -518,10 +518,10 @@
      "name": "🟧 Server 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel80.flv?wsSecret=2c72a211abe761ae57046e54a31aea75&wsABSTime=1798291671"
+      "https://live1.zelvarmediatransit.com/live/channel80.flv?wsSecret=f9d38ae3aa1c7579a576498ccf3ddfce&wsABSTime=1798292571"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel80.flv?wsSecret=2c72a211abe761ae57046e54a31aea75&wsABSTime=1798291671": {
+      "https://live1.zelvarmediatransit.com/live/channel80.flv?wsSecret=f9d38ae3aa1c7579a576498ccf3ddfce&wsABSTime=1798292571": {
        "Origin": "https://xlz.domainkqt.cc",
        "Referer": "https://xlz.domainkqt.cc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
@@ -553,10 +553,10 @@
      "name": "🟧 Server 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://live1.zelvarmediatransit.com/live/channel82.flv?wsSecret=cdc1f86517091c0aa3d9c26261b97005&wsABSTime=1798291671"
+      "https://live1.zelvarmediatransit.com/live/channel82.flv?wsSecret=47022e7ed8132ed6466dfed02faccb13&wsABSTime=1798292571"
      ],
      "stream_headers": {
-      "https://live1.zelvarmediatransit.com/live/channel82.flv?wsSecret=cdc1f86517091c0aa3d9c26261b97005&wsABSTime=1798291671": {
+      "https://live1.zelvarmediatransit.com/live/channel82.flv?wsSecret=47022e7ed8132ed6466dfed02faccb13&wsABSTime=1798292571": {
        "Origin": "https://xlz.domainkqt.cc",
        "Referer": "https://xlz.domainkqt.cc/",
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
@@ -4402,7 +4402,7 @@
       "https://thetvapp.ahmadadityaberdikari.workers.dev/stream/34198.m3u8"
      ],
      "stream_headers": {},
-     "source_group": "BoneTV",
+     "source_group": "Server 4",
      "source": "xr3ed"
     }
    ]
@@ -4548,6 +4548,70 @@
    ]
   },
   {
+   "title": "🟧 UPCOMING | 15:40 WIB | WS Wanderers vs Newcastle Jets | Australia: A-League",
+   "idEvent": "bone-d4993d229670",
+   "team1": "UPCOMING | 15:40 WIB | WS Wanderers",
+   "team2": "Newcastle Jets | Australia: A-League",
+   "league": "🟢LIVE EVENT 808 & SB🔵",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-26",
+   "startTime": "2026-12-26T15:40:00",
+   "eventInfo": {
+    "league": "🟢LIVE EVENT 808 & SB🔵",
+    "startTime": "2026-12-26T15:40:00"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "bone",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟧 Server 1",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://idn307.tigoals245.com/football/3041419.html"
+     ],
+     "stream_headers": {
+      "https://idn307.tigoals245.com/football/3041419.html": {
+       "Referer": "https://idn307.tigoals245.com",
+       "Origin": "https://idn307.tigoals245.com",
+       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0"
+      }
+     },
+     "source": "bone"
+    }
+   ]
+  },
+  {
+   "title": "🟧 Western Sydney Wanderers FC vs Newcastle Jets",
+   "idEvent": "bone-369773074cf0",
+   "team1": "Western Sydney Wanderers FC",
+   "team2": "Newcastle Jets",
+   "league": "A-League",
+   "sport_name": "Soccer",
+   "dateEvent": "2026-12-26",
+   "startTime": "2026-12-26T15:40:00",
+   "eventInfo": {
+    "league": "A-League",
+    "startTime": "2026-12-26T15:40:00"
+   },
+   "url": "",
+   "status": "ready",
+   "source": "bone",
+   "stream_locked": true,
+   "players": [
+    {
+     "name": "🟧 Server 1",
+     "server": "Server 1",
+     "stream_urls": [
+      "https://90sport.suryaadarma20011.workers.dev/play/6b1bb519765df5efe86ab9ee.m3u8"
+     ],
+     "stream_headers": {},
+     "source": "bone"
+    }
+   ]
+  },
+  {
    "title": "🟧 ATP Tour",
    "idEvent": "bone-c60991ca5b3b",
    "team1": "ATP Tour",
@@ -4555,10 +4619,10 @@
    "league": "LIVE EVENT | TENNIS 🎾",
    "sport_name": "Tennis",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | TENNIS 🎾",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -4605,10 +4669,10 @@
    "league": "🔥LIVE EVENT | FIGHT🥊",
    "sport_name": "WWE / UFC",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "🔥LIVE EVENT | FIGHT🥊",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -4634,10 +4698,10 @@
    "league": "🔥LIVE EVENT | FIGHT🥊",
    "sport_name": "WWE / UFC",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "🔥LIVE EVENT | FIGHT🥊",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -4663,10 +4727,10 @@
    "league": "SPORTS TV",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "SPORTS TV",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -4715,10 +4779,10 @@
    "league": "SPORTS TV",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "SPORTS TV",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -4750,10 +4814,10 @@
    "league": "SPORTS TV",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "SPORTS TV",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -4785,10 +4849,10 @@
    "league": "SPORTS TV",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "SPORTS TV",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -4820,10 +4884,10 @@
    "league": "SPORTS TV",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "SPORTS TV",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -4855,10 +4919,10 @@
    "league": "SPORTS TV",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "SPORTS TV",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -4907,10 +4971,10 @@
    "league": "SPORTS TV",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "SPORTS TV",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -4959,10 +5023,10 @@
    "league": "SPORTS TV",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "SPORTS TV",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5011,10 +5075,10 @@
    "league": "SPORTS TV",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "SPORTS TV",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5046,10 +5110,10 @@
    "league": "SPORTS TV",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "SPORTS TV",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5081,10 +5145,10 @@
    "league": "LIVE EVENT | NBA-MLB-NFL",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | NBA-MLB-NFL",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5110,10 +5174,10 @@
    "league": "LIVE EVENT | NBA-MLB-NFL",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | NBA-MLB-NFL",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5139,10 +5203,10 @@
    "league": "🔥LIVE EVENT | FIGHT🥊",
    "sport_name": "WWE / UFC",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "🔥LIVE EVENT | FIGHT🥊",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5174,10 +5238,10 @@
    "league": "🔥LIVE EVENT | FIGHT🥊",
    "sport_name": "WWE / UFC",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "🔥LIVE EVENT | FIGHT🥊",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5207,10 +5271,10 @@
    "league": "🔥LIVE EVENT | FIGHT🥊",
    "sport_name": "WWE / UFC",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "🔥LIVE EVENT | FIGHT🥊",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5236,10 +5300,10 @@
    "league": "🔥LIVE EVENT | FIGHT🥊",
    "sport_name": "WWE / UFC",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "🔥LIVE EVENT | FIGHT🥊",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5265,10 +5329,10 @@
    "league": "LIVE EVENT | NBA-MLB-NFL",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | NBA-MLB-NFL",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5294,10 +5358,10 @@
    "league": "VOLLEYBALL",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "VOLLEYBALL",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5329,10 +5393,10 @@
    "league": "VOLLEYBALL",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "VOLLEYBALL",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5364,10 +5428,10 @@
    "league": "LIVE EVENT | VOLI 🏐",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | VOLI 🏐",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5378,10 +5442,10 @@
      "name": "🟧 Server 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://streambone.usw40304648193001.workers.dev/index.mpd?q=206&ext=dash&x=1798259371&k=0f93c294a44c42dd91d0cfda574a37e0a56da62e95ada0c83e12bb4c8de884a5&sc=206"
+      "https://streambone.usw40304648193001.workers.dev/index.mpd?q=206&ext=dash&x=1798260420&k=8956867755349aa0a76047168e9b2f51bb116c7a1df51fd81bdefa22ea6f9dee&sc=206"
      ],
      "stream_headers": {
-      "https://streambone.usw40304648193001.workers.dev/index.mpd?q=206&ext=dash&x=1798259371&k=0f93c294a44c42dd91d0cfda574a37e0a56da62e95ada0c83e12bb4c8de884a5&sc=206": {
+      "https://streambone.usw40304648193001.workers.dev/index.mpd?q=206&ext=dash&x=1798260420&k=8956867755349aa0a76047168e9b2f51bb116c7a1df51fd81bdefa22ea6f9dee&sc=206": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
        "Referer": "https://www.vidio.com/"
       }
@@ -5398,10 +5462,10 @@
    "league": "LIVE EVENT | VOLI 🏐",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | VOLI 🏐",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5431,10 +5495,10 @@
    "league": "LIVE EVENT | VOLI 🏐",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | VOLI 🏐",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5465,10 +5529,10 @@
    "league": "LIVE EVENT | NBA-MLB-NFL",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | NBA-MLB-NFL",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5538,10 +5602,10 @@
    "league": "LIVE EVENT | NBA-MLB-NFL",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | NBA-MLB-NFL",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5567,10 +5631,10 @@
    "league": "LIVE EVENT | NBA-MLB-NFL",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | NBA-MLB-NFL",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5596,10 +5660,10 @@
    "league": "LIVE EVENT | BULUTANGKIS 🏸",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | BULUTANGKIS 🏸",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5625,10 +5689,10 @@
    "league": "🔥LIVE EVENT | FIGHT🥊",
    "sport_name": "WWE / UFC",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "🔥LIVE EVENT | FIGHT🥊",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5658,10 +5722,10 @@
    "league": "LIVE EVENT | NBA-MLB-NFL",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | NBA-MLB-NFL",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5687,10 +5751,10 @@
    "league": "🔥LIVE EVENT | FIGHT🥊",
    "sport_name": "WWE / UFC",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "🔥LIVE EVENT | FIGHT🥊",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5720,10 +5784,10 @@
    "league": "LIVE EVENT | NBA-MLB-NFL",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | NBA-MLB-NFL",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5749,10 +5813,10 @@
    "league": "LIVE EVENT | VOLI 🏐",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | VOLI 🏐",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5778,10 +5842,10 @@
    "league": "FORMULA 1",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "FORMULA 1",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5813,10 +5877,10 @@
    "league": "MOTOGP",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "MOTOGP",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5848,10 +5912,10 @@
    "league": "LIVE EVENT | VOLI 🏐",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | VOLI 🏐",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5898,10 +5962,10 @@
    "league": "LIVE EVENT | NBA-MLB-NFL",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | NBA-MLB-NFL",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5927,10 +5991,10 @@
    "league": "LIVE EVENT | NBA-MLB-NFL",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | NBA-MLB-NFL",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5956,10 +6020,10 @@
    "league": "LIVE EVENT | NBA-MLB-NFL",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | NBA-MLB-NFL",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -5985,10 +6049,10 @@
    "league": "LIVE EVENT | TENNIS 🎾",
    "sport_name": "Tennis",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | TENNIS 🎾",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -6018,10 +6082,10 @@
    "league": "🔥LIVE EVENT | FIGHT🥊",
    "sport_name": "WWE / UFC",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "🔥LIVE EVENT | FIGHT🥊",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -6047,10 +6111,10 @@
    "league": "FIGHTING",
    "sport_name": "Soccer",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "FIGHTING",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -6099,10 +6163,10 @@
    "league": "🔥LIVE EVENT | FIGHT🥊",
    "sport_name": "WWE / UFC",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "🔥LIVE EVENT | FIGHT🥊",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -6127,10 +6191,10 @@
      "name": "🟧 Server 2",
      "server": "Server 2",
      "stream_urls": [
-      "https://stream.ambontv.my.id/play/tntsports1.mpd?exp=1798270212&sign=9d04dd1d39796001601345c88d01cac87e1dbd7ff830682b289e99cd815a340b"
+      "https://stream.ambontv.my.id/play/tntsports1.mpd?exp=1798271268&sign=3f630124aeac3e8e1d051ea60dff2672ef2ae0d7bd61aa5a757467b7a40c300d"
      ],
      "stream_headers": {
-      "https://stream.ambontv.my.id/play/tntsports1.mpd?exp=1798270212&sign=9d04dd1d39796001601345c88d01cac87e1dbd7ff830682b289e99cd815a340b": {
+      "https://stream.ambontv.my.id/play/tntsports1.mpd?exp=1798271268&sign=3f630124aeac3e8e1d051ea60dff2672ef2ae0d7bd61aa5a757467b7a40c300d": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       }
      },
@@ -6161,10 +6225,10 @@
    "league": "LIVE EVENT | NBA-MLB-NFL",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | NBA-MLB-NFL",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -6190,10 +6254,10 @@
    "league": "LIVE EVENT | TENNIS 🎾",
    "sport_name": "Tennis",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | TENNIS 🎾",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -6240,10 +6304,10 @@
    "league": "LIVE EVENT | TENNIS 🎾",
    "sport_name": "Tennis",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | TENNIS 🎾",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -6269,10 +6333,10 @@
    "league": "🔥LIVE EVENT | FIGHT🥊",
    "sport_name": "WWE / UFC",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "🔥LIVE EVENT | FIGHT🥊",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -6298,10 +6362,10 @@
    "league": "🔥LIVE EVENT | FIGHT🥊",
    "sport_name": "WWE / UFC",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "🔥LIVE EVENT | FIGHT🥊",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -6356,10 +6420,10 @@
    "league": "LIVE EVENT | NBA-MLB-NFL",
    "sport_name": "Basketball",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | NBA-MLB-NFL",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -6385,10 +6449,10 @@
    "league": "🔥LIVE EVENT | FIGHT🥊",
    "sport_name": "WWE / UFC",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "🔥LIVE EVENT | FIGHT🥊",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -6414,10 +6478,10 @@
    "league": "🔥LIVE EVENT | FIGHT🥊",
    "sport_name": "WWE / UFC",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "🔥LIVE EVENT | FIGHT🥊",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -6443,10 +6507,10 @@
    "league": "🔥LIVE EVENT | FIGHT🥊",
    "sport_name": "WWE / UFC",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "🔥LIVE EVENT | FIGHT🥊",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -6472,10 +6536,10 @@
    "league": "LIVE EVENT | TENNIS 🎾",
    "sport_name": "Tennis",
    "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:32:39",
+   "startTime": "2026-12-26T15:50:15",
    "eventInfo": {
     "league": "LIVE EVENT | TENNIS 🎾",
-    "startTime": "2026-12-26T15:32:39"
+    "startTime": "2026-12-26T15:50:15"
    },
    "url": "",
    "status": "ready",
@@ -6487,70 +6551,6 @@
      "server": "Server 1",
      "stream_urls": [
       "http://49.0.64.96:8007/TENNIS"
-     ],
-     "stream_headers": {},
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "🟧 UPCOMING | 15:40 WIB | WS Wanderers vs Newcastle Jets | Australia: A-League",
-   "idEvent": "bone-d4993d229670",
-   "team1": "UPCOMING | 15:40 WIB | WS Wanderers",
-   "team2": "Newcastle Jets | Australia: A-League",
-   "league": "🟢LIVE EVENT 808 & SB🔵",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:40:00",
-   "eventInfo": {
-    "league": "🟢LIVE EVENT 808 & SB🔵",
-    "startTime": "2026-12-26T15:40:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 Server 1",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://idn307.tigoals245.com/football/3041419.html"
-     ],
-     "stream_headers": {
-      "https://idn307.tigoals245.com/football/3041419.html": {
-       "Referer": "https://idn307.tigoals245.com",
-       "Origin": "https://idn307.tigoals245.com",
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0"
-      }
-     },
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "🟧 Western Sydney Wanderers FC vs Newcastle Jets",
-   "idEvent": "bone-369773074cf0",
-   "team1": "Western Sydney Wanderers FC",
-   "team2": "Newcastle Jets",
-   "league": "A-League",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-26",
-   "startTime": "2026-12-26T15:40:00",
-   "eventInfo": {
-    "league": "A-League",
-    "startTime": "2026-12-26T15:40:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 Server 1",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://90sport.suryaadarma20011.workers.dev/play/6b1bb519765df5efe86ab9ee.m3u8"
      ],
      "stream_headers": {},
      "source": "bone"
@@ -6629,10 +6629,10 @@
      "name": "🟩 Server 2",
      "server": "Server 2",
      "stream_urls": [
-      "http://31.43.191.140:8008/sunshine/KYjT5viuw3yUy5j-9sehD5U6qnUROKDCDKzUI9Q6m0wgfhSPb4Tr0UyU24Tb0BV3lGxZ8spcYMJScidI3tuEz0gRKYvdqVEzHwLS7LPu6D1wg927LNgo-49JZqPRCReqDMJJdwDo63FgPMlHNH6X5EO6ADwZcMrTvLAVp4GGhnZ0spxAOyPBctWXVIPKZbTXx5R3wCE-Cz1KE-gvoHq5qQ3ShBJysBNV9pnfqYwKgcfY7CPFL2JFTrgPRckvKpIL/hls/index.m3u8"
+      "http://31.43.191.140:8008/sunshine/d9dHEocw01HmK3jXQiqdg3Uk3l3xrQYpue4KnwvXpnGjkfl5ofNRs-xTmtDPtQ6L8-r4aGwABTcAz4bcPSwQZNEvhOJ2GTRl9z7UNG-CmtXrqJqxlPr77aqKUBx_9rH4ww_3u9uOKONL6k__uIUXTCTJOX6AgIZE-CuH-9sO-WiCx0FDY5iEP0y9Of-Q1JJhFF3Gx0hcRlaLQQiZywMLS7lIdpDiZMsEsoprt7MU3txJ9DQj5zJ81oB_TwDkc_uO/hls/index.m3u8"
      ],
      "stream_headers": {
-      "http://31.43.191.140:8008/sunshine/KYjT5viuw3yUy5j-9sehD5U6qnUROKDCDKzUI9Q6m0wgfhSPb4Tr0UyU24Tb0BV3lGxZ8spcYMJScidI3tuEz0gRKYvdqVEzHwLS7LPu6D1wg927LNgo-49JZqPRCReqDMJJdwDo63FgPMlHNH6X5EO6ADwZcMrTvLAVp4GGhnZ0spxAOyPBctWXVIPKZbTXx5R3wCE-Cz1KE-gvoHq5qQ3ShBJysBNV9pnfqYwKgcfY7CPFL2JFTrgPRckvKpIL/hls/index.m3u8": {
+      "http://31.43.191.140:8008/sunshine/d9dHEocw01HmK3jXQiqdg3Uk3l3xrQYpue4KnwvXpnGjkfl5ofNRs-xTmtDPtQ6L8-r4aGwABTcAz4bcPSwQZNEvhOJ2GTRl9z7UNG-CmtXrqJqxlPr77aqKUBx_9rH4ww_3u9uOKONL6k__uIUXTCTJOX6AgIZE-CuH-9sO-WiCx0FDY5iEP0y9Of-Q1JJhFF3Gx0hcRlaLQQiZywMLS7lIdpDiZMsEsoprt7MU3txJ9DQj5zJ81oB_TwDkc_uO/hls/index.m3u8": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
        "Referer": "https://huhu.bz/",
        "Origin": "https://huhu.bz"
@@ -7097,10 +7097,10 @@
      "name": "🟩 Server 2",
      "server": "Server 2",
      "stream_urls": [
-      "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/qh_JRoLy3PmgpMa_02fiTd2bXVlf5oibv4zuuux5544gkRADNxqYEMriS8rD_KDWFPaJLO-4SUxNoIvIGOtr9XFv81ujsL8S6ofXBtaZqn-mRVcfmtn0h_2jkhxsOjYXT8o-KyRWbCNWx8Y0F_xXjuaOzusYN3thlcBRb1CZSgW9uS1s2GPKXSy2R1Sy0cS3QwwRRMNJpUIFzO_hyWYhHXVEGorUhD2VCJXZ02kwOlI4rB4NWjLUUL9RB0PcXshe/hls/index.m3u8"
+      "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-uDgSIMlQmzKB20LxvXIHtC4EaA8fpD07BWs21-MoAKo40zvDoyahubS0hVQJnbrFgmUhCE1qTUTmMMxlR1m6AfKuZzgM0DgXY-3-g19qXW4MtpKZJ3YgFNb6a7gbziJSmWhhzBXFjnonZmX1m8fldlGce_UdRpuKozlRotbSXrZxh_eHXydDXGcd4vevFuI0_gxz7HtGFyqtV7-gNengqnLwdY9sv6Ncr8kqbd1nRhRNScQxrNAUQq21ypwgB1y/hls/index.m3u8"
      ],
      "stream_headers": {
-      "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/qh_JRoLy3PmgpMa_02fiTd2bXVlf5oibv4zuuux5544gkRADNxqYEMriS8rD_KDWFPaJLO-4SUxNoIvIGOtr9XFv81ujsL8S6ofXBtaZqn-mRVcfmtn0h_2jkhxsOjYXT8o-KyRWbCNWx8Y0F_xXjuaOzusYN3thlcBRb1CZSgW9uS1s2GPKXSy2R1Sy0cS3QwwRRMNJpUIFzO_hyWYhHXVEGorUhD2VCJXZ02kwOlI4rB4NWjLUUL9RB0PcXshe/hls/index.m3u8": {
+      "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-uDgSIMlQmzKB20LxvXIHtC4EaA8fpD07BWs21-MoAKo40zvDoyahubS0hVQJnbrFgmUhCE1qTUTmMMxlR1m6AfKuZzgM0DgXY-3-g19qXW4MtpKZJ3YgFNb6a7gbziJSmWhhzBXFjnonZmX1m8fldlGce_UdRpuKozlRotbSXrZxh_eHXydDXGcd4vevFuI0_gxz7HtGFyqtV7-gNengqnLwdY9sv6Ncr8kqbd1nRhRNScQxrNAUQq21ypwgB1y/hls/index.m3u8": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
        "Referer": "https://huhu.bz/",
        "Origin": "https://huhu.bz"
@@ -7949,10 +7949,10 @@
      "name": "🟩 Server 2",
      "server": "Server 2",
      "stream_urls": [
-      "http://31.43.191.140:8008/sunshine/FNtCOKsVNTSoH4NaysIenZkyTiREpyYJX8kkWO6b6J5g7gMXpW9aqiQUit5u1leJhq_KjoSFvhOuaTR8HZJTxyVO6Oh0SXw4z78-IgsNHzjB4CvXn78XDBolSg7uFcKL5Khlny4hQamGCoFs_rtxpke6lbqQkLIwLnoPCjjt2fZo0Y2-Qa8JeTbUvMR7zxKBKUl794lg0Nf9M4GZV17eSuF1YLekZPggZ_orJV-Xcs0Ojy0s7-8vyTT-8_Wy1gx_/hls/index.m3u8"
+      "http://31.43.191.140:8008/sunshine/pYPUklv3fg4q6o_TNFnLsXIjPJZaJJaJ0dVBUeTVO4SguyL7ruWA6RmGDszZ5a5jGn1PHFZMDAQy1ictdmMyGqWaSwc86G7D12aYFbOuybWC5Oa0v_oVmI8Ucy6xhevZptX2e6S34_ma7UfFfkyZ2jRR2aGr-TsqH285Xs8_tZdwOs0oggs5S5gR0kwFTRUvpuitnKvaW6T3oaPsALqqnYZa-x31DnH3Z-zs0HVlBE-oJUa7jEeMv2CI5NIIEIQP/hls/index.m3u8"
      ],
      "stream_headers": {
-      "http://31.43.191.140:8008/sunshine/FNtCOKsVNTSoH4NaysIenZkyTiREpyYJX8kkWO6b6J5g7gMXpW9aqiQUit5u1leJhq_KjoSFvhOuaTR8HZJTxyVO6Oh0SXw4z78-IgsNHzjB4CvXn78XDBolSg7uFcKL5Khlny4hQamGCoFs_rtxpke6lbqQkLIwLnoPCjjt2fZo0Y2-Qa8JeTbUvMR7zxKBKUl794lg0Nf9M4GZV17eSuF1YLekZPggZ_orJV-Xcs0Ojy0s7-8vyTT-8_Wy1gx_/hls/index.m3u8": {
+      "http://31.43.191.140:8008/sunshine/pYPUklv3fg4q6o_TNFnLsXIjPJZaJJaJ0dVBUeTVO4SguyL7ruWA6RmGDszZ5a5jGn1PHFZMDAQy1ictdmMyGqWaSwc86G7D12aYFbOuybWC5Oa0v_oVmI8Ucy6xhevZptX2e6S34_ma7UfFfkyZ2jRR2aGr-TsqH285Xs8_tZdwOs0oggs5S5gR0kwFTRUvpuitnKvaW6T3oaPsALqqnYZa-x31DnH3Z-zs0HVlBE-oJUa7jEeMv2CI5NIIEIQP/hls/index.m3u8": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
        "Referer": "https://huhu.bz/",
        "Origin": "https://huhu.bz"
@@ -8295,10 +8295,10 @@
      "name": "🟩 Server 2",
      "server": "Server 2",
      "stream_urls": [
-      "http://31.43.191.140:8008/sunshine/KYjT5viuw3yUy5j-9sehD5U6qnUROKDCDKzUI9Q6m0wgfhSPb4Tr0UyU24Tb0BV3lGxZ8spcYMJScidI3tuEz0gRKYvdqVEzHwLS7LPu6D1wg927LNgo-49JZqPRCReqDMJJdwDo63FgPMlHNH6X5EO6ADwZcMrTvLAVp4GGhnZ0spxAOyPBctWXVIPKZbTXx5R3wCE-Cz1KE-gvoHq5qQ3ShBJysBNV9pnfqYwKgcfY7CPFL2JFTrgPRckvKpIL/hls/index.m3u8"
+      "http://31.43.191.140:8008/sunshine/d9dHEocw01HmK3jXQiqdg3Uk3l3xrQYpue4KnwvXpnGjkfl5ofNRs-xTmtDPtQ6L8-r4aGwABTcAz4bcPSwQZNEvhOJ2GTRl9z7UNG-CmtXrqJqxlPr77aqKUBx_9rH4ww_3u9uOKONL6k__uIUXTCTJOX6AgIZE-CuH-9sO-WiCx0FDY5iEP0y9Of-Q1JJhFF3Gx0hcRlaLQQiZywMLS7lIdpDiZMsEsoprt7MU3txJ9DQj5zJ81oB_TwDkc_uO/hls/index.m3u8"
      ],
      "stream_headers": {
-      "http://31.43.191.140:8008/sunshine/KYjT5viuw3yUy5j-9sehD5U6qnUROKDCDKzUI9Q6m0wgfhSPb4Tr0UyU24Tb0BV3lGxZ8spcYMJScidI3tuEz0gRKYvdqVEzHwLS7LPu6D1wg927LNgo-49JZqPRCReqDMJJdwDo63FgPMlHNH6X5EO6ADwZcMrTvLAVp4GGhnZ0spxAOyPBctWXVIPKZbTXx5R3wCE-Cz1KE-gvoHq5qQ3ShBJysBNV9pnfqYwKgcfY7CPFL2JFTrgPRckvKpIL/hls/index.m3u8": {
+      "http://31.43.191.140:8008/sunshine/d9dHEocw01HmK3jXQiqdg3Uk3l3xrQYpue4KnwvXpnGjkfl5ofNRs-xTmtDPtQ6L8-r4aGwABTcAz4bcPSwQZNEvhOJ2GTRl9z7UNG-CmtXrqJqxlPr77aqKUBx_9rH4ww_3u9uOKONL6k__uIUXTCTJOX6AgIZE-CuH-9sO-WiCx0FDY5iEP0y9Of-Q1JJhFF3Gx0hcRlaLQQiZywMLS7lIdpDiZMsEsoprt7MU3txJ9DQj5zJ81oB_TwDkc_uO/hls/index.m3u8": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
        "Referer": "https://huhu.bz/",
        "Origin": "https://huhu.bz"
@@ -8736,7 +8736,7 @@
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/1313094.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "UK┃ LIVE FOOTBALL",
      "source": "playlist"
     },
@@ -9094,7 +9094,7 @@
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/1313096.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "UK┃ LIVE FOOTBALL",
      "source": "playlist"
     },
@@ -9356,10 +9356,10 @@
      "name": "🟩 Server 2",
      "server": "Server 2",
      "stream_urls": [
-      "http://31.43.191.140:8008/sunshine/KYjT5viuw3yUy5j-9sehD5U6qnUROKDCDKzUI9Q6m0wgfhSPb4Tr0UyU24Tb0BV3lGxZ8spcYMJScidI3tuEz0gRKYvdqVEzHwLS7LPu6D1wg927LNgo-49JZqPRCReqDMJJdwDo63FgPMlHNH6X5EO6ADwZcMrTvLAVp4GGhnZ0spxAOyPBctWXVIPKZbTXx5R3wCE-Cz1KE-gvoHq5qQ3ShBJysBNV9pnfqYwKgcfY7CPFL2JFTrgPRckvKpIL/hls/index.m3u8"
+      "http://31.43.191.140:8008/sunshine/d9dHEocw01HmK3jXQiqdg3Uk3l3xrQYpue4KnwvXpnGjkfl5ofNRs-xTmtDPtQ6L8-r4aGwABTcAz4bcPSwQZNEvhOJ2GTRl9z7UNG-CmtXrqJqxlPr77aqKUBx_9rH4ww_3u9uOKONL6k__uIUXTCTJOX6AgIZE-CuH-9sO-WiCx0FDY5iEP0y9Of-Q1JJhFF3Gx0hcRlaLQQiZywMLS7lIdpDiZMsEsoprt7MU3txJ9DQj5zJ81oB_TwDkc_uO/hls/index.m3u8"
      ],
      "stream_headers": {
-      "http://31.43.191.140:8008/sunshine/KYjT5viuw3yUy5j-9sehD5U6qnUROKDCDKzUI9Q6m0wgfhSPb4Tr0UyU24Tb0BV3lGxZ8spcYMJScidI3tuEz0gRKYvdqVEzHwLS7LPu6D1wg927LNgo-49JZqPRCReqDMJJdwDo63FgPMlHNH6X5EO6ADwZcMrTvLAVp4GGhnZ0spxAOyPBctWXVIPKZbTXx5R3wCE-Cz1KE-gvoHq5qQ3ShBJysBNV9pnfqYwKgcfY7CPFL2JFTrgPRckvKpIL/hls/index.m3u8": {
+      "http://31.43.191.140:8008/sunshine/d9dHEocw01HmK3jXQiqdg3Uk3l3xrQYpue4KnwvXpnGjkfl5ofNRs-xTmtDPtQ6L8-r4aGwABTcAz4bcPSwQZNEvhOJ2GTRl9z7UNG-CmtXrqJqxlPr77aqKUBx_9rH4ww_3u9uOKONL6k__uIUXTCTJOX6AgIZE-CuH-9sO-WiCx0FDY5iEP0y9Of-Q1JJhFF3Gx0hcRlaLQQiZywMLS7lIdpDiZMsEsoprt7MU3txJ9DQj5zJ81oB_TwDkc_uO/hls/index.m3u8": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
        "Referer": "https://huhu.bz/",
        "Origin": "https://huhu.bz"
@@ -9686,6 +9686,16 @@
      "name": "🔴 Server 4",
      "server": "Server 4",
      "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts"
+     ],
+     "verified": true,
+     "source_group": "UK┃ SKY SPORTS RAW DOLBY",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 5",
+     "server": "Server 5",
+     "stream_urls": [
       "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/601840.ts"
      ],
      "verified": false,
@@ -9693,8 +9703,8 @@
      "source": "espn"
     },
     {
-     "name": "🔴 Server 5",
-     "server": "Server 5",
+     "name": "🔴 Server 6",
+     "server": "Server 6",
      "stream_urls": [
       "http://160.119.77.116:8081/iptv/uk-skysports-football.stream/playlist.m3u8"
      ],
@@ -9703,23 +9713,13 @@
      "source": "espn"
     },
     {
-     "name": "🔴 Server 6",
-     "server": "Server 6",
+     "name": "🔴 Server 7",
+     "server": "Server 7",
      "stream_urls": [
       "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/3238141.ts"
      ],
      "verified": false,
      "source_group": "Sports | Deportes",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 7",
-     "server": "Server 7",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts"
-     ],
-     "verified": false,
-     "source_group": "UK┃ SKY SPORTS RAW DOLBY",
      "source": "espn"
     },
     {
@@ -10009,7 +10009,7 @@
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "UK┃ SKY SPORTS RAW DOLBY",
      "source": "espn"
     },
@@ -10039,7 +10039,7 @@
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/394555.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "UK┃ SKY SPORTS FHD",
      "source": "espn"
     },
@@ -10102,10 +10102,10 @@
      "name": "🟩 Server 2",
      "server": "Server 2",
      "stream_urls": [
-      "http://185.244.37.56:8008/sunshine/cmLLyY6tTpttP7UrUG2LezG-YDxhscHMzKAuzKtm_5nKxd_Two9H_IEdd_n3erVvYvMGtnFCpd7HbRGtMANhYh0IhKS3__AUViECf8P5fkFCDCFtqu6VXpEanLGei0WgR2d-1HVKAwS2O-tEG25A4bcLyr_gs0cNpZFyWFfO9mMXBM1dj1qVrMVREgi2upsi9SYlZvuq5F5AgRPVIXpp_pk4dXdTSnkESq_AMq6QhtwXZuYnynJV6gpiKtQxvLjn/hls/index.m3u8"
+      "http://185.244.37.56:8008/sunshine/Zp-GnfxyPOt4ln-UVL2-Br9qg4tuFpnB-Zhd2MDEhmYAoG9AsO_j_gJSyB_z3ZkhQw8KuI2isl0UFnCSSg7pJJPwQcEZvIBGcgkPlcGnE1IxQRPzGlxLGB1f1dZ4XwKE1iFXvT-hvHywCbRH6PQadXIkcKnXylRvaLkP5LXdAlixxm50zUo87qGMs87Ns3_cV_e2IHXSk8b9N5_ILr84SuNQeXxlq9FCx-Kgz4y84UjGeGT_Dpu3m6OJcx7AEgHw/hls/index.m3u8"
      ],
      "stream_headers": {
-      "http://185.244.37.56:8008/sunshine/cmLLyY6tTpttP7UrUG2LezG-YDxhscHMzKAuzKtm_5nKxd_Two9H_IEdd_n3erVvYvMGtnFCpd7HbRGtMANhYh0IhKS3__AUViECf8P5fkFCDCFtqu6VXpEanLGei0WgR2d-1HVKAwS2O-tEG25A4bcLyr_gs0cNpZFyWFfO9mMXBM1dj1qVrMVREgi2upsi9SYlZvuq5F5AgRPVIXpp_pk4dXdTSnkESq_AMq6QhtwXZuYnynJV6gpiKtQxvLjn/hls/index.m3u8": {
+      "http://185.244.37.56:8008/sunshine/Zp-GnfxyPOt4ln-UVL2-Br9qg4tuFpnB-Zhd2MDEhmYAoG9AsO_j_gJSyB_z3ZkhQw8KuI2isl0UFnCSSg7pJJPwQcEZvIBGcgkPlcGnE1IxQRPzGlxLGB1f1dZ4XwKE1iFXvT-hvHywCbRH6PQadXIkcKnXylRvaLkP5LXdAlixxm50zUo87qGMs87Ns3_cV_e2IHXSk8b9N5_ILr84SuNQeXxlq9FCx-Kgz4y84UjGeGT_Dpu3m6OJcx7AEgHw/hls/index.m3u8": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
        "Referer": "https://huhu.bz/",
        "Origin": "https://huhu.bz"
@@ -10250,7 +10250,7 @@
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "UK┃ SKY SPORTS RAW DOLBY",
      "source": "espn"
     },
@@ -10280,7 +10280,7 @@
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/394555.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "UK┃ SKY SPORTS FHD",
      "source": "espn"
     },
@@ -10530,10 +10530,10 @@
      "name": "🟩 Server 2",
      "server": "Server 2",
      "stream_urls": [
-      "http://185.244.37.56:8008/sunshine/EFYdJUjOFdEyMLGUHSBYS7STZv2Q4KUYBSJ5Sj8qUPaeHIj3JM8taMTQ5qlVauXc2Tyd8wYn4rcdIRRsHEJo1bN71ny0bljV4JG1dEeqGmhUqhkHpXun8QFL_-0MzQdO7wxRj3ZgnMCpq17-3NB1XdbfzsPELBqAHGroTYfrEIjUSkdYY1zX88RAcze9cybWAuC5313krGzboGX5aUbvVyMdTvmefc640zpTjQg1HWbIOTI_F-qMiWywbsRMqlCw/hls/index.m3u8"
+      "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/58XKIZtQ1Khu0PGBZLyF156Klw7pfBVx6SqAX2SGxUkRWNrq_GM2Isj6FHYtocSfehUm5_JYmsmlw0dmDD7IjoSMU114zaivHBgUFa2bUGtOepO4l8AR-sCyVDSCHXKw_osRV0E_7RWKqx2WcWSIJ7RVf8nKy0QMDOPnRdLr0RkNTDnANWrp1xLIDe824VWpxjtgpWHBbIEoUH8xTRhZ997dVlAjys-5Dpr89j8rhGHktpReWvcOaHyO489miByC/hls/index.m3u8"
      ],
      "stream_headers": {
-      "http://185.244.37.56:8008/sunshine/EFYdJUjOFdEyMLGUHSBYS7STZv2Q4KUYBSJ5Sj8qUPaeHIj3JM8taMTQ5qlVauXc2Tyd8wYn4rcdIRRsHEJo1bN71ny0bljV4JG1dEeqGmhUqhkHpXun8QFL_-0MzQdO7wxRj3ZgnMCpq17-3NB1XdbfzsPELBqAHGroTYfrEIjUSkdYY1zX88RAcze9cybWAuC5313krGzboGX5aUbvVyMdTvmefc640zpTjQg1HWbIOTI_F-qMiWywbsRMqlCw/hls/index.m3u8": {
+      "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/58XKIZtQ1Khu0PGBZLyF156Klw7pfBVx6SqAX2SGxUkRWNrq_GM2Isj6FHYtocSfehUm5_JYmsmlw0dmDD7IjoSMU114zaivHBgUFa2bUGtOepO4l8AR-sCyVDSCHXKw_osRV0E_7RWKqx2WcWSIJ7RVf8nKy0QMDOPnRdLr0RkNTDnANWrp1xLIDe824VWpxjtgpWHBbIEoUH8xTRhZ997dVlAjys-5Dpr89j8rhGHktpReWvcOaHyO489miByC/hls/index.m3u8": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
        "Referer": "https://huhu.bz/",
        "Origin": "https://huhu.bz"
@@ -10743,10 +10743,10 @@
      "name": "🟩 Server 2",
      "server": "Server 2",
      "stream_urls": [
-      "http://31.43.191.140:8008/sunshine/p2gbCIejNiJ-odRQlaZI5w7ttuxAMCd6d7Cjgu8S9YTs4iSlhpBp7nqEopCBEaJ5WCi13H-VGabS1EOo6njPTWN2_rwlUII50a7_TcFsyKgtQ2b_mPv8VBwxhAUrPN43L7No4Ly6Lez2OGc9nuU_HLj4jwdtw1O4mfdAMc-YnIsves2sbZ7qSOyz_4NVMk0uZ0C2WxHMEO4UmqSnU_NmoxAQYUP2WULVfIzXDwwxhPVZWLnj8W0FPt2AsG4EXlyS/hls/index.m3u8"
+      "http://31.43.191.140:8008/sunshine/TdLr6cG8ebFpUQrOf8bv3qwNw9-Af9CMONYFGNqklrcfQ9ArgPFMI1i3RQYipeaQ3skECxUKv8aQ076g0jjm_-kWuFCU7IRXBfChJingE_FKXbXUunVrKRMAKbmoY11t1w7d_ipp4DdF_UMDmjUD5mHqR5hl8ktnwWQqUo5_i7iawrsYtO0f_LP-rqrqXX4piNHrTD2JoF-Q-UkH9Dvr5BdSvBtxjm8b-5EN7IXPirYrEQ1C9ZWH0QZ_GfzaZodN/hls/index.m3u8"
      ],
      "stream_headers": {
-      "http://31.43.191.140:8008/sunshine/p2gbCIejNiJ-odRQlaZI5w7ttuxAMCd6d7Cjgu8S9YTs4iSlhpBp7nqEopCBEaJ5WCi13H-VGabS1EOo6njPTWN2_rwlUII50a7_TcFsyKgtQ2b_mPv8VBwxhAUrPN43L7No4Ly6Lez2OGc9nuU_HLj4jwdtw1O4mfdAMc-YnIsves2sbZ7qSOyz_4NVMk0uZ0C2WxHMEO4UmqSnU_NmoxAQYUP2WULVfIzXDwwxhPVZWLnj8W0FPt2AsG4EXlyS/hls/index.m3u8": {
+      "http://31.43.191.140:8008/sunshine/TdLr6cG8ebFpUQrOf8bv3qwNw9-Af9CMONYFGNqklrcfQ9ArgPFMI1i3RQYipeaQ3skECxUKv8aQ076g0jjm_-kWuFCU7IRXBfChJingE_FKXbXUunVrKRMAKbmoY11t1w7d_ipp4DdF_UMDmjUD5mHqR5hl8ktnwWQqUo5_i7iawrsYtO0f_LP-rqrqXX4piNHrTD2JoF-Q-UkH9Dvr5BdSvBtxjm8b-5EN7IXPirYrEQ1C9ZWH0QZ_GfzaZodN/hls/index.m3u8": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
        "Referer": "https://huhu.bz/",
        "Origin": "https://huhu.bz"
@@ -11702,7 +11702,7 @@
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/1313097.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "UK┃ LIVE FOOTBALL",
      "source": "playlist"
     },
@@ -11779,7 +11779,7 @@
      "name": "🔴 Server 4",
      "server": "Server 4",
      "stream_urls": [
-      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1311997&extension=ts"
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts"
      ],
      "verified": true,
      "source_group": "UK┃ SKY SPORTS RAW DOLBY",
@@ -11789,7 +11789,7 @@
      "name": "🔴 Server 5",
      "server": "Server 5",
      "stream_urls": [
-      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1311997&extension=ts"
+      "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=1311997&extension=ts"
      ],
      "verified": true,
      "source_group": "UK┃ SKY SPORTS RAW DOLBY",
@@ -11799,6 +11799,26 @@
      "name": "🔴 Server 6",
      "server": "Server 6",
      "stream_urls": [
+      "http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B7:29:B8&stream=1311997&extension=ts"
+     ],
+     "verified": true,
+     "source_group": "UK┃ SKY SPORTS RAW DOLBY",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 7",
+     "server": "Server 7",
+     "stream_urls": [
+      "http://line.hey-ott.net/live/17FYL8/HJCVES/394555.ts"
+     ],
+     "verified": true,
+     "source_group": "UK┃ SKY SPORTS FHD",
+     "source": "espn"
+    },
+    {
+     "name": "🔴 Server 8",
+     "server": "Server 8",
+     "stream_urls": [
       "http://185.102.171.235:80/play/live.php?mac=00:1A:79:2F:7A:07&stream=394555&extension=ts"
      ],
      "verified": true,
@@ -11806,8 +11826,8 @@
      "source": "espn"
     },
     {
-     "name": "🔴 Server 7",
-     "server": "Server 7",
+     "name": "🔴 Server 9",
+     "server": "Server 9",
      "stream_urls": [
       "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/601840.ts"
      ],
@@ -11816,8 +11836,8 @@
      "source": "espn"
     },
     {
-     "name": "🔴 Server 8",
-     "server": "Server 8",
+     "name": "🔴 Server 10",
+     "server": "Server 10",
      "stream_urls": [
       "http://160.119.77.116:8081/iptv/uk-skysports-football.stream/playlist.m3u8"
      ],
@@ -11826,33 +11846,13 @@
      "source": "espn"
     },
     {
-     "name": "🔴 Server 9",
-     "server": "Server 9",
+     "name": "🔴 Server 11",
+     "server": "Server 11",
      "stream_urls": [
       "http://main3.112421.net:80/live/adb5b3c744/7c2ce3b186af/3238141.ts"
      ],
      "verified": false,
      "source_group": "Sports | Deportes",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 10",
-     "server": "Server 10",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts"
-     ],
-     "verified": false,
-     "source_group": "UK┃ SKY SPORTS RAW DOLBY",
-     "source": "espn"
-    },
-    {
-     "name": "🔴 Server 11",
-     "server": "Server 11",
-     "stream_urls": [
-      "http://line.hey-ott.net/live/17FYL8/HJCVES/394555.ts"
-     ],
-     "verified": false,
-     "source_group": "UK┃ SKY SPORTS FHD",
      "source": "espn"
     },
     {
@@ -12028,10 +12028,10 @@
      "name": "🟩 Server 2",
      "server": "Server 2",
      "stream_urls": [
-      "http://31.43.191.140:8008/sunshine/fy3YIKDrYGC6km4FydVdyPO09_kyApAUleUngxJE8WO4BZTWJ8a8gIJnPeGoRCq_pvxuEPRXmnhJmVdojLy4ea3wfnqv-XO9DjQUizIOX5dKzsg0CYWPzHSFVe-9wEzkmuna4qlQKRwqYmjNHhWRctgnBtX2MwxZwaHpfYEy7JoNdSSSO2MNuLkM6k9m2k3mxR2kogeJPtjVDBQs3IkMkWdsNg2ZvWemQ3UDsP1xHuEsWzhyjax86VYXd53MCUBi/hls/index.m3u8"
+      "http://31.43.191.140:8008/sunshine/-RJsH5GKZZLNDsANTowRbPSrICukl3CjIN93zjfvMSSQOhQGdCVXdZnG0AcBc8x3VJ-QLDHwSfinLcd1uwXgkb80TOusXz3slBbyY8j8ZHSzuJPNlta2IS4LcXDqCxgXUQ2SDWoBNLtHErDM1MEDM318FDImArOgk8RPO_I346kHUj8dGBlPBf2A0sF0gOUpZI8QprIjsAu0Re1nOWY2xBqVb6TMPUMtwo_DkzimRRHdu1SlF1_i_nMe3TzSf7OV/hls/index.m3u8"
      ],
      "stream_headers": {
-      "http://31.43.191.140:8008/sunshine/fy3YIKDrYGC6km4FydVdyPO09_kyApAUleUngxJE8WO4BZTWJ8a8gIJnPeGoRCq_pvxuEPRXmnhJmVdojLy4ea3wfnqv-XO9DjQUizIOX5dKzsg0CYWPzHSFVe-9wEzkmuna4qlQKRwqYmjNHhWRctgnBtX2MwxZwaHpfYEy7JoNdSSSO2MNuLkM6k9m2k3mxR2kogeJPtjVDBQs3IkMkWdsNg2ZvWemQ3UDsP1xHuEsWzhyjax86VYXd53MCUBi/hls/index.m3u8": {
+      "http://31.43.191.140:8008/sunshine/-RJsH5GKZZLNDsANTowRbPSrICukl3CjIN93zjfvMSSQOhQGdCVXdZnG0AcBc8x3VJ-QLDHwSfinLcd1uwXgkb80TOusXz3slBbyY8j8ZHSzuJPNlta2IS4LcXDqCxgXUQ2SDWoBNLtHErDM1MEDM318FDImArOgk8RPO_I346kHUj8dGBlPBf2A0sF0gOUpZI8QprIjsAu0Re1nOWY2xBqVb6TMPUMtwo_DkzimRRHdu1SlF1_i_nMe3TzSf7OV/hls/index.m3u8": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
        "Referer": "https://huhu.bz/",
        "Origin": "https://huhu.bz"
@@ -13023,10 +13023,10 @@
      "name": "🟩 Server 1",
      "server": "Server 1",
      "stream_urls": [
-      "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/MYpXRo8dZdK7_zie1c_uxix0UGAJC_bKZYSCV3eVeRvgPgvwWKQ5cB8zBR7_QTiTjTZVDXrHNLvzl4CCORA1RsB_taQp_mU05M7d8sn8dJ1lF-9LcfSxU_xbMlOKmdZlYzwhVV7DYr1O_dqG2X5p60nLFWwsouy_bSC8TL7R1J1HRFOgornhONwan-erNLVJ2QwYvqJpvvbwHW3euJxlbtmRC-mHR6pAMHtg04pXS3LuY9YkBJIII0u3TgPNdTfX/hls/index.m3u8"
+      "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/2oLyUmyBguqW2vfJduVsj5sQ4mV5m-V4KYQiDCCJSYyfcUI7CqFFvhSmbi8IC0B-8TiG0niXfiRZP1ZrqRbBHZXTDIjBiJHFVbX2Wz6nb_CtvLXaqX4vwcMuOXUve3gQvvpD8aYmXiDXG7wH4-2b35s2c0lCOWTkLfyB_5pgKh0N-p5lLRuE91dJDpnAHomxuOmNkXU6vAr1r5Cw5Tdw465Xhk-bneV_HnHmXpbpQNfNBqXy22-tRvjPvZnznpLh/hls/index.m3u8"
      ],
      "stream_headers": {
-      "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/MYpXRo8dZdK7_zie1c_uxix0UGAJC_bKZYSCV3eVeRvgPgvwWKQ5cB8zBR7_QTiTjTZVDXrHNLvzl4CCORA1RsB_taQp_mU05M7d8sn8dJ1lF-9LcfSxU_xbMlOKmdZlYzwhVV7DYr1O_dqG2X5p60nLFWwsouy_bSC8TL7R1J1HRFOgornhONwan-erNLVJ2QwYvqJpvvbwHW3euJxlbtmRC-mHR6pAMHtg04pXS3LuY9YkBJIII0u3TgPNdTfX/hls/index.m3u8": {
+      "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/2oLyUmyBguqW2vfJduVsj5sQ4mV5m-V4KYQiDCCJSYyfcUI7CqFFvhSmbi8IC0B-8TiG0niXfiRZP1ZrqRbBHZXTDIjBiJHFVbX2Wz6nb_CtvLXaqX4vwcMuOXUve3gQvvpD8aYmXiDXG7wH4-2b35s2c0lCOWTkLfyB_5pgKh0N-p5lLRuE91dJDpnAHomxuOmNkXU6vAr1r5Cw5Tdw465Xhk-bneV_HnHmXpbpQNfNBqXy22-tRvjPvZnznpLh/hls/index.m3u8": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
        "Referer": "https://huhu.bz/",
        "Origin": "https://huhu.bz"
@@ -13221,7 +13221,7 @@
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/1313086.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "UK┃ LIVE FOOTBALL",
      "source": "playlist"
     },
@@ -13270,7 +13270,7 @@
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/1313098.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "UK┃ LIVE FOOTBALL",
      "source": "playlist"
     },
@@ -13535,10 +13535,10 @@
      "name": "🟧 Server 5",
      "server": "Server 5",
      "stream_urls": [
-      "http://31.43.191.140:8008/sunshine/FNtCOKsVNTSoH4NaysIenZkyTiREpyYJX8kkWO6b6J5g7gMXpW9aqiQUit5u1leJhq_KjoSFvhOuaTR8HZJTxyVO6Oh0SXw4z78-IgsNHzjB4CvXn78XDBolSg7uFcKL5Khlny4hQamGCoFs_rtxpke6lbqQkLIwLnoPCjjt2fZo0Y2-Qa8JeTbUvMR7zxKBKUl794lg0Nf9M4GZV17eSuF1YLekZPggZ_orJV-Xcs0Ojy0s7-8vyTT-8_Wy1gx_/hls/index.m3u8"
+      "http://31.43.191.140:8008/sunshine/pYPUklv3fg4q6o_TNFnLsXIjPJZaJJaJ0dVBUeTVO4SguyL7ruWA6RmGDszZ5a5jGn1PHFZMDAQy1ictdmMyGqWaSwc86G7D12aYFbOuybWC5Oa0v_oVmI8Ucy6xhevZptX2e6S34_ma7UfFfkyZ2jRR2aGr-TsqH285Xs8_tZdwOs0oggs5S5gR0kwFTRUvpuitnKvaW6T3oaPsALqqnYZa-x31DnH3Z-zs0HVlBE-oJUa7jEeMv2CI5NIIEIQP/hls/index.m3u8"
      ],
      "stream_headers": {
-      "http://31.43.191.140:8008/sunshine/FNtCOKsVNTSoH4NaysIenZkyTiREpyYJX8kkWO6b6J5g7gMXpW9aqiQUit5u1leJhq_KjoSFvhOuaTR8HZJTxyVO6Oh0SXw4z78-IgsNHzjB4CvXn78XDBolSg7uFcKL5Khlny4hQamGCoFs_rtxpke6lbqQkLIwLnoPCjjt2fZo0Y2-Qa8JeTbUvMR7zxKBKUl794lg0Nf9M4GZV17eSuF1YLekZPggZ_orJV-Xcs0Ojy0s7-8vyTT-8_Wy1gx_/hls/index.m3u8": {
+      "http://31.43.191.140:8008/sunshine/pYPUklv3fg4q6o_TNFnLsXIjPJZaJJaJ0dVBUeTVO4SguyL7ruWA6RmGDszZ5a5jGn1PHFZMDAQy1ictdmMyGqWaSwc86G7D12aYFbOuybWC5Oa0v_oVmI8Ucy6xhevZptX2e6S34_ma7UfFfkyZ2jRR2aGr-TsqH285Xs8_tZdwOs0oggs5S5gR0kwFTRUvpuitnKvaW6T3oaPsALqqnYZa-x31DnH3Z-zs0HVlBE-oJUa7jEeMv2CI5NIIEIQP/hls/index.m3u8": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
        "Referer": "https://huhu.bz/",
        "Origin": "https://huhu.bz"
@@ -13648,10 +13648,10 @@
      "name": "🟩 Server 2",
      "server": "Server 2",
      "stream_urls": [
-      "http://31.43.191.140:8008/sunshine/KYjT5viuw3yUy5j-9sehD5U6qnUROKDCDKzUI9Q6m0wgfhSPb4Tr0UyU24Tb0BV3lGxZ8spcYMJScidI3tuEz0gRKYvdqVEzHwLS7LPu6D1wg927LNgo-49JZqPRCReqDMJJdwDo63FgPMlHNH6X5EO6ADwZcMrTvLAVp4GGhnZ0spxAOyPBctWXVIPKZbTXx5R3wCE-Cz1KE-gvoHq5qQ3ShBJysBNV9pnfqYwKgcfY7CPFL2JFTrgPRckvKpIL/hls/index.m3u8"
+      "http://31.43.191.140:8008/sunshine/d9dHEocw01HmK3jXQiqdg3Uk3l3xrQYpue4KnwvXpnGjkfl5ofNRs-xTmtDPtQ6L8-r4aGwABTcAz4bcPSwQZNEvhOJ2GTRl9z7UNG-CmtXrqJqxlPr77aqKUBx_9rH4ww_3u9uOKONL6k__uIUXTCTJOX6AgIZE-CuH-9sO-WiCx0FDY5iEP0y9Of-Q1JJhFF3Gx0hcRlaLQQiZywMLS7lIdpDiZMsEsoprt7MU3txJ9DQj5zJ81oB_TwDkc_uO/hls/index.m3u8"
      ],
      "stream_headers": {
-      "http://31.43.191.140:8008/sunshine/KYjT5viuw3yUy5j-9sehD5U6qnUROKDCDKzUI9Q6m0wgfhSPb4Tr0UyU24Tb0BV3lGxZ8spcYMJScidI3tuEz0gRKYvdqVEzHwLS7LPu6D1wg927LNgo-49JZqPRCReqDMJJdwDo63FgPMlHNH6X5EO6ADwZcMrTvLAVp4GGhnZ0spxAOyPBctWXVIPKZbTXx5R3wCE-Cz1KE-gvoHq5qQ3ShBJysBNV9pnfqYwKgcfY7CPFL2JFTrgPRckvKpIL/hls/index.m3u8": {
+      "http://31.43.191.140:8008/sunshine/d9dHEocw01HmK3jXQiqdg3Uk3l3xrQYpue4KnwvXpnGjkfl5ofNRs-xTmtDPtQ6L8-r4aGwABTcAz4bcPSwQZNEvhOJ2GTRl9z7UNG-CmtXrqJqxlPr77aqKUBx_9rH4ww_3u9uOKONL6k__uIUXTCTJOX6AgIZE-CuH-9sO-WiCx0FDY5iEP0y9Of-Q1JJhFF3Gx0hcRlaLQQiZywMLS7lIdpDiZMsEsoprt7MU3txJ9DQj5zJ81oB_TwDkc_uO/hls/index.m3u8": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
        "Referer": "https://huhu.bz/",
        "Origin": "https://huhu.bz"
@@ -13761,7 +13761,7 @@
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "UK┃ SKY SPORTS RAW DOLBY",
      "source": "espn"
     },
@@ -13791,7 +13791,7 @@
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/394555.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "UK┃ SKY SPORTS FHD",
      "source": "espn"
     },
@@ -13890,7 +13890,7 @@
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/1311997.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "UK┃ SKY SPORTS RAW DOLBY",
      "source": "ontv"
     },
@@ -13920,7 +13920,7 @@
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/394555.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "UK┃ SKY SPORTS FHD",
      "source": "ontv"
     },
@@ -14049,7 +14049,7 @@
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/1313090.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "UK┃ LIVE FOOTBALL",
      "source": "playlist"
     },
@@ -14098,7 +14098,7 @@
      "stream_urls": [
       "http://line.hey-ott.net/live/17FYL8/HJCVES/1313089.ts"
      ],
-     "verified": false,
+     "verified": true,
      "source_group": "UK┃ LIVE FOOTBALL",
      "source": "playlist"
     },
@@ -14619,10 +14619,10 @@
      "name": "🟩 Server 2",
      "server": "Server 2",
      "stream_urls": [
-      "http://185.244.37.56:8008/sunshine/EFYdJUjOFdEyMLGUHSBYS7STZv2Q4KUYBSJ5Sj8qUPaeHIj3JM8taMTQ5qlVauXc2Tyd8wYn4rcdIRRsHEJo1bN71ny0bljV4JG1dEeqGmhUqhkHpXun8QFL_-0MzQdO7wxRj3ZgnMCpq17-3NB1XdbfzsPELBqAHGroTYfrEIjUSkdYY1zX88RAcze9cybWAuC5313krGzboGX5aUbvVyMdTvmefc640zpTjQg1HWbIOTI_F-qMiWywbsRMqlCw/hls/index.m3u8"
+      "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/58XKIZtQ1Khu0PGBZLyF156Klw7pfBVx6SqAX2SGxUkRWNrq_GM2Isj6FHYtocSfehUm5_JYmsmlw0dmDD7IjoSMU114zaivHBgUFa2bUGtOepO4l8AR-sCyVDSCHXKw_osRV0E_7RWKqx2WcWSIJ7RVf8nKy0QMDOPnRdLr0RkNTDnANWrp1xLIDe824VWpxjtgpWHBbIEoUH8xTRhZ997dVlAjys-5Dpr89j8rhGHktpReWvcOaHyO489miByC/hls/index.m3u8"
      ],
      "stream_headers": {
-      "http://185.244.37.56:8008/sunshine/EFYdJUjOFdEyMLGUHSBYS7STZv2Q4KUYBSJ5Sj8qUPaeHIj3JM8taMTQ5qlVauXc2Tyd8wYn4rcdIRRsHEJo1bN71ny0bljV4JG1dEeqGmhUqhkHpXun8QFL_-0MzQdO7wxRj3ZgnMCpq17-3NB1XdbfzsPELBqAHGroTYfrEIjUSkdYY1zX88RAcze9cybWAuC5313krGzboGX5aUbvVyMdTvmefc640zpTjQg1HWbIOTI_F-qMiWywbsRMqlCw/hls/index.m3u8": {
+      "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/58XKIZtQ1Khu0PGBZLyF156Klw7pfBVx6SqAX2SGxUkRWNrq_GM2Isj6FHYtocSfehUm5_JYmsmlw0dmDD7IjoSMU114zaivHBgUFa2bUGtOepO4l8AR-sCyVDSCHXKw_osRV0E_7RWKqx2WcWSIJ7RVf8nKy0QMDOPnRdLr0RkNTDnANWrp1xLIDe824VWpxjtgpWHBbIEoUH8xTRhZ997dVlAjys-5Dpr89j8rhGHktpReWvcOaHyO489miByC/hls/index.m3u8": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
        "Referer": "https://huhu.bz/",
        "Origin": "https://huhu.bz"
@@ -14721,10 +14721,10 @@
      "name": "🟩 Server 2",
      "server": "Server 2",
      "stream_urls": [
-      "http://31.43.191.140:8008/sunshine/q3yaGe8l1HnDJETKe_Myn_roX4MvYnQ40lBkeg1NhCKMHD9qBqobiPQQXuy9msUWIVF5ZhcE8iwQC8Kqxn81XQClUBkbgmjngMZpVl2t6Z5Zrh0GXPHmHifWX08ux5BjtVdBnwwQ2_9wyCbLG2NWLPZEeCgP4xvce--3pQjCjFcc5aRh9YCjdJCwEa5YLtOtn3MnLqKACN8tm1pzl0TpDxMl1Czvc7FJXteCiQuO-z8G8Q-I6riisjLN9dqYLbYn/hls/index.m3u8"
+      "http://31.43.191.140:8008/sunshine/CMFTTRaIbB0b-p1iYNqIm20SGkbTKIjFQMnsyZHwDo9Vh9WsQ3md2XH2fK5s5oku1Wmtga-jmdrHj8-KSAp3XL3B0j14UnbcGqQKmqfeQlUmmcUqkcVJg5SwRqxIMVU3u_TZsleKMVyJ84vfE0M3L7CxzIuYxml1RbBff2yR_iG8n7ROEVEI9UuO9HjbCXPGi_uq8ZLESktzKLrF8xA-oCLEO-fcizS4qV9TfI-zuKwjJ_5RUjs6Ob-PAzeWxd0T/hls/index.m3u8"
      ],
      "stream_headers": {
-      "http://31.43.191.140:8008/sunshine/q3yaGe8l1HnDJETKe_Myn_roX4MvYnQ40lBkeg1NhCKMHD9qBqobiPQQXuy9msUWIVF5ZhcE8iwQC8Kqxn81XQClUBkbgmjngMZpVl2t6Z5Zrh0GXPHmHifWX08ux5BjtVdBnwwQ2_9wyCbLG2NWLPZEeCgP4xvce--3pQjCjFcc5aRh9YCjdJCwEa5YLtOtn3MnLqKACN8tm1pzl0TpDxMl1Czvc7FJXteCiQuO-z8G8Q-I6riisjLN9dqYLbYn/hls/index.m3u8": {
+      "http://31.43.191.140:8008/sunshine/CMFTTRaIbB0b-p1iYNqIm20SGkbTKIjFQMnsyZHwDo9Vh9WsQ3md2XH2fK5s5oku1Wmtga-jmdrHj8-KSAp3XL3B0j14UnbcGqQKmqfeQlUmmcUqkcVJg5SwRqxIMVU3u_TZsleKMVyJ84vfE0M3L7CxzIuYxml1RbBff2yR_iG8n7ROEVEI9UuO9HjbCXPGi_uq8ZLESktzKLrF8xA-oCLEO-fcizS4qV9TfI-zuKwjJ_5RUjs6Ob-PAzeWxd0T/hls/index.m3u8": {
        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
        "Referer": "https://huhu.bz/",
        "Origin": "https://huhu.bz"
@@ -14844,123 +14844,6 @@
       "https://thetvapp.ahmadadityaberdikari.workers.dev/stream/34067.m3u8"
      ],
      "stream_headers": {},
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "🟧 Denver Broncos vs Buffalo Bills - SERVER 1 HD",
-   "idEvent": "bone-05c6e5537ab8",
-   "team1": "Denver Broncos",
-   "team2": "Buffalo Bills - SERVER 1 HD",
-   "league": "NFL",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-27",
-   "startTime": "2026-12-27T04:30:00",
-   "eventInfo": {
-    "league": "NFL",
-    "startTime": "2026-12-27T04:30:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 Server 1",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://chatgpt.hereisman.net/playlist/63401/load-playlist-multi?&.m3u8"
-     ],
-     "stream_headers": {
-      "https://chatgpt.hereisman.net/playlist/63401/load-playlist-multi?&.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-       "Referer": "https://gooz.aapmains.net",
-       "Origin": "https://gooz.aapmains.net"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 2",
-     "server": "Server 2",
-     "stream_urls": [
-      "https://chatgpt.hereisman.net/playlist/63402/load-playlist-multi?&.m3u8"
-     ],
-     "stream_headers": {
-      "https://chatgpt.hereisman.net/playlist/63402/load-playlist-multi?&.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-       "Referer": "https://gooz.aapmains.net",
-       "Origin": "https://gooz.aapmains.net"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 3",
-     "server": "Server 3",
-     "stream_urls": [
-      "https://chatgpt.hereisman.net/playlist/63403/load-playlist-multi?&.m3u8"
-     ],
-     "stream_headers": {
-      "https://chatgpt.hereisman.net/playlist/63403/load-playlist-multi?&.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-       "Referer": "https://gooz.aapmains.net",
-       "Origin": "https://gooz.aapmains.net"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    },
-    {
-     "name": "🟧 Server 4",
-     "server": "Server 4",
-     "stream_urls": [
-      "https://chatgpt.hereisman.net/playlist/63404/load-playlist-multi?&.m3u8"
-     ],
-     "stream_headers": {
-      "https://chatgpt.hereisman.net/playlist/63404/load-playlist-multi?&.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-       "Referer": "https://gooz.aapmains.net",
-       "Origin": "https://gooz.aapmains.net"
-      }
-     },
-     "source_group": "BoneTV",
-     "source": "bone"
-    }
-   ]
-  },
-  {
-   "title": "🟧 Denver Broncos vs Buffalo Bills - SPORTCAST - AQ",
-   "idEvent": "bone-e2f13af1faa8",
-   "team1": "Denver Broncos",
-   "team2": "Buffalo Bills - SPORTCAST - AQ",
-   "league": "NFL",
-   "sport_name": "Soccer",
-   "dateEvent": "2026-12-27",
-   "startTime": "2026-12-27T04:30:00",
-   "eventInfo": {
-    "league": "NFL",
-    "startTime": "2026-12-27T04:30:00"
-   },
-   "url": "",
-   "status": "ready",
-   "source": "bone",
-   "stream_locked": true,
-   "players": [
-    {
-     "name": "🟧 Server 1",
-     "server": "Server 1",
-     "stream_urls": [
-      "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/adfb0913-43b5-4b74-b52b-85b7f139d845/master.m3u8"
-     ],
-     "stream_headers": {
-      "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/adfb0913-43b5-4b74-b52b-85b7f139d845/master.m3u8": {
-       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-      }
-     },
      "source": "bone"
     }
    ]
@@ -16065,5 +15948,5 @@
    ]
   }
  ],
- "generated_at": "2026-12-26T01:47:42Z"
+ "generated_at": "2026-12-26T02:05:35Z"
 }

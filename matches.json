@@ -26181,17 +26181,21 @@
       "title": "Meknès Club vs Maghreb Fès — Moroccan National Championship",
       "url": "",
       "sport_name": "Moroccan National Championship",
-      "status": "upcoming",
+      "status": "live",
       "start_timestamp": 1798315200,
       "start_time": "27/12/2026 03:00",
       "logo": "https://livesoccer911.com/wp-content/uploads/2026/12/alba_img_6b2fb15acdb06.png",
-      "players": []
+      "players": [],
+      "score": {
+        "teamA": "0",
+        "teamB": "0"
+      }
     },
     {
       "title": "Newcastle vs Manchester City — Premier League",
       "url": "",
       "sport_name": "Premier League",
-      "status": "upcoming",
+      "status": "live",
       "start_timestamp": 1798315200,
       "start_time": "27/12/2026 03:00",
       "logo": "https://livesoccer911.com/wp-content/uploads/2026/12/alba_img_6b2fb1583ee38.png",
@@ -26243,7 +26247,11 @@
           "source_group": "Server 3",
           "source": "wio"
         }
-      ]
+      ],
+      "score": {
+        "teamA": "1",
+        "teamB": "2"
+      }
     }
   ]
 }

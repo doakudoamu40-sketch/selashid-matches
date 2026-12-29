@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "updated": "2026-12-29T06:42:20Z",
+  "base": "https://doakudoamu40-sketch.github.io/selashid-matches/plugins/",
+  "plugins": [
+    {
+      "file": "BiliTVXR.cs3",
+      "name": "BiliTVXR",
+      "version": 14,
+      "pluginClassName": "com.xr3ed.bilitvxr.BiliTVXRPlugin",
+      "size": 116423,
+      "sha256": "2fcab591508ee68e407982825dbaec1d35856b58125f2071f51fa3e753458647",
+      "url": "BiliTVXR.cs3"
+    },
+    {
+      "file": "BoneTV.cs3",
+      "name": "BoneTV",
+      "version": 16,
+      "pluginClassName": "com.lagradost.BoneTVPlugin",
+      "size": 111843,
+      "sha256": "3713506087bbc014ceb5311108d7d99ebe68d05f7242a318cf8afdb6fb35383a",
+      "url": "BoneTV.cs3"
+    },
+    {
+      "file": "DopamineTV.cs3",
+      "name": "DopamineTV",
+      "version": 30,
+      "pluginClassName": "com.lagradost.DopamineTVPlugin",
+      "size": 117228,
+      "sha256": "1dbf387308f1c8b41e633931d738b21eadd6e254cd1ba5c60f0e995deae81878",
+      "url": "DopamineTV.cs3"
+    },
+    {
+      "file": "IndoStream.cs3",
+      "name": "IndoStream",
+      "version": 5,
+      "pluginClassName": "com.kingpoky.indostream.IndoStreamPlugin",
+      "size": 32740,
+      "sha256": "b71f7af3a6819cff3dfd3d3325fc1e47796ac0e22181c9a01d1316ae95ff7da1",
+      "url": "IndoStream.cs3"
+    },
+    {
+      "file": "IonTV.cs3",
+      "name": "IonTV",
+      "version": 4,
+      "pluginClassName": "com.lagradost.IonTVPlugin",
+      "size": 107858,
+      "sha256": "5229db397e113ff898bbce075e6b7a23e4125a02dce59de4140ec411494ebe72",
+      "url": "IonTV.cs3"
+    },
+    {
+      "file": "LiveEvent.cs3",
+      "name": "LiveEvent",
+      "version": 24,
+      "pluginClassName": "com.xr3ed.liveevent.LiveEventPlugin",
+      "size": 48072,
+      "sha256": "c259787b9a195a9c6c92ecca52db6e8c75966d4a363e5180331183873ead1fae",
+      "url": "LiveEvent.cs3"
+    },
+    {
+      "file": "RBTVPlus.cs3",
+      "name": "RBTVPlus",
+      "version": 90,
+      "pluginClassName": "com.lagradost.RBTVPlusPlugin",
+      "size": 83381,
+      "sha256": "b7d1737dcdc38a4e459de17ec4bdb96af1716c41b87e01d11f558979a1a3f06d",
+      "url": "RBTVPlus.cs3"
+    },
+    {
+      "file": "SportsurgeXR.cs3",
+      "name": "SportsurgeXR",
+      "version": 35,
+      "pluginClassName": "com.lagradost.SportsurgeXRPlugin",
+      "size": 79444,
+      "sha256": "08d004e7a1bea2f352f4c5d2daedb6edbe2db18ec6a00417c4ae7ebf7155f306",
+      "url": "SportsurgeXR.cs3"
+    },
+    {
+      "file": "WioSpor.cs3",
+      "name": "WioSpor",
+      "version": 69,
+      "pluginClassName": "wiospor.WioSporPlugin",
+      "size": 751593,
+      "sha256": "bcf7798c5a2cd450a030a2456d5f59db72c9d8934cddb95494109da15c25ce43",
+      "url": "WioSpor.cs3"
+    },
+    {
+      "file": "Yacintv.cs3",
+      "name": "Yacintv",
+      "version": -1,
+      "pluginClassName": "com.yacin.YacineTVPlugin",
+      "size": 16343,
+      "sha256": "89e66563b42169b2ff4709f15d9083076adda43eaf3e020fd86472ebb347e358",
+      "url": "Yacintv.cs3"
+    },
+    {
+      "file": "vidioXR.cs3",
+      "name": "vidioXR",
+      "version": 109,
+      "pluginClassName": "com.xr3ed.vidio.VidioPlugin",
+      "size": 156319,
+      "sha256": "a5dbac3f2274fd8c061e60de9a478bc0eb89119df25d471f92f79dae1282a452",
+      "url": "vidioXR.cs3"
+    },
+    {
+      "file": "visionXR.cs3",
+      "name": "visionXR",
+      "version": 37,
+      "pluginClassName": "com.xr3ed.vision.VisionPlugin",
+      "size": 129402,
+      "sha256": "1a968078ea77e72f8d89ae4b648232e71774c9726d526bab0437e8dc006c9542",
+      "url": "visionXR.cs3"
+    }
+  ]
+}

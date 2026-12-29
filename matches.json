@@ -2306,40 +2306,6 @@
       "source": "ontv"
     },
     {
-      "title": "⚫ Nairn County vs Inverurie Loco Works",
-      "sport_name": "Soccer",
-      "status": "live",
-      "url": "https://www.thesportsdb.com/event/2478182",
-      "eventInfo": {
-        "event_logo": "https://r2.thesportsdb.com/images/media/team/badge/lfu86v1724801777.png",
-        "league": "Scottish Highland League",
-        "idEvent": "2478182",
-        "startTime": "2026-12-28T22:00:00"
-      },
-      "team1": "Nairn County",
-      "team2": "Inverurie Loco Works",
-      "league": "Scottish Highland League",
-      "idEvent": "2478182",
-      "dateEvent": "2026-12-28",
-      "players": [
-        {
-          "name": "⚫ Server 1",
-          "server": "Server 1",
-          "stream_urls": [
-            "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=2c24f63a6732cc3234bedb77de834ec8&wsABSTime=1798514572"
-          ],
-          "stream_headers": {
-            "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=2c24f63a6732cc3234bedb77de834ec8&wsABSTime=1798514572": {
-              "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false",
-              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-            }
-          },
-          "verified": false,
-          "source": "unknown"
-        }
-      ]
-    },
-    {
       "title": "🟣 Southport vs Chester",
       "team1": "Southport",
       "team2": "Chester",
@@ -4108,145 +4074,6 @@
       ]
     },
     {
-      "title": "⚫ Marítimo vs Braga",
-      "sport_name": "Soccer",
-      "status": "ready",
-      "url": "https://www.thesportsdb.com/event/2514071",
-      "eventInfo": {
-        "event_logo": "https://r2.thesportsdb.com/images/media/team/badge/xlr0tw1656336618.png",
-        "league": "Portuguese Primeira Liga",
-        "idEvent": "2514071",
-        "startTime": "2026-12-29T01:00:00"
-      },
-      "team1": "Marítimo",
-      "team2": "Braga",
-      "league": "Portuguese Primeira Liga",
-      "idEvent": "2514071",
-      "dateEvent": "2026-12-29",
-      "players": [
-        {
-          "name": "⚫ Server 1",
-          "server": "Server 1",
-          "stream_urls": [
-            "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8"
-          ],
-          "verified": false,
-          "source_group": "Sports",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 2",
-          "server": "Server 2",
-          "stream_urls": [
-            "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/924584.ts"
-          ],
-          "verified": true,
-          "source_group": "SPORT FULL SD",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 3",
-          "server": "Server 3",
-          "stream_urls": [
-            "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/584469.ts"
-          ],
-          "verified": true,
-          "source_group": "AR SPORT",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 4",
-          "server": "Server 4",
-          "stream_urls": [
-            "https://streamtv.as3sport.online:3394/hybrid/play.m3u8"
-          ],
-          "verified": false,
-          "source_group": "Sports",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 5",
-          "server": "Server 5",
-          "stream_urls": [
-            "https://andam.uk/ytlive/dang/index.m3u8"
-          ],
-          "verified": false,
-          "source_group": "Kurdish Channels",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 6",
-          "server": "Server 6",
-          "stream_urls": [
-            "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=871529&extension=ts"
-          ],
-          "verified": true,
-          "source_group": "CH • MYSPORT EVENT",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 7",
-          "server": "Server 7",
-          "stream_urls": [
-            "http://line.trxdnscloud.ru:80/live/1naebx0n1p/en1cy28eqj/987920.ts"
-          ],
-          "verified": false,
-          "source_group": "Sports",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 8",
-          "server": "Server 8",
-          "stream_urls": [
-            "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts"
-          ],
-          "verified": true,
-          "source_group": "EXYU | SPORT VIP",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 9",
-          "server": "Server 9",
-          "stream_urls": [
-            "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144558.ts"
-          ],
-          "verified": true,
-          "source_group": "EXYU | SPORT VIP",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 10",
-          "server": "Server 10",
-          "stream_urls": [
-            "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144559.ts"
-          ],
-          "verified": true,
-          "source_group": "EXYU | SPORT VIP",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 11",
-          "server": "Server 11",
-          "stream_urls": [
-            "https://iptv-link.short.gy/Gewher_Sport.m3u8"
-          ],
-          "verified": false,
-          "source_group": "Kurdish Channels",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 12",
-          "server": "Server 12",
-          "stream_urls": [
-            "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/601799.ts"
-          ],
-          "verified": true,
-          "source_group": "IT SPORT",
-          "source": "unknown"
-        }
-      ]
-    },
-    {
       "title": "🟣 Marítimo vs Sporting Braga",
       "team1": "Marítimo",
       "team2": "Sporting Braga",
@@ -5862,137 +5689,6 @@
           ],
           "stream_headers": {},
           "source": "bone"
-        }
-      ]
-    },
-    {
-      "title": "⚫ Porto vs Nacional de Madeira",
-      "sport_name": "Soccer",
-      "status": "ready",
-      "url": "https://www.thesportsdb.com/event/2514070",
-      "eventInfo": {
-        "event_logo": "https://r2.thesportsdb.com/images/media/team/badge/xu47rb1628855600.png",
-        "league": "Portuguese Primeira Liga",
-        "idEvent": "2514070",
-        "startTime": "2026-12-29T03:45:00"
-      },
-      "team1": "Porto",
-      "team2": "Nacional de Madeira",
-      "league": "Portuguese Primeira Liga",
-      "idEvent": "2514070",
-      "dateEvent": "2026-12-29",
-      "players": [
-        {
-          "name": "⚫ Server 1",
-          "server": "Server 1",
-          "stream_urls": [
-            "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/924584.ts"
-          ],
-          "verified": true,
-          "source_group": "SPORT FULL SD",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 2",
-          "server": "Server 2",
-          "stream_urls": [
-            "http://line.dndnscloud.ru:80/live/bb41ca4827/a6a8a89ae044/584469.ts"
-          ],
-          "verified": true,
-          "source_group": "AR SPORT",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 3",
-          "server": "Server 3",
-          "stream_urls": [
-            "http://clubxc.com:8080/play/live.php?mac=00%3A2A%3A01%3A9A%3A10%3A1F&stream=871529&extension=ts"
-          ],
-          "verified": true,
-          "source_group": "CH • MYSPORT EVENT",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 4",
-          "server": "Server 4",
-          "stream_urls": [
-            "http://31.43.191.125:8080/live/VIP013221736858225303/5daa765102aa/144557.ts"
-          ],
-          "verified": true,
-          "source_group": "EXYU | SPORT VIP",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 5",
-          "server": "Server 5",
-          "stream_urls": [
-            "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8"
-          ],
-          "verified": false,
-          "source_group": "Sports",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 6",
-          "server": "Server 6",
-          "stream_urls": [
-            "https://streamtv.as3sport.online:3394/hybrid/play.m3u8"
-          ],
-          "verified": false,
-          "source_group": "Sports",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 7",
-          "server": "Server 7",
-          "stream_urls": [
-            "https://andam.uk/ytlive/dang/index.m3u8"
-          ],
-          "verified": false,
-          "source_group": "Kurdish Channels",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 8",
-          "server": "Server 8",
-          "stream_urls": [
-            "http://line.trxdnscloud.ru:80/live/1naebx0n1p/en1cy28eqj/987920.ts"
-          ],
-          "verified": false,
-          "source_group": "Sports",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 9",
-          "server": "Server 9",
-          "stream_urls": [
-            "https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001798471271-0-0-3057028db38c0d962a92b5c81e460745"
-          ],
-          "stream_headers": {
-            "https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001798471271-0-0-3057028db38c0d962a92b5c81e460745": {
-              "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
-              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-            }
-          },
-          "verified": false,
-          "source_group": "Football",
-          "source": "unknown"
-        },
-        {
-          "name": "⚫ Server 10",
-          "server": "Server 10",
-          "stream_urls": [
-            "https://live1080.nyxelledgepipeline.com/live/channel4.flv"
-          ],
-          "stream_headers": {
-            "https://live1080.nyxelledgepipeline.com/live/channel4.flv": {
-              "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false",
-              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-            }
-          },
-          "verified": false,
-          "source_group": "Football",
-          "source": "unknown"
         }
       ]
     },
@@ -19917,11 +19613,15 @@
       "title": "Everton F.C. vs Manchester City — Premier League",
       "url": "",
       "sport_name": "Premier League",
-      "status": "upcoming",
+      "status": "live",
       "start_timestamp": 1798575300,
       "start_time": "30/12/2026 03:15",
-      "logo": "https://yallagool.com/wp-content/uploads/2026/12/alba_img_6b318c33f0f31.png",
-      "players": []
+      "logo": "https://yalla-shoot-stories.com/wp-content/uploads/2026/12/alba_img_6b33e2383eee5.png",
+      "players": [],
+      "score": {
+        "teamA": "0",
+        "teamB": "0"
+      }
     }
   ]
 }

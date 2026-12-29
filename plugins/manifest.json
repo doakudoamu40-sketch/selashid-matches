@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T06:42:20Z",
+  "updated": "2026-12-29T16:15:57Z",
   "base": "https://doakudoamu40-sketch.github.io/selashid-matches/plugins/",
   "plugins": [
     {
@@ -22,6 +22,15 @@
       "url": "BoneTV.cs3"
     },
     {
+      "file": "CinemaXR.cs3",
+      "name": "CinemaXR",
+      "version": 10,
+      "pluginClassName": "com.xr3ed.cinemaxr.CinemaPlugin",
+      "size": 159772,
+      "sha256": "708d8b18e1e44055b33b13574c2d5d49d961e6c20c2e168f4146ad17959e9b03",
+      "url": "CinemaXR.cs3"
+    },
+    {
       "file": "DopamineTV.cs3",
       "name": "DopamineTV",
       "version": 30,
@@ -29,6 +38,33 @@
       "size": 117228,
       "sha256": "1dbf387308f1c8b41e633931d738b21eadd6e254cd1ba5c60f0e995deae81878",
       "url": "DopamineTV.cs3"
+    },
+    {
+      "file": "DubIndoXR.cs3",
+      "name": "DubIndoXR",
+      "version": 35,
+      "pluginClassName": "com.xr3ed.dubindoxr.DubbindoProviderPlugin",
+      "size": 189191,
+      "sha256": "c0df63fb9deee499e50157c58b1d45faddf472437432de3a6e20cf8c7e0c23f8",
+      "url": "DubIndoXR.cs3"
+    },
+    {
+      "file": "GudangFilmXR.cs3",
+      "name": "GudangFilmXR",
+      "version": 67,
+      "pluginClassName": "com.xr3ed.gudangfilmxr.GudangFilmXRPlugin",
+      "size": 183960,
+      "sha256": "f2bbeb323ee08a076d30c789316fd422071079813c7f67e653a0c1e0e2268d2e",
+      "url": "GudangFilmXR.cs3"
+    },
+    {
+      "file": "HaruFilmXR.cs3",
+      "name": "HaruFilmXR",
+      "version": 27,
+      "pluginClassName": "com.xr3ed.harufilm.HaruFilmPlugin",
+      "size": 181568,
+      "sha256": "c5b3588f7490ed22f053cbd2e64135c7798b5838850ff5715231b641eae02a01",
+      "url": "HaruFilmXR.cs3"
     },
     {
       "file": "IndoStream.cs3",
@@ -49,6 +85,24 @@
       "url": "IonTV.cs3"
     },
     {
+      "file": "KlikXXiXR.cs3",
+      "name": "KlikXXiXR",
+      "version": 29,
+      "pluginClassName": "com.xr3ed.klikxxixr.KlikXXiXRPlugin",
+      "size": 281615,
+      "sha256": "858f7505b5bacb392b5adf66c4de3323a05a6ffc5aab97856f69a90b841fdfcc",
+      "url": "KlikXXiXR.cs3"
+    },
+    {
+      "file": "LayarKacaXR.cs3",
+      "name": "LayarKacaXR",
+      "version": 33,
+      "pluginClassName": "com.xr3ed.layarkacaxr.LayarKacaXRPlugin",
+      "size": 234863,
+      "sha256": "6231d2eb9343da2c50e8baf99c79d242ff43399332b52bb49c58211a82dd9174",
+      "url": "LayarKacaXR.cs3"
+    },
+    {
       "file": "LiveEvent.cs3",
       "name": "LiveEvent",
       "version": 24,
@@ -56,6 +110,24 @@
       "size": 48072,
       "sha256": "c259787b9a195a9c6c92ecca52db6e8c75966d4a363e5180331183873ead1fae",
       "url": "LiveEvent.cs3"
+    },
+    {
+      "file": "M3UPlaylistPlayer.cs3",
+      "name": "M3UPlaylistPlayer",
+      "version": 74,
+      "pluginClassName": "com.xr3ed.M3UPlaylistPlayer.M3UPlaylistPlayerPlugin",
+      "size": 196608,
+      "sha256": "d2050b22e0f8ea9fc3b38b2ccddfecc123e84078578e72f5e04a6a154569ce5c",
+      "url": "M3UPlaylistPlayer.cs3"
+    },
+    {
+      "file": "MovieBoXR.cs3",
+      "name": "MovieBoXR",
+      "version": 79,
+      "pluginClassName": "com.xr3ed.MovieBoXR.MovieBoXRPlugin",
+      "size": 321538,
+      "sha256": "192275baebd41811e85fe924173833bed5a47f753d0a5d2c64ef9ee75c055141",
+      "url": "MovieBoXR.cs3"
     },
     {
       "file": "RBTVPlus.cs3",
@@ -67,6 +139,15 @@
       "url": "RBTVPlus.cs3"
     },
     {
+      "file": "RebahinXR.cs3",
+      "name": "RebahinXR",
+      "version": 35,
+      "pluginClassName": "com.xr3ed.rebahinxr.RebahinXRPlugin",
+      "size": 220387,
+      "sha256": "1cc1ebcceaa765fd32ce6987da1e41303c6c007de47293cbbafcba7311fa87ce",
+      "url": "RebahinXR.cs3"
+    },
+    {
       "file": "SportsurgeXR.cs3",
       "name": "SportsurgeXR",
       "version": 35,
@@ -74,6 +155,24 @@
       "size": 79444,
       "sha256": "08d004e7a1bea2f352f4c5d2daedb6edbe2db18ec6a00417c4ae7ebf7155f306",
       "url": "SportsurgeXR.cs3"
+    },
+    {
+      "file": "TokusatsuIndoXR.cs3",
+      "name": "TokusatsuIndoXR",
+      "version": 23,
+      "pluginClassName": "com.xr3ed.tokusatsuindoxr.TokusatsuIndoXRPlugin",
+      "size": 271036,
+      "sha256": "c03f138970dc92e4f35b22ae6833623a900a01c5ff8d4d9478f1986e58985fbd",
+      "url": "TokusatsuIndoXR.cs3"
+    },
+    {
+      "file": "WIFI-MOVIE.cs3",
+      "name": "WIFI-MOVIE",
+      "version": 44,
+      "pluginClassName": "com.xr3ed.wifimovie.WifiMoviePlugin",
+      "size": 63666,
+      "sha256": "3fad3f62bc314e7d713b988b1b297aff20ff293765744582e37f8d4931e7b6b6",
+      "url": "WIFI-MOVIE.cs3"
     },
     {
       "file": "WioSpor.cs3",
@@ -94,6 +193,15 @@
       "url": "Yacintv.cs3"
     },
     {
+      "file": "idliXR.cs3",
+      "name": "idliXR",
+      "version": 100,
+      "pluginClassName": "com.xr3ed.idlix.IdlixProviderPlugin",
+      "size": 275518,
+      "sha256": "4a8aedf10d68d4135bdcbbdd44a673a01f3c8fc937772bbf80d8c5cd4bd58677",
+      "url": "idliXR.cs3"
+    },
+    {
       "file": "vidioXR.cs3",
       "name": "vidioXR",
       "version": 109,
@@ -110,6 +218,24 @@
       "size": 129402,
       "sha256": "1a968078ea77e72f8d89ae4b648232e71774c9726d526bab0437e8dc006c9542",
       "url": "visionXR.cs3"
+    },
+    {
+      "file": "xr3edFlix.cs3",
+      "name": "xr3edFlix",
+      "version": 127,
+      "pluginClassName": "com.lagradost.xr3edFlixPlugin",
+      "size": 437992,
+      "sha256": "f120c7d524e50118d806e251e51bc0e934cc238944faf1f49dc90959fde68603",
+      "url": "xr3edFlix.cs3"
+    },
+    {
+      "file": "xr3edTV.cs3",
+      "name": "xr3edTV",
+      "version": 205,
+      "pluginClassName": "com.lagradost.Xr3edTVPlugin",
+      "size": 562167,
+      "sha256": "77a30ab3880bb91144b754fb19e98f76614d6c9c752c82493856eeb62cf645d5",
+      "url": "xr3edTV.cs3"
     }
   ]
 }
